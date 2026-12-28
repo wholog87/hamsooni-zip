@@ -1,0 +1,2341 @@
+Zu viele Dateien, um sie sicher zu öffnen
+Über Hamsooni Zip
+Hamsooni Zip
+Version {a0} · Build {a1}
+Planung und Design: Wholog · Entwicklung mit Unterstützung von Grok Bot
+Die Geschichte hinter dem Namen ‘Hamsooni Zip’
+Hamsooni (햄순이) ist der Name eines echten Haushamsters. Auf Koreanisch ist „-sooni“ eine niedliche, liebevolle Endung für Mädchennamen, Hamsooni heißt also etwa „kleines Hamstermädchen“. Und „zip“ klingt wie „jip“ (집), das koreanische Wort für „Haus“ – Hamsooni Zip ist also wörtlich „Hamsoonis Haus“, ein gemütliches Zuhause für Ihre Dateien.
+Normalerweise werden keine Protokolldateien geschrieben.
+Nur bei Hängern oder Abstürzen wird eine Diagnosedatei gespeichert.
+(Ohne Dateinamen oder Pfade, und nicht über das Netzwerk gesendet)
+⚠ Ein Vorgang hing einmal über 60 Sekunden. Jetzt speichern nimmt auch diesen Moment auf.
+Diagnose speichern
+Diagnoseordner öffnen
+Open-Source-Lizenzen
+Dieses Programm nutzt Open-Source-Komponenten wie 7-Zip und unRAR. Die Hinweise ändern weder Funktionen noch Geschwindigkeit.
+📜 Open-Source-Lizenzen anzeigen
+Zeigt die in der exe enthaltenen Hinweise. Erst beim Speichern wird eine Datei erstellt
+Nutzungsbedingungen
+Kostenlos, ohne Gewähr; LGPL-Teile dürfen geändert und neu gelinkt werden
+7-Zip-Quellen und Relink-Werkzeuge gibt es auf der offiziellen Veröffentlichungsseite
+Im Store-Paket liegt eine Anleitung in SOURCE-AVAILABILITY.txt
+Pack-Standards
+Koreanische Namen-Kompatibilität (CP949) als Vorgabe
+Speichert Namen beim ZIP-Erstellen in der alten koreanischen Windows-Kodierung. Standard ist UTF-8.
+Schaltet die Option im Packfenster standardmäßig ein, damit koreanische Namen im Windows-ZIP-Ordner und alten Programmen lesbar sind. Nur für diese Sitzung.
+Dieser Text ist in der exe enthalten. Erst beim Speichern wird eine Datei geschrieben.
+Speichern…
+Hinweistext als Textdatei speichern
+Schließen
+Text
+Lizenzhinweise gespeichert
+Open-Source-Lizenzhinweise Dritter gespeichert.
+Lizenzhinweise konnten nicht gespeichert werden
+Beim Lesen dieses Archivs ist ein Problem aufgetreten (beschädigte Datei)
+Die Aufgabe konnte nicht gestartet werden: {e}
+Vorgang konnte nicht starten
+☁ Diese Datei war nur in der Cloud
+Windows (OneDrive usw.) hat sie beim Öffnen auf diesen PC heruntergeladen. Hamsooni Zip selbst verbindet sich nicht mit dem Internet.
+☁ Wird beim Öffnen aus der Cloud geladen… (bei langsamer Verbindung dauert es länger)
+Wird geöffnet…
+Wird entpackt…
+Selbstentpackende Datei speichern
+Archiv speichern
+Selbstentpackende Datei wird erstellt…
+Wird gepackt…
+Ordner zum Entpacken der Archive wählen
+Kein Archiv oder nicht unterstütztes Format
+Keine Archive zum Entpacken
+Wird geprüft … ({idx}/{a0}) {name}
+Wird entpackt… ({idx}/{a0}) {name}
+Wird entpackt… {name}
+{a1} von {a0} {a0|Archiv|Archiven} entpackt
+Übersprungen, da kein Passwort eingegeben wurde
+Nicht entpackt (abgebrochen)
+Abgebrochen
+Entpacken fehlgeschlagen (keine Dateien zurückgelassen)
+Fertig
+Alles entpackt! 🎉
+Nur teilweise entpackt
+{a0} {a0|Archiv|Archive} geprüft: {a1} in Ordnung · {a2} mit Problemen
+Alles in Ordnung
+Alle geprüften Archive haben ein Problem
+Einige Archive haben Probleme
+Prüfung mit dem installierten Virenschutz … (nichts wird entpackt)
+Virenprüfung nicht verfügbar
+Test gestoppt
+Prüfung nicht möglich
+Dieses Archiv ist passwortgeschützt. Erst mit Passwort öffnen, dann prüfen
+Ergebnis der Schadsoftware-Prüfung
+Geprüft von: {a0}
+⚠ Der Virenschutz hat {a0} {a0|Datei|Dateien} als gefährlich eingestuft. Nicht entpacken oder öffnen – Löschen wird empfohlen
+Prüfung angehalten. Ergebnisse bis dahin
+Keine Dateien geprüft
+Der Virenschutz hat keine gefährlichen Dateien gefunden
+Gefährlich {a0} · Sauber {a1} · Übersprungen {a2}
+Die Entscheidung trifft der auf diesem PC installierte Virenschutz. Ist sein Echtzeitschutz aus, findet er womöglich nichts
+Alle ({a0})
+Gefährlich ({a0})
+Übersprungen ({a0})
+Liste kopiert
+Liste kopieren
+Tonfall
+Niedlicher Hamsooni-Ton
+Sachlicher Ton
+z. B. {a0}
+Wie Windows
+Hell
+Dunkel
+Systemsprache (Standard) · {a0}
+{name} (in Vorbereitung)
+Erste Schritte mit Hamsooni Zip ({a0}/{a1})
+Sprache
+Designfarbe
+Nutzungsbedingungen kurz
+Kostenlos nutzbar und weitergebbar. Keine Werbung, kein Netzwerk, keine Hintergrundprogramme.
+Nutzt Open-Source-Komponenten wie die 7-Zip-Engine (LGPL).
+Vollständige Nutzungsbedingungen
+Open-Source-Hinweise
+OK
+Weiter
+Zurück
+Überspringen
+Alle überspringen
+Wie möchten Sie es verwenden?
+Einfach, bitte
+Zeigt nur große Schaltflächen [Packen] und [Entpacken]
+Alles anzeigen
+Zeigt den Archivinhalt und alle Funktionen
+Das lässt sich jederzeit im Menü Ansicht oder in den Einstellungen ändern
+Einstellungen
+Modus
+Einfacher Modus
+Normalmodus
+Detailmodus
+⚠ Zeigt weitere detaillierte Einstellungen. Wenn Sie unsicher sind, verwenden Sie den Normalmodus
+Das Komprimierungsfenster zeigt zusätzlich Engine-Einstellungen, Kernanzahl (bis zu den logischen Kernen dieses PCs), selbstentpackende EXE und eine Befehlszeilen-Vorschau
+Jeder Modus führt dieselben Sicherheitsprüfungen aus
+Design
+Schriftgröße
+Klein
+Normal
+Groß
+Passwort
+Passwort zweimal bestätigen
+Standardmäßig eingeschaltet. Geben Sie das Passwort zweimal ein, um Tippfehler zu vermeiden. Es wird nur angezeigt, solange Sie die Augen-Schaltfläche neben dem Feld gedrückt halten
+Entpacken
+Auch Mac-Hilfsdateien entpacken (__MACOSX, ._Name, .DS_Store)
+Entpack-Ergebnis ausführlich anzeigen
+Zeigt nach dem Entpacken für jede Datei Erfolg, Fehler oder Übersprungen samt Grund.
+Fragen, ob ein vollständig entpacktes Archiv in den Papierkorb soll
+Nur wenn jede Datei ohne Fehler entpackt wurde.\nEs kommt in den Papierkorb und wird nicht endgültig gelöscht (auch alle Teile).\nAuf Laufwerken ohne Papierkorb wird nicht gefragt.
+Ordner nach dem Entpacken öffnen
+Standardmäßig eingeschaltet.\nNach dem Entpacken öffnet sich der Ordner im Explorer.\nBei mehreren Archiven auf einmal öffnet sich nur ein Fenster.\nSchalten Sie es aus, wenn Sie das nicht möchten (in der Ergebnisanzeige können Sie weiterhin „Ordner öffnen“ nutzen)
+Packen
+Nach dem Packen prüfen
+Entpackt das neue Archiv vollständig zur Probe und berechnet SHA-256. Bei ZIP einige Sekunden pro GB mehr.
+⏰ Geplantes Packen
+Geplantes Packen…
+{a0} Pläne
+Auch bei Erfolg des Zeitplans benachrichtigen
+Standardmäßig ist sie aus. Fehlermeldungen erscheinen.
+Hamsooni-Tonfall
+Wenn an, nutzen Warte- und Fertig-Anzeigen den Hamsooni-Ton. Warnungen, Rückfragen und Fehler sind sachlich.
+Namensvorschläge
+Beim Komprimieren „Wie wäre dieser Name?“ zeigen
+Archive aufräumen
+Löschen in NAS-/Serverordnern sperren
+Wenn an, werden Archive in NAS-/Serverordnern nur gefunden und angezeigt. Wenn aus, geht jedes Löschen über eine Bestätigung für endgültiges Löschen.
+Weitere Feinabstimmungen
+Gespeicherte Programme nach Dateityp
+Die Windows-Standard-Apps bleiben unverändert. „Immer diese App verwenden“ wird nicht benutzt.
+Keine
+Diesen Typ entfernen
+Alle Programme nach Typ entfernen
+Hilfe
+Versionshinweise
+Diagnosevorschau
+Keine Dateinamen, Pfade, Benutzer- oder PC-Namen enthalten. Diagnosedateien nur per E-Mail.
+Speichern
+Abbrechen
+Diagnose gespeichert
+Diagnose konnte nicht gespeichert werden
+Unbekannt
+\n[Anzeige]\nSkalierung: {a0}% / Monitor: {scr}\n
+Empfohlen
+Bereits komprimierte Dateien unverändert ablegen
+Dateien, die nicht kleiner werden (Fotos, Videos, Archive), werden ungepackt abgelegt – das ist schneller.
+Mit mehreren Kernen erstellen
+Packt beim Erstellen von ZIP/7Z mehrere Dateien gleichzeitig. Aus = nur ein Kern.
+Die im Detailmodus festgelegten {a0} Kerne ändern sich.
+Ändern
+Behalten
+Automatisch ({a0})
+Selbst wählen
+{a0}
+Mit dem Fingerabdruck prüfen, ob die Datei verändert wurde.
+Was ein Archivbeleg ist
+Ein Archivbeleg ist ein kurzer Zettel mit dem Fingerabdruck (SHA-256) des Archivs.
+Wenn sich auch nur ein Zeichen in der Datei ändert, ändert sich der Fingerabdruck vollständig.
+Archivbelege werden schreibgeschützt gespeichert.
+Wenn Sie den Archivbeleg an einem anderen Ort als das Archiv aufbewahren (E-Mail oder Ihr Telefon), merken Sie auch, wenn beide ausgetauscht wurden.
+So wird geprüft
+Beim Prüfen wird die Datei von vorn gelesen, ein neuer Fingerabdruck berechnet und mit dem Archivbeleg verglichen.
+Stimmen sie überein, ist sie so, wie sie erstellt wurde.
+So geht's
+Legen Sie den Archivbeleg zusammen mit dem Archiv ab.
+Oder öffnen Sie zuerst das Archiv und legen Sie dann den Archivbeleg ab.
+Wenn Sie nur den Archivbeleg ablegen, wird im selben Ordner nach einem passenden Dateinamen gesucht.
+Beispiel) Beim Veröffentlichen
+Wenn Sie ein Programm veröffentlichen, legen Sie Archiv und Archivbeleg gemeinsam am ursprünglichen Ort ab.
+Wenn jemand es weitergibt und einen Virus einfügt oder den Inhalt ändert, ändert sich der Fingerabdruck, auch wenn die Größe gleich bleibt.
+Wer es erhält, merkt die Änderung, wenn er mit dem Archivbeleg vom ursprünglichen Ort prüft.
+Achtung
+Holen Sie den Archivbeleg vom ursprünglichen Ort. Ein Archivbeleg an einem weitergegebenen Ort kann an eine manipulierte Datei angepasst worden sein.
+Ein Archivbeleg zeigt Ihnen, dass sich etwas geändert hat, kann die Änderung selbst aber nicht verhindern.
+Gleiche Fingerabdrücke bedeuten, dass die Datei so ist wie beim Erstellen. Das heißt nicht, dass die Originaldatei sicher ist.
+Stimmt mit dem Archivbeleg überein
+Das Archiv liegt nicht neben dem Archivbeleg
+Dieser Archivbeleg kann nicht gelesen werden
+Abgleich mit dem Archivbeleg nicht möglich
+Archivbeleg
+Legt „Name.receipt.txt“ neben dem Archiv an: Zeit, Größe, SHA-256, Format und Anzahl. Ohne PC-Namen, vollständige Pfade oder Passwörter. Nur für Ihre eigenen Unterlagen
+Aus
+Nur Übersicht
+Mit Dateiliste
+Mit SHA-256 je Datei (langsamer)
+Wegen des Passworts enthält der Archivbeleg nur die Übersicht (Dateiliste und SHA-256 je Datei sind gesperrt)
+Bei Archiven mit Passwort enthält der Beleg nur die Übersicht
+⚠ Der Archivbeleg enthält die Dateinamen im Klartext. Nicht zusammen mit dem Archiv senden
+Details in den Archivbeleg eines Archivs mit Passwort schreiben?
+Der Archivbeleg ist eine Textdatei, die jeder ohne Passwort lesen kann.
+Schon Dateinamen oder SHA-256 je Datei lassen erkennen, was im Archiv steckt.
+Senden Sie den Archivbeleg nicht zusammen mit dem Archiv.
+Trotzdem schreiben
+Archivinfos entfernen
+Wenn an, wählen Sie, was entfernt wird: Hilfsdateien, Zeiten, Kommentare, Fotostandort.
+Hilfe: Archivinfos entfernen
+Hilfsdateien weglassen
+Automatisch erzeugte Dateien wie Thumbs.db, desktop.ini, ~$ und .~lock# kommen nicht hinein.
+Zeitangaben reduzieren
+Nur die Änderungszeit; keine Zugriffs-, Erstellungszeit oder Zeitzone.
+Kommentare und Zusatzangaben entfernen
+Beim Hinzufügen wird der alte Archivkommentar (Ersteller, PC-Name usw.) gelöscht.
+Fotostandort (GPS) entfernen
+Der Standort wird nur in den JPEG/PNG-Kopien im Archiv entfernt; Ihre Originalfotos bleiben unverändert.
+Feineinstellung der Archivsuche
+Höhere Werte können länger dauern oder Computer und Netzwerk verlangsamen.
+Kann lange dauern
+Ordnertiefe
+Max. Anzahl Archive
+Lesetempo im Netzwerk
+Langsam
+Zeitlimit pro Datei
+s
+Standard
+Normal- und Einfach-Modus nutzen die Standardwerte (Tiefe 4 · 5.000 · langsam · 2 s).
+Im normalen und einfachen Modus gelten die Standardwerte
+7Z-Speicherobergrenze
+Automatisch (an diesen PC angepasst)
+Wenn Sie den Wert zu niedrig setzen, kann das Packen fehlschlagen oder sehr langsam werden
+Entpack-Nachfrage: große Datei
+Ist eine Datei so groß oder größer, wird vor dem Entpacken nachgefragt
+Entpack-Nachfrage: viele Dateien
+Dateien
+Sind es mehr Dateien als dieser Wert, wird vor dem Entpacken nachgefragt
+Fertigmeldung, wenn das Fenster im Hintergrund ist
+nur bei Vorgängen von mindestens
+Ist das Fenster vorn oder der Vorgang kürzer, erscheint nichts. Es bleibt kein Prozess im Hintergrund.
+Höchstzahl der Vorschaufenster
+Fenster
+Standard sind 4. Ein höherer Wert kann mehr Speicher brauchen. Speicher dieses PCs: {a0} GB.
+Videoszene: nach Größe fragen
+Videoszene: Wartezeit
+Wartezeit, bis Windows eine Szene erstellt. Standard 3 Sekunden, höchstens 60 Sekunden.
+Länger als der Standard (3 Sekunden) kann die Vorschau verlangsamen.
+Dokumentvorschau-Hilfe
+Dokumente in einem eigenen Fenster anzeigen
+Nur ein bereits installiertes Vorschauprogramm wird in einem eigenen Prozess geladen. Makro- und Programmdokumente werden nicht geöffnet. Fehlt ein Programm, erscheint ein Hinweis.
+Meldung bei erfolgreichem geplantem Packen
+Ihre geänderten Detaileinstellungen bleiben gespeichert. Vorerst gelten die Standardwerte.
+Die Detaileinstellungen gelten vorerst mit den Standardwerten.
+Um sie wieder zu nutzen, wechseln Sie in den Detailmodus.
+{a0}: {a1} (Standard: {a2})
+An
+Aus
+Automatisch
+🔒 Gesperrt (Einstellungssperre)
+Neues Archiv wird geprüft…
+SHA-256 wird berechnet…
+Wird auf USB verschoben…
+Wird gespeichert…
+Weiter
+Pause
+Hält die Arbeit an und setzt sie später fort. Sie stoppt an der nächsten sicheren Stelle, etwa zwischen zwei Dateien
+{a0} · {a1} · {a2} {a2|Eintrag|Einträge} · Dateigröße {a3}
+{a0} ausgewählt
+Bereit 🐹
+Wiederherstellen
+SHA-256 der neuen Datei anzeigen und kopieren
+Details
+Im Explorer zeigen
+Das entpackte Archiv (alle {a0} {a0|Teil|Teile}) in den Papierkorb verschieben?
+Das entpackte Archiv in den Papierkorb verschieben?
+🗑 In den Papierkorb
+Erhält der Empfänger denselben Wert, wurde die Datei unterwegs nicht verändert.
+Kopieren
+Alle kopieren
+In den Papierkorb verschoben
+{a0} {a0|Archivdatei|Archivdateien} · Zum Rückgängigmachen im Papierkorb wiederherstellen
+{a0} in den Papierkorb verschoben; die Dateien unten sind unverändert
+Konnte nicht in den Papierkorb verschoben werden
+Ordner öffnen
+Löschen
+Archive mit verschlüsselten Dateinamen können nicht verglichen werden
+Angehalten
+Vergleich nicht möglich
+Inhalt konnte nicht geprüft werden: {a0}
+1/2 Linke Liste wird gelesen
+2/2 Rechte Liste wird gelesen
+Listen werden abgeglichen
+{a0} vergangen
+Zwei Archive vergleichen
+Links: {a0}
+Rechts: {a0}
+Ordner im Explorer öffnen
+Öffnet den Ordner mit diesem Archiv im Explorer und wählt das Archiv aus
+Ort: {a0}
+Beide Dateilisten werden gelesen … (nichts wird entpackt)
+Nur links {a0} · Nur rechts {a1} · Verschieden {a2} · Ungeprüft {a3} · Gleich {a4}
+Inhalte werden im Speicher verglichen … (nichts wird auf die Festplatte geschrieben)
+Es gibt Unterschiede
+Bei manchen Dateien wurde der Inhalt nicht geprüft
+Falsches Passwort. Bitte erneut eingeben
+Einige Dateien sind passwortgeschützt. Passwort eingeben (nur für diese Prüfung, wird nicht gespeichert)
+Nur links
+Nur rechts
+Unterschiedlicher Inhalt
+Gleiche Größe (Inhalt ungeprüft)
+Gleich
+Inhalt prüfen ({a0})
+Entpackt nur die ungeprüften Dateien im Speicher und vergleicht SHA-256. Nichts wird auf die Festplatte geschrieben.
+Stoppen
+Ergebnis speichern …
+Vergleichsergebnis speichern
+Vergleichsergebnis
+Gespeichert: {a0}
+Speichern nicht möglich: {a0}
+Links {a0} · Rechts {a1}
+Nur das Datum ist anders
+Zum Ort gehen
+Links zeigen
+Rechts zeigen
+Öffnet dieses Archiv, wechselt in den Ordner mit dieser Datei und wählt sie aus
+Welche Seite möchten Sie sehen?
+etwa {a0} {a0|Teil|Teile}
+Sehr viele Dateien oder Dateien nur in der Cloud – daher nur anhand der Dateitypen geschätzt (±30 %)
+Geschätzt durch Probekomprimierung von Teilen einiger großer Dateien. Die echte Größe kann etwas abweichen
+Wohl zu groß für eine E-Mail (Teilgröße {a0} MB). Mit „📮 Zum Versenden“ aufteilen
+Fotos, Videos und Archive sind bereits komprimiert und werden kaum kleiner
+Format konvertieren
+Packoptionen
+💡 Hamsoonis Tipps
+💡-Bereich öffnen
+🛠 {first} → selbstentpackende exe
+🔁 {first} → in anderes Format
+Das Original bleibt; eine neue Datei wird erstellt
+📦 {first} packen
+📦 {first} und {a0} weitere packen
+Ort der Quelle: {a0}
+Wie wäre dieser Name?
+Nur aus Dateinamen, Arten und Datum gebildet. Erneut klicken für den ursprünglichen Namen.
+… und {a0} weitere
+🛠 Enthält Entwicklerordner: {a0}
+Diese Ordner weglassen (kleiner und schneller)
+Ordner wie node_modules und target lassen sich neu erzeugen. .git enthält den Änderungsverlauf – behalten Sie ihn, wenn Sie ihn brauchen.
+So viele Ordner, dass nur ein Teil geprüft wurde
+📮 Zum Versenden
+Stellt ein überall lesbares ZIP (Deflate) + Archivinfos entfernen + Aufteilen für E-Mail in einem Schritt ein
+Format
+ZIP (überall lesbar)
+7Z (kleiner)
+🔒 7Z Passwort + Namen verbergen
+7Z-Sicherheitsmodus: 7Z + AES-256-Passwort + verschlüsselte Dateinamen
+TAR (nur bündeln)
+TAR-Familie
+Zstd (schnell, klein)
+Deflate (überall lesbar)
+Nur speichern (ohne Kompression)
+Methode
+Schnell
+Maximal
+Stärke
+ℹ Zstd öffnet sich evtl. nicht im Windows-Entpacker. Für überall: Deflate wählen
+Passwort setzen
+Passwort bestätigen
+Noch einmal
+Passwort eingeben oder 'Passwort setzen' ausschalten
+Die Passwörter stimmen nicht überein
+Dieses Passwort enthält Zeichen, die andere Programme nicht lesen (Emoji usw.). Besser 7Z.
+Hilfe: Passwörter und Sicherheitsmodus
+ZIP zeigt die Dateinamen auch mit Passwort. Um auch Namen zu verbergen, „🔒 7Z Passwort + Namen verbergen“ nutzen.
+Auch im Windows-Explorer öffnen lassen (altes Passwortverfahren)
+⚠ Das alte Passwortverfahren ist viel schwächer als AES-256 und leicht zu knacken. Nicht für wichtige Dateien verwenden.
+Teilen
+Nicht teilen
+Für E-Mail ({a0}-MB-Teile)
+Ein Teil ist eine E-Mail. Die Teilgröße richtet sich nach dem Maildienst
+Ein FAT32-formatierter USB-Stick kann keine Dateien ab 4 GB speichern, daher ist jedes Teil 4095 MB groß
+Eigene
+Maildienst
+Mail mit 10-MB-Anhanglimit (9-MB-Teile)
+Für Maildienste, die jede Datei über 10 MB zu einem Großdatei-(Link-)Anhang machen. Teile werden 9 MB groß und gehen als normale Anhänge
+Gmail / Outlook (13-MB-Teile)
+E-Mail vergrößert Anhänge beim Senden etwa um das 1,37-Fache.\nOutlook liegt meist bei 20 MB, Gmail meist bei 25 MB, daher ist jedes Teil 13 MB groß, damit beides passt
+ℹ TAR ist unter Linux und Mac üblich und kennt keine Passwörter (für Passwörter ZIP/7Z)
+Auch Dateinamen verbergen (ohne Passwort keine Liste)
+Mehr
+Selbstentpackende exe erstellen
+Selbstentpackende exe erstellen (Empfänger entpackt per Doppelklick ohne Programm · ca. 10 MB mehr)
+Wenn Sie eine selbstentpackende Datei senden, kann auf dem PC des Empfängers eine Warnung erscheinen. Sagen Sie es dem Empfänger vorher.
+Gmail und viele andere Maildienste blockieren exe-Dateien und Archive, die exe enthalten.
+Koreanische Namen kompatibel (für Windows-ZIP-Ordner und alte Programme, CP949)
+Standard ist UTF-8. Eingeschaltet werden Namen in der alten koreanischen Windows-Kodierung (CP949) gespeichert, damit Koreanisch im Windows-ZIP-Ordner lesbar ist. Nicht darstellbare Einträge bleiben UTF-8, mit Hinweis.
+Heutiges Datum an den Namen anhängen (z. B. {a0})
+Solide Kompression (alles als ein Block → kleiner, aber Teilentpacken langsamer)
+Detaileinstellungen
+🔓 Altes Passwortverfahren · öffnet auch im Windows-Explorer
+🔒 AES-256 · Ein vergessenes Passwort lässt sich nicht wiederherstellen
+✂ Teilen braucht beim Erstellen vorübergehend zusätzlich Platz in Archivgröße
+Teilgröße (MB) als Zahl ab 1 eingeben
+Konvertieren starten (Speicherort wählen)
+Konvertieren starten
+Packen starten (Speicherort wählen)
+Packen starten
+Engine: {a0}
+Wörterbuchgröße: bis {a0} (wird automatisch nach Datengröße und Arbeitsspeicher dieses PCs gewählt)
+Dieselben Einstellungen als Befehlszeile (ohne Passwort; es wird beim Ausführen abgefragt)
+Inhalte werden durchsucht…
+Die Inhaltssuche wurde unterwegs angehalten
+{a0} passwortgeschützte Dokumente wurden bei der Inhaltssuche übersprungen
+{a0} zu große Dokumente wurden bei der Inhaltssuche übersprungen
+Das Dokumentpasswort stimmt nicht. Bitte erneut eingeben
+In diesem Dokument gefunden
+Der Suchbegriff kommt in diesem Dokument nicht vor
+In einem passwortgeschützten Dokument suchen
+Diese Dokumente wurden bei der Inhaltssuche übersprungen. Wählen Sie eines und geben Sie dessen Passwort ein, um nur darin zu suchen
+Das Passwort wird nur für das gewählte Dokument verwendet und danach aus dem Speicher gelöscht.\nEs wird nicht gespeichert oder protokolliert, und es entstehen keine temporären Dateien.\nArchivpasswort-Fälle und HWP-Dokumente (die öffentliche Spezifikation kennt keinen Weg zum Entsperren) stehen nicht in dieser Liste
+Suchen
+Kerne für die Komprimierung
+Mehr Kerne sind schneller, aber der PC kann beim Komprimieren langsamer werden. Die Ergebnisdatei ist unabhängig von der Kernzahl gleich
+von {a0}
+Experimentell
+In den Einstellungen steht {a0}, dieser Modus nutzt aber höchstens 32
+Dieser PC: {a0} {a0|logischer Kern|logische Kerne}
+(Normalmodus bis 32, mehr im Detailmodus)
+🔒 Passwort erforderlich
+Dieses Archiv braucht ein Passwort für die Liste
+Zum Entpacken wird ein Passwort benötigt
+Dieser Vorgang braucht das Archivpasswort
+Falsches Passwort. Bitte erneut eingeben
+Das zuvor eingegebene Passwort öffnet diese Datei nicht
+Das Passwort wird nicht gespeichert, nur für diese Sitzung im Speicher gehalten und dann gelöscht
+Dieses Passwort auch für die übrigen {a0} {a0|Archiv|Archive} verwenden
+Die Aufgabe endete ohne Ergebnis
+Der Vorgang endete unerwartet
+Bitte erneut versuchen (Diagnose wurde gespeichert)
+In Ordnung · {a0} {a0|Datei|Dateien}
+⚠ Diese Datei nutzte alte, schwache Verschlüsselung (ZipCrypto usw.). Entpacken geht, ist aber nicht sicher; beim erneuten Packen AES-256 verwenden
+SHA-256 konnte nicht berechnet werden
+📦 Dies ist eine selbstentpackende Datei
+'📤 Entpacken' entpackt neben diese Datei. Es gelten dieselben Sicherheitsprüfungen wie bei jedem Archiv (gefährliche Pfade, Zip-Bomben). Sie ist größer, weil Hamsooni Zip enthalten ist
+Mit „🔧 ZIP reparieren…“ können Sie die noch lesbaren Einträge in eine neue Datei retten (das Original bleibt unverändert).
+Kann nicht geöffnet werden
+⚠ Ihr Virenschutz hat {a0} {a0|Datei|Dateien} als gefährlich erkannt und das Öffnen gesperrt: {a1}
+☁ In einen {a0}-Synchronisierungsordner entpackt. Viele Dateien brauchen lange zum Synchronisieren und landen auch in der Cloud und auf anderen Geräten.
+Die entpackten Dateien wurden ebenfalls als aus dem Internet geladen markiert (Windows prüft vor dem Öffnen noch einmal)
+Entpacken fehlgeschlagen
+Packen fehlgeschlagen (keine Dateien zurückgelassen)
+Packen fehlgeschlagen
+Möglicherweise blieb eine temporäre Datei zurück. Sie wird entfernt, sobald das Laufwerk wieder verbunden ist.
+{a0} {a0|Datei|Dateien} · {a1} → {a2} ({a3}%)
+🔗 {a0} {a0|Verknüpfung|Verknüpfungen} übersprungen, ohne ihnen zu folgen
+⚠ Ohne {a0} {a0|Datei|Dateien} erstellt, die sich nicht öffnen ließen
+🛠 {a0} Entwicklerordner ausgelassen: {a1}
+📋 Archivbeleg erstellt: {a0}
+Archivbeleg konnte nicht erstellt werden: {a0}
+🔒 Mit dem alten Passwortverfahren gesperrt. Lässt sich auch im Windows-Explorer öffnen, ist aber viel schwächer als AES-256
+🔒 Mit AES-256 verschlüsselt. Ein vergessenes Passwort lässt sich nicht wiederherstellen
+Teilen war nicht nötig: Es ist eine einzige Datei geworden.
+Tatsächlich in {a0} {a0|Teil|Teile} geteilt. Das sind {a0} {a0|E-Mail|E-Mails}.
+Tatsächlich in {a0} {a0|Teil|Teile} geteilt.
+✂ In {a0} {a0|Teil|Teile} geteilt (.z01, .z02 … zuletzt .zip). Teile in einem Ordner sammeln und einen beliebigen öffnen
+✂ In {a0} {a0|Teil|Teile} geteilt (Endung .001, .002 …). Der erste Teil öffnet das ganze Archiv
+Einige Namen ({a0}) passten nicht in die alte koreanische Kodierung (CP949) und wurden als UTF-8 gespeichert. Im Windows-ZIP-Ordner können sie falsch aussehen
+Zstd öffnet sich evtl. nicht im Windows-Entpacker. Wenn es überall öffnen soll, mit „Deflate (überall lesbar)“ packen
+{a0} bereits komprimierte Datei(en) wie Fotos und Videos wurden ungepackt abgelegt.
+Viele kleine Dateien – daher so gepackt, dass das Archiv kleiner wird
+In mehrere Blöcke aufgeteilt, damit mehrere Kerne schnell packen konnten
+Gepackt! 🎉
+✅ Prüfung bestanden: alle {a0} {a0|Datei|Dateien} wurden vollständig probeweise entpackt
+Gepackt, aber die Prüfung hat ein Problem gefunden
+⚠ Prüfung fehlgeschlagen: {a0}
+Die Datei wurde behalten. Verlassen Sie sich nicht darauf und packen Sie erneut. Möglicherweise ein Datenträger- oder Speicherproblem.
+Die Prüfung wurde angehalten. Das Archiv selbst wurde vollständig erstellt.
+🗑 Archivinfos entfernen
+✔ Zeiten: nur Änderungszeiten; keine Zugriffs-/Erstellungszeiten oder Zeitzone.
+✔ Zeiten: hinzugefügte Dateien nur mit Änderungszeit (ohne Zugriff, Erstellung, Zeitzone).
+✔ {a0} {a0|Hilfsdatei|Hilfsdateien} ausgelassen (Thumbs.db, desktop.ini, ~$-Temporärdateien usw.)
+✔ Ursprünglichen Archivkommentar entfernt
+✔ Standort (GPS) aus {a0} {a0|Foto|Fotos} entfernt (Originale unverändert)
+{a0} in Formaten wie HEIC, WebP oder RAW
+{a0} größer als 64 MB
+{a0}, die nicht sicher geändert werden konnten
+⚠ Standort in {a0} {a0|Foto|Fotos} nicht entfernt — unverändert hinzugefügt ({a1})
+⚠ {a0} {a0|Foto|Fotos} mit Standort unverändert hinzugefügt (Standort entfernen nicht gewählt)
+Bei {a0} {a0|Foto|Fotos} konnten die Standortdaten nicht geprüft werden
+Hilfsdateien
+Zeitangaben
+Kommentare
+Fotostandort
+Nicht gewählt, unverändert: {a0}
+Informationen in den Dateien (Dokumentautoren, Videostandorte usw.) werden nicht entfernt. {a0} {a0|Dokument|Dokumente}, PDFs, Videos usw. wurden nicht geprüft
+Andere Angaben in Dateien, z. B. Dokumentautoren oder Videostandorte, werden nicht entfernt.
+Abgleich mit dem Archivbeleg …
+Mit welcher Datei soll ich vergleichen?
+Das Archiv liegt nicht neben dem Archivbeleg. Wenn es umbenannt oder verschoben wurde, wählen Sie es bitte selbst aus.
+Es gibt {a0} {a0|Teil|Teile}. Bitte alle {a0} auf einmal auswählen (Zuordnung nach Namensreihenfolge).
+Datei wählen…
+Die Zahl der gewählten Dateien passt nicht zur Zahl der Teile
+Zum Vergleichen müssen alle {a0} {a0|Teil|Teile} gewählt sein ({a1} gewählt)
+Das Archiv daneben ist unverändert seit der Erstellung des Archivbelegs
+Der Vorgang ist fertig
+Dauer: {a0} s
+Das USB-Laufwerk wurde wohl entfernt. Wieder einstecken und erneut versuchen.
+Das Quelllaufwerk (USB) wurde wohl entfernt. Wieder einstecken und erneut versuchen.
+Das Ziellaufwerk (USB) wurde wohl entfernt. Wieder einstecken und erneut versuchen.
+Eine Datei konnte nicht gelesen oder geschrieben werden. Versuchen Sie es erneut; wenn es wieder passiert, senden Sie das Protokoll aus ℹ Info → Diagnoseordner
+Eine Datei konnte nicht gelesen oder geschrieben werden. Ein Diagnoseprotokoll wurde gespeichert (ℹ Info → Diagnoseordner öffnen).
+Eine Diagnose wurde zur Fehlersuche gespeichert (ℹ Info → Diagnoseordner öffnen). Ohne Dateinamen
+Am Speicherort ist vielleicht nicht genug Platz frei
+Originalgröße: {a0} · Freier Platz: {a1}
+Komprimieren macht es meist kleiner. Reicht der Platz nicht, wird angehalten und die halbfertige Datei gelöscht.
+Trotzdem packen
+Dieses Laufwerk kann nur Dateien bis 4 GB aufnehmen
+Es ist ein FAT32-Laufwerk, wie bei USB-Sticks. In 4-GB-Teile aufgeteilt passt es.
+In 4-GB-Teile aufteilen
+Es wird in höchstens {a0} {a0|Teil|Teile} ({a0} {a0|E-Mail|E-Mails}) aufgeteilt. Die tatsächliche Anzahl wird am Ende angezeigt.
+Es wird in {a0}-MB-Teile aufgeteilt. Die tatsächliche Anzahl wird am Ende angezeigt.
+Es passt vielleicht nicht in eine E-Mail (Teilgröße {a0} MB)
+Aufteilen
+Was möchten Sie tun?
+📦 Packen
+Dateien wählen und in ein Archiv packen
+📂 Entpacken
+Archiv wählen und neben dem Original entpacken
+Zum Komprimieren eines Ordners hier klicken
+Sie können auch hierher ziehen und ablegen
+Bei Archiven wird gefragt, ob entpackt oder komprimiert werden soll; andere Dateien und Ordner werden komprimiert
+Ergebnisse werden neben dem Original gespeichert. Das Original bleibt unverändert.
+Zum Normalmodus wechseln
+Dateien zum Packen wählen
+Ordner zum Packen wählen
+Zu entpackende Archive wählen
+Alle Archive
+Alle Dateien
+Was möchten Sie tun?
+{a0} {a0|Archiv|Archive}
+Beim Entpacken landen die Dateien ordentlich neben dem Original. Das Original bleibt unverändert.
+Alle entpacken
+Neues Archiv erstellen
+Packen
+{name} und {a0} weitere
+Neben dem Original
+Desktop (neben dem Original kann nicht gespeichert werden)
+Speicherort: {a0}
+Welches Format?
+ZIP (lässt sich auf jedem PC öffnen)
+7Z (wird kleiner)
+Aktuelles Windows 11 kann unverschlüsselte 7Z im Explorer öffnen. Älteres Windows oder 7Z mit Passwort braucht ein Packprogramm. Im Zweifel ZIP wählen.
+Ich verschicke es per E-Mail
+Wenn es nicht in eine E-Mail passt, frage ich, ob aufgeteilt werden soll.
+Bitte prüfen
+Nicht komprimiert
+Entpackt ordentlich neben dem Archiv (keine doppelten Ordner; gibt es den Namen schon, wird (2) angehängt)
+Jetzt entpacken
+Öffnen und ansehen
+Wird berechnet…
+Noch etwa {a0} s
+Noch etwa {a0} Min.
+Noch etwa {a0} Std.
+📮 Per E-Mail senden
+📦 Platz sparen
+⚡ Schnell
+💾 Für USB
+Ein Deflate-ZIP in {a0}-MB-Teilen, Archivinfos entfernt.\nEin Teil ist eine E-Mail.\nFür die Teile braucht der Empfänger ein Archivprogramm
+Erstellt ein 7Z mit maximaler Kompression. Fotos, Videos und Archive sind schon komprimiert, die Größe bleibt daher womöglich fast gleich
+7Z mit maximaler Kompression macht es sehr klein. Dauert länger
+ZIP schnell zu machen, ist bald fertig. Etwas größer
+Ein überall lesbares ZIP; über 4 GB wird in 4-GB-Teile geteilt, damit es auf einen FAT32-USB-Stick passt
+Viele Dateien sind bereits komprimiert, daher wird es diesmal kaum kleiner
+Schnell und verkleinert ziemlich gut
+Wegen Zstd kann der in Windows eingebaute Entpacker es eventuell nicht öffnen
+Ein geteiltes ZIP lässt sich mit dem in Windows eingebauten Entpacken nicht öffnen. Der Empfänger braucht ein Archivprogramm
+Ein ZIP mit AES-256-Passwort lässt sich mit dem in Windows eingebauten Entpacken nicht öffnen. Der Empfänger braucht ein Archivprogramm
+Verschlüsselt den Inhalt mit einem AES-256-Passwort
+Lässt sich auf jedem PC öffnen
+Kann mit AES-256-Passwort geschützt werden
+Etwas größer als 7Z
+Dateinamen bleiben auch mit Passwort sichtbar
+Verringert die Größe meist stark
+Ein AES-256-Passwort kann sogar die Dateinamen verbergen
+Der PC des Empfängers braucht ein Programm, das 7Z öffnet
+Das Erstellen dauert länger
+Unter Linux und Mac verbreitet, behält Dateirechte
+Kein Passwortschutz möglich
+Für reine Windows-Nutzer eventuell ungewohnt
+Viele bereits komprimierte Dateien (Fotos, Videos, Archive), daher kaum kleiner. Empfehlung: „⚡ Schnell“, um Zeit zu sparen
+Klein genug für eine E-Mail. Das ZIP kann so verschickt werden
+Zum Verschicken „📮 Per E-Mail senden“, zum Aufbewahren „📦 Platz sparen“
+Größe wird geschätzt. Die Empfehlung kann sich gleich ändern
+Über 4 GB. Für einen FAT32-USB-Stick bitte „💾 Für USB“ drücken
+Einklappen
+Hamsoonis Tipps 💡
+💡-Bereich einklappen
+Aktuelles Format: {a0}
+Nach Zweck wählen
+Alle Werte lassen sich links jederzeit ändern. Die Sicherheitsprüfungen bleiben gleich
+{n} {n|Dateiendung|Dateiendungen} werden jetzt mit Hamsooni Zip geöffnet
+Dateizuordnungen sind aktiviert
+{n} {n|Format|Formate} öffnet Windows bereits. Unter Einstellungen › Standard-Apps können Sie Hamsooni Zip wählen
+Sprache, Dateizuordnungen, Rechtsklickmenü und Ihre Archive und Dateien bleiben unverändert
+Sprache, Dateizuordnungen und Rechtsklickmenü ändern sich nicht
+Ihre Archive und Dateien, Dateizuordnungen und das Rechtsklickmenü bleiben. Beim nächsten Start beginnt alles wie beim ersten Mal
+Verknüpfungen · Rechtsklick
+Bitte zuerst mit „Alles installieren“ installieren
+Geplantes Packen lässt sich erst nach der Installation mit „Alles installieren“ einschalten
+Geplantes Packen ist nach der Installation mit „Alles installieren“ nutzbar (ℹ Info)
+Diese Kopie läuft ohne Installation, daher lassen sich keine neuen Pläne anlegen. Bitte zuerst mit „Alles installieren“ installieren
+Pläne funktionieren, weil die Aufgabenplanung dieses Programm zur festgelegten Zeit startet.\nWird eine nicht installierte exe verschoben oder gelöscht, bleiben Pläne still stehen; deshalb sind sie nur mit installierter Kopie möglich.\nIm Fenster „ℹ Info“ „Alles installieren“ (oder bei der benutzerdefinierten Installation die Programminstallation) wählen.\nVorhandene Pläne lassen sich weiter ansehen und löschen
+Zuordnung & Installation
+Einführung erneut anzeigen
+Installations- & Zuordnungsoptionen (Info-Fenster)
+Diese Formate mit Hamsooni Zip öffnen
+Formate, die Windows bereits öffnet, können unter Einstellungen › Standard-Apps gewählt werden
+Zuordnungen eines anderen Packprogramms übernehmen
+Keine Formate sind anderen Programmen zugeordnet
+{n} {n|Gruppe|Gruppen} ausgewählt
+⚠ Portabler Modus: Wird die exe verschoben, gehen die Zuordnungen verloren
+Dateizuordnungen konnten nicht geändert werden
+Installationsoptionen
+Dateizuordnungen sind standardmäßig aus. Alles Eingeschaltete lässt sich mit 'Vollständig entfernen' rückgängig machen (keine Adminrechte nötig).
+Vollinstallation
+Teilinstallation
+Ohne Installation (portabel)
+Schaltet Kontextmenü, Desktop-Verknüpfung und Installation (Kopie in festen Ordner + Registrierung als App) ein.
+Alles installieren
+Nur das Nötige auswählen.
+Explorer-Kontextmenü
+Desktop-Verknüpfung
+Programminstallation (Kopie in festen Ordner + Registrierung als App)
+Auswahl anwenden
+Ohne Installation nur diese exe nutzen. Auf Wunsch nur eine Verknüpfung oder ein Kontextmenü zu dieser exe hinzufügen.
+Die portable EXE kann nicht ins neue Windows-11-Menü (erste Ebene). Ihr Kontextmenü erscheint unter „Weitere Optionen anzeigen“.
+Nur Verknüpfung erstellen
+Nur Kontextmenü einschalten
+Programm installiert
+Nicht installiert
+Keine Verknüpfung
+Verknüpfung vorhanden
+Kontextmenü an
+Kontextmenü aus
+Jetzt: {inst} · {sc} · {cx}
+Ins neue Windows-11-Menü (erste Ebene)
+Installierte Kopie überschreiben
+🗑 Vollständig entfernen…
+Entfernt Verknüpfungen, Autostart, Zuordnungen, Kontextmenü und Temp-Ordner sowie ggf. die installierte Kopie
+Weitere Optionen
+Hamsooni Zip bei jedem Windows-Start öffnen
+⚠ Eingeschaltet öffnet sich das Fenster bei jeder Anmeldung. Normalerweise aus lassen (läuft nicht im Hintergrund)
+Hamsooni Zip liegt gerade im Ordner „Downloads“. Dieser Ordner wird leicht aufgeräumt, sodass ein Autostart-Eintrag später ins Leere zeigen kann. Bitte erst mit „Alles installieren“ installieren oder in einen anderen Ordner verschieben und dann einschalten
+Hamsooni Zip liegt gerade in einem temporären Ordner. Windows oder Aufräumprogramme können ihn leeren, sodass ein Autostart-Eintrag später ins Leere zeigen kann. Bitte erst mit „Alles installieren“ installieren oder in einen anderen Ordner verschieben und dann einschalten
+📎 ZIP·7Z·RAR…-Dateien mit Hamsooni Zip öffnen
+Standardmäßig aus. Ändert nur Einstellungen dieses Benutzerkontos (keine Administratorrechte nötig).
+📎 {a0} {a0|Format|Formate} zugeordnet
+Standard-Apps-Einstellungen öffnen
+Zuordnung aufheben (wiederherstellen)
+Damit auch .zip mit Hamsooni Zip öffnet: in „Standard-Apps“ Hamsooni Zip wählen oder Rechtsklick auf eine Datei › Öffnen mit › Andere App auswählen › Hamsooni Zip › „Immer“
+Dieses Fenster bleibt offen. Die installierte Kopie startet über die Startmenü-Suche oder eine Verknüpfung
+Angewendet! 🎉
+Bleibt portabel
+Installation fehlgeschlagen
+Dieses Hamsooni Zip ({a0}) ist neuer als das installierte ({a1}). Installierte Kopie hiermit ersetzen? Einstellungen, Dateizuordnungen und Menüs bleiben erhalten.
+Dieses Hamsooni Zip ({a0}) ist älter als das installierte ({a1}). Die installierte Kopie bleibt unverändert.
+Aktualisieren
+Später
+Auf ältere Version wechseln…
+Auf die ältere Version wechseln?
+Das installierte Hamsooni Zip ({a0}) wird durch diese ältere Version ({a1}) ersetzt. Funktionen, die nur die neuere Version hat, fallen weg. Einstellungen und Dateizuordnungen bleiben.
+Auf ältere Version wechseln
+Das installierte Hamsooni Zip ist jetzt {a0}. Einstellungen, Dateizuordnungen und Menüs sind unverändert.
+Aktualisiert 🎉
+Aktualisierung fehlgeschlagen
+Die installierte Kopie ist unverändert.
+🗑 Vollständig entfernen
+Aufgeräumt
+Entfernt alle Spuren von Hamsooni Zip:
+• Verknüpfungen auf Desktop/Startmenü
+• Autostart-Eintrag
+• Dateizuordnungen (zurück zu den vorherigen Standardprogrammen)
+• Einträge im Explorer-Kontextmenü
+• Registrierung als installierte App/Standard-App und installierte Kopie (falls installiert)
+• Temp-Ordner und Absturzberichte (%LOCALAPPDATA%\\HamsooniZip, portabel: Ordner neben der exe)
+Auch die Programmdatei (exe) löschen
+Auch Einstellungen und gesicherte frühere Einstellungen löschen
+Einstellungsordner: {a0}
+Gepackte oder entpackte Dateien bleiben unberührt
+Vollständig entfernen
+Das neue Windows-11-Menü (erste Ebene) ist auf diesem PC möglicherweise nicht verfügbar. Vorerst ist das Menü unter „Weitere Optionen anzeigen“.
+Auch ins neue Windows-11-Menü (erste Ebene)
+Erscheint sofort, ohne „Weitere Optionen anzeigen“. Nur bei installierter Version; Ausschalten entfernt alles sauber.
+Archiv öffnen
+Ziehen Sie ein Archiv hierher
+Öffnet ZIP · 7Z · RAR · TAR · ISO(UDF) · CAB · LZH · ARJ · WIM · DMG · RPM · DEB … und packt abgelegte Dateien oder Ordner
+Übergeordneter Ordner
+Archive
+— {a1} Treffer für '{a0}'
+Mit Dokumentpasswort suchen…
+Typ
+Dateiordner
+{a0}-Datei
+Geändert am
+Größe
+Name
+Dieser Ordner kann nicht gelesen werden: {a0}
+🖥 Dieser PC
+Aktualisieren
+Laufwerke
+Leer
+Loslassen, um nach '{l}' zu entpacken
+Bitte auf einem Ordner loslassen
+📦 Auswahl packen ({a0})
+Ausgewählte Dateien und Ordner in ein neues Archiv packen
+🔍 Prüfen ({a0})
+Prüft die gewählten Archive nacheinander auf Schäden (es wird nichts entpackt)
+Zu viele Einträge, nur ein Teil wird angezeigt
+📦 {a0} {a0|Eintrag|Einträge}
+📎 {a0} {a0|Eintrag|Einträge}
+Geplantes Packen
+Speicherort-Favoriten
+Einstellungen speichern/laden
+Modus wechseln
+🔒 Durch Einstellungssperre blockiert
+{a0} ist gesperrt. Mit dem Passwort unter Einstellungen › Einstellungssperre entsperren
+Der Eintrag der Einstellungssperre wurde gelöscht
+Der Eintrag der Einstellungssperre ist unlesbar
+Gesperrte Einstellungen wurden außerhalb von Hamsooni Zip geändert
+Gesperrte Einstellungen waren nicht vertrauenswürdig und wurden entfernt
+Geplantes Packen ({a0} Aufgaben) und Speicherort-Favoriten wurden entfernt, die Sperre aufgehoben. Bei Bedarf neu einrichten
+🔒 Einstellungssperre
+Gewählte Einstellungen lassen sich nur mit Passwort ändern. Schützt vor versehentlichen Änderungen durch andere
+Alle
+Keine Sperre
+Sperren…
+Sperreintrag unlesbar. Nur Zurücksetzen der Einstellungen hebt ihn auf
+🔓 Entsperrt bis zum Schließen ({a0})
+Wieder sperren
+🔒 Gesperrt ({a0})
+Passwort · Umfang ändern…
+Sperre aufheben…
+🔒 Gesperrt
+Einstellungen sperren
+Einstellungen entsperren
+Passwort · Umfang ändern
+Sperre aufheben
+Aktuelles Passwort
+Was soll gesperrt werden?
+Alles sperren
+Auswählen
+Neues Passwort (zweimal)
+Passwort (zweimal)
+Die Passwörter stimmen nicht überein
+⚠ Ein vergessenes Passwort lässt sich nicht wiederherstellen. Nur Zurücksetzen oder Neuinstallation hebt die Sperre auf – dabei werden geplantes Packen und Speicherort-Favoriten gelöscht
+Ohne Sperre kann jeder alle Einstellungen ändern
+Sperren
+Entsperren
+Sperre aufheben
+Zu viele Fehlversuche. Neuer Versuch in {a0} s
+Falsches Passwort. Neuer Versuch in {a0} s
+Falsches Passwort
+Mindestens einen Bereich wählen
+Bitte ein Passwort eingeben
+Das Passwort braucht mindestens 4 Zeichen
+Sperre konnte nicht erstellt werden (zu wenig Speicher)
+Sperre konnte nicht gespeichert werden: {a0}
+📂 Öffnen
+Dateien packen…
+Ordner packen…
+📤 Entpacken
+Entpacken nach…
+Zusammenführen und entpacken…
+Auswahl entpacken
+Mehrere Archive in einen Ordner entpacken…
+Informationen zum Archiv…
+Namensliste kopieren
+🔍 Öffnen
+Öffnen mit
+In Musik-App öffnen
+Beenden
+➕ Dateien hinzufügen
+📁 Ordner hinzufügen
+➖ Auswahl löschen
+✏ Umbenennen
+🔢 Nummern angleichen…
+Alles auswählen
+🔍 Namen suchen
+👁 Vorschau
+☀ Hell
+🌙 Dunkel
+Neu laden
+Textmodus
+Symbolmodus
+✔ Testen
+🛡 Auf Schadsoftware prüfen
+⇄ Vergleichen …
+🔁 Konvertieren…
+🛠 Selbstentpackende exe
+🔧 ZIP reparieren…
+In Archiven suchen…
+⚙ Einstellungen
+? Hilfe
+ℹ Info
+Automatisches Ordner-Entpacken: mehrere Einträge oben → neuer Ordner, nur einer → direkt hier
+Entpackt in einen vorhandenen Ordner und führt zusammen. Bei gleichnamigen Dateien wird einzeln gefragt
+Nur ausgewählte Einträge in den links gezeigten Ordner entpacken (auch per Drag & Drop)
+Zeigt Dateianzahl, Größen und Kommentar des geöffneten Archivs
+Kopiert die Namen der gewählten Einträge (ohne Auswahl alle), einen pro Zeile
+Mehrere Archive wählen und alle in einen Ordner entpacken. Gleichnamige Dateien werden standardmäßig nicht überschrieben, es wird (2) angehängt
+Bereich 'Dieser PC' links ein-/ausblenden (bei schmalem Fenster automatisch ausgeblendet)
+Zeigt das gewählte Bild, den Text, das Video oder das Dokument rechts an (Leertaste).\nBilder, Text und Dokumenttext werden nur im Speicher entpackt; ein Video wird kurz entpackt, um eine Szene zu erstellen
+Dateien in den angezeigten Ordner hinzufügen (auch per Drag & Drop)
+Einen ganzen Ordner hinzufügen
+Ausgewählte Einträge aus dem Archiv entfernen (mit Rückfrage)
+Benennt das gewählte Element im Archiv um. Der Inhalt wird nicht neu komprimiert
+Füllt die erste Zahl in jedem gewählten Namen auf gleiche Stellenzahl auf (1, 2, 10 → 01, 02, 10). Zeigt das Ergebnis vor der Änderung
+Temporär entpacken und mit dem Standardprogramm öffnen (wird beim Schließen gelöscht). Doppelklick tut dasselbe
+Öffnet die ausgewählten Dateien mit dem gewählten Programm. Die Windows-Standard-Apps bleiben unverändert.
+Öffnet die ausgewählte Musik in der Musik-App dieses PCs. Die Windows-Standard-Apps bleiben unverändert.
+Das ganze Archiv auf Schäden prüfen, ohne etwas zu entpacken
+Berechnet und zeigt SHA-256 dieses Archivs (je Teil). Damit prüfen Sie, ob eine erhaltene Datei unverändert ist.
+Zeigt jede Datei im Archiv dem installierten Virenschutz. Nichts wird entpackt; nur im Arbeitsspeicher gelesen
+Prüft nur die ausgewählten Einträge mit dem installierten Virenschutz. Nichts wird entpackt; nur im Arbeitsspeicher
+Mit einem anderen Archiv vergleichen und Unterschiede zeigen (nichts wird entpackt)
+Als neue Datei in einem anderen Format wie ZIP · 7Z · TAR.GZ · TAR.XZ · TAR.ZST speichern (Original bleibt erhalten)
+Dieses ZIP in eine einzelne exe verwandeln, die ohne Programm entpackt
+In ZIP umwandeln und dann eine selbstentpackende exe erstellen
+Erstellt eine neue „(repariert).zip“ nur mit den rettbaren Dateien eines beschädigten ZIP. Das Original bleibt unverändert.
+Findet angesammelte Archive und zeigt, was darin ist.
+Zielort wählen
+Ordner zum Zusammenführen wählen
+Archive für einen gemeinsamen Ordner wählen
+Dateien zum Hinzufügen wählen
+Ordner zum Hinzufügen wählen
+Anderes Archiv zum Vergleichen wählen
+ZIP-Datei zum Reparieren wählen
+Hier entpacken
+Symbolleiste
+Namenskodierung
+Wenn Dateinamen verstümmelt aussehen, wählen Sie die Sprache des Landes, in dem das Archiv erstellt wurde
+Datei
+Bearbeiten
+Ansicht
+Extras
+Hilfe
+Inhalte durchsuchen
+Sucht auch im Dokumenttext, nicht nur in Namen. Passwortgeschützte und sehr große Dokumente werden übersprungen.
+Symbolleisten-Stil
+Schaltflächen zeigen ihren Namen als Text
+Nur kleine Bild-Schaltflächen. Mit der Maus darüberfahren zeigt den Namen
+Sie können das jederzeit in den Einstellungen ändern
+Datei mit gleichem Namen vorhanden
+In diesem Ordner gibt es bereits eine Datei mit diesem Namen. Was soll ich tun?
+Für alle {a0} verbleibenden gleich verfahren
+Beide behalten
+Hängt (2) an den Namen der neuen Datei an
+Lässt die vorhandene Datei unverändert und entpackt die neue nicht
+Ersetzen
+Verschiebt die vorhandene Datei in den Papierkorb und legt die neue an ihre Stelle
+Abbrechen
+Nicht entpackt (keine Datei wurde geändert)
+Programmort scheint geändert zu sein
+Das in Windows eingetragene Hamsooni Zip zeigt auf einen alten Ort. Wenn Sie es so lassen, öffnet ein Doppelklick auf ein Archiv es eventuell nicht
+Alter Ort: {a0}
+Aktueller Ort: {a0}
+Dateizuordnungen
+Autostart-Eintrag
+Die installierte Kopie fehlt (geplantes Packen steht eventuell auch still)
+„Auf diesen Ort korrigieren“ installiert es erneut (wie „Alles installieren“)
+Es wird nichts Neues eingeschaltet. Nur was Sie schon aktiviert hatten, wird auf den aktuellen Ort umgeschrieben
+Auf diesen Ort korrigieren
+Ort korrigiert ✅
+Der Ort konnte nicht korrigiert werden
+Einige Einträge, die Sie eingeschaltet hatten, sind aus
+Einige in Windows eingetragene Elemente sind aus. Das kann nach einem Update vorkommen.
+Wenn Sie eine andere Standard-App gewählt haben, bleibt das so. Das erneute Einschalten ändert die Standard-App nicht.
+Rechtsklick-Menü
+Neues Windows-11-Menü
+{a0} Dateizuordnungen
+Wieder einschalten
+Die Einträge wurden wieder eingeschaltet
+Konnte sie nicht wieder einschalten
+Öffnet die offizielle GitHub-Release-Seite im Browser. Hamsooni Zip selbst verbindet sich nicht mit dem Internet
+Ansehen
+Später
+6 Monate nicht fragen
+Ich erinnere Sie in 6 Monaten noch einmal. Mit einer neueren Version beginnt die Zählung ab deren Datum neu
+Es sind bereits {a0} Vorschaufenster geöffnet, das Maximum. Bitte schließen Sie eines.
+Wird temporär entpackt…
+Kann nicht geöffnet werden, da es keine Datei ist
+Kein Programm zum Anzeigen dieses Dokuments gefunden. Bitte „Öffnen mit“ verwenden.
+Die Textvorschau für dieses Dokumentformat kommt in einer späteren Version
+Dieser Typ hat keine Vorschau. Nur Bilder (jpg, png, gif, bmp, webp) und Text (txt, md, log, csv, json, ini …) werden angezeigt. Programme werden nicht geöffnet.
+Vorschau
+Vorschau schließen
+Vorschau schließen (Leertaste)
+Lösen
+Ohne Fixierung folgt die Vorschau wieder der Auswahl
+Fixieren
+Behält diese Vorschau, auch wenn Sie etwas anderes wählen
+Wird im Speicher entpackt…
+Originalgröße {a0} × {a1}
+Es wird nur der Text gezeigt. Das Layout kann anders aussehen.
+nur der Anfang
+Kodierung: {a0}
+In eigenem Fenster anzeigen
+Die Datei ist groß ({a0}), daher wurde keine Szene sofort erstellt (Standard 500 MB, höchstens 4 GB). Nur diese Datei wird kurz entpackt, eine Windows-Szene erstellt und die Datei danach gelöscht
+Die Datei ist groß ({a0}), daher wurde sie nicht sofort entpackt (über 64 MB). Entpackt wird nur im Speicher.
+Trotzdem anzeigen
+{a0} – zu groß für die Vorschau. Bitte entpacken.
+Diese Datei ist passwortgeschützt. Nach Eingabe des Passworts wird sie nur im Speicher entpackt (das Passwort wird nicht gespeichert).
+Falsches Passwort
+Anzeigen
+Dieses Dokument ist passwortgeschützt. Mit dem Passwort wird der Text nur im Arbeitsspeicher geöffnet (nichts wird gespeichert)
+Dies ist das Passwort des Dokuments selbst (getrennt vom Archivpasswort).\nEs wird nur für diese Textansicht verwendet und danach aus dem Speicher gelöscht.\nEs wird nicht gespeichert oder protokolliert, und der entsperrte Inhalt bleibt im Arbeitsspeicher, ohne temporäre Dateien.\nNach dem Schließen der Vorschau oder bei einer anderen Datei wird erneut gefragt
+Dieser Typ kann nicht in der Vorschau angezeigt werden. Nur Bilder (jpg, png, gif, bmp, webp), Text (txt, md, log, csv, json, ini, …), Videoszenen und Dokumenttext (docx, xlsx, pptx, hwpx, HWP 5.0). Programmdateien werden nicht geöffnet
+Das ist ein Ordner. Wählen Sie eine Datei für die Vorschau.
+{a0} {a0|Element|Elemente} gewählt. Für die Vorschau nur eine Datei wählen.
+Wählen Sie eine Datei, um hier ein Bild, Text, eine Videoszene oder Dokumenttext zu sehen
+Die Dokumentvorschau ist im Detailmodus standardmäßig aus. Schalten Sie sie in den Einstellungen ein, um Dokumente in einem eigenen Fenster und Prozess zu zeigen.
+Dieses Dokument wird mit einem bereits installierten Vorschauprogramm in einem eigenen Fenster gezeigt. Beim Schließen wird die temporäre Datei gelöscht und das Vorschaufenster ebenfalls beendet.
+Keine Vorschau möglich: {a0}
+Videoszenen können nur unter Windows erstellt werden
+Namensliste kopiert
+{a0} Zeilen. Zum Einfügen bereit
+Informationen zum Archiv
+Ort
+Inhalt
+{a0} Dateien · {a1} Ordner
+Größe nach dem Entpacken
+Größe des Archivs
+{a0} Dateien mit Passwort gesperrt
+Ohne {a0} Dateien mit unbekannter Größe gerechnet
+Kein Kommentar
+Keine Nummern anzugleichen
+Die gewählten Namen haben schon gleich viele Stellen oder enthalten keine Zahlen. Es wurde nichts umbenannt
+Nur der Name im Archiv ändert sich. Der Inhalt bleibt gleich
+Dieser Name ist nicht zulässig. Er ist leer oder enthält \\ / : * ? " < > |
+Es gibt diesen Namen schon
+Umbenennen
+🔢 Nummern angleichen
+Gleicht die erste Zahl in jedem Namen an ({a0}). So ändert es sich:
+… und {a0} weitere
+Prüfergebnis
+Entpack-Ergebnis
+Anzeigen:
+Nichts anzuzeigen
+Status
+Grund
+Kopiert die angezeigten Zeilen (Status, Name, Grund)
+Programm
+Skript
+Verknüpfung
+Doppelte Endung
+Lange Leerzeichenfolge
+Unsichtbares Zeichen
+Name, der nach Crack oder Keygen klingt
+{a0} ausführbare {a0|Datei|Dateien}
+{a0} {a0|Skript|Skripte}
+{a0} {a0|Verknüpfung|Verknüpfungen}
+⚠ Enthält Dateien, die beim Öffnen ausgeführt werden: {a0}
+⚠ {a0} {a0|Name|Namen} mit doppelter Endung — evtl. ein Programm, das sich als Dokument tarnt (z. B. bericht.pdf.exe)
+⚠ {a0} {a0|Datei|Dateien} mit langer Leerzeichenfolge im Namen — die echte Endung ist evtl. nicht sichtbar
+⚠ {a0} {a0|Element|Elemente} mit unsichtbaren oder richtungsändernden Zeichen im Namen — angezeigter und echter Name unterscheiden sich
+⚠ Im Namen stehen Wörter wie Crack, Keygen oder Lizenzaktivierung. In solchen Dateien ist oft schädliche Software versteckt. Bitte vorsichtig sein.
+⚠ Vor dieser ZIP-Datei hängt ein weiteres Archiv. Die Liste zeigt nur die hintere ZIP-Datei
+Diese Datei besteht aus zwei aneinandergehängten ZIP-Dateien. Jedes Programm zeigt nur eine davon, die vordere oder die hintere. Der vordere Teil steht nicht in der Liste und wird nicht entpackt. Prüfen Sie, ob die Datei aus einer vertrauenswürdigen Quelle stammt
+⚠ Nach dem Entschlüsseln mit dem Passwort sind weitere Dateien zu sehen, die Vorsicht brauchen. Bitte vor dem Entpacken noch einmal prüfen.
+Nicht öffnen, wenn sie nicht aus vertrauenswürdiger Quelle stammen. Entpacken funktioniert weiterhin.
+Details…
+Vorsicht bei diesen Dateien
+Nur anhand der Namen
+Nur anhand der Namen; Dateiinhalte werden nicht gelesen. Unsichtbare Zeichen erscheinen als [U+202E], lange Leerzeichenfolgen als [U+0020×6].
+Ein Teil dieses Archivs ist beschädigt
+Der Download wurde vielleicht unterbrochen oder das Speichergerät hatte ein Problem.
+Das Original bleibt unverändert. Mit „Retten versuchen“ werden nur die noch lesbaren Dateien herausgeholt, ohne das Original anzutasten.
+Retten versuchen
+Der freie Speicher wurde geprüft. Wird er beim Entpacken knapp, wird abgebrochen und aufgeräumt.
+Trotzdem entpacken
+Entpacken Sie nur Dateien aus vertrauenswürdigen Quellen. Wird der Speicher knapp, wird abgebrochen und aufgeräumt.
+Ich nehme nur so viele an, wie der Arbeitsspeicher dieses Computers verkraftet. Sie können jederzeit abbrechen
+Einige Dateien sind beschädigt
+Sie können alles außer den beschädigten Dateien entpacken. Die übersprungenen Dateien stehen im Ergebnis.
+Ohne beschädigte entpacken
+Das Original bleibt unverändert, die Rettung beginnt
+Das Original blieb unverändert
+Nicht entpackt (es blieb nichts zurück)
+Bitte zuerst ein Archiv öffnen
+Diese Datei kann nicht ins Archiv zurück. Bitte „Kopie speichern“ verwenden.
+✏ Eine Datei wurde bearbeitet
+Eine aus dem Archiv geöffnete Datei wurde geändert. Was soll passieren?
+Ins Archiv zurück
+Kopie speichern
+Verwerfen
+Bearbeitete Datei speichern
+Speichern fehlgeschlagen (die bearbeitete Datei ist noch da)
+Speicherort für reparierte Dateien
+Kopie der bearbeiteten Dateien gespeichert
+{a0} bearbeitete {a0|Datei|Dateien} aufbewahrt statt gelöscht
+Aus einem Archiv geöffnete und bearbeitete Dateien mussten ohne Rückfrage aufgeräumt werden – sie wurden hierher verschoben statt gelöscht: {a0}
+Dieser Ordner wird eventuell mit OneDrive synchronisiert. Stammen die Dateien aus einem passwortgeschützten Archiv, prüfen Sie sie und löschen Sie sie danach.
+Speicherort wurde nicht gefunden
+Am Speicherort kann nicht geschrieben werden
+Der Ordner ist weg, oder ein USB- bzw. Netzlaufwerk ist getrennt.
+Der Ordner wurde gelöscht oder verschoben. Liegt er auf einem USB- oder Netzlaufwerk, ist es vielleicht getrennt.
+In diesem Ordner können keine Dateien erstellt werden.
+Der Ordner existiert, aber darin können keine Dateien erstellt werden (keine Berechtigung oder schreibgeschützt).
+Erneut geprüft, aber unverändert
+Erneut prüfen
+Nach dem erneuten Anschließen des Laufwerks drücken
+Am selben Ort neu anlegen
+Anderen Ordner wählen…
+Nur diesmal in denselben Ordner wie die Quelle
+Speicherort wählen
+Speicherort
+Jedes Mal fragen
+Gleicher Ordner wie die Quelle
+⚠ Dieser Ordner ist gerade nicht auffindbar oder nicht beschreibbar. Mit „Ort ändern…“ beheben
+Nach oben
+Nach unten
+Ort ändern…
+Aus Favoriten entfernen (Ordner wird nicht gelöscht)
+Dieser Ordner ist schon in den Favoriten
+Der Plan „{a0}“ nutzt diesen Ordner. Zuerst den Plan ändern oder löschen
+📁 Ordner hinzufügen…
+Im Detailmodus können Sie das ändern.
+Mit einem Favoritenordner wird ohne Speicherdialog direkt dort gespeichert.\nIst der Name belegt, wird „Name (2)“ verwendet.\nFehlt der Ordner oder ist er nicht beschreibbar, wird nachgefragt – nicht heimlich anderswo gespeichert
+💾 Speicherort
+Dieser Ordner ist gerade nicht auffindbar oder nicht beschreibbar
+Anderswo…
+Ort und Namen im Speicherdialog wählen
+📅 Zeitplan-Kalender
+Vorheriger Monat
+{a1}.{a0}
+Nächster Monat
+Mo
+Di
+Mi
+Do
+Fr
+Sa
+So
+Geplant
+Geplant: {a0}
+Für diesen Tag gibt es keine Einträge
+Die Einträge werden nur aus schedule-log.txt auf diesem PC gelesen. Es werden keine neuen Dateien angelegt
+Datum anklicken, um die Einträge des Tages zu sehen
+Bis zu {a0} Pläne
+Konnte nicht in der Aufgabenplanung registriert werden, daher ausgeschaltet: {a0}
+Gespeichert. Nächster Lauf: {a0}
+Der Name war zu lang; nur der vordere Teil wurde behalten
+Die Uhrzeit liegt nahe bei einem anderen Zeitplan, „{a0}“ ({a1}). Wenn beide gleichzeitig laufen, teilen sie sich die Festplatte und es kann langsamer werden. Ein etwas größerer Abstand ist besser
+Plan gelöscht (Aufgabe in der Aufgabenplanung auch; erstellte Archive bleiben)
+Konnte nicht aus der Aufgabenplanung gelöscht werden: {a0}
+Alle Pläne gelöscht ({a0} Aufgaben)
+Einige Aufgaben konnten nicht gelöscht werden: {a0}
+Bescheid, wenn die geplante Sicherung fertig ist?
+Bei einem Fehler werden Sie benachrichtigt. Später können Sie das in den Einstellungen ein- oder ausschalten.
+Bitte benachrichtigen
+Nein, danke
+Eine geplante Komprimierung ist fehlgeschlagen
+{a0} geplante Läufe fehlgeschlagen
+Ausgeführt: {a0}
+Grund: {a0}
+▶ Jetzt erneut versuchen
+Frühere Archive wurden nicht gelöscht.
+Verstanden
+Geplante Komprimierung anzeigen…
+Derselbe Plan läuft bereits, dieser Lauf wurde übersprungen
+Noch keine Pläne
+Einschalten
+Zuletzt
+Noch nicht ausgeführt
+Nächster: {a0}
+▶ Jetzt ausführen
+📅 Kalender
+Bearbeiten
+🗑 Löschen
+Diesen Plan löschen? (Erstellte Archive werden nicht gelöscht)
+Löschen
+Das Protokoll bleibt nur auf diesem PC (schedule-log.txt). Passwörter sind in Plänen nicht möglich.
+➕ Neuer Plan…
+Wirklich alle löschen
+Alle löschen
+🔒 Geplantes Packen ist durch die Einstellungssperre blockiert. Entsperren unter Einstellungen › Einstellungssperre
+Gestartet. Die Zeile „Zuletzt“ ändert sich nach dem Ende (Fenster neu öffnen zum Aktualisieren)
+Geplantes Packen ist nur eine Hilfe
+Verstanden
+Geplantes Packen verpasst
+Verpasste Zeit: {a0}
+Der PC war vielleicht aus oder im Ruhezustand.
+Diesmal überspringen
+Geplantes Packen konnte nicht gestartet werden
+Neuer Plan
+Während der PC aus war verpasste Pläne laufen gleich nach dem Einschalten (Protokoll: „Verspätet ausgeführt“).\nKlappt auch das nicht, wird beim nächsten Öffnen von Hamsooni Zip gefragt.
+Quellordner
+Quellordner hinzufügen
+Speicherort hinzufügen
+Dateinamen-Vorspann
+Leer lassen, um den Namen des Quellordners zu verwenden
+So wird der Name aussehen: {a0}
+Wenn Sie den Vorspann ändern, fallen Dateien mit dem alten Namen aus der Aufbewahrungsbereinigung. Diese Dateien bleiben; Sie müssten sie selbst löschen.
+Täglich
+Wöchentlich
+Alle paar Stunden
+Mehrmals am Tag
+Stunden
+Uhrzeit
+Diese Uhrzeit entfernen
+Uhrzeit hinzufügen
+Nur die neuesten
+behalten
+Löscht nur Archive dieses Plans
+Auch im Akkubetrieb ausführen
+PC zum Ausführen aufwecken (klappt nicht auf jedem PC)
+{a0}: {a1} (in diesem Modus bis {a2})
+Anzahl behalten
+Im Detailmodus festgelegte Werte sind vorhanden. In diesem Modus lassen sie sich nicht ändern.
+Diesen Ordner entfernen
+{a0} Zeitplan(e) stimmen nicht mit der Aufgabenplanung überein. Sie werden möglicherweise nicht rechtzeitig ausgeführt.
+Das kann passieren, wenn ein Windows-Update oder ein anderes Programm die geplante Aufgabe entfernt oder ändert.\n„Erneut registrieren“ trägt sie mit den aktuellen Einstellungen wieder ein.
+Erneut registrieren
+Die Aufgabenplanung ist gerade nicht verfügbar. Ihre Zeitpläne bleiben in der Liste.
+Das kann passieren, wenn der Windows-Dienst „Aufgabenplanung“ ausgeschaltet oder blockiert ist. Wenn der Dienst wieder läuft, öffnen Sie dieses Fenster, um es zu korrigieren.
+{a0} Zeitplan(e) wurden erneut registriert
+Nicht korrigiert, weil die Registrierung im Aufgabenplaner fehlschlug: {a0}
+Bitte vor dem Senden prüfen
+Vor dem Senden gibt es etwas zu prüfen
+Diese Prüfung läuft nur auf diesem PC. Sie verbindet sich nicht mit dem Internet und speichert nichts. Sie sieht nur Dateinamen und Größen an und blockiert das Senden nicht.
+Es enthält ausführbare Dateien oder Skripte ({a0})
+Der Maildienst des Empfängers kann sie blockieren oder für einen Virus halten. Geprüft wird nur die Namensendung (.exe .bat .ps1 .js .lnk .docm usw.), der Inhalt wird nicht gelesen.
+Der Ordner ist groß, deshalb wurde nur ein Teil geprüft
+Es ist kein Passwort gesetzt. Während der Übertragung könnten auch andere es öffnen.
+Mit „Passwort setzen“ im Einstellungsfenster können Sie ein Passwort festlegen. Geben Sie es auf einem anderen Weg als per Mail weiter (Telefon, Messenger usw.).
+Die erwartete Größe beträgt etwa {a0}. Für E-Mail ist das viel: Es kann auf viele Nachrichten verteilt werden oder das Limit des Empfängers überschreiten.
+Sie werden benachrichtigt, wenn die erwartete Größe {a0} oder mehr beträgt. Die Zahl wird durch eine Probekomprimierung geschätzt und kann von der tatsächlichen Größe abweichen.
+Zurück zu den Einstellungen
+Trotzdem senden
+Einstellungen verwalten
+Überträgt nur Ihre Auswahl als .hzset-Textdatei. Ordnerpfade, Sprache, Passwörter und Verlauf sind nicht enthalten
+Einstellungen exportieren …
+Einstellungen importieren …
+Einstellungen zurücksetzen…
+Gesicherte frühere Einstellungen: 1 ({a0})
+Gesicherte frühere Einstellungen: keine
+Alle Einstellungen und Daten löschen…
+Einstellungen importieren
+Hamsooni Zip-Einstellungen
+Einstellungen konnten nicht importiert werden (nichts geändert)
+Die Datei kann nicht gelesen werden
+Die vorherigen Einstellungen wurden gesichert
+Frühere Einstellungen konnten nicht wiederhergestellt werden
+Keine gesicherten früheren Einstellungen
+Die neuen Einstellungen gelten sofort
+Die gerade genutzten Einstellungen wurden gesichert (wiederherstellbar)
+Frühere Einstellungen wiederhergestellt
+Einstellungen zurücksetzen
+Alles ist bereits auf Standard
+Diese Einstellungen werden auf Standard zurückgesetzt
+Vorherige Einstellungen sichern (später wiederherstellbar)
+Zurücksetzen
+Einstellungen auf Standard zurückgesetzt
+{a0} zurückgesetzt
+Einstellungen exportieren
+Was in dieser Datei steht
+Namen, die Sie selbst eingegeben haben (Lesezeichen, Namen geplanter Aufgaben u. Ä.), sind ebenfalls enthalten. Prüfen Sie sie vor dem Weitergeben
+Speicherort-Favoriten einschließen (Ordnerpfade)
+{a0} geplante Packvorgänge einschließen (beim Import ausgeschaltet)
+Was nicht enthalten ist
+Sprache, Ordnerpfade, zuletzt verwendete Dateien, Ergebnisverlauf, Passwörter, Installation und Dateizuordnungen dieses PCs
+Es ist eine Textdatei (.hzset), die sich mit dem Editor öffnen lässt
+Als Datei speichern…
+Einstellungen exportiert
+Auf dem anderen PC in den Einstellungen von Hamsooni Zip „Einstellungen importieren …“ wählen
+Einstellungen konnten nicht exportiert werden
+Datei: {a0}
+Diese Datei stammt aus einer neueren Version; nur die hier vorhandenen Einstellungen wurden übernommen
+Einige Werte sind für diesen PC zu schwer oder senken die Sicherheit (rote Zeilen)
+Keine Einstellungen ändern sich
+Geänderte Einstellungen (jetzt → importiert)
+{a0}: unsicherer Wert. Diese Version verwendet ihn nicht
+An diesen PC angepasst: {a0}
+Sicher angepasst
+{a0} {a0|Eintrag|Einträge} übersprungen
+Aus Sicherheitsgründen nicht importiert ({a0}): {a1}
+Vorsicht bei Einstellungsdateien von Unbekannten
+Sicher angepasst übernehmen
+Unverändert übernehmen
+Übernehmen
+{a0} geändert
+{a0} geplante Packvorgänge ausgeschaltet hinzugefügt. Unter Einstellungen › Geplantes Packen prüfen und einschalten
+Einstellungssperre ebenfalls importiert. Entsperren mit dem Passwort des exportierenden PCs
+Einstellungen importiert
+Alle Einstellungen und Daten löschen
+Löscht, was Hamsooni Zip auf diesem PC hinterlassen hat:
+• Einstellungen (Design, Sprache, Packstandards – alles)
+• Gesicherte frühere Einstellungen
+• Absturzberichte und übrige temporäre Ordner
+Entfernt: {a0} Aufgaben für geplantes Packen
+Nach dem Neustart von Hamsooni Zip beginnt es im Ausgangszustand
+Alle Einstellungen und Daten gelöscht
+Wenn Sie es per USB weitergeben, ergibt die Aufteilung mit „USB 4 GB“ viel weniger Teile
+Mit 7Z werden es eventuell weniger Teile
+Größere Teile ergeben weniger Teile
+Geteiltes Archiv
+Es können bis zu {a0} {a0|Teil|Teile} werden. Ohne Fotos und Videos sind es meist weniger.
+Jedes Teil ist eine E-Mail
+Sprache, komprimierte und entpackte Dateien bleiben unverändert
+Die Sprache ändert sich nicht
+Komprimierte und entpackte Dateien bleiben unverändert. Beim nächsten Start beginnt die App wie beim ersten Mal.
+Installation, Updates und Deinstallation laufen über den Microsoft Store und die Windows-Einstellungen › Apps.
+Downloads
+Desktop
+Dokumente
+Dieser Ordner wird von Windows oder installierten Programmen genutzt und kann nicht durchsucht werden
+Keine Netzwerkordner-Adresse (z. B. {a0} oder verbundenes {a1})
+{a0} {a0|Foto|Fotos}
+{a0} {a0|Video|Videos}
+{a0} {a0|Musikstück|Musikstücke}
+{a0} {a0|Dokument|Dokumente}
+{a0} {a0|Programm|Programme}
+{a0} {a0|Quelldatei|Quelldateien}
+{a0} sonstige
+{a1}.–{a2}.{a0}
+{a0}–{a1}
++{a0} weitere
+Sieht nach Kamerafotos aus
+Sieht nach Bildschirmfotos aus
+Sieht nach einem Installationsprogramm aus
+Sieht nach einem Entwicklungsprojekt aus
+Passwortgeschützt – Inhalt nicht sichtbar
+Die Datei scheint beschädigt
+Nur in der Cloud (nicht heruntergeladen)
+Teile fehlen ({a1} von {a0})
+Keine Zusammenfassung möglich
+Leeres Archiv
+Heute
+vor {a0} {a0|Tag|Tagen}
+vor {a0} Mon.
+vor {a0} J.
+Wo suchen
+🌐 Netzwerk
++ Ordner hinzufügen
+Netzwerkordner (z. B. {a0})
++ Netzwerkordner
+Netzwerkordner können langsam sein. Getrennte Orte werden übersprungen und gezählt. Jederzeit abbrechbar.
+Es werden nur Namen und Größen gelesen, und nur Ausgewähltes kommt in den Papierkorb. Die Liste wird nirgends gespeichert.
+Suche ist nach der laufenden Aufgabe möglich
+Suche starten
+Ordner zum Durchsuchen wählen
+{a0}/{a1} {a1|Archiv|Archive} geprüft
+{a0} {a0|Archiv|Archive} geprüft
+In {a0} {a0|Archiv|Archiven}
+Geprüft {a0}/{a1}
+{a0} {a0|Archiv|Archive} gefunden · prüfe {a1}
+0 Archive
+{a0} {a0|Archiv|Archive} · {a1}
+Zu viele. Bitte weitere Wörter eingeben (höchstens 1.000 werden gezeigt)
+{a0} {a0|Archiv|Archive} wegen Passwort nicht geprüft
+Archive in Archiven wurden nicht durchsucht
+{a0} {a0|Nur-Cloud-Datei|Nur-Cloud-Dateien} übersprungen
+{a0} nicht lesbare Dateien übersprungen
+Zu viele – nur die ersten 5.000 werden gezeigt
+In den Papierkorb: {a0} ({a1}) / Behalten, weil Inhalt abweicht: {a2} / Nicht möglich: {a3}
+Speicherplatz wird erst beim Leeren des Papierkorbs frei. Zum Rückgängigmachen aus dem Papierkorb wiederherstellen.
+{a0} {a1} · {a2}
+Nur dieses Format
+Sortieren
+Datum
+Entpackter Ordner
+Duplikate
+Fotos
+Videos
+Älter als 1 Jahr
+Über 1 GB
+Dateinamen in Archiven suchen
+Suche löschen
+z. B. Bericht 2024 · *.pdf
+Es gibt einen entpackten Ordner
+Es scheint einen entpackten Ordner zu geben
+⚠ Programmordner
+Cloud
+{a0} gleich · behalten
+Name · Inhalt
+Auswählen: {a0}
+({a0} {a0|Teil|Teile})
+📋 Archivbeleg
+Wird geprüft…
+Es scheint einen entpackten Ordner zu geben (bitte selbst prüfen)
+{a0} gleich
+Geplante Sicherung ({a0})
+Eine Datei wird markiert, wenn ihr Name zum Namensmuster eines gespeicherten Plans passt. Die Namen werden nur während der Suche verglichen; nichts wird aufgezeichnet oder im Hintergrund beobachtet. Auch eine andere Datei mit gleichartigem Namen kann markiert werden.
+Sie können Dateien in den Papierkorb verschieben, sobald die laufende Aufgabe fertig ist
+Auswahl in Papierkorb ({a0})
+Die zwei gewählten vergleichen
+Zeigt, was sich in den beiden Archiven unterscheidet
+Entpackte aufräumen · {a0} {a1}
+Duplikate aufräumen · {a0} außer der behaltenen Datei
+Wählt alle außer der ältesten Kopie aus. Vor dem Entfernen wird noch einmal gefragt.
+Erneut suchen
+Ganzen Server durchsuchen?
+Den ganzen Server zu durchsuchen kann sehr lange dauern und das Netzwerk belasten. Am besten nur die nötigen Ordner wählen.
+Die Suche lässt sich jederzeit stoppen.
+Ordner wählen
+Trotzdem suchen
+Löschen in NAS-/Serverordnern ist gesperrt. Nach Änderung in den Einstellungen möglich.
+Es wurde nichts gelöscht.
+Einstellungen öffnen
+In den Papierkorb verschieben?
+⚠ Diese Dateien könnten von einem Programm genutzt werden
+Einige ausgewählte Archive liegen in einem Programmordner oder sind schreibgeschützt/versteckt. Nutzt ein Programm sie, kann es durch das Entfernen kaputtgehen.
+⚠ Diese Dateien stammen aus einem geplanten Packen
+Unter den ausgewählten Dateien sind Sicherungen aus einem geplanten Packen. Beim Löschen gibt es weniger Sicherungen für diesen Plan. Aus dem Papierkorb lassen sie sich wiederherstellen.
+Verstanden. Trotzdem in den Papierkorb
+{a0} {a0|Archiv|Archive} ({a1}) in den Papierkorb verschieben?
+Direkt davor wird jede Datei im entpackten Ordner erneut verglichen. Weicht auch nur eine ab, bleibt das Archiv.
+{a0} davon liegen an einem Ort ohne Papierkorb (USB- oder Netzlaufwerk) oder nur in der Cloud und bleiben daher unverändert
+{a0} davon liegen in einem Netzwerkordner. Dort gibt es keinen Papierkorb – Löschen ist endgültig.
+Wenn endgültiges Löschen in Ordnung ist, geben Sie die Anzahl der zu löschenden Dateien ein ({a0})
+Es werden nur Dateien gelöscht, die mit dem entpackten Ordner übereinstimmen. Netzwerkordner haben keinen Papierkorb, gelöschte Dateien sind nicht wiederherstellbar. Aktiv wird es erst, wenn Sie die Anzahl selbst eingeben
+Ohne Haken bleiben Dateien in Netzwerkordnern unverändert
+In den Papierkorb
+Sie können zum geöffneten Archiv hinzugefügt werden (in den angezeigten Ordner)
+Sie können zum geöffneten '{name}' hinzugefügt werden (in den angezeigten Ordner)
+Wird repariert… {a0}
+{a0} {a0|Eintrag|Einträge}, die ohne Passwort prüfbar sind, wurden vollständig entpackt und ihre Prüfsummen bestätigt. Es wurde keine neue Datei erstellt
+{a0} passwortgeschützte {a0|Eintrag|Einträge} können ohne Passwort nicht geprüft werden. Sie werden beim Entpacken geprüft
+Keine Probleme gefunden
+Nichts zu reparieren ✅
+Alle {a0} {a0|Eintrag|Einträge} wurden vollständig entpackt und die Prüfsummen bestätigt. Es wurde keine neue Datei erstellt.
+{a1} von {a0} Einträgen in eine neue Datei gerettet. Das Original bleibt unverändert.
+{a0} beschädigte {a0|Eintrag|Einträge} ausgelassen (Gründe in der Ergebnisliste).
+{a0} passwortgeschützte {a0|Eintrag|Einträge} können ohne Passwort nicht geprüft werden und wurden unverändert übernommen (Prüfung beim Entpacken).
+Das Verzeichnis am Dateiende fehlte oder war beschädigt; die Einträge wurden durch Durchsuchen von Anfang an gefunden.
+Repariert 🔧
+Reparatur abgebrochen. Es wurde keine neue Datei erstellt.
+Reparatur nicht möglich
+Dieses Archiv kann nicht bearbeitet werden
+Wird zum Archiv hinzugefügt…
+Wird aus dem Archiv entfernt…
+Wird umbenannt…
+➕ {a0} {a0|Datei|Dateien} · {a1} Ordner hinzugefügt
+{a0} gleichnamige {a0|Datei|Dateien} ersetzt
+🗑 {a0} {a0|Eintrag|Einträge} entfernt
+✏ Umbenannte Elemente: {a0}
+Neue Größe {a0} · Das Archiv wird in einem Schritt ersetzt, so ausgelegt, dass das Original bei einem Fehler unverändert bleibt
+Archiv aktualisiert ✅
+Abgebrochen (Original unverändert)
+Bearbeiten fehlgeschlagen (Original unverändert)
+🗑 Löschen?
+{a0} ausgewählte {a0|Eintrag|Einträge} aus dem Archiv entfernen.
+Bei einem Ordner wird auch sein gesamter Inhalt entfernt. Das kann nicht rückgängig gemacht werden.
+{a0} abgelegte {a0|Eintrag|Einträge}
+Zum geöffneten Archiv hinzufügen
+Sie haben {a0} {a0|Archiv|Archive} und {a1} andere {a1|Element|Elemente} zusammen abgelegt
+Sie können nur die Archive entpacken oder alles in ein neues Archiv packen
+Programme und Skripte werden nicht direkt geöffnet
+'{name}' könnte beim Öffnen ausgeführt werden. Bitte mit 'Auswahl entpacken' entpacken, die Vertrauenswürdigkeit prüfen und dann selbst starten
+'{name}' geöffnet
+Das ist eine temporäre Kopie. Wenn Sie sie bearbeiten und speichern, werden Sie beim Schließen oder Öffnen eines anderen Archivs gefragt, ob sie zurück ins Archiv soll.
+Öffnen fehlgeschlagen
+Programme oder Skripte in der Auswahl wurden übersprungen
+Auf diesem PC wurde keine Musik-App gefunden
+Bitte stattdessen „Öffnen mit“ verwenden
+Mit dem gewählten Programm geöffnet
+Programm nicht gefunden
+Diesen Dateityp künftig mit diesem Programm öffnen
+Zuletzt verwendetes Programm
+Programm suchen…
+In Windows auswählen
+Der Dialog „Öffnen mit“ konnte nicht geöffnet werden
+Wird getestet…
+{a0} {a0|Datei|Dateien} · {a1} Ordner · {a2} vollständig dekodiert und geprüft (nichts auf die Festplatte geschrieben)
+🔗 {a0} {a0|Verknüpfung|Verknüpfungen} vom Test ausgenommen
+⚠ Mit alter, schwacher Verschlüsselung (ZipCrypto) geschützt
+Keine Probleme ✅
+Probleme gefunden
+Format wird konvertiert…
+Mit „Auswahl entpacken“ können Sie bestätigen und trotzdem entpacken.
+Herausziehen fehlgeschlagen
+Herausgezogen 🎉
+An den Ablageort kopiert. Es gelten dieselben Sicherheitsprüfungen wie beim Entpacken; temporäre Dateien werden beim Schließen des Archivs gelöscht
+Herausziehen konnte nicht starten
+Windows-Drag & Drop ist nicht verfügbar. Bitte 'Auswahl entpacken' verwenden
+Beschädigt, nicht lesbar
+Virenprüfung (AMSI) ist auf diesem PC nicht verfügbar. Der Virenschutz ist aus oder unterstützt AMSI nicht
+'{a0}' hat nicht die im Archiv angegebene Größe (beschädigt oder abgeschnitten)
+Der Teil '{a0}' dieses geteilten Archivs fehlt. Legen Sie alle Teile (.z01, .z02 … .zip) in denselben Ordner und öffnen Sie die letzte .zip-Datei
+{a0} ist mit einer nicht unterstützten Spezialverschlüsselung ({a1}) gesperrt und kann nicht entpackt werden. Öffnen Sie die Datei mit dem Programm, mit dem sie erstellt wurde
+Zertifikat
+Dieses 7Z enthält Verknüpfungen oder Namen, die Windows so nicht verwenden kann – Bearbeiten würde andere Einträge verändern. Das Original bleibt unverändert (bitte Extras › „Konvertieren…“ verwenden)
+Übersprungen: von einem anderen Programm verwendet (gesperrt)
+Das Ziel ({a0}) wurde entfernt. Bitte wieder anschließen und auf „Jetzt erneut versuchen“ tippen.
+Wiederhergestellt ↩
+Das Archiv ist wieder so wie vor der Änderung
+Wiederherstellen nicht möglich
+Das Archiv wurde geändert. Rückgängig noch {a0} Sekunden möglich
+Die Originaldatei wird kurz auf demselben Laufwerk per Hardlink festgehalten, es wird also nichts kopiert.\nNach Ablauf der Zeit oder beim Schließen der App kommt sie in den Papierkorb.\nAuf Laufwerken ohne Hardlinks (FAT, Netzwerk usw.) ist kein Rückgängigmachen möglich
+Rückgängig (Strg+Z)
+Dateien schreiben {a0}/{a1}
+Inhalt prüfen {a0}/{a1}
+Dateien abschließen
+Ordnerdaten wiederherstellen
+An den Zielort verschieben
+Internet-Herkunft markieren
+Dateiattribute wiederherstellen
+Virenschutz-Ergebnis prüfen
+Temporäre Dateien aufräumen
+Dateiliste wird gelesen
+Wird auf den Datenträger geschrieben
+Wird in Teile geteilt
+Der Einstellungsordner kann nicht verwendet werden. Vorgänge können fehlschlagen.
+Hier ablegen! Bei einem Archiv frage ich, ob entpackt oder komprimiert werden soll; andere Dateien und Ordner werden komprimiert
+Hier ablegen! (Archive werden geöffnet, andere Dateien/Ordner gepackt)
+Wird abgeschlossen…
+Noch ca. {n} s
+Noch ca. {m} min {n} s
+Noch ca. {h} h {m} min
+Sauber
+⚠ Als gefährlich eingestuft
+⚠ Durch Administratorrichtlinie blockiert
+Übersprungen: passwortgeschützt
+Übersprungen: zu groß (über {a0})
+Übersprungen: Verknüpfung
+Übersprungen: {a0}
+Virenprüfung (AMSI) ist auf diesem PC nicht verfügbar. Nur unter Windows 10 oder neuer
+Der Virenschutz konnte nicht prüfen (Fehler {a0})
+Datei
+Unbekannter Wert: {a0}
+Passwort (wird nicht angezeigt):
+Nicht verglichen: mehr als 500.000 Einträge
+Links
+Rechts
+Pfad
+Größe links
+Größe rechts
+Ordner zu tief: {name}
+Symbolische Links/Abzweigungen übersprungen
+Übersprungen, da keine reguläre Datei
+Ein Pfad ohne Namen kann nicht gepackt werden
+Gesamtgröße zum Hinzufügen überschreitet das Limit
+Keine Dateien zum Packen
+Nichts kann gepackt werden (alle Dateien werden von einem anderen Programm verwendet oder sind nicht lesbar)
+Gesamtgröße zum Packen überschreitet das Limit
+TAR unterstützt keine Passwörter (ZIP oder 7Z verwenden)
+Teilgröße mindestens {a0} Byte
+Zu viele Teile. Bitte größere Teile wählen
+'{a0}' wird beim Lesen weiter größer
+Übersprungen: keine Leseberechtigung
+Übersprungen: während des Packens verschwunden
+Das Rechtsklick-Menü wurde wieder eingeschaltet
+Das neue Windows-11-Menü wurde wieder eingeschaltet
+{a0} Dateizuordnung(en) wurden wieder eingeschaltet
+Der Speicherort des Hamsooni-Zip-Programms ist unbekannt: {a0}
+Die Verknüpfung konnte nicht erstellt werden. Versuchen Sie es erneut; wenn es weiter passiert, senden Sie den Diagnosebericht
+Der Desktop-Ordner wurde nicht gefunden
+Verknüpfung auf den aktuellen Ort korrigiert
+Autostart-Eintrag auf den aktuellen Ort korrigiert
+Dateizuordnungen auf den aktuellen Ort korrigiert
+Kontextmenü auf den aktuellen Ort korrigiert
+Der Installationsort wurde nicht gefunden
+Der Installationsordner kann nicht erstellt werden: {a0}
+Das Programm konnte nicht in den Installationsordner kopiert werden: {a0}
+Das installierte Hamsooni Zip konnte nicht aktualisiert werden. Schließen Sie alle Fenster des installierten Hamsooni Zip und versuchen Sie es erneut ({a0})
+Kopiert: {a0}
+Eingetragen: Einstellungen › Apps › Installierte Apps (Hamsooni Zip)
+Eingetragen: Einstellungen › Standard-Apps (Hamsooni Zip, mit unterstützten Dateitypen)
+{a0} (Build {a1})
+Das installierte Hamsooni Zip wurde nicht gefunden
+Das installierte Hamsooni Zip liegt nicht am üblichen Ort und wurde nicht geändert: {a0}
+Dies ist bereits das installierte Hamsooni Zip
+Das installierte Hamsooni Zip ({a0}) ist neuer als dieses ({a1}) und wurde nicht ersetzt
+Das installierte Hamsooni Zip konnte nicht verschoben werden: {a0}
+Offene Fenster des alten Hamsooni Zip funktionieren weiter. Die alte Datei wird nach dem Schließen beim nächsten Start entfernt.
+Die Originaldatei konnte nicht wiederhergestellt werden: {a0} — {a1}
+Verknüpfung: {a0}
+Explorer-Kontextmenü eingeschaltet ({a0})
+Auch ins neue Windows-11-Kontextmenü aufgenommen
+Konnte nicht ins neue Windows-11-Menü aufnehmen: {a0} (das klassische Menü unter „Weitere Optionen anzeigen“ bleibt)
+Portabel: Nichts wurde eingetragen. Diese exe funktioniert für sich allein
+Entfernt: installiertes Programm ({a0})
+Konnte nicht entfernt werden: {a0} ({a1}) — {a2}
+installiertes Programm
+Behalten: Im Installationsordner liegen andere Dateien ({a0})
+Entfernt: {a0} ({a1})
+Entfernt: Verknüpfung {a0}
+Entfernt: Autostart-Eintrag
+Nicht entfernt: Aufgabe {a0} für geplantes Packen
+Zurückgesetzt: {a0} {a0|Dateizuordnung|Dateizuordnungen} (ursprüngliche Standardprogramme wiederhergestellt)
+Entfernt: {a0} {a0|Eintrag|Einträge} im Explorer-Kontextmenü
+Entfernt: Eintrag im neuen Windows-11-Menü
+Entfernt: Einträge unter „Installierte Apps“ und „Standard-Apps“
+Entfernt: Temp-Ordner (portabel) ({a0})
+Entfernt: {a0} {a0|Absturzbericht|Absturzberichte} (portabel) ({a1})
+Behalten: Einstellungsdatei ({a0})
+Entfernt: Einstellungsdatei (portabel)
+Entfernt: Portabel-Markierungsdatei
+Gelöscht: Temporäre Ordner und Absturzberichte ({a0})
+App-Ordner (Temp-Dateien und Absturzberichte)
+Es gab nichts zu entfernen (schon sauber)
+Die exe konnte nicht entfernt werden, weil ihr Speicherort unbekannt ist
+Das Programm löscht sich kurz nach dem Beenden selbst ({a0})
+Wird beim nächsten Neustart von Windows gelöscht
+Bitte löschen Sie die exe selbst: {a0}
+Planen ist erst nach der Installation mit „Alles installieren“ möglich
+Die Windows-Einstellungen (Dateizuordnungen oder Menüs) konnten nicht geändert werden. Versuchen Sie es erneut; wenn es wieder passiert, senden Sie das Diagnoseprotokoll
+Der Kopfbereich des verschlüsselten Dokuments ließ sich nicht lesen
+Diese Verschlüsselungsart wird nicht unterstützt. Es lassen sich nur passwortgeschützte Office-Dokumente ab 2007 öffnen
+Die Dokumentvorschau ist nur unter Windows verfügbar
+Dokumentvorschau
+Dieses Dokument ist zu groß, um nur den Text zu zeigen
+In diesem Dokument wurde kein Text gefunden
+Das Dokumentpaket konnte nicht gelesen werden
+Dies ist kein HWP-5.0-Dokument, oder der Text konnte nicht gelesen werden
+Passwortgeschützte HWP-Dokumente lassen sich nicht als Text ansehen (die öffentliche Spezifikation beschreibt das Entsperren nicht)
+Nichts zu entpacken
+Ein unerwartetes Problem ist aufgetreten
+Der Prüfwert stimmt nicht (beschädigte Datei)
+MSI/Verbunddokument
+FAT-Abbild
+NTFS-Abbild
+EXT-Abbild
+HFS-Abbild
+APFS-Abbild
+NSIS-Installer
+Datenträgerabbild
+7Z (selbstentpackend)
+Sonstige
+Dieses Archivformat wird nicht unterstützt
+Archiv beschädigt oder unlesbar
+Diese Komprimierungsmethode wird nicht unterstützt
+'{a0}': Der Prüfwert stimmt nicht (beschädigte Datei)
+Daten von '{a0}' sind beschädigt
+Die Liste hat sich geändert
+Fehler beim Entpacken (Datei evtl. beschädigt)
+Entpacken gestoppt, eine enthaltene Datei ist zu groß (Zip-Bomben-Schutz)
+Eine enthaltene Datei konnte nicht entpackt werden (beschädigt oder Passwort nötig)
+Dieses Archiv lässt sich nur durch vorübergehendes Entpacken lesen
+Nicht genug Speicherplatz. Platz schaffen und erneut versuchen. (Teildatei wurde gelöscht)
+Datei zu groß für dieses Laufwerk. FAT32 erlaubt max. 4 GB pro Datei, bitte ein NTFS-Laufwerk wählen. (Teildatei wurde gelöscht)
+Die Archivdaten sind beschädigt (Prüfsumme stimmt nicht). Bitte lade die Datei erneut herunter. (Halb geschriebene Dateien wurden gelöscht)
+Archiv kann nicht gelesen werden: {s}
+Nicht unterstützt: {s}
+Abgebrochen, das Archiv ist gefährlich: {s}
+Abgebrochen wegen Verdacht auf Zip-Bombe: {s}
+Passwort erforderlich
+Das ist eine sehr große Datei ({a0}). Trotzdem entpacken?
+Die Kompressionsrate ist extrem hoch ({a0} → {a1}). Es könnte eine Zip-Bombe sein. Trotzdem entpacken?
+Sehr viele Dateien ({a0}). Das kann lange dauern und viel Arbeitsspeicher brauchen. Trotzdem entpacken?
+{a0} {a0|Datei|Dateien} mit denselben Namen sind bereits vorhanden
+Nicht genug Speicherplatz: {a0} nötig, {a1} frei. Platz schaffen oder woanders entpacken.
+Ein anderes Programm verwendet diese Datei. Schließen Sie es und versuchen Sie es erneut
+Die Datei konnte mangels Berechtigung nicht gelesen oder geschrieben werden. Vielleicht ein geschützter Ordner oder von einem anderen Programm belegt
+Datei oder Ordner nicht gefunden (vielleicht verschoben oder gelöscht)
+Eine Datei mit demselben Namen ist bereits vorhanden
+Name oder Pfad ist zu lang, oder Windows kann diesen Namen nicht verwenden
+Laufwerk nicht lesbar (USB-Stick entfernt oder Problem mit Laufwerk bzw. Netzwerk)
+Beim Lesen vom Laufwerk ist ein Fehler aufgetreten. Bitte prüfen Sie den Zustand der Festplatte
+Auf dieses Laufwerk kann nicht geschrieben werden (schreibgeschützt)
+die Kompressionsmethode dieses ZIP
+die Verschlüsselungsmethode dieses ZIP
+eine Funktion dieses ZIP
+Die ZIP-Struktur ist beschädigt oder dies ist keine ZIP-Datei
+Dieses Element wurde im Archiv nicht gefunden
+7Z-Komprimierungsmethode {m}
+Die 7Z-Struktur ist beschädigt oder ein Teilstück fehlt
+Zu viele Dateien, um sie mit dem Arbeitsspeicher dieses Computers sicher zu entpacken ({a0}; Grenze dieses Computers: {a1})
+Symbolische Links werden aus Sicherheitsgründen nicht entpackt
+Einzeldatei '{a0}' zu groß ({a1} > Limit {a2})
+Entpackt wären es über {a0} (Limit {a1})
+Datei und Ordner heißen gleich: {clash}
+Die angegebenen komprimierten Größen sind zusammen größer als die Datei selbst (beschädigte oder manipulierte Datei)
+'{a0}' liefert mehr Daten als die angegebene Größe (manipulierte Datei)
+Entpackte Daten überschreiten das Limit
+Beim Lesen von {a0} ist ein Problem aufgetreten. Diese Datei wurde übersprungen (beschädigte Datei)
+Das Archiv ist leer. Es enthält keine Dateien
+Es enthält nur symbolische Links. Links werden aus Sicherheitsgründen nicht entpackt, daher gibt es nichts zu entpacken
+{a0} verwendet ein ZIP-Komprimierungsverfahren, das dieses Programm nicht kennt (Verfahrensnummer {a1})
+Die Verschlüsselungsangaben von '{a0}' sind beschädigt
+Entpacken
+Dieses Laufwerk (FAT32, exFAT usw.) kann die Markierung „aus dem Internet“ nicht speichern, daher fehlt sie bei {a0} {a0|Datei|Dateien}. Prüfen Sie vor dem Öffnen, ob sie vertrauenswürdig sind
+Die Markierung „aus dem Internet“ konnte bei {a0} {a0|Datei|Dateien} nicht gesetzt werden. Prüfen Sie vor dem Öffnen, ob sie vertrauenswürdig sind
+Die Einstellungsdatei ist zu groß (max. 64 KB)
+Die Einstellungsdatei ist beschädigt und kann nicht gelesen werden (Zeile {a0})
+Eine Zeile hat einen zu langen Namen oder Wert (Zeile {a0})
+Das ist keine Einstellungsdatei von Hamsooni Zip
+Diese Einstellungsdatei wurde mit einer neueren Version von Hamsooni Zip erstellt. Bitte aktualisieren Sie Hamsooni Zip
+Helligkeit
+ZIP-Methode
+Komprimierungsstufe
+Zu entfernende Infos
+Heutiges Datum an den Namen
+Teilgröße für den Versand
+Mac-Hilfsdateien auch entpacken
+Vorschaubereich
+Dateifilterregeln
+ZIP-Verschlüsselung
+7Z-Dateinamen verbergen
+Dateinamen-Kodierung
+Unbekannter Eintrag
+Original löschen
+Ohne Nachfrage überschreiben
+Sicherheitsprüfungen
+Automatisch öffnen
+Automatisch ausführen
+Ersteinrichtung
+Hinweis auf neue Version
+Ordnerpfade
+Zuletzt verwendete Dateien
+Ergebnisverlauf
+Standard
+Übersprungen: dieser Version unbekannt
+Übersprungen: Wert außerhalb des Bereichs
+Der Wert dieses PCs bleibt
+Passwörter werden nicht importiert
+Übersprungen: in dieser Version noch nicht vorhanden
+Gelöscht: Einstellungsdatei
+Gelöscht: gesicherte frühere Einstellungen
+Gelöscht: {a0} {a0|Absturzbericht|Absturzberichte}
+Gelöscht: {a0} übrige temporäre Ordner
+Original
+Original {n}
+Position im ISO liegt außerhalb der Datei (beschädigt)
+ISO-Ordner zu tief
+Ein ISO-Ordner verweist auf sich selbst (Schleife)
+ISO-Ordnerdaten ungewöhnlich groß
+Ein ISO-Ordnereintrag ist beschädigt
+ISO-Namenslänge ungültig
+Zu viele Dateien, um sie sicher zu öffnen (Grenze {a0})
+Die ISO-Datenträgerinformationen wurden nicht gefunden. Wenn es ein anderes Format ist, versuchen Sie, die Datei erneut zu öffnen
+Die ISO-Liste hat sich geändert
+Benutzerordner
+Nur bei ZIP und 7Z lässt sich der Inhalt ändern. Erst mit Extras › „Konvertieren…“ in ZIP umwandeln
+Geteilte Archive können nicht bearbeitet werden (erst konvertieren)
+Dieses Archiv steckt in einem anderen Format und ist nicht bearbeitbar
+Selbstentpackende (exe) Dateien sind nicht bearbeitbar
+Nicht umbenannt, weil der Name nicht verwendet werden kann: {p}
+Nicht umbenannt, weil es den Namen schon gibt: {p}
+Nicht gelöscht, Pfad ungültig: {p}
+Die umzubenennenden Elemente wurden im Archiv nicht gefunden
+Zu löschende Einträge nicht im Archiv gefunden
+Alles zu löschen ergäbe ein leeres Archiv. Bitte die Datei selbst löschen
+Eintragszahl im neuen ZIP stimmte nicht, Original wurde behalten
+Im Archiv gibt es schon eine Datei namens '{a0}', daher kann kein gleichnamiger Ordner angelegt werden
+Im Archiv gibt es schon einen Ordner namens '{a0}', daher kann keine gleichnamige Datei hinzugefügt werden
+Ungültiger Pfad
+Nichts zu ändern
+Musik
+Programme
+Quellcode
+Dieses Programm ist seit {a0} {a0|Monat|Monaten} in diesem Haus. Bitte prüfen Sie, ob es ein neues Haus gibt.
+Diese Version wurde vor {a0} {a0|Monat|Monaten} erstellt. Bitte prüfen Sie, ob es eine neue Version gibt
+Das ist ein Ordner. Wähle ein Archiv darin aus
+Leere Datei (0 Byte)
+Dieses Archiv lässt sich nur durch vorübergehendes Zusammenfügen lesen
+Die komprimierten Daten sind beschädigt oder abgeschnitten
+Teile dieses Formats lassen sich nur über den eigenen Weg öffnen
+Im Kommentar am Ende dieser ZIP-Datei ist eine weitere Dateiliste versteckt. Die Datei könnte so manipuliert sein, dass Programme unterschiedliche Inhalte zeigen – sie wurde daher nicht geöffnet
+Doppelte Datei unter gleichem Pfad: {a0}
+Kein Programm oder keine Datei zum Öffnen
+Der Pfad ist zu lang ({a0} Zeichen)
+Dieser Name zeigt auf einen vollständigen Pfad außerhalb des Archivs: {raw}
+Dieser Name zeigt auf ein anderes Laufwerk (C: usw.): {raw}
+Pfad führt in übergeordneten Ordner (..): {raw}
+Dieser Ort hat keinen Papierkorb, daher wurde nichts gelöscht
+Konnte nicht in den Papierkorb (in Benutzung oder abgebrochen)
+Die vorhandene Datei konnte nicht in den Papierkorb verschoben werden, daher wurde sie nicht ersetzt
+Bild kann nicht gelesen werden: {a0}
+Der nächste RAR-Teil wurde nicht gefunden. Legen Sie alle Teile (.part1, .part2 …) in denselben Ordner
+RAR kann nicht geöffnet werden (Teil fehlt oder Datei ungültig)
+Die RAR-Daten sind beschädigt (Prüfwert stimmt nicht)
+RAR-Datei beschädigt
+Fehler beim Lesen des RAR
+Die RAR-Datei konnte nicht gelesen werden (beschädigt oder nicht unterstützte Funktion)
+{a0} hat denselben Inhalt wie eine andere Datei im Archiv, {a1}. Bitte wählen Sie diese Datei ebenfalls aus und entpacken Sie beide zusammen
+OK
+Fehler
+Übersprungen
+Umbenannt
+Die Daten sind beschädigt
+Prüfwert stimmt nicht (Inhalt beschädigt)
+Die Datei ist abgeschnitten
+Nicht genug Speicherplatz
+Name oder Pfad ist zu lang
+Umbenannt: unter Windows nicht erlaubt
+Gleicher Name, Nummer angehängt
+Umbenannt, um beide zu behalten
+Alte Datei in den Papierkorb
+Blockiert: unsicherer Pfad oder Link
+Mac-Hilfsdatei ausgelassen
+Wie gewählt übersprungen
+{a0} leere Ordner erstellt (keine Dateien darin)
+{a0} entpackt
+{a0} umbenannt
+{a0} fehlgeschlagen
+{a0} übersprungen
+Täglich {a0}
+Wöchentlich {a0} {a1}
+Alle {a1} Std. ab {a0}
+Bitte wählen Sie den Quellordner und den Speicherort
+Derselbe Quellordner wurde zweimal gewählt
+Derselbe Speicherort ist zweimal angegeben
+Der Speicherort muss außerhalb des Quellordners liegen (sonst würde das Archiv wieder und wieder sich selbst enthalten)
+Mindestens einen Tag auswählen
+Bitte wählen Sie mindestens eine Uhrzeit
+Der Dateinamen-Vorspann enthält Zeichen, die nicht verwendet werden dürfen
+Der Dateinamen-Vorspann darf nicht mit einem Punkt (.) enden
+Der Anfang des Dateinamens ist unter Windows nicht zulässig (CON, NUL, COM1 usw.)
+OK
+Verspätet ausgeführt
+Verpasst
+Gestartet
+Verpasster Termin wurde diesmal übersprungen
+Am Speicherort ist nicht genug Platz
+Ordner oder Datei existiert nicht
+Keine Berechtigung (schreibgeschützt oder Zugriff gesperrt)
+Ein anderes Programm hat die Datei geöffnet
+Speichern in {a0} ist nicht gelungen: {a1}
+Quelle und Ziel wurden entfernt. Bitte wieder anschließen und auf „Jetzt erneut versuchen“ tippen.
+Die Quelle ({a0}) wurde entfernt. Bitte wieder anschließen und auf „Jetzt erneut versuchen“ tippen.
+Speicherort existiert nicht (nicht angelegt): {a0}
+Speicherort nicht beschreibbar (keine Berechtigung oder schreibgeschützt): {a0}
+Quellordner existiert nicht: {a0}
+Die Prüfung konnte nicht abgeschlossen werden
+Das neue Archiv hat die Prüfung nicht bestanden und wurde gelöscht (ältere bleiben): {a0}
+{a0} erstellt und geprüft ({a1} Dateien)
+{a0} geöffnete oder unlesbare Dateien übersprungen
+{a0} alte aufgeräumt
+Alte Sicherungen wurden entsprechend der Aufbewahrungsanzahl gelöscht
+Geplantes Packen ist fertig
+Die Einstellungsdatei ist zu groß
+Die Einstellungsdatei kann nicht gelesen werden ({a0})
+Diese Version kann die Einstellungsdatei nicht lesen
+Der Wert von '{a0}' ist ungültig
+ZIP-Datei zu klein
+Selbstentpackende Dateien nur aus ZIP. Erst mit Extras › „Konvertieren…“ in ZIP umwandeln
+Datei endet unerwartet
+ein paar Sekunden
+etwa {a0} s
+etwa {a0} Min.
+etwa {a0} Std.
+Etwa {a0} · {a1} (Original {a2})
+Gesamtkompressionsrate ungewöhnlich
+Die Dateiinformationen im Archiv sind beschädigt, deshalb kann nicht weitergelesen werden
+Hamsooni hat in ihrem Haus eine verdächtige Veränderung gespürt.
+Stimmt nicht mit dem Archivbeleg überein (Datei wurde geändert)
+Hamsooni sucht ihre versteckten Sonnenblumenkerne…
+{a0} {a0|Sonnenblumenkern|Sonnenblumenkerne} gefunden! Insgesamt {a1}
+Keine versteckten Sonnenblumenkerne. Alles ordentlich!
+Hamsooni durchsucht ihre Backentaschen …
+{a0} aus den Backentaschen geholt!
+In keinem Archiv
+Hamsooni schaut abwechselnd in beide Baue …
+Beide Archive haben denselben Inhalt
+Größe wird geschätzt …
+Hamsooni hat sich letztes Mal wohl erschreckt. Es gibt {a0} {a0|Diagnosedatei|Diagnosedateien}
+Zur geplanten Zeit hat Hamsooni geschlafen. Jetzt komprimieren?
+Hamsooni konnte die geplante Komprimierung „{a0}“ nicht ausführen
+Archive werden gesucht …
+{a0} {a0|Archiv|Archive} gefunden · insgesamt {a1}
+Keine Archive gefunden
+Suche in Archiven …
+{a0} gefunden
+Die beiden Archive werden verglichen …
+Beim letzten Mal ist ein Problem aufgetreten. Es gibt {a0} {a0|Diagnosedatei|Diagnosedateien}
+Zur geplanten Zeit nicht ausgeführt. Jetzt ausführen?
+Geplante Komprimierung „{a0}“ fehlgeschlagen
+{a0} {a0|Eintrag|Einträge} haben die Prüfung nicht bestanden
+Das Erstellen einer Videoszene hat zu lange gedauert
+Aus diesem Video konnte keine Szene erstellt werden. Versuchen Sie „Öffnen mit“.
+Gedrückt halten, um das Passwort zu zeigen
+Diese EXE enthält die Funktion für das neue Windows-11-Menü nicht
+Nur unter Windows 11 verfügbar
+Nur das installierte Hamsooni Zip kann das einschalten (die portable EXE lässt sich nicht im neuen Menü eintragen)
+Auf diesem PC geht das neue Windows-11-Menü nicht. Das klassische Menü (unter „Weitere Optionen anzeigen“) bleibt.
+Windows hat die Eintragung ins neue Menü abgelehnt: {a0}
+Automatisch (Koreanisch)
+Die Größe dieses Eintrags steht hinter den Daten; ohne das Verzeichnis am Ende ist sie nicht bestimmbar.
+repariert
+Keine ZIP-Datei oder zu kurz
+Keine rettbaren Einträge gefunden (kein ZIP oder zu stark beschädigt).
+Das neu erstellte Verzeichnis ist nicht lesbar: {a0}
+Nichts rettbar (alle Einträge beschädigt).
+Die reparierte Datei ist nicht lesbar: {a0}
+Die reparierte Datei hat eine falsche Anzahl an Einträgen
+Eine Datei mit diesem Namen existiert bereits: {a0}
+Passwortgeschützt – Inhalt wird beim Entpacken geprüft
+Der letzte Teil des geteilten ZIP ist abgeschnitten oder beschädigt
+Der letzte Teil des großen geteilten ZIP ist abgeschnitten oder beschädigt
+Die Position der Liste im großen geteilten ZIP ist falsch (beschädigte Datei)
+Die Liste im großen geteilten ZIP ist beschädigt
+Die Anzahl der Teile des geteilten Archivs stimmt nicht. Legen Sie alle Teile in denselben Ordner und öffnen Sie es erneut
+Die Position der Liste im geteilten ZIP ist falsch (beschädigt oder Teile eines anderen Archivs dazwischen)
+Die Liste im geteilten ZIP ist beschädigt
+Dateiinformationen im geteilten ZIP sind abgeschnitten (beschädigte Datei)
+Eine Teilnummer im geteilten ZIP ist falsch (beschädigte Datei)
+Eine Dateiposition im geteilten ZIP ist falsch (beschädigte Datei)
+Dateiinformationen im geteilten ZIP sind zu lang (beschädigte Datei)
+Gesendete Diagnosedateien dienen nur der Fehlersuche und -behebung und werden nach der Prüfung sofort gelöscht. Sie werden nicht anders verwendet oder weitergegeben.
+Rosa
+Blau
+Hellgrün
+Weiß
+Burgunder
+Packen…
+ZIP sofort
+In neuen Ordner entpacken
+Hier entpacken
+Öffnen
+Koreanisch
+Japanisch
+Chinesisch (vereinfacht)
+Chinesisch (traditionell)
+Westeuropäisch (altes DOS)
+Westeuropäisch (Windows)
+Kyrillisch (altes DOS)
+Kyrillisch (Windows)
+Hamsooni Zip Archivbeleg
+Hamsooni Zip Beleg
+Erstellt: {a0}
+Archiv: {a0} ({a1} Teile)
+Archiv: {a0}
+Größe: {a0} Byte
+kein Passwort
+Passwort ({a0}, auch Dateinamen)
+Passwort ({a0})
+Inhalt: {a0} Dateien, {a1} Ordner, insgesamt {a2} Byte
+Archivinfos entfernen: an (Größen und SHA-256 unten gelten nach dem Entfernen)
+Dateien (Name · Größe · SHA-256)
+Dateien (Name · Größe)
+… {a0} weitere
+Für sha256sum -c (Linux):
+Hamsooni Zip {a0} · Diese Datei wurde nur auf diesem PC erstellt und nirgendwohin gesendet. Sie dient als persönliche Aufzeichnung.
+Prüfen
+Nach einem Moment klickbar, damit nichts versehentlich gedrückt wird
+Es gibt zu viele Dateien mit demselben Namen
+Hamsooni Zip ZIP-Archiv
+Hamsooni Zip 7Z-Archiv
+Hamsooni Zip RAR-Archiv
+Hamsooni Zip Datenträgerabbild
+Hamsooni Zip TAR-Archiv
+Hamsooni Zip ZIP-Teilarchiv
+Hamsooni Zip 7Z-Teilarchiv
+Hamsooni Zip RAR-Teilarchiv
+Hamsooni Zip Teilarchiv
+Hamsooni Zip GZ-Archiv
+Hamsooni Zip XZ-Archiv
+Hamsooni Zip ZST-Archiv
+Hamsooni Zip Archiv
+Hamsooni Zip — Packprogramm
+Packprogramm — ZIP, 7Z, RAR und mehr entpacken; ZIP und 7Z erstellen
+Das Programm ist unerwartet stehen geblieben.\n\nGrund:\n{a0}
+Das Fenster konnte nicht geöffnet werden.\n\nGrund:\n{a0}
+Keine Dateien zum Packen: {a0}
+Hamsooni Zip — geplantes Packen: {a0}
+Die Komprimierungssymboltabelle entspricht nicht den Regeln
+Das Komprimierungssymbol ist ungültig
+Die Länge des gespeicherten Blocks stimmt nicht
+Die Anzahl der Symbole stimmt nicht
+Es gibt keine Länge zum Wiederholen
+Eine Symbollänge ist zu groß
+Der Komprimierungsblocktyp ist unbekannt
+Das Längensymbol ist ungültig
+Das Distanzsymbol ist ungültig
+Die Distanz ist zu groß
+Dies ist nicht die Anfangskennung einer .Z-Datei
+Dieses .Z-Format wird nicht unterstützt
+Die .Z-Daten sind beschädigt
+Dies ist nicht die Anfangskennung einer lzip-Datei
+Die lzip-Wörterbuchgröße stimmt nicht
+Dies ist nicht die Anfangskennung eines Blocks
+Die Symboltabelle ist leer
+Die Anzahl der Symboltabellen stimmt nicht
+Ein Symbolauswahlwert fehlt
+Ein Symbolauswahlwert ist ungültig
+Eine Symbollänge stimmt nicht
+Es gibt nicht genug Symbolauswahlwerte
+Der Symbolcode ist ungültig
+Die Symbolposition ist ungültig
+Die Folge ist zu lang
+Der Block ist zu groß
+Der Symbolordnungswert ist ungültig
+Die Startposition des Blocks ist ungültig
+Für einen unbenannten Eintrag konnte kein vorläufiger Name erstellt werden
+Der vorläufige Name und der tatsächliche Name haben unterschiedliche Längen
+Die Archivliste ist abgeschnitten
+Die Markierung der Archivliste stimmt nicht
+Ein Name in der Archivliste ist abgeschnitten
+Die ZIP-Datei ist zu kurz
+Der ZIP-Endeintrag wurde nicht gefunden
+ZIP64-Positionsangaben fehlen
+Die ZIP64-Locator-Signatur fehlt
+Der ZIP64-Endeintrag fehlt
+Die Markierung am Dateianfang stimmt nicht
+Der Name am Dateianfang ist abgeschnitten
+Die Komprimierungsaufgabe konnte nicht gestartet werden
+Es sind mehr Daten vorhanden als die gespeicherte Größe angibt
+Die Dateigröße stimmt nicht mit der gespeicherten Angabe überein
+Der Prüfwert stimmt nicht
+Wählen Sie aus den Speicherort-Favoriten, oder nehmen Sie „Durchsuchen…“
+Durchsuchen…
+Die Favoritenliste ist leer
+Dieser Ordner wurde nicht gefunden
+Schließen Sie ihn wieder an, oder wählen Sie mit „Durchsuchen…“ einen anderen Ordner
+Zeitformat
+AM/PM
+24-Stunden
+{a0} AM
+{a0} PM
+AM
+PM
+⚠ Geplante Sicherung ist nur eine zusätzliche Kopie.
+Wichtige Dateien sollten Sie zusätzlich woanders aufbewahren. Bei einem Fehler werden Sie benachrichtigt.
+Der Ordner wird sofort verwendet und, wenn Platz ist, auch zu den Favoriten hinzugefügt.
+Name und An/Aus
+Wiederholung, Tage und Uhrzeit
+Zeigt weitere detaillierte Einstellungen
+⚠ Bei vergessenem Passwort gibt es kein Zurück
+Nur die Auswahl kommt in den Papierkorb
+Vor dem Senden werden die Dateiinhalte noch einmal verglichen
+Die Datei {name} konnte nicht geschlossen werden: {msg}
+Der Autor spricht nicht alle Sprachen, daher wurden einige Übersetzungen mit einem Übersetzungsprogramm erstellt. Wenn etwas seltsam klingt oder falsch ist, sag uns bitte Bescheid – wir korrigieren es.
+Etwa {a0} · {a1}
+Größere Videos als dieser Wert werden vor dem Erstellen einer Szene bestätigt. Standard {a0}, höchstens {a1}.
+Eine Erhöhung über den Standard ({a0}) kann beim kurzen Entpacken großer Videos mehr Zeit und Speicherplatz brauchen.
+Einfach
+Normal
+Detail
+Das ist kein Archiv
+Griechisch (altes DOS)
+Griechisch (Windows)
+Türkisch (altes DOS)
+Türkisch (Windows)
+Arabisch (altes DOS)
+Arabisch (Windows)
+Hebräisch (altes DOS)
+Hebräisch (Windows)
+Thailändisch
+Vietnamesisch
+Weitere Sprachen
+Umbenannt: Ordner zu tief, innere Ordner zu einem Namen zusammengefasst
+Auch bei „Maximum“ werden Fotos und Videos nicht erneut gepackt, solange „Bereits komprimierte Dateien unverändert ablegen“ an ist. Schalten Sie das aus, um sie erneut zu packen.
+Der Anfangswert ist „Gleicher Ordner wie die Quelle“. Bei gleichem Namen wird „Name (2)“ verwendet.
+Hinzufügen fehlgeschlagen
+In diesem Archiv gibt es bereits eine Datei mit diesem Namen. Was soll ich tun?
+Lässt die vorhandene Datei unverändert und fügt die ausgewählte nicht hinzu
+Ersetzt die vorhandene Datei im Archiv durch die neue
+Das Archiv ist unverändert
+Dateien mit gleichem Namen wurden nicht hinzugefügt
+Eine andere Aufgabe verwendet dieses Archiv. Bitte warten Sie, bis sie fertig ist
+Der Datensatz der unterbrochenen Bearbeitung konnte nicht gelesen werden
+Der Datensatz der unterbrochenen Bearbeitung stimmt nicht
+Die Angaben in der ZIP-Datei stimmen nicht
+Inhaltsverzeichnis-ZIP
+Inhaltsverzeichnis-ZIP: legt eine Inhaltsdatei (AI_INDEX.json) ganz nach vorn, damit Sie Namen, Arten und die Notiz nachschlagen können, ohne alles zu entpacken.\nAndere Programme entpacken es wie gewohnt.\nTeilen ist nicht möglich.\nIm normalen Modus wird kein Passwort verwendet.\nIm Detailmodus können Sie wählen, ob das Inhaltsverzeichnis sichtbar oder verborgen ist.
+Inhaltsverzeichnis-ZIP nutzt eine festgelegte Methode (Deflate maximal · jede Datei einzeln)
+Inhaltsverzeichnis-ZIP kann nicht geteilt werden. Im normalen Modus wird kein Passwort verwendet.
+Ganz oben liegt eine Datei namens '{a0}', daher kann kein Inhaltsverzeichnis-ZIP erstellt werden. Bitte benennen Sie sie um
+Inhaltsverzeichnis-ZIP ist nur im ZIP-Format möglich
+Im normalen Modus verwendet das Inhaltsverzeichnis-ZIP kein Passwort. Für ein Passwort wechseln Sie in den Detailmodus und wählen, ob das Inhaltsverzeichnis sichtbar oder verborgen ist.
+Inhaltsverzeichnis-ZIP kann nicht geteilt werden
+'{a0}' hat sich beim Lesen geändert
+Es enthält ein Inhaltsverzeichnis, sodass Sie Namen, Arten und die Notiz nachschlagen können, ohne alles zu entpacken
+'{a0}' ist zu groß, um mit dieser Einstellung komprimiert zu werden
+Dieses Archiv ist so klein, dass kein Inhaltsverzeichnis nötig ist, darum wurde ein normales ZIP erstellt.
+Inhaltsverzeichnis aufnehmen
+Wenn Sie dies einschalten, kann das Komprimieren länger dauern
+Ein Passwort für die Inhaltsverzeichnis-ZIP kann nur AES-256 verwenden.
+Um ein Inhaltsverzeichnis-ZIP mit Passwort zu schützen, wählen Sie im Detailmodus ein sichtbares oder verborgenes Inhaltsverzeichnis.
+Ein sichtbares oder verborgenes Inhaltsverzeichnis geht nur zusammen mit einem Passwort.
+Inhaltsverzeichnis sichtbar
+Inhaltsverzeichnis verborgen
+Wenn das Inhaltsverzeichnis sichtbar ist, sind Verzeichnis und Notiz auch ohne Passwort zu sehen.
+Notiz
+Die Notiz darf höchstens 5.000 Zeichen lang sein.
+Mit Inhaltsverzeichnis
+Inhaltsverzeichnis auch in kleinen Archiven aufnehmen
+Standardmäßig wird ein sehr kleines Archiv als normales ZIP gespeichert. Wenn Sie dies einschalten, wird trotzdem ein Inhaltsverzeichnis aufgenommen.
+Ist das Inhaltsverzeichnis verborgen, kann auch das Entpacken nur einer Datei mehr Zeit brauchen.
+Die integrierte Windows-Entpackfunktion öffnet es nur ohne Passwort. Mit Passwort wird ein Archivprogramm benötigt.
+Bitte wählen Sie, ob das Inhaltsverzeichnis sichtbar oder verborgen ist
+Wenn das Inhaltsverzeichnis sichtbar ist, können auch Personen ohne Passwort das Verzeichnis und die Notiz sehen.\nDer Dateiinhalt lässt sich ohne Passwort nicht öffnen.\nWählen Sie dies, wenn die Liste geteilt werden darf, oder wenn später nur die Suche leichter sein soll.
+Wenn das Inhaltsverzeichnis verborgen ist, liegen Verzeichnis und Notiz ebenfalls hinter dem Passwort. Wählen Sie dies, wenn Namen und Notiz nicht sichtbar sein sollen.
+Das Inhaltsverzeichnis ist gesperrt
+Inhaltsverzeichnis
+Inhaltsverzeichnis beschädigt
+Wiederherstellbar
+Beschädigt
+Passwort nötig
+Das Inhaltsverzeichnis ist beschädigt. Wir haben die Dateien einzeln angesehen, um festzustellen, was sich retten lässt. Sie können nur Einträge mit gültiger Prüfsumme auswählen.
+Die äußere Prüfsumme dieses Archivs stimmt nicht. Die inneren Einträge wurden getrennt geprüft, damit Sie die gültigen wiederherstellen können.
+Suche nach wiederherstellbaren Dateien…
+Die Prüfsumme stimmt nicht, dieser Eintrag kann nicht wiederhergestellt werden
+Aus Ihrer Auswahl werden nur wiederherstellbare Einträge entpackt
+Zum Reparieren eines Inhaltsverzeichnis-ZIP mit verborgenem Inhaltsverzeichnis wird ein Passwort benötigt
+Das Inhaltsverzeichnis dieses Archivs ist beschädigt, der Inhalt kann nicht geändert werden. Entpacken Sie die wiederherstellbaren Einträge und komprimieren Sie sie danach neu.
+Dieses 7Z-Komprimierungsverfahren lässt sich nicht unverändert übernehmen, daher kann das Archiv nicht geändert werden
+Ein Inhaltsverzeichnis-ZIP mit verborgenem Inhaltsverzeichnis kann nicht geändert werden. Entpacken Sie es, nehmen Sie die Änderungen vor und komprimieren Sie es danach neu.
+Diese Datei ist schreibgeschützt und kann nicht geändert werden. Heben Sie den Schreibschutz in den Dateieigenschaften auf und versuchen Sie es erneut.
+Das Grafikgerät wurde neu gestartet (Aufwachen aus dem Ruhezustand, Treiberupdate usw.). Bitte starten Sie Hamsooni Zip erneut
+Es ist ein Fehler durch einen falschen Speicherzugriff aufgetreten
+Die Verbindung zum Laufwerk, von dem das Programm gestartet wurde (USB oder Netzwerk), ist abgebrochen
+Dem Programm ist der Arbeitsbereich (Stack) ausgegangen
+Es ist ein Fehler aufgetreten, den Windows nicht behandeln konnte
+Es gibt einen neuen Hinweis
+Wichtige Hinweise der letzten Zeit
+Es gibt noch keine Hinweise
+Übrig gebliebene temporäre Dateien vom letzten Mal wurden aufgeräumt
+Im Ordner können Sie die Aufzeichnungen ansehen. Wenn Sie sie nicht brauchen, können Sie sie löschen
+{a0} temporäre Ordner wurden entfernt. Ihre Originaldateien sind unverändert
+({a0} {a0|Mal|Mal}, zuletzt {a1})
+Hamsooni Zip wurde beim letzten Mal unerwartet beendet
+Diagnoseprotokoll gespeichert: {a0}
+Zu dem Zeitpunkt lief keine Aufgabe.
+Es wurde nur ein Archiv gelesen. Keine Dateien wurden geändert.
+Das Archiv ({a0}) wurde gerade erstellt. Der Vorgang wurde nicht abgeschlossen.
+Ihre Originaldateien wurden nur gelesen und sind unverändert. Es ist kein halb fertiges Archiv zurückgeblieben.
+Komprimieren Sie bei Bedarf erneut.
+Das Archiv ({a0}) wurde gerade entpackt. Der Vorgang wurde nicht abgeschlossen.
+Das Archiv wurde nur gelesen und ist unverändert. Im Zielordner sind eventuell nur einige Dateien.
+Öffnen Sie das Archiv und entpacken Sie es erneut.
+Das Archiv ({a0}) wurde gerade geprüft. Der Vorgang wurde nicht abgeschlossen.
+Beim Prüfen wird nur gelesen, das Archiv ist unverändert. Bitte prüfen Sie es erneut.
+Das Archiv ({a0}) wurde gerade bearbeitet. Der Vorgang wurde nicht abgeschlossen.
+Öffnen Sie das Archiv und prüfen Sie, ob die Dateien darin stimmen.
+Die Aufgabe wurde möglicherweise nicht abgeschlossen. Bitte prüfen Sie das Ergebnis.
+Bei der Datei „{a0}“ gestoppt: {a1}
+Beim letzten Mal wurde Hamsooni Zip mitten in einer Aufgabe unerwartet beendet. Möglicherweise war der Speicher knapp oder das Programm wurde zwangsweise beendet.
+In der Befehlszeile lässt sich ein Inhaltsverzeichnis-ZIP nicht mit Passwort schützen. Erstellen Sie es in der App im Detailmodus und wählen Sie ein sichtbares oder verborgenes Inhaltsverzeichnis
+Die Datei hat sich während des Komprimierens geändert und wurde nicht hinzugefügt. Komprimieren Sie sie erneut, wenn sie sich nicht mehr ändert
+⚠ {a0} Dateien, die sich nicht öffnen ließen oder sich beim Hinzufügen geändert haben, wurden weggelassen
+Es läuft gerade eine Aufgabe, daher wurden die abgelegten Dateien nicht übernommen. Legen Sie sie nach dem Ende erneut ab
+Ein Fenster ist geöffnet, daher wurden die abgelegten Dateien nicht übernommen. Schließen Sie es und legen Sie sie erneut ab
+Dieses Archiv wurde an anderer Stelle geändert. Laden Sie es neu, um den aktuellen Inhalt zu sehen
+Bedingung
+Status: {a0}
+Typ: {a0}
+Bedingung: {a0}
+Dieser Ordner hat keinen Papierkorb. Überschreiben ist nicht möglich, weil die Originaldatei <<dauerhaft gelöscht>> würde.
+Sonnenblumenkerne in diesem Ordner suchen
+Windows-Ordner werden aus Sicherheitsgründen nicht durchsucht
+Diesen Ort durchsuchen?
+Dieser Ort ist groß, die Suche kann lange dauern. Wählen Sie am besten nur die nötigen Ordner.
+Mit Passwort
+Auch die Namen sind geschützt, der Inhalt wurde nicht gelesen
+Namen geschützt
+Auswählen
+Duplikate auswählen
+Im selben Ordner Entpacktes auswählen
+Auswahl aufheben
+Vergleichen
+Zuerst die zu löschenden Dateien ankreuzen
+Dieser Ordner
+Im Ordner „{a0}“ liegen alle {a1} Dateien aus dem Archiv am selben Ort und in derselben Größe.
+Warum das so angezeigt wurde
+Noch nicht geprüft
+Bisher wurden nur Name und Größe verglichen. Es könnten zufällig gleich große, andere Dateien sein.
+Vor dem Löschen
+Unmittelbar vor dem Verschieben in den Papierkorb wird jede Datei geöffnet und der Inhaltsprüfwert verglichen. Unterscheidet sich auch nur eine, wird nichts verschoben.
+Wurde eine Datei nach dem Entpacken geändert, wird das als „Behalten, weil Inhalt abweicht“ gemeldet und nicht verschoben.
+Die Dateien kommen in den Papierkorb, daher können Sie sie wiederherstellen.
+Im Ordner „{a0}“ liegen {a1} Dateien mit demselben Namen und derselben Größe.
+Was nicht geprüft werden kann
+Dieses Format hat keinen Prüfwert, daher lässt sich nicht feststellen, ob der Inhalt gleich ist. Deshalb bleiben sie bei „Im selben Ordner Entpacktes auswählen“ außen vor.
+Vor dem Löschen
+Öffnen Sie die Dateien selbst und löschen Sie sie erst, wenn Sie sich sicher sind.
+Entpackte Ordner werden nur erkannt, wenn sie im selben Ordner wie das Archiv liegen.
+Ordner, die woandershin verschoben oder umbenannt wurden, werden nicht erkannt.
+Es werden nur Elemente ausgewählt, die im selben Ordner wie das Archiv entpackt wurden.
+Empfänger entpackt per Doppelklick ohne Programm · ca. 10 MB mehr
+Legt vorn eine Inhaltsverzeichnisdatei ab, damit Sie Namen, Typen und die Notiz ohne vollständiges Entpacken nachschlagen können.
+Das Original bleibt unverändert.
+Der Explorer öffnet es möglicherweise nicht. Im Zweifel ZIP wählen.
+Empfehlung: „⚡ Schnell“, um Zeit zu sparen
+Das kann nach einem Update vorkommen.
+Dateiinhalte werden nicht gelesen. Unsichtbare Zeichen erscheinen als [U+202E], lange Leerzeichenfolgen als [U+0020×6].
+Hier wählen Sie, wohin die neue Archivdatei soll. „Gleicher Ordner wie die Quelle“ legt sie neben Ihre Auswahl, „Anderswo…“ lässt Sie den Ordner selbst wählen.
+ZIP lässt sich in vielen Umgebungen leicht öffnen. 7Z kann oft kleiner werden, aber die empfangende Seite braucht ein Programm, das 7Z öffnet. Die TAR-Familie behält die Dateirechte bei.
+Hier wählen Sie, wie komprimiert wird. Deflate lässt sich auch mit der Windows-eigenen Entpackung gut öffnen. Andere Verfahren können weniger oder mehr Zeit brauchen oder die Größe ändern, und es kann ein Programm zum Öffnen nötig sein.
+Hier wählen Sie, wie lange die Komprimierung dauern darf. „Schnell“ ist kürzer, „Maximal“ kann länger dauern.
+Mit einem Kennwort können andere den Inhalt nicht so leicht öffnen. Bei ZIP können Dateinamen sichtbar bleiben. Bei 7Z können Sie auch die Namen verbergen.
+Eine große Datei wird in mehrere Teile aufgeteilt. Das hilft, wenn E-Mail oder ein FAT32-USB-Stick die Größe einer Datei begrenzen. Geteilte Dateien lassen sich mit der Windows-eigenen Entpackung allein oft nicht öffnen.
+Klicken Sie hier, um diesen Punkt in der Erklärung rechts zu sehen
+Erklärung zum Bereich „{a0}“
+Löschen auf USB-Laufwerken sperren
+Wenn an, werden Archive auf Laufwerken ohne Papierkorb (z. B. USB) nur gefunden und angezeigt. Wenn aus, geht jedes Löschen über eine Bestätigung für endgültiges Löschen.
+{a0} davon liegen auf einem Laufwerk ohne Papierkorb, z. B. USB. Löschen ist endgültig.
+Gelöscht wird nur, was inhaltlich mit dem entpackten Ordner übereinstimmt. Dort gibt es keinen Papierkorb – Löschen ist endgültig. Geben Sie die Anzahl selbst ein, um es einzuschalten.
+Ohne Haken bleiben Dateien auf Laufwerken ohne Papierkorb unverändert
+Löschen in NAS-/Serverordnern einschalten?
+Nur SMB-Freigaben ({a0}) und verbundene Netzlaufwerke gelten als NAS/Server. Es gibt keinen Papierkorb – Löschen ist endgültig.
+Per iSCSI eingebundene Datenträger wirken wie Laufwerke dieses PCs und gelten nicht als NAS (mit Papierkorb dorthin, sonst gilt „Löschen auf USB-Laufwerken sperren“). Bei der Cloud werden nur reine Online-Dateien in Sync-Ordnern erkannt, und diese werden übersprungen. Sie geben die Anzahl jedes Mal selbst ein, gelöscht wird nur, was mit dem entpackten Ordner übereinstimmt.
+Löschen auf USB-Laufwerken einschalten?
+Betrifft nur Laufwerke dieses PCs ohne Papierkorb, z. B. USB. Es gibt keinen Papierkorb – Löschen ist endgültig.
+Netzlaufwerke folgen „Löschen in NAS-/Serverordnern sperren“, reine Cloud-Dateien werden übersprungen. Sie geben die Anzahl jedes Mal selbst ein, gelöscht wird nur, was mit dem entpackten Ordner übereinstimmt.
+Löschen einschalten
+Löschen auf NAS/USB sperren
+⭐ Favoriten
+Mehr ({a0})
+Ordner hinzufügen
+Fügt einen Ordner zu den Favoriten hinzu. Den Namen können Sie später ändern.
+Ordner für die Favoriten
+Entfernen
+Ändert die Farbe von Fenstern und Schaltflächen, die Helligkeit und die Schriftgröße.
+Wählen Sie Farben und Größe, die angenehm zu lesen sind. Sie können sie jederzeit wieder ändern.
+Farbe Rosa, Helligkeit wie Windows, Schriftgröße Normal.
+Packen und Entpacken mit großen Schaltflächen. Die Oberfläche ist einfach.
+Wählen Sie dies, wenn Sie neu sind oder nur die häufigsten Aufgaben erledigen möchten.
+Nach der Installation ist der Normalmodus eingestellt.
+Die häufig genutzten Funktionen auf einem Bildschirm.
+Für die meisten Aufgaben reicht dieser Modus.
+Nach der Installation ist dieser Modus eingestellt.
+Zeigt weitere Details wie die Engine und die Anzahl der Kerne.
+Wählen Sie dies für genaue Einstellungen. Im Zweifel nutzen Sie den Normalmodus.
+Nach der Installation ist der Normalmodus eingestellt. Die Sicherheitsprüfungen sind in jedem Modus gleich.
+Zeigt Fenster und Schaltflächen in {a0}.
+Standard ist Rosa.
+Das Fenster folgt dem hellen oder dunklen Erscheinungsbild des Computers.
+Wählen Sie dies, wenn sich dieses Programm mit der Windows-Helligkeit ändern soll.
+Das ist der Standard.
+Zeigt Fenster mit hellem Hintergrund.
+Wählen Sie dies, wenn es tagsüber angenehmer ist.
+Standard ist „Wie Windows“.
+Zeigt Fenster mit dunklem Hintergrund.
+Wählen Sie dies, wenn es abends angenehmer für die Augen ist.
+Verkleinert die Schrift, damit mehr auf einen Bildschirm passt.
+Wählen Sie dies, um viele Zeilen zu sehen. Wenn es schwer lesbar ist, wählen Sie Normal oder Groß.
+Standard ist Normal.
+Zeigt die Schrift größer an.
+Wählen Sie dies, wenn es sich so besser lesen lässt.
+Das ist die Standardschriftgröße.
+Ausklappen
+Zeigen Sie auf einen Eintrag oder klicken Sie ihn an, um hier seine Beschreibung zu sehen.
+Hamsoonis Tipps
+Zeigen Sie auf einen Eintrag oder klicken Sie ihn an, um hier zu sehen, was die Einstellung bewirkt.
+Was es bewirkt
+Wann verwenden
+Standard
+Sie können bis zu {a0} Favoriten hinzufügen
+Wählen Sie eine Farbe, die angenehm für die Augen ist. Sie passt zu hellen und dunklen Ansichten.
+Nach der Installation ist diese Größe eingestellt. Sie passt zu den meisten Bildschirmen.
+⚠ {a0} {a0|Spezialdatei|Spezialdateien} (Geräte, Pipes) nicht aufgenommen: {a1}
+⚠ {a0} {a0|besonderer Eintrag|besondere Einträge} (Geräte, Pipes) vom Test ausgenommen
+Übersprungen: Spezialdatei (Gerät oder Pipe)
+Nicht entpackt: Die Datei, auf die dieser Hardlink zeigt, ist nicht im Archiv
+Gerätedateien werden aus Sicherheitsgründen nicht entpackt
+Pipe-Dateien (FIFO) werden aus Sicherheitsgründen nicht entpackt
+Nicht entpackt: Eintrag unbekannter Art
+Es enthält nur Links, Geräte oder Pipes. Sie werden aus Sicherheitsgründen nicht entpackt, daher gibt es nichts zu entpacken
+Es enthält nur Hardlinks. Die Dateien, auf die sie zeigen, sind nicht im Archiv, daher gibt es nichts zu entpacken
+Es enthält nur Gerätedateien. Sie werden aus Sicherheitsgründen nicht entpackt, daher gibt es nichts zu entpacken
+Es enthält nur Pipe-Dateien. Sie werden aus Sicherheitsgründen nicht entpackt, daher gibt es nichts zu entpacken
+Die Einstellungsdatei war beschädigt, daher wurde sie mit den Standardwerten geöffnet.
+Hier kann nicht gespeichert werden
+Die Datei für das Rechtsklickmenü war anders, daher wurde sie nicht registriert
+Eine Dateizuordnung zeigt auf ein anderes Programm
+Die Dateizuordnung wurde repariert
+Die geänderten Werte wurden nicht übernommen. Geplante Packvorgänge ({a0}) und Speicherfavoriten müssen neu angelegt werden.
+Sie können sie wieder mit dieser App verbinden.
+Zuordnung reparieren
+Das ist ein Windows-Ordner oder die oberste Ebene eines Laufwerks wie C:. Bitte einen anderen Ordner wählen.
+Abbrechen
+Hinweise zum Entpacken
+Vor dem Entpacken wird geprüft, wie viel Platz das Laufwerk braucht. Der benötigte Platz ist die entpackte Größe plus ein Puffer (1 GB auf dem Laufwerk mit Windows, 256 MB auf anderen Laufwerken). Er bleibt frei, damit ein volles Laufwerk Windows und andere Programme nicht instabil macht.
+Wenn das Programm beim Komprimieren oder Entpacken plötzlich beendet wird, kann die temporäre Datei, an der es gearbeitet hat, übrig bleiben. Beim nächsten Start löscht es nur die temporären Dateien, die Hamsooni Zip erstellt hat, und nennt die Größe unter „Wichtige Hinweise der letzten Zeit“.
+Ein geteiltes Archiv braucht alle seine Teile im selben Ordner. Fehlt ein Teil, wird gesagt, welcher.
+{a0} temporäre Ordner (etwa {a1}) wurden entfernt. Ihre Originaldateien sind unverändert
+Der Teil '{a0}' dieses geteilten Archivs fehlt
+Ein Teil fehlt
+'{a0}' konnte nicht entpackt werden, weil seine Daten nicht gefunden wurden. Der Anfang des Archivs fehlt evtl. oder ist beschädigt
+{a1} von {a0} Dateien der Liste konnten nicht entpackt werden. Das Archiv ist evtl. abgeschnitten oder beschädigt
+Die Archivdaten sind beschädigt (Prüfsumme stimmt nicht). Bitte lade die Datei erneut herunter
+Die Struktur dieses ZIP ist beschädigt, daher kann der Inhalt nicht geändert werden. Mit „🔧 ZIP reparieren…“ die rettbaren Dateien in ein neues ZIP übernehmen und damit weiterarbeiten
+Die Angaben zu dieser Datei wurden im Archiv nicht gefunden (der Anfang fehlt evtl.)
+Die ersten {a0} Bytes des Archivs fehlen. Der Download wurde evtl. unterbrochen oder die Datei abgeschnitten. Mit „🔧 ZIP reparieren…“ lassen sich die übrigen Dateien in ein neues ZIP retten
+{a0} beschädigte Dokumente konnten nicht gelesen werden und wurden bei der Inhaltssuche übersprungen
+Das Sicherheitsprogramm (Virenschutz) hat die Datei blockiert, darum wurde sie übersprungen. Bitte prüfe die Datei
+Das Sicherheitsprogramm (Virenschutz) hat diese Datei blockiert. Bitte prüfe die Datei und versuche es dann noch einmal
+Windows lässt Apps die Standard-Apps nicht selbst ändern. Drücken Sie die Schaltfläche und wählen Sie für jedes Format Hamsooni Zip. Unter Windows 10: Standard-Apps › Standardwerte nach App festlegen › Hamsooni Zip › Verwalten. Formate mit einer anderen App behalten deren Symbol.
+Symbole ändern sich, wenn Hamsooni Zip die Standard-App für das Format ist
+Hamsooni-Zip-Symbol
+Öffnet mit Hamsooni Zip, zeigt aber das App-Symbol. Erneut unter Standard-Apps wählen, um das Formatsymbol zu bekommen
+Die exe mit den Symbolen ist nicht mehr an ihrem Ort
+Windows reserviert dieses Format, die Store-Version kann es nicht öffnen: {a0}
+Noch von einer anderen App geöffnet: {a0}
+Keine App öffnet dies
+Hamsooni Zip unter Standard-Apps wählen
+Status erneut prüfen
+Status je Format prüfen
+{a0}/{a1} Formate zeigen das Hamsooni-Zip-Symbol
+Alle gewählten Formate öffnen mit Hamsooni Zip
+{n} Formate öffnen bereits mit Hamsooni Zip
+Einige gewählte Formate kann die Store-Version nicht öffnen
+Standard-Apps-Einstellungen geöffnet. Noch nichts geändert
+Standard-Apps-Einstellungen konnten nicht geöffnet werden
+Windows lässt Apps die Standard-Apps nicht direkt ändern. Am Ende zeigen wir, welche Formate noch eine andere App öffnet, und öffnen Einstellungen › Standard-Apps
+Die zu packenden Dateien wurden nicht gefunden
+Sie wurden möglicherweise verschoben, umbenannt oder gelöscht. Wählen Sie sie bitte im Explorer erneut aus
+Fenster schließen, wenn „ZIP sofort“ fertig ist
+Standardmäßig eingeschaltet.\nWenn Sie im Explorer „ZIP sofort“ wählen, öffnet sich ein kleines Fortschrittsfenster. Endet der Vorgang normal, schließt sich das Fenster und das Programm beendet sich.\nBei einem Fehler, nach einem Abbruch oder wenn es etwas mitzuteilen gibt, bleibt das Fenster offen und nennt den Grund. Ist die Option ausgeschaltet, bleibt das Fenster auch nach einem normalen Ende offen, mit einer Meldung und der Schaltfläche „Schließen“
+{a0} und {a1} weitere
+Wird abgebrochen…
+Zu packende Elemente: {a0}
+Zu erstellende Datei: {a0}
+Die Größe konnte nicht vorab geschätzt werden
+Die Schätzung wurde in der vorgesehenen Zeit nicht fertig. Das Komprimieren ist davon nicht betroffen
+📄 Sicherungsprotokoll ansehen
+Die Sicherungsdatei wurde am Speicherort nicht gefunden
+📄 Sicherungsprotokoll
+Wird gelesen …
+Das Sicherungsprotokoll konnte nicht gelesen werden: {a0}
+Wenn Sie dieses Fenster schließen, verschwindet die Liste. Sie wird nicht als Datei gespeichert
+Sicherungsprotokoll-Datei hinzufügen
+In die Sicherung wird eine Datei „Sicherungsprotokoll“ gelegt. Sie nennt die Namen fehlender Dateien und den Grund, sodass Sie sie später in der Vorschau ansehen können. Das Protokoll bleibt nur in der Sicherungsdatei, Hamsooni Zip sendet es nicht nach außen. Wenn Sie die Sicherung mit anderen teilen oder in einem Cloud- oder Freigabeordner ablegen, kann jeder, der die Datei öffnet, das Protokoll sehen. Sie lässt sich für jeden Zeitplan ausschalten.
+Der gewählte Ort scheint ein Ordner zu sein, der mit anderen Geräten oder der Cloud geteilt wird. Das Sicherungsprotokoll enthält Dateinamen, daher können auch andere, die diesen Ordner sehen, es öffnen. Sie können das Protokoll auch nur für diesen Zeitplan ausschalten.
+In diesem Archiv gibt es kein Sicherungsprotokoll
+Hamsooni Zip Sicherungsprotokoll
+Zeitplan: {a0}
+Gesicherte Ordner: {a0}
+Diese Sicherung: {a0}
+Verglichene Sicherung: {a0} (die letzte, in der alles enthalten war)
+Keine Vergleichssicherung (die erste Sicherung oder keine lesbare frühere Sicherung)
+Frühere Sicherung übersprungen, da unlesbar: {a0}
+Diese Datei wurde von der geplanten Sicherung hinzugefügt. Sie lässt sich in den Zeitplan-Einstellungen ausschalten
+{a0} fehlende Dateien (geöffnet oder nicht lesbar, daher nicht in dieser Sicherung)
+Diese Datei ist in der Sicherung vom {a0} enthalten. Diese Sicherung wurde behalten
+Es wurde keine frühere Sicherung gefunden, die diese Datei enthält
+{a0} neue Dateien
+{a0} geänderte Dateien (Größe oder Änderungszeit ist anders)
+Geändert am {a0}
+{a0} Dateien fehlen in der Quelle (gelöscht oder verschoben)
+Bleibt in der Sicherung vom {a0}
+Prüfen
+{a0} fehlen
+Die Dateinamen stehen in der Protokolldatei innerhalb der Sicherung
+Die Markierung konnte nicht an den Dateinamen angehängt werden
+Bitte eine geplante Sicherung prüfen
+Die Namen fehlender Dateien stehen im Protokoll. Es wird nicht nach außen gesendet.
+Legt vorne eine Inhaltsverzeichnis-Datei (AI_INDEX.json) ab, damit Sie Namen, Arten und Notiz finden, ohne alles zu entpacken. Das Inhaltsverzeichnis ist normaler Text und kann auch mit anderen Programmen gelesen werden.
+Wenn Sie dieses Archiv oder seine Inhaltsverzeichnis-Datei bei einer KI oder in eine Cloud hochladen, können die enthaltenen Namen und die Notiz an diesen Dienst gehen. Hamsooni Zip lädt nichts für Sie hoch.
+Mit sichtbarem Inhaltsverzeichnis sind Dateinamen, Ordnerstruktur, Größen und Notiz auch ohne Passwort zu sehen. Gesperrt wird nur der Dateiinhalt. Um auch die Namensliste zu verbergen, wählen Sie „Inhaltsverzeichnis verborgen“.
+Mit verborgenem Inhaltsverzeichnis liegen auch Namen und Notiz hinter dem Passwort. Ohne Passwort lässt sich das Inhaltsverzeichnis nicht lesen. So erstellt, kann selbst das Herausholen einer einzelnen Datei länger dauern.
+Die Notiz kommt ins Inhaltsverzeichnis. Bei sichtbarem Inhaltsverzeichnis oder ohne Passwort kann jeder, der dieses Archiv sieht, auch die Notiz lesen. Schreiben Sie keine Passwörter oder Dinge hinein, die andere nicht sehen sollen.
+Gemerktes Passwort gelöscht
+15 Minuten lang nicht benutzt, daher wurde das für diese Sitzung gemerkte Passwort gelöscht. Geben Sie das Passwort beim Öffnen oder Entpacken erneut ein
+Das Protokoll bleibt nur auf diesem PC (schedule-log.txt). Passwörter geplanter Sicherungen werden so gesperrt, dass nur dieser Windows-Benutzer auf diesem PC sie nutzen kann, und getrennt gespeichert.
+7Z (verbirgt auch Dateinamen)
+ZIP sperrt nur den Inhalt, die Dateinamen bleiben sichtbar. Um auch die Namen zu verbergen, wählen Sie 7Z.
+Wenn aktiv, kommt eine Inhaltsverzeichnis-Datei mit der Liste der Dateinamen in die Sicherung. Ohne Passwort kann jeder, der die Sicherung öffnet, auch das Inhaltsverzeichnis lesen. Wenn Sie die Sicherung teilen oder in einem Cloud- oder Freigabeordner ablegen, ist die Liste mit dabei.
+Sicherungen mit Passwort schützen
+Das Passwort wird mit dem Windows-Datenschutz gesperrt und so gespeichert, dass nur dieser Windows-Benutzer auf diesem PC es nutzen kann. Schadsoftware, die mit denselben Benutzerrechten läuft, kann es nicht aufhalten.
+Wenn Sie das Passwort ausschalten, werden künftige Sicherungen nicht gesperrt. Geben Sie zum Ausschalten das aktuelle Passwort ein.
+Ohne Passwort kann jeder, der die Sicherungsdatei öffnet, die Dateien darin sehen.
+Ein Passwort ist gespeichert
+Passwort ändern
+Passwort vergessen
+Sie beginnen mit einem neuen Passwort neu. Mit dem alten Passwort erstellte Sicherungen öffnen sich nur mit dem alten Passwort. Das gespeicherte Passwort wird nicht angezeigt.
+Neues Passwort
+Zu kurz. Bitte mindestens 8 Zeichen.
+Dieses Passwort ist leicht zu erraten. Wir empfehlen 12 oder mehr Zeichen und ungewöhnliche Wörter.
+Mittel. 12 oder mehr Zeichen sind besser.
+Gut.
+Wenn Sie das Passwort vergessen, lässt sich diese Sicherung nicht entpacken. Auch wir können es nicht wiederherstellen. Schreiben Sie es auf Papier oder in einen Passwort-Manager.
+Das aktuelle Passwort stimmt nicht
+Mit „Passwort vergessen“ können Sie ein neues Passwort eingeben.
+Ein in der Befehlszeile geschriebenes Passwort kann für andere Programme oder in Aufgabenprotokollen sichtbar sein. Mit --password-stdin oder --password ohne Wert geben Sie es unsichtbar ein
+Die gespeicherte Passwortdatei fehlt. Angehalten, statt ohne Passwort zu sichern. Öffnen Sie den Plan und geben Sie das Passwort erneut ein
+Das Passwort dieses Plans wurde auf einem anderen PC oder von einem anderen Windows-Benutzer gespeichert, oder die Windows-Kontodaten haben sich geändert. Hier ist es nicht nutzbar. Öffnen Sie den Plan und geben Sie das Passwort erneut ein
+Die gespeicherte Passwortdatei gehört nicht zu diesem Plan. Angehalten, statt ohne Passwort zu sichern. Öffnen Sie den Plan und geben Sie das Passwort erneut ein
+Die Plandatei scheint verändert worden zu sein. Angehalten, statt ohne Passwort zu sichern. Öffnen Sie den Plan und prüfen Sie ihn
+Die gespeicherte Passwortdatei konnte nicht gelesen werden: {a0}
+Ab dieser Sicherung mit dem neuen Passwort gesperrt. Ältere Sicherungen öffnen sich mit dem alten Passwort
+Mit Passwort gesperrt
+Eingabemethode verwenden: schaltet den IME für dieses Feld ein. Der IME kann Eingaben behalten
+IME
+Lesen Sie den Hinweis, dass sich die Sicherung ohne Passwort nicht entpacken lässt, und setzen Sie das Häkchen bei „Verstanden“
+Sicherheitshinweis
+Der Echtzeitschutz ist aus. Um gespeicherte Passwörter zu schützen, lassen Sie Windows-Sicherheit oder Ihren Virenschutz am besten eingeschaltet.
+Nicht mehr anzeigen
+An dieses Programm ist ein Debugger (ein Werkzeug, das in Programme hineinschaut) angehängt. Das Planpasswort wurde daher nicht entsperrt und der Lauf angehalten. Beenden Sie den Debugger und starten Sie erneut
+Einige hatten denselben Namen, daher wurde eine Nummer angehängt ({a0})
+Mehrere Einträge verweisen auf dieselben Daten. Das sieht nach einer manipulierten Archivdatei aus
+In Archiven suchen
+Konnte nicht prüfen: {a0}
+Konnte nicht prüfen
+Übersprungen, weil die Datei nur in der Cloud liegt (nicht heruntergeladen)
+Hat schon ein Inhaltsverzeichnis
+Kleiner als 16KB, daher kein Inhaltsverzeichnis
+Für dieses Format kann kein Inhaltsverzeichnis hinzugefügt werden
+Ein Inhaltsverzeichnis lässt sich nur zu ZIP-, 7Z- und RAR-Dateien hinzufügen
+Fügt einem älteren Archiv ohne Inhaltsverzeichnis eines hinzu und erstellt eine neue ZIP mit Inhaltsverzeichnis.
+Das Original bleibt unverändert, die neue Datei entsteht im selben Ordner.
+Alle abwählen
+Neue Datei: {a0}
+{a0} Dateien ausgewählt
+7Z- und RAR-Dateien werden entpackt und als ZIP neu erstellt. Das dauert länger, und die neue ZIP kann eine andere Größe als das Original haben.
+Geschätzte Größe: neue Datei {a0}
+Geschätzte Zeit: {a0} (hängt vom PC ab)
+Benötigter freier Speicher: etwa {a0} (mit temporären Dateien)
+Nicht genug freier Speicher. Benötigt {a0}, frei {a1}
+Einige Dateien haben ein Passwort. Geben Sie das Passwort ein, um das Inhaltsverzeichnis zu erstellen.
+Dasselbe Passwort wird für alle Dateien mit Passwort verwendet. Dateien, zu denen es nicht passt, werden übersprungen, und Sie erhalten einen Hinweis.
+In diesem Fall wird SHA-256 nicht ins Inhaltsverzeichnis aufgenommen.
+Inhaltsverzeichnis wird hinzugefügt… {a0} Dateien
+Inhaltsverzeichnis wird hinzugefügt… {a0}
+Inhaltsverzeichnis konnte nicht hinzugefügt werden
+Neue Datei: {a0} ({a1})
+Die Originaldatei ist unverändert: {a0}
+Übersprungen {a0}: {a1}
+Alle Originaldateien sind unverändert
+Inhaltsverzeichnis hinzugefügt
+Inhaltsverzeichnis hinzugefügt ({a0}/{a1})
+„In Archiven suchen“ liest jetzt das Inhaltsverzeichnis dieser Datei direkt
+Inhaltsverzeichnis hinzufügen…
+Fügt einem älteren Archiv ohne Inhaltsverzeichnis eines hinzu und legt daneben eine neue ZIP mit Inhaltsverzeichnis an (das Original bleibt unverändert)
+{a0} Archive ohne Inhaltsverzeichnis
+Fügt nur den gewählten Dateien ein Inhaltsverzeichnis hinzu. Ein Klick öffnet ein Fenster, in dem Sie die Dateien wählen
+Diesem Archiv ein Inhaltsverzeichnis hinzufügen…
+Legt daneben eine neue ZIP mit Inhaltsverzeichnis an. Das Original bleibt unverändert
+{a0} (Index).zip
+Übersprungen, weil die Datei nur in der Cloud liegt (nicht heruntergeladen)
+Kleiner als 16KB, daher wurde kein Inhaltsverzeichnis hinzugefügt
+Diese Datei hat ein Passwort. Bitte geben Sie das Passwort ein
+Kann nicht geöffnet werden, weil ein anderes Programm sie verwendet
+Das Original hat sich beim Erstellen geändert, daher wurde die neue Datei nicht behalten. Bitte erneut versuchen
+Abgebrochen. Die angefangene Datei wurde nicht behalten
+Wegen Abbruch nicht ausgeführt
+Etwa {a0}
+⚠ Die Prüfsumme am Ende dieser Datei stimmt nicht. Die Liste und die entpackten Dateien bleiben erhalten. Der Inhalt kann sich geändert haben — bitte prüfen Sie ihn.
+Einige hatten denselben Namen, daher wurde eine Nummer angehängt ({a0})
+⚠ Diese Datei ist in der Mitte abgebrochen. Es werden nur die bisher gelesenen Einträge angezeigt.
+Es gibt zu viele Einträge, daher wurde die Prüfung hier angehalten (Grenze {a0}). Die übrigen Einträge wurden noch nicht geprüft.
+Die Prüfsumme am Ende der äußeren Kompression stimmt nicht, daher wurde die Prüfung nicht bestanden. Der Inhalt der Datei hat sich möglicherweise geändert.

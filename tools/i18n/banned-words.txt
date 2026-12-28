@@ -1,0 +1,168 @@
+# 번역·도움말에 쓰지 않는 과장·보장 표현 (tests/i18n_review.rs 가 매 빌드 검사)
+# 형식: 언어<TAB>낱말        — 낱말 앞 = 는 낱말 경계(앞뒤가 글자가 아님)까지 맞춤, 대소문자 무시
+#       allow<TAB>언어<TAB>글 — 이 글이 들어 있는 줄에서는 그 부분을 빼고 다시 봄 (부정문·기술 용어)
+# 언어 ko 는 help/ko.txt 와 lang/_keys.txt(원문)에 적용. 원문은 코드 안 t!() 와 같아서, 남은 예외는 allow 로 적어 둠
+ko	절대
+ko	최고
+ko	최초
+ko	유일
+ko	완벽
+ko	무조건
+ko	아무도 풀 수 없
+# 「가장」은 비교·과장만 금지합니다. 사실 표현(가장 오래된, 가장 큰 파일 20개 등)은 allow 합니다.
+ko	가장 작
+ko	가장 빠름
+ko	가장 빠른
+ko	가장 좋은
+ko	가장 낮은
+ko	가장 높은
+ko	가장 많은 기능
+allow	ko	가장 오래된
+allow	ko	가장 큰 파일 20개
+allow	ko	가장 빠르게 압축해 보고
+allow	ko	가장 그럴듯한
+en	=never
+en	=best
+en	=fastest
+en	=safest
+en	=ultimate
+en	=perfect
+en	=perfectly
+en	=guarantee
+en	=guaranteed
+en	=guarantees
+en	=unbreakable
+en	=uncrackable
+en	=absolutely
+en	world's
+en	100% safe
+en	100% secure
+en	=nobody can
+allow	en	Never run yet
+allow	en	fastest level
+allow	en	cannot all be guaranteed
+allow	en	not a cryptographic guarantee
+de	=nie
+de	=niemals
+de	=beste
+de	=besten
+de	=bester
+de	=bestes
+de	=schnellste
+de	=schnellsten
+de	=perfekt
+de	=garantiert
+de	=absolut
+de	niemand kann
+allow	de	Noch nie ausgeführt
+allow	de	Am besten
+allow	de	schnellsten Stufe
+allow	de	nicht garantiert
+es	=nunca
+es	=jamás
+es	el mejor
+es	la mejor
+es	los mejores
+es	=perfecto
+es	=perfecta
+es	=garantiza
+es	=garantizado
+es	=absolutamente
+es	nadie podrá
+allow	es	Nunca se ha ejecutado
+fr	=jamais
+fr	=meilleur
+fr	=meilleure
+fr	=parfait
+fr	=parfaite
+fr	=garanti
+fr	=garantie
+fr	=absolument
+fr	personne ne peut
+allow	fr	Jamais exécutée
+allow	fr	sans garantie
+allow	fr	sans être une garantie
+pt	=nunca
+pt	=jamais
+pt	o melhor
+pt	a melhor
+pt	=perfeito
+pt	=perfeita
+pt	=garantido
+pt	=garante
+pt	=absolutamente
+pt	ninguém consegue
+allow	pt	Nunca executado
+allow	pt	sem garantia
+allow	pt	não é garantia
+ru	никогда
+ru	=лучший
+ru	=лучшая
+ru	=лучшее
+ru	идеальн
+ru	гарантир
+ru	абсолютно
+ru	не сможет никто
+ru	никто не сможет
+allow	ru	нельзя гарантировать
+ja	絶対
+ja	決して
+ja	最高
+ja	唯一
+ja	完璧
+ja	最強
+ja	誰も展開できません
+ja	保証
+allow	ja	保証なし
+allow	ja	保証できません
+allow	ja	保証ではありません
+zh-Hans	绝对
+zh-Hans	绝不
+zh-Hans	永不
+zh-Hans	从不
+zh-Hans	最好
+zh-Hans	最佳
+zh-Hans	唯一
+zh-Hans	完美
+zh-Hans	最强
+zh-Hans	无人能
+zh-Hans	保证
+allow	zh-Hans	无法保证
+allow	zh-Hans	不是密码学保证
+zh-Hant	絕對
+zh-Hant	絕不
+zh-Hant	永不
+zh-Hant	從不
+zh-Hant	最好
+zh-Hant	最佳
+zh-Hant	唯一
+zh-Hant	完美
+zh-Hant	最強
+zh-Hant	無人能
+zh-Hant	保證
+allow	zh-Hant	無法保證
+allow	zh-Hant	不是密碼學保證
+vi	không bao giờ
+vi	tuyệt đối
+vi	tốt nhất
+vi	hoàn hảo
+vi	nhanh nhất
+vi	không ai giải nén
+vi	bảo đảm
+vi	đảm bảo
+allow	vi	mức nhanh nhất
+allow	vi	không thể bảo đảm
+allow	vi	không phải bảo đảm
+id	tidak pernah
+id	=terbaik
+id	=sempurna
+id	=tercepat
+id	=mutlak
+id	satu-satunya
+id	tidak ada yang bisa mengekstrak
+id	=jaminan
+id	=dijamin
+allow	id	tingkat tercepat
+allow	id	tanpa jaminan
+allow	id	bukan jaminan
+allow	id	tidak bisa dijamin

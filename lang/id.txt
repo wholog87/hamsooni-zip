@@ -1,0 +1,2341 @@
+Terlalu banyak file untuk dibuka dengan aman
+Tentang Hamsooni Zip
+Hamsooni Zip
+Versi {a0} · Build {a1}
+Perencanaan dan desain: Wholog · Pengembangan dengan bantuan Grok Bot
+Kisah di balik nama ‘Hamsooni Zip’
+Hamsooni (햄순이) adalah nama seekor hamster peliharaan sungguhan. Dalam bahasa Korea, '-sooni' adalah akhiran yang imut dan penuh kasih untuk nama anak perempuan, jadi Hamsooni kira-kira berarti 'si hamster kecil'. Dan 'zip' terdengar seperti 'jip' (집), kata Korea untuk 'rumah' — jadi Hamsooni Zip secara harfiah berarti 'rumah Hamsooni', rumah nyaman untuk file Anda.
+Biasanya tidak ada catatan yang ditulis ke file.
+Satu file diagnostik hanya disimpan saat program macet atau tertutup sendiri.
+(Tanpa nama file dan jalur, dan tidak dikirim lewat jaringan)
+⚠ Pernah ada tugas yang macet lebih dari 60 detik. Menyimpan sekarang juga menyertakan info saat itu.
+Simpan diagnostik
+Buka folder diagnostik
+Lisensi sumber terbuka
+Program ini memakai komponen sumber terbuka seperti 7-Zip dan unRAR. Membuka pemberitahuan ini tidak mengubah fitur atau kecepatan.
+📜 Lihat lisensi sumber terbuka
+Menampilkan pemberitahuan yang ada di dalam file program. File tidak dibuat sebelum Anda menekan Simpan
+Ketentuan penggunaan
+Gratis, tanpa jaminan; bagian LGPL boleh diubah lalu ditautkan ulang
+Sumber 7-Zip dan alat taut ulang dapat diambil di halaman rilis resmi
+Paket Store berisi panduan SOURCE-AVAILABILITY.txt
+Bawaan kompresi
+Kompatibilitas nama Korea (CP949) sebagai bawaan
+Menyimpan nama dengan pengodean lama Windows Korea saat membuat ZIP. Bawaannya UTF-8.
+Mengaktifkan opsi ini secara bawaan di jendela kompresi agar nama Korea tampil di folder terkompresi Windows dan program lama. Hanya diingat selama sesi ini.
+Teks ini ada di dalam file program. Tidak ada file yang ditulis ke disk sebelum Anda menekan Simpan.
+Simpan…
+Simpan teks pemberitahuan sebagai file teks
+Tutup
+Teks
+Pemberitahuan lisensi disimpan
+Pemberitahuan lisensi sumber terbuka pihak ketiga telah disimpan.
+Gagal menyimpan pemberitahuan lisensi
+Ada masalah saat membaca arsip ini (file rusak)
+Tidak dapat memulai tugas: {e}
+Tugas tidak dapat dimulai
+☁ File ini sebelumnya hanya ada di cloud
+Windows (OneDrive dll.) mengunduhnya ke PC ini saat dibuka. Hamsooni Zip sendiri tidak terhubung ke internet.
+☁ Membuka sambil mengunduh dari cloud… (bisa lama jika internet lambat)
+Membuka…
+Mengekstrak…
+Simpan file ekstrak sendiri
+Simpan arsip
+Membuat file ekstrak sendiri…
+Mengompres…
+Pilih folder tujuan ekstrak arsip
+Bukan arsip atau formatnya tidak didukung
+Tidak ada arsip untuk diekstrak
+Memeriksa… ({idx}/{a0}) {name}
+Mengekstrak… ({idx}/{a0}) {name}
+Mengekstrak… {name}
+{a1} dari {a0} arsip diekstrak
+Dilewati karena kata sandi tidak dimasukkan
+Tidak diekstrak (Anda membatalkan)
+Dibatalkan
+Gagal mengekstrak (tidak ada file yang tertinggal)
+Selesai
+Semua diekstrak! 🎉
+Hanya sebagian diekstrak
+{a0} arsip diperiksa: {a1} baik · {a2} bermasalah
+Semua baik
+Semua arsip yang diperiksa bermasalah
+Ada arsip yang bermasalah
+Memindai dengan antivirus terpasang… (tidak ada yang diekstrak)
+Pemindaian antivirus tidak tersedia
+Uji dihentikan
+Tidak dapat memindai
+Arsip ini memakai kata sandi. Buka dulu dengan kata sandi, lalu pindai
+Hasil pemindaian malware
+Dipindai oleh: {a0}
+⚠ Antivirus menandai {a0} file sebagai berbahaya. Jangan diekstrak atau dibuka; sebaiknya dihapus
+Pemindaian dihentikan. Ini hasil sampai saat itu
+Tidak ada file yang dipindai
+Antivirus tidak menemukan file berbahaya
+Berbahaya {a0} · Bersih {a1} · Dilewati {a2}
+Keputusan dibuat oleh antivirus yang terpasang di PC ini. Jika perlindungan real-time-nya mati, mungkin tidak ada yang ditemukan
+Semua ({a0})
+Berbahaya ({a0})
+Dilewati ({a0})
+Daftar disalin
+Salin daftar
+Gaya bahasa
+Gaya imut Hamsooni
+Gaya biasa
+mis. {a0}
+Ikuti Windows
+Terang
+Gelap
+Bahasa sistem (bawaan) · {a0}
+{name} (segera hadir)
+Mulai dengan Hamsooni Zip ({a0}/{a1})
+Bahasa
+Warna tema
+Ringkasan ketentuan
+Gratis dipakai dan dibagikan. Tanpa iklan, tanpa jaringan, tanpa program latar belakang.
+Memakai komponen sumber terbuka seperti mesin 7-Zip (LGPL).
+Ketentuan penggunaan lengkap
+Pemberitahuan sumber terbuka
+OK
+Lanjut
+Kembali
+Lewati
+Lewati semua
+Mau dipakai seperti apa?
+Yang mudah saja
+Hanya menampilkan tombol besar [Kompres] dan [Ekstrak]
+Tampilkan semuanya
+Menampilkan isi arsip dan semua fitur
+Bisa diubah kapan saja di menu Tampilan atau Pengaturan
+Pengaturan
+Mode
+Mode mudah
+Mode normal
+Mode terperinci
+⚠ Menampilkan lebih banyak pengaturan terperinci. Jika ragu, gunakan mode normal
+Jendela kompresi juga menampilkan pengaturan mesin, jumlah inti (sampai inti logis PC ini), exe ekstrak-sendiri, dan pratinjau baris perintah
+Semua mode menjalankan pemeriksaan keamanan yang sama
+Tema
+Ukuran huruf
+Kecil
+Normal
+Besar
+Kata sandi
+Konfirmasi kata sandi dua kali
+Secara default menyala. Ketik kata sandi dua kali agar tidak salah ketik. Kata sandi hanya terlihat saat Anda menahan tombol mata di samping kolom
+Ekstrak
+Ekstrak juga file bantu Mac (__MACOSX, ._nama, .DS_Store)
+Tampilkan hasil ekstrak terperinci
+Setelah ekstrak, menampilkan berhasil, gagal, atau dilewati untuk tiap file beserta alasannya.
+Tanya apakah arsip yang sudah diekstrak semua dipindah ke Keranjang Sampah
+Hanya ditanyakan jika semua file berhasil diekstrak.\nDipindah ke Keranjang Sampah, tidak dihapus permanen (semua bagian split juga).\nTidak ditawarkan di drive tanpa Keranjang Sampah.
+Buka folder setelah ekstrak
+Secara default menyala.\nSetelah selesai mengekstrak, foldernya dibuka di File Explorer.\nJika mengekstrak beberapa arsip sekaligus, hanya satu jendela yang terbuka.\nMatikan jika tidak menginginkannya (di jendela hasil, Anda tetap bisa memakai “Buka folder”)
+Kompres
+Periksa setelah kompres
+Mengekstrak uji seluruh arsip baru dan menghitung SHA-256. Untuk ZIP menambah beberapa detik per GB.
+⏰ Kompres terjadwal
+Kompres terjadwal…
+{a0} jadwal
+Beritahu juga ketika jadwal berhasil
+Secara baku ini mati. Pemberitahuan kegagalan muncul.
+Gaya bicara Hamsooni
+Jika nyala, saat menunggu dan selesai memakai gaya bicara Hamsooni. Peringatan, konfirmasi, dan galat memakai kata biasa.
+Saran nama
+Tampilkan “Bagaimana dengan nama ini?” saat mengompres
+Rapikan arsip
+Blokir penghapusan di folder NAS/server
+Jika aktif, arsip di folder NAS/server hanya dicari dan dilihat. Jika mati, setiap penghapusan melalui konfirmasi hapus permanen.
+Penyesuaian rinci tambahan
+Program per jenis file
+Ini tidak mengubah aplikasi default Windows. Opsi “Selalu gunakan aplikasi ini” tidak digunakan.
+Tidak ada
+Hapus jenis ini
+Hapus semua program tersimpan menurut jenis
+Bantuan
+Riwayat pembaruan
+Pratinjau diagnostik
+Tidak berisi nama file, jalur, nama pengguna, atau nama PC. File diagnostik hanya diterima lewat email.
+Simpan
+Batal
+Diagnostik disimpan
+Tidak dapat menyimpan diagnostik
+Tidak diketahui
+\n[Layar]\nSkala: {a0}% / Monitor: {scr}\n
+Disarankan
+Simpan apa adanya file yang sudah terkompres
+File yang tidak bisa mengecil seperti foto, video, dan arsip dimasukkan tanpa dikompres, jadi lebih cepat.
+Pakai beberapa inti
+Mengompres beberapa file sekaligus saat membuat ZIP/7Z. Matikan untuk memakai satu inti.
+{a0} inti yang ditetapkan di mode terperinci akan berubah.
+Ganti
+Biarkan
+Otomatis ({a0})
+Pilih sendiri
+{a0}
+Periksa dengan sidik jari apakah file-nya berubah.
+Apa itu tanda terima arsip
+Tanda terima arsip adalah catatan kecil berisi sidik jari (SHA-256) arsip.
+Kalau hanya satu karakter pun dalam file berubah, sidik jarinya berubah total.
+Tanda terima arsip disimpan sebagai hanya-baca.
+Kalau tanda terima arsip disimpan di tempat lain dari arsip (email atau ponsel Anda), Anda juga bisa tahu jika keduanya ditukar.
+Cara memeriksa
+Saat diperiksa, file dibaca dari awal, sidik jari baru dihitung, lalu dibandingkan dengan tanda terima arsip.
+Kalau sama, berarti masih seperti saat dibuat.
+Cara pakai
+Letakkan tanda terima arsip bersama file arsip.
+Atau buka dulu file arsip, lalu letakkan tanda terima arsip.
+Jika hanya meletakkan tanda terima arsip, file dengan nama yang cocok dicari di folder yang sama.
+Contoh) Saat menerbitkan
+Saat menerbitkan program, unggah arsip dan tanda terima arsip bersama di tempat semula.
+Kalau ada yang menyalinnya lalu memasukkan virus atau mengubah isi, sidik jari berubah meskipun ukurannya sama.
+Penerima bisa tahu perubahannya dengan memeriksa memakai tanda terima arsip dari tempat semula.
+Hati-hati
+Ambil tanda terima arsip dari tempat semula. Tanda terima arsip di tempat salinan mungkin sudah diubah agar cocok dengan file yang dimanipulasi.
+Tanda terima arsip memberi tahu bahwa ada yang berubah, tetapi tidak bisa mencegah perubahannya sendiri.
+Sidik jari yang sama artinya masih seperti saat dibuat. Itu tidak berarti file aslinya aman.
+Sesuai dengan tanda terima arsip
+Arsip tidak ada di samping tanda terima arsip
+Tanda terima arsip ini tidak bisa dibaca
+Tidak dapat mencocokkan dengan tanda terima arsip
+Tanda terima arsip
+Membuat “nama.receipt.txt” di samping arsip: waktu, ukuran, SHA-256, format, dan jumlah. Tanpa nama PC, jalur lengkap, atau kata sandi. Ini catatan pribadi
+Tidak dibuat
+Ringkasan saja
+Dengan daftar file
+Dengan SHA-256 per file (lebih lambat)
+Karena ada kata sandi, tanda terima arsip hanya berisi ringkasan (daftar file dan SHA-256 per file diblokir)
+Arsip dengan kata sandi hanya mendapat tanda terima ringkasan
+⚠ Tanda terima arsip berisi nama file apa adanya. Jangan kirim bersama arsipnya
+Tambahkan detail ke tanda terima arsip berkata sandi?
+Tanda terima arsip adalah file teks yang bisa dibaca siapa saja tanpa kata sandi.
+Nama file atau SHA-256 per file saja sudah bisa menunjukkan isi arsip.
+Jangan kirim tanda terima arsip bersama arsipnya.
+Tetap tambahkan
+Hapus info arsip
+Jika aktif, pilih yang dihapus: file bantu, waktu, komentar, lokasi foto.
+Bantuan: Hapus info arsip
+Lewati file bantu
+File yang dibuat otomatis seperti Thumbs.db, desktop.ini, ~$ dan .~lock# tidak dimasukkan.
+Kurangi info waktu
+Hanya waktu ubah yang disimpan; tanpa waktu buka, waktu buat, atau zona waktu.
+Hapus komentar dan info tambahan
+Saat menambah file, komentar lama arsip (pembuat, nama PC, dll.) dihapus.
+Hapus lokasi foto (GPS)
+Lokasi dihapus hanya dari salinan JPEG/PNG di arsip; foto asli tetap utuh.
+Penyetelan pencarian arsip
+Menaikkan nilai ini bisa lebih lama atau memperlambat komputer dan jaringan.
+Bisa lama
+Kedalaman folder
+Maks. arsip yang dicari
+Kecepatan baca jaringan
+Pelan
+Batas waktu per file
+dtk
+Bawaan
+Mode Normal dan Mudah memakai nilai bawaan (kedalaman 4 · 5.000 · pelan · 2 dtk).
+Mode Normal dan Mudah memakai nilai baku
+Batas memori 7Z
+Otomatis (disesuaikan dengan PC ini)
+Jika disetel terlalu rendah, kompresi bisa gagal atau menjadi sangat lambat
+Konfirmasi ekstrak: file besar
+Jika sebuah file berukuran ini atau lebih, Anda ditanya sebelum mengekstrak
+Konfirmasi ekstrak: banyak file
+file
+Jika jumlah file lebih dari ini, Anda ditanya sebelum mengekstrak
+Pemberitahuan selesai saat jendela ada di belakang
+hanya untuk pekerjaan yang berlangsung setidaknya
+Jika jendela di depan, atau pekerjaannya lebih singkat, tidak ada yang ditampilkan. Tidak ada proses yang tinggal.
+Jumlah jendela pratinjau maksimum
+jendela
+Nilai bakunya 4. Menaikkannya dapat memakai lebih banyak memori. Memori PC ini: {a0} GB.
+Adegan video: tanya dari ukuran
+Adegan video: waktu tunggu
+Lama menunggu Windows membuat adegan. Baku 3 detik, maksimum 60 detik.
+Menunggu lebih lama dari baku (3 detik) dapat membuat pratinjau lebih lambat.
+Pembantu pratinjau dokumen
+Pratinjau dokumen di jendela terpisah
+Hanya program pratinjau yang sudah terpasang yang dimuat di proses terpisah. Dokumen makro atau program tidak dibuka. Jika tidak ada program, akan ada pesan.
+Pemberitahuan saat kompres terjadwal berhasil
+Pengaturan detail yang Anda ubah tetap tersimpan. Saat ini nilai bawaan yang dipakai.
+Pengaturan detail saat ini memakai nilai bawaan.
+Untuk menggunakannya lagi, pindah ke mode terperinci.
+{a0}: {a1} (bawaan: {a2})
+Aktif
+Nonaktif
+Otomatis
+🔒 Terkunci (kunci pengaturan)
+Memeriksa arsip baru…
+Menghitung SHA-256…
+Memindahkan ke USB…
+Menyimpan…
+Lanjutkan
+Jeda
+Menjeda pekerjaan lalu melanjutkannya. Berhenti di titik aman berikutnya, misalnya di antara file
+{a0} · {a1} · {a2} item · ukuran file {a3}
+{a0} dipilih
+Siap 🐹
+Pulihkan
+Lihat dan salin SHA-256 file baru
+Detail
+Tampilkan di Explorer
+Pindahkan arsip yang sudah diekstrak (semua {a0} bagian) ke Keranjang Sampah?
+Pindahkan arsip yang sudah diekstrak ke Keranjang Sampah?
+🗑 Ke Keranjang Sampah
+Jika penerima mendapat nilai yang sama, file tidak berubah di perjalanan.
+Salin
+Salin semua
+Dipindah ke Keranjang Sampah
+{a0} file arsip · Untuk membatalkan, pulihkan dari Keranjang Sampah
+{a0} dipindah ke Keranjang Sampah; file di bawah tetap ada
+Gagal memindahkan ke Keranjang Sampah
+Buka folder
+Hapus
+Arsip dengan nama file terenkripsi tidak bisa dibandingkan
+Dihentikan
+Tidak dapat membandingkan
+Tidak dapat memeriksa isi: {a0}
+1/2 Membaca daftar kiri
+2/2 Membaca daftar kanan
+Mencocokkan daftar
+{a0} berlalu
+Bandingkan dua arsip
+Kiri: {a0}
+Kanan: {a0}
+Buka folder di Explorer
+Membuka folder yang berisi arsip ini di File Explorer dan memilih arsipnya
+Lokasi: {a0}
+Membaca kedua daftar file… (tidak ada yang diekstrak)
+Hanya kiri {a0} · Hanya kanan {a1} · Berbeda {a2} · Belum dicek {a3} · Sama {a4}
+Membandingkan isi di memori… (tidak ada yang ditulis ke disk)
+Ada perbedaan
+Isi beberapa file belum diperiksa
+Kata sandi salah. Coba lagi
+Ada file berkata sandi. Masukkan kata sandi (hanya untuk pemeriksaan ini, tidak disimpan)
+Hanya di kiri
+Hanya di kanan
+Isi berbeda
+Ukuran sama (isi belum dicek)
+Sama
+Periksa isi ({a0})
+Hanya membuka file yang belum dicek di memori dan membandingkan SHA-256. Tidak ada yang ditulis ke disk.
+Berhenti
+Simpan hasil…
+Simpan hasil perbandingan
+Hasil perbandingan
+Disimpan: {a0}
+Tidak dapat menyimpan: {a0}
+Kiri {a0} · Kanan {a1}
+Hanya tanggal berbeda
+Buka lokasi
+Lihat di kiri
+Lihat di kanan
+Membuka arsip ini, masuk ke folder file ini, lalu memilihnya
+Mau lihat sisi yang mana?
+sekitar {a0} bagian
+File sangat banyak atau ada yang hanya di cloud, jadi diperkirakan dari jenis file saja (±30%)
+Diperkirakan dengan uji kompresi sebagian beberapa file besar. Ukuran sebenarnya bisa sedikit berbeda
+Sepertinya tidak muat di satu email (potongan {a0} MB). Coba pecah dengan “📮 Siap kirim”
+Foto, video, dan arsip sudah terkompresi, jadi hampir tidak mengecil
+Konversi format
+Pengaturan kompresi
+💡 Saran Hamsooni
+Buka panel 💡
+🛠 {first} → exe ekstrak sendiri
+🔁 {first} → konversi ke format lain
+File asli tetap; file baru dibuat terpisah
+📦 Kompres {first}
+📦 Kompres {first} dan {a0} lainnya
+Lokasi asli: {a0}
+Bagaimana dengan nama ini?
+Dibuat hanya dari nama, jenis, dan tanggal file. Klik lagi untuk kembali ke nama semula.
+…dan {a0} lainnya
+🛠 Berisi folder pengembangan: {a0}
+Kecualikan folder ini (lebih kecil dan cepat)
+Folder seperti node_modules dan target bisa dibuat ulang. .git berisi riwayat perubahan, jadi pertahankan jika perlu.
+Folder sangat banyak, jadi hanya sebagian yang diperiksa
+📮 Siap kirim
+Sekaligus mengatur ZIP yang bisa dibuka di mana saja (Deflate) + hapus info arsip + pemisahan untuk email
+Format
+ZIP (terbuka di mana saja)
+7Z (lebih kecil)
+🔒 7Z sandi + nama tersembunyi
+Mode aman 7Z: 7Z + sandi AES-256 + nama file terenkripsi
+TAR (hanya digabung)
+Jenis TAR
+Zstd (cepat dan kecil)
+Deflate (terbuka di mana saja)
+Simpan saja (tanpa kompresi)
+Metode
+Cepat
+Maksimal
+Tingkat
+ℹ Zstd mungkin tidak terbuka di pengekstrak bawaan Windows. Agar bisa dibuka di mana saja, pilih Deflate
+Pasang kata sandi
+Ulangi kata sandi
+Sekali lagi
+Masukkan kata sandi atau matikan 'Pasang kata sandi'
+Kedua kata sandi berbeda. Periksa lagi
+Kata sandi ini berisi karakter yang tak terbaca aplikasi lain (emoji dll.). Sebaiknya 7Z.
+Bantuan: kata sandi dan mode aman
+ZIP tetap menampilkan nama file meski diberi sandi. Untuk menyembunyikan nama juga, gunakan “🔒 7Z sandi + nama tersembunyi”.
+Bisa dibuka di File Explorer Windows (sandi model lama)
+⚠ Kata sandi model lama jauh lebih lemah daripada AES-256 dan mudah dibobol. Jangan dipakai untuk file penting.
+Bagi
+Tidak dibagi
+Untuk email (potongan {a0} MB)
+Satu potongan untuk satu email. Ukuran potongan mengikuti layanan email
+USB berformat FAT32 tidak bisa menyimpan file 4 GB atau lebih, jadi tiap potongan 4095 MB
+Kustom
+Layanan email
+Email batas lampiran 10 MB (potongan 9 MB)
+Untuk layanan email yang mengubah file di atas 10 MB menjadi lampiran besar (tautan). Potongan dibuat 9 MB agar terkirim sebagai lampiran biasa
+Gmail / Outlook (potongan 13 MB)
+Email membesarkan lampiran sekitar 1,37× saat dikirim.\nOutlook biasanya 20 MB dan Gmail 25 MB, jadi tiap potongan 13 MB agar muat di keduanya
+ℹ Jenis TAR umum di Linux dan Mac dan tidak mendukung kata sandi (perlu kata sandi? pakai ZIP/7Z)
+Sembunyikan juga nama file (tanpa kata sandi daftar pun tidak terlihat)
+Lainnya
+Buat exe ekstrak sendiri
+Buat exe ekstrak sendiri (penerima cukup klik ganda tanpa program · bertambah sekitar 10 MB)
+Jika Anda mengirim file ekstrak sendiri, PC penerima bisa menampilkan peringatan. Beri tahu penerima sebelum mengirim.
+Gmail dan banyak layanan email lain memblokir exe dan arsip yang berisi exe.
+Kompatibilitas nama Korea (untuk folder terkompresi Windows dan program lama, CP949)
+Bawaannya UTF-8. Jika diaktifkan, nama disimpan dengan pengodean lama Windows Korea (CP949) agar huruf Korea tampil di folder terkompresi Explorer. Item dengan karakter yang tidak bisa disimpan tetap UTF-8 dan akan diberi tahu.
+Tambah tanggal hari ini ke nama (mis. {a0})
+Kompresi solid (semuanya satu blok → lebih kecil, tetapi lambat saat mengekstrak sebagian)
+Pengaturan detail
+🔓 Sandi model lama · bisa dibuka di File Explorer Windows
+🔒 AES-256 · Kata sandi yang terlupa tidak bisa dipulihkan
+✂ Saat dibagi, selama pembuatan dipakai ruang disk tambahan sementara seukuran arsip
+Masukkan ukuran bagian (MB) berupa angka 1 atau lebih
+Mulai konversi (pilih lokasi simpan)
+Mulai konversi
+Mulai kompres (pilih lokasi simpan)
+Mulai kompres
+Mesin: {a0}
+Ukuran kamus: hingga {a0} (diatur otomatis menurut ukuran data dan memori PC ini)
+Pengaturan yang sama sebagai baris perintah (tanpa kata sandi; ditanyakan saat dijalankan)
+Mencari isi…
+Pencarian isi dihentikan di tengah jalan
+Melewati {a0} dokumen berkatasandi dalam pencarian isi
+Melewati {a0} dokumen yang terlalu besar dalam pencarian isi
+Kata sandi dokumen salah. Coba lagi
+Ditemukan di dokumen ini
+Teks yang dicari tidak ada di dokumen ini
+Cari di dalam dokumen berkata sandi
+Dokumen ini dilewati dalam pencarian isi. Pilih satu dan masukkan kata sandinya untuk mencari hanya di dalamnya
+Kata sandi hanya dipakai untuk dokumen yang dipilih dan dihapus dari memori setelahnya.\nTidak disimpan atau dicatat dan tidak ada file sementara.\nYang terkunci oleh kata sandi arsip dan dokumen HWP (spesifikasi publik tidak menjelaskan cara membukanya) tidak ada di daftar ini
+Cari
+Inti untuk kompresi
+Makin banyak inti makin cepat, tetapi PC bisa melambat saat mengompresi. File hasilnya sama berapa pun jumlah intinya
+dari {a0}
+Eksperimental
+Pengaturan berisi {a0}, tetapi mode ini hanya memakai paling banyak 32
+PC ini: {a0} inti logis
+(mode normal sampai 32, lebih dari itu di mode terperinci)
+🔒 Perlu kata sandi
+Arsip ini perlu kata sandi untuk melihat daftarnya
+Perlu kata sandi untuk mengekstrak
+Tugas ini perlu kata sandi arsip
+Kata sandi salah. Masukkan lagi
+Kata sandi yang dimasukkan sebelumnya tidak membuka file ini
+Kata sandi tidak disimpan; hanya ada di memori selama sesi ini lalu dihapus
+Pakai kata sandi ini juga untuk {a0} arsip lainnya
+Tugas berakhir tanpa hasil
+Tugas berakhir tak terduga
+Silakan coba lagi (diagnostik telah disimpan)
+Baik · {a0} file
+⚠ File ini memakai enkripsi lama yang lemah (ZipCrypto dll.). Bisa diekstrak tetapi tidak aman; gunakan AES-256 saat mengompres ulang
+Gagal menghitung SHA-256
+📦 Ini file ekstrak sendiri
+Tekan '📤 Ekstrak' untuk mengekstrak di samping file ini. Melewati pemeriksaan keamanan yang sama seperti arsip lain (jalur berbahaya, bom zip). Ukurannya besar karena berisi Hamsooni Zip
+Coba "🔧 Perbaiki ZIP…" untuk menyalin item yang bisa diselamatkan ke file baru (file asli tetap utuh).
+Tidak dapat dibuka
+⚠ Antivirus menganggap {a0} file berbahaya dan memblokirnya agar tidak dibuka: {a1}
+☁ Diekstrak ke folder sinkron {a0}. Banyak file bisa lama disinkronkan dan juga akan masuk ke cloud dan perangkat lain.
+File hasil ekstrak juga ditandai sebagai unduhan dari internet (Windows akan memeriksa lagi sebelum membukanya)
+Gagal mengekstrak
+Gagal mengompres (tidak ada file yang tertinggal)
+Gagal mengompres
+Mungkin ada file sementara yang tertinggal. File itu dihapus saat drive dihubungkan lagi.
+{a0} file · {a1} → {a2} ({a3}%)
+🔗 {a0} tautan dilewati tanpa diikuti
+⚠ Dibuat tanpa {a0} file yang tidak bisa dibuka
+🛠 {a0} folder pengembangan dikecualikan: {a1}
+📋 Tanda terima arsip dibuat: {a0}
+Tanda terima arsip tidak dapat dibuat: {a0}
+🔒 Dikunci dengan kata sandi model lama. Bisa dibuka juga di File Explorer Windows, tetapi jauh lebih lemah daripada AES-256
+🔒 Dienkripsi AES-256. Kata sandi yang terlupa tidak bisa dipulihkan
+Tidak perlu dipecah: dibuat menjadi satu file.
+Terbagi menjadi {a0} potongan. Itu {a0} email.
+Terbagi menjadi {a0} potongan.
+✂ Dibagi menjadi {a0} bagian (.z01, .z02 … lalu .zip). Simpan semua bagian dalam satu folder dan buka bagian mana saja
+✂ Dibagi menjadi {a0} bagian (akhiran .001, .002 …). Cukup buka bagian pertama
+Sebagian nama ({a0}) tidak bisa disimpan dengan pengodean Korea lama (CP949) sehingga disimpan sebagai UTF-8. Bisa tampil rusak di folder terkompresi Windows
+Zstd mungkin tidak terbuka di pengekstrak bawaan Windows. Jika harus bisa dibuka di mana saja, kompres dengan “Deflate (terbuka di mana saja)”
+{a0} file yang sudah terkompres, seperti foto dan video, disimpan tanpa dikompres.
+Banyak file kecil, jadi dikemas dengan cara yang membuat arsip lebih kecil
+Dibagi menjadi beberapa blok agar beberapa inti dapat mengemas dengan cepat
+Selesai dikompres! 🎉
+✅ Lulus pemeriksaan: {a0} file diekstrak uji sampai habis
+Sudah dikompres, tetapi pemeriksaan menemukan masalah
+⚠ Pemeriksaan gagal: {a0}
+File tetap disimpan. Jangan mengandalkannya; kompres ulang. Mungkin ada masalah disk atau memori.
+Pemeriksaan dihentikan. Arsipnya sendiri sudah selesai dibuat.
+🗑 Hapus info arsip
+✔ Waktu: hanya waktu ubah; tanpa waktu buka/buat atau zona waktu.
+✔ Waktu: file yang ditambahkan hanya membawa waktu ubah.
+✔ {a0} file bantu dilewati (Thumbs.db, desktop.ini, file sementara ~$, dll.)
+✔ Komentar asli arsip dihapus
+✔ Lokasi (GPS) dihapus dari {a0} foto (asli tidak berubah)
+{a0} berformat HEIC, WebP, RAW, dll.
+{a0} lebih dari 64 MB
+{a0} yang tidak bisa diubah dengan aman
+⚠ Lokasi tidak bisa dihapus dari {a0} foto — dimasukkan apa adanya ({a1})
+⚠ {a0} foto berlokasi dimasukkan apa adanya (hapus lokasi tidak dipilih)
+Info lokasi pada {a0} foto tidak bisa diperiksa
+file bantu
+info waktu
+komentar
+lokasi foto
+Tidak dipilih, dibiarkan: {a0}
+Info di dalam file (penulis dokumen, lokasi video, dll.) tidak dihapus. {a0} dokumen, PDF, video, dll. tidak diperiksa
+Info lain di dalam file, seperti penulis dokumen atau lokasi video, tidak dihapus.
+Mencocokkan dengan tanda terima arsip…
+Bandingkan dengan file yang mana?
+Arsip tidak ditemukan di samping tanda terima arsip. Jika sudah diganti nama atau dipindah, silakan pilih sendiri.
+Ada {a0} bagian. Pilih ke-{a0} bagian sekaligus (dicocokkan sesuai urutan nama).
+Pilih file…
+Jumlah file yang dipilih tidak sama dengan jumlah bagian
+Semua {a0} bagian harus dipilih untuk dicocokkan ({a1} dipilih)
+Arsip di sebelahnya sama seperti saat tanda terima arsip dibuat
+Pekerjaan selesai
+Memakan waktu {a0} dtk
+Sepertinya USB dicabut. Colokkan lagi lalu coba lagi.
+Sepertinya drive sumber (USB) dicabut. Colokkan lagi lalu coba lagi.
+Sepertinya drive tujuan (USB) dicabut. Colokkan lagi lalu coba lagi.
+Tidak bisa membaca atau menulis file. Coba lagi; jika terus terjadi, kirim catatan dari ℹ Info → folder diagnostik
+Gagal membaca atau menulis file. Catatan diagnostik disimpan untuk mencari penyebabnya (ℹ Tentang → Buka folder diagnostik).
+Diagnostik disimpan untuk mencari penyebabnya (ℹ Tentang → Buka folder diagnostik). Tanpa nama file
+Ruang kosong di lokasi penyimpanan mungkin tidak cukup
+Ukuran asli: {a0} · Ruang kosong: {a1}
+Biasanya hasil kompresi lebih kecil, tetapi jika ruang habis, proses berhenti dan file yang belum selesai dihapus.
+Tetap kompres
+Drive ini hanya bisa menyimpan file hingga 4 GB per file
+Ini drive FAT32 seperti pada flashdisk USB. Jika dipecah per 4 GB, file bisa muat.
+Bagi per 4 GB
+Akan dipecah menjadi paling banyak {a0} bagian ({a0} email). Jumlah sebenarnya ditampilkan setelah selesai.
+Akan dipecah per {a0} MB. Jumlah sebenarnya ditampilkan setelah selesai.
+Mungkin tidak muat dalam satu email (potongan {a0} MB)
+Bagi
+Mau melakukan apa?
+📦 Kompres
+Pilih file lalu satukan menjadi satu arsip
+📂 Ekstrak
+Pilih arsip lalu ekstrak di samping file aslinya
+Untuk mengompres folder, klik di sini
+Anda juga bisa seret dan lepas di sini
+Untuk arsip akan ditanya mau diekstrak atau dikompres; file dan folder lain langsung dikompres
+Hasil disimpan di samping file asli. File asli tetap utuh.
+Beralih ke mode normal
+Pilih file untuk dikompres
+Pilih folder untuk dikompres
+Pilih arsip yang akan diekstrak
+Semua arsip
+Semua file
+Mau diapakan?
+{a0} arsip
+Saat diekstrak, file ditaruh rapi di samping file asli. File asli tetap utuh.
+Ekstrak semua
+Buat arsip baru
+Kompres
+{name} dan {a0} lainnya
+Di samping file asli
+Desktop (tidak bisa disimpan di samping file asli)
+Lokasi penyimpanan: {a0}
+Format apa?
+ZIP (bisa dibuka di PC mana pun)
+7Z (hasil lebih kecil)
+Windows 11 terbaru dapat membuka 7Z tanpa kata sandi di File Explorer. Windows yang lebih lama atau 7Z yang dilindungi kata sandi membutuhkan program arsip. Kalau ragu, pilih ZIP.
+Akan saya kirim lewat email
+Jika tidak muat di satu email, saya akan tanya apakah perlu dipecah.
+Mohon periksa
+Tidak dikompres
+Mengekstrak dengan rapi di samping arsip (tanpa folder ganda; jika nama sudah ada, ditambah (2))
+Ekstrak sekarang
+Buka dan lihat
+Menghitung…
+Sekitar {a0} dtk lagi
+Sekitar {a0} mnt lagi
+Sekitar {a0} jam lagi
+📮 Kirim lewat email
+📦 Hemat ruang
+⚡ Cepat
+💾 Untuk USB
+ZIP Deflate dipecah per {a0} MB, info arsip dihapus.\nSatu potongan untuk satu email.\nPenerima perlu program arsip untuk potongan yang dipecah
+Membuat 7Z dengan kompresi maksimum. Foto, video, dan arsip sudah terkompresi, jadi ukurannya bisa hampir sama
+7Z kompresi maksimum agar sangat kecil. Butuh waktu lebih lama
+Membuat ZIP dengan cepat, cepat selesai. Ukurannya sedikit lebih besar
+ZIP yang bisa dibuka di mana saja; jika lebih dari 4 GB dipecah per 4 GB agar muat di USB FAT32
+Banyak file sudah terkompresi, jadi kali ini hampir tidak mengecil
+Cepat dan cukup mengecilkan
+Karena memakai Zstd, ekstraktor bawaan Windows mungkin tidak bisa membukanya
+ZIP yang dipecah tidak bisa dibuka dengan ekstraksi bawaan Windows. Penerima perlu program arsip
+ZIP bersandi AES-256 tidak bisa dibuka dengan ekstraksi bawaan Windows. Penerima perlu program arsip
+Mengenkripsi isi dengan kata sandi AES-256
+Bisa dibuka di PC mana saja
+Bisa diberi kata sandi AES-256
+Sedikit lebih besar dari 7Z
+Nama file tetap terlihat meski diberi kata sandi
+Biasanya ukurannya berkurang banyak
+Kata sandi AES-256 bisa menyembunyikan nama file juga
+PC penerima perlu program yang bisa membuka 7Z
+Butuh waktu lebih lama untuk dibuat
+Umum di Linux dan Mac, dan menyimpan izin file
+Tidak bisa diberi kata sandi
+Mungkin asing bagi yang hanya memakai Windows
+Banyak file yang sudah terkompresi (foto, video, arsip), jadi hampir tidak mengecil. Saran: “⚡ Cepat” untuk hemat waktu
+Cukup kecil untuk satu email. ZIP bisa dikirim apa adanya
+Untuk dikirim, pilih “📮 Kirim lewat email”; untuk disimpan, “📦 Hemat ruang”
+Sedang memperkirakan ukuran. Saran bisa berubah sebentar lagi
+Lebih dari 4 GB. Jika akan disimpan di USB FAT32, tekan “💾 Untuk USB”
+Ciutkan
+Saran Hamsooni 💡
+Tutup panel 💡
+Format yang dipilih: {a0}
+Pilih berdasarkan tujuan
+Nilai bisa diubah kapan saja di sebelah kiri. Pemeriksaan keamanan tetap sama
+{n} ekstensi kini dibuka dengan Hamsooni Zip
+Asosiasi file aktif
+{n} format sudah dibuka oleh Windows. Anda dapat memilih Hamsooni Zip di Pengaturan › Aplikasi default
+Bahasa, asosiasi file, menu klik kanan, serta arsip dan file Anda tetap sama
+Bahasa, asosiasi file, dan menu klik kanan tidak berubah
+Arsip dan file Anda, asosiasi file, dan menu klik kanan tetap. Lain kali mulai seperti pertama kali
+Asosiasi · klik kanan
+Pasang dulu dengan “Pasang semua”
+Pemadatan terjadwal hanya bisa diaktifkan setelah dipasang dengan “Pasang semua”
+Pemadatan terjadwal bisa dipakai setelah dipasang dengan “Pasang semua” (ℹ Tentang)
+Salinan ini berjalan tanpa dipasang, jadi jadwal baru tidak bisa dibuat. Pasang dulu dengan “Pasang semua”
+Jadwal berjalan karena Penjadwal Tugas menjalankan program ini pada waktunya.\nJika exe yang tidak dipasang dipindah atau dihapus, jadwal berhenti tanpa pemberitahuan, jadi jadwal hanya bisa dibuat bila ada salinan terpasang.\nTekan “Pasang semua” (atau pemasangan program pada pemasangan kustom) di jendela “ℹ Tentang”.\nJadwal yang sudah ada tetap bisa dilihat dan dihapus
+Asosiasi & instalasi
+Tampilkan lagi panduan awal
+Opsi instalasi & asosiasi (jendela Tentang)
+Buka format ini dengan Hamsooni Zip
+Format yang sudah dibuka Windows dapat dipilih di Pengaturan › Aplikasi default
+Ambil asosiasi dari pengarsip lain
+Tidak ada format yang terkait ke program lain
+{n} grup dipilih
+⚠ Mode portabel: memindahkan exe akan memutus asosiasi
+Tidak dapat mengubah asosiasi file
+Opsi instalasi
+Asosiasi file mati secara bawaan. Semua yang diaktifkan bisa dikembalikan dengan Hapus total (tanpa hak administrator).
+Instalasi penuh
+Instalasi pilihan
+Tanpa instalasi (portabel)
+Mengaktifkan menu klik kanan Explorer, pintasan desktop, dan instalasi program (salin ke folder tetap + daftar sebagai aplikasi).
+Pasang semua
+Pilih yang diperlukan saja.
+Menu klik kanan Explorer
+Pintasan desktop
+Instalasi program (salin ke folder tetap + daftar sebagai aplikasi)
+Terapkan pilihan
+Pakai file program ini saja tanpa instalasi. Jika mau, cukup tambahkan pintasan atau menu klik kanan yang mengarah ke exe ini.
+Exe portabel tidak bisa ditambahkan ke menu baru Windows 11 (layar pertama). Menu klik kanannya ada di "Tampilkan opsi lainnya".
+Buat pintasan saja
+Aktifkan menu klik kanan saja
+Program terpasang
+Program belum terpasang
+Tanpa pintasan
+Ada pintasan
+Klik kanan aktif
+Klik kanan mati
+Sekarang: {inst} · {sc} · {cx}
+Tambahkan ke menu baru Windows 11 (layar pertama)
+Timpa salinan terpasang
+🗑 Hapus total…
+Menghapus pintasan, startup, asosiasi, menu klik kanan, folder sementara, dan salinan terpasang jika ada
+Opsi lain
+Buka jendela Hamsooni Zip setiap Windows dinyalakan
+⚠ Jika aktif, jendela terbuka setiap kali masuk. Biasanya biarkan mati (meski aktif tidak berjalan di latar belakang)
+Hamsooni Zip sekarang ada di folder “Unduhan”. Folder itu mudah terhapus saat dibersihkan, sehingga entri startup bisa menunjuk ke tempat kosong. Pasang dengan “Pasang semua” atau pindahkan ke folder lain dulu, lalu aktifkan
+Hamsooni Zip sekarang ada di folder sementara. Windows atau alat pembersih dapat mengosongkannya, sehingga entri startup bisa menunjuk ke tempat kosong. Pasang dengan "Pasang semua" atau pindahkan ke folder lain dulu, lalu aktifkan
+📎 Buka file ZIP·7Z·RAR… dengan Hamsooni Zip
+Mati secara bawaan. Hanya mengubah pengaturan akun pengguna ini (tidak perlu hak administrator).
+📎 {a0} format terkait
+Buka pengaturan Aplikasi default
+Lepas asosiasi (kembalikan)
+Agar .zip juga dibuka dengan Hamsooni Zip: pilih Hamsooni Zip di Aplikasi default, atau klik kanan file › Buka dengan › Pilih aplikasi lain › Hamsooni Zip › “Selalu”
+Jendela yang sedang berjalan ini tetap terbuka. Salinan terpasang bisa dibuka lewat pencarian menu Start atau pintasan
+Diterapkan! 🎉
+Tetap portabel
+Gagal memasang
+Hamsooni Zip ini ({a0}) lebih baru daripada yang terpasang ({a1}). Ganti salinan terpasang dengan ini? Pengaturan, asosiasi file, dan menu tetap sama.
+Hamsooni Zip ini ({a0}) lebih lama daripada yang terpasang ({a1}). Salinan terpasang dibiarkan apa adanya.
+Perbarui
+Nanti
+Ganti ke versi lama…
+Ganti ke versi lama?
+Hamsooni Zip terpasang ({a0}) akan diganti dengan versi lama ini ({a1}). Fitur yang hanya ada di versi baru akan hilang. Pengaturan dan asosiasi file tetap.
+Ganti ke versi lama
+Hamsooni Zip terpasang kini {a0}. Pengaturan, asosiasi file, dan menu tidak berubah.
+Diperbarui 🎉
+Gagal memperbarui
+Salinan terpasang tidak berubah.
+🗑 Hapus total
+Sudah dibersihkan
+Menghapus semua jejak yang dibuat Hamsooni Zip:
+• Pintasan di desktop/menu Start
+• Entri startup
+• Asosiasi file (dikembalikan ke program bawaan semula)
+• Entri menu klik kanan Explorer
+• Pendaftaran aplikasi terpasang/aplikasi bawaan dan salinan terpasang (jika dipasang)
+• Folder sementara dan laporan crash (%LOCALAPPDATA%\\HamsooniZip, versi portabel di folder samping exe)
+Hapus juga file program (exe)
+Hapus juga pengaturan dan pengaturan sebelumnya yang disimpan
+Folder pengaturan: {a0}
+File yang Anda kompres atau ekstrak tidak disentuh
+Hapus total
+Menu baru Windows 11 (layar pertama) mungkin tidak tersedia di PC ini. Untuk saat ini menunya ada di "Tampilkan opsi lainnya".
+Tambahkan juga ke menu baru Windows 11 (layar pertama)
+Langsung terlihat tanpa menekan "Tampilkan opsi lainnya". Hanya untuk versi terpasang; mematikannya menghapus semuanya dengan bersih.
+Buka arsip
+Coba seret arsip ke sini
+Membuka ZIP · 7Z · RAR · TAR · ISO(UDF) · CAB · LZH · ARJ · WIM · DMG · RPM · DEB … dan mengompres file atau folder yang dilepas
+Naik satu folder
+Arsip
+— {a1} hasil untuk '{a0}'
+Cari dengan kata sandi dokumen…
+Jenis
+Folder file
+File {a0}
+Tanggal diubah
+Ukuran
+Nama
+Folder ini tidak bisa dibaca: {a0}
+🖥 PC ini
+Segarkan
+Drive
+Kosong
+Lepas untuk mengekstrak ke '{l}'
+Lepaskan di atas folder
+📦 Kompres pilihan ({a0})
+Masukkan file dan folder terpilih ke arsip baru
+🔍 Periksa ({a0})
+Memeriksa arsip yang dipilih satu per satu apakah rusak (tidak ada yang diekstrak)
+Terlalu banyak item, hanya sebagian yang ditampilkan
+📦 {a0} item
+📎 {a0} item
+Kompres terjadwal
+Lokasi simpan favorit
+Simpan/muat pengaturan
+Ganti mode
+🔒 Diblokir oleh kunci pengaturan
+{a0} terkunci. Buka dengan kata sandi di Pengaturan › Kunci pengaturan
+Catatan kunci pengaturan dihapus
+Catatan kunci pengaturan tidak bisa dibaca
+Pengaturan terkunci diubah di luar Hamsooni Zip
+Pengaturan terkunci tidak bisa dipercaya, jadi dihapus
+Kompres terjadwal ({a0} tugas) dan lokasi simpan favorit dihapus, kunci dilepas. Buat lagi jika perlu
+🔒 Kunci pengaturan
+Pengaturan yang dipilih tidak bisa diubah tanpa kata sandi. Untuk mencegah perubahan tak sengaja oleh orang lain
+Semua
+Tidak terkunci
+Kunci…
+Catatan kunci tidak terbaca. Hanya reset pengaturan yang bisa melepasnya
+🔓 Terbuka sampai aplikasi ditutup ({a0})
+Kunci lagi
+🔒 Terkunci ({a0})
+Ganti kata sandi · cakupan…
+Lepas kunci…
+🔒 Terkunci
+Kunci pengaturan
+Buka kunci pengaturan
+Ganti kata sandi · cakupan
+Lepas kunci pengaturan
+Kata sandi sekarang
+Apa yang dikunci?
+Kunci semua
+Pilih sendiri
+Kata sandi baru (dua kali)
+Kata sandi (dua kali)
+Kedua kata sandi berbeda
+⚠ Kata sandi yang terlupa tidak bisa dipulihkan. Hanya reset atau instal ulang yang melepas kunci, dan itu juga menghapus kompres terjadwal dan lokasi simpan favorit
+Tanpa kunci, siapa pun bisa mengubah semua pengaturan
+Kunci
+Buka kunci
+Lepas kunci
+Terlalu banyak salah. Coba lagi dalam {a0} dtk
+Kata sandi salah. Coba lagi dalam {a0} dtk
+Kata sandi salah
+Pilih setidaknya satu
+Masukkan kata sandi
+Kata sandi minimal 4 karakter
+Tidak bisa membuat kunci (memori kurang)
+Tidak bisa menyimpan kunci: {a0}
+📂 Buka
+Kompres file…
+Kompres folder…
+📤 Ekstrak
+Ekstrak ke…
+Gabung dan ekstrak…
+Ekstrak pilihan
+Ekstrak beberapa arsip ke satu folder…
+Informasi arsip…
+Salin daftar nama
+🔍 Buka
+Buka dengan
+Buka di aplikasi musik
+Keluar
+➕ Tambah file
+📁 Tambah folder
+➖ Hapus pilihan
+✏ Ganti nama
+🔢 Samakan nomor…
+Pilih semua
+🔍 Cari nama
+👁 Pratinjau
+☀ Terang
+🌙 Gelap
+Muat ulang
+Mode teks
+Mode ikon
+✔ Uji
+🛡 Pindai malware
+⇄ Bandingkan…
+🔁 Konversi…
+🛠 Exe ekstrak sendiri
+🔧 Perbaiki ZIP…
+Cari di dalam arsip…
+⚙ Pengaturan
+? Bantuan
+ℹ Tentang
+Ekstrak folder otomatis: jika ada beberapa item teratas, ke folder baru; jika satu, di tempat
+Mengekstrak ke folder yang sudah ada sambil menggabungkan. Menanyakan setiap file bernama sama
+Ekstrak hanya item terpilih ke folder yang tampil di kiri (seret dan lepas juga bisa)
+Menampilkan jumlah file, ukuran, dan komentar arsip yang dibuka
+Menyalin nama item yang dipilih (semua jika tidak ada), satu per baris
+Pilih beberapa arsip dan ekstrak semuanya ke satu folder. File bernama sama secara bawaan tidak ditimpa; ditambahkan (2)
+Tampilkan/sembunyikan panel 'PC ini' di kiri (otomatis tersembunyi saat jendela sempit)
+Menampilkan gambar, teks, video, atau dokumen yang dipilih di kanan (Spasi).\nGambar, teks, dan teks dokumen dibuka hanya di memori; video dibuka sebentar hanya untuk membuat adegan
+Tambahkan file ke folder yang sedang dilihat (seret dan lepas juga bisa)
+Tambahkan seluruh folder
+Hapus item terpilih dari arsip (akan ditanya sekali lagi)
+Mengganti nama item yang dipilih di dalam arsip. Isinya tidak dikompres ulang
+Menambahkan nol di depan nomor pertama pada setiap nama terpilih agar sama panjang (1, 2, 10 → 01, 02, 10). Hasilnya ditampilkan sebelum mengubah apa pun
+Ekstrak ke tempat sementara dan buka dengan program bawaan (dihapus saat ditutup). Klik ganda juga sama
+Membuka file yang dipilih dengan program yang Anda pilih. Ini tidak mengubah aplikasi default Windows.
+Membuka musik yang dipilih di aplikasi musik PC ini. Ini tidak mengubah aplikasi default Windows.
+Periksa seluruh arsip tanpa mengekstrak apa pun
+Menghitung dan menampilkan SHA-256 arsip ini (per bagian). Untuk memastikan file yang diterima tidak berubah.
+Menunjukkan tiap file dalam arsip ke antivirus di PC ini. Tidak ada yang diekstrak; hanya dibaca di memori
+Hanya memindai item terpilih dengan antivirus di PC ini. Tidak ada yang diekstrak; hanya di memori
+Bandingkan dengan arsip lain dan lihat perbedaannya (tidak diekstrak)
+Simpan sebagai file baru dalam format lain seperti ZIP · 7Z · TAR.GZ · TAR.XZ · TAR.ZST (file asli tetap)
+Jadikan ZIP ini satu exe yang bisa diekstrak tanpa program
+Konversi ke ZIP, lalu buat exe ekstrak sendiri
+Membuat "(diperbaiki).zip" baru yang hanya berisi file yang bisa diselamatkan dari ZIP rusak. File asli tidak diubah.
+Mencari arsip yang menumpuk dan memberi tahu isinya.
+Pilih tujuan ekstrak
+Pilih folder tujuan penggabungan
+Pilih arsip untuk diekstrak ke satu folder
+Pilih file untuk ditambahkan
+Pilih folder untuk ditambahkan
+Pilih arsip lain untuk dibandingkan
+Pilih file ZIP yang akan diperbaiki
+Ekstrak di sini
+Bilah alat
+Penyandian nama
+Jika nama file tampak kacau, pilih bahasa negara tempat arsip dibuat
+File
+Edit
+Tampilan
+Alat
+Bantuan
+Cari di isi
+Juga mencari di dalam teks dokumen, bukan hanya nama. Dokumen berkatasandi dan yang terlalu besar dilewati.
+Gaya bilah alat
+Tombol menampilkan namanya sebagai teks
+Hanya tombol gambar kecil. Arahkan mouse untuk melihat namanya
+Anda bisa mengubahnya kapan saja di Pengaturan
+File dengan nama sama
+Folder ini sudah punya file dengan nama ini. Apa yang harus dilakukan?
+Lakukan hal yang sama untuk {a0} sisanya
+Simpan keduanya
+Menambahkan (2) di akhir nama file baru
+Membiarkan file lama apa adanya dan tidak mengekstrak yang baru
+Timpa
+Memindahkan file lama ke Keranjang Sampah dan menggantinya dengan yang baru
+Batal
+Tidak diekstrak (tidak ada file yang diubah)
+Programnya sepertinya dipindahkan
+Hamsooni Zip yang terdaftar di Windows menunjuk ke lokasi lama. Jika dibiarkan, klik ganda pada arsip mungkin tidak membukanya
+Lokasi lama: {a0}
+Lokasi sekarang: {a0}
+Asosiasi file
+Entri startup
+Salinan yang dipasang hilang (kompresi terjadwal mungkin ikut berhenti)
+"Perbaiki ke lokasi ini" memasangnya lagi (sama seperti "Pasang semua")
+Tidak ada yang baru diaktifkan. Hanya yang sudah aktif yang ditulis ulang ke lokasi sekarang
+Perbaiki ke lokasi ini
+Lokasi diperbaiki ✅
+Gagal memperbaiki lokasi
+Beberapa item yang Anda hidupkan sekarang mati
+Beberapa item yang terdaftar di Windows sekarang mati. Ini bisa terjadi setelah pembaruan.
+Jika Anda memilih aplikasi default lain, itu tetap. Menghidupkan lagi tidak mengubah aplikasi default.
+Menu klik kanan
+Menu Windows 11 yang baru
+{a0} asosiasi file
+Hidupkan lagi
+Item telah dihidupkan lagi
+Tidak bisa menghidupkan lagi
+Membuka halaman rilis resmi GitHub di browser. Hamsooni Zip sendiri tidak terhubung ke internet
+Ayo lihat
+Nanti
+Jangan tanya selama 6 bulan
+Saya akan mengingatkan sekali lagi dalam 6 bulan. Jika Anda memakai versi yang lebih baru, hitungan dimulai lagi dari tanggal versi itu
+Sudah ada {a0} jendela pratinjau, jumlah maksimum. Tutup salah satu.
+Mengekstrak sementara…
+Tidak dapat dibuka karena bukan file
+Tidak ditemukan program untuk mempratinjau dokumen ini. Silakan gunakan Buka dengan.
+Pratinjau teks untuk format dokumen ini akan didukung di versi berikutnya
+Jenis ini tidak bisa dipratinjau. Hanya gambar (jpg, png, gif, bmp, webp) dan teks (txt, md, log, csv, json, ini, dll.). Program tidak dibuka.
+Pratinjau
+Tutup pratinjau
+Tutup pratinjau (Spasi)
+Lepas
+Setelah dilepas, pratinjau kembali mengikuti item yang dipilih
+Sematkan
+Mempertahankan pratinjau ini meski Anda memilih item lain
+Mengekstrak di memori…
+Ukuran asli {a0} × {a1}
+Hanya teks yang ditampilkan. Tata letaknya mungkin tampak berbeda.
+hanya bagian awal
+Penyandian: {a0}
+Pratinjau di jendela terpisah
+File ini besar ({a0}), jadi adegan tidak dibuat langsung (baku 500 MB, maksimum 4 GB). Hanya file ini yang dibuka sebentar, adegan Windows dibuat, lalu file dihapus
+File ini besar ({a0}), jadi tidak diekstrak langsung (lebih dari 64 MB). Hanya diekstrak ke memori.
+Tetap tampilkan
+{a0} — terlalu besar untuk pratinjau. Ekstrak untuk melihatnya.
+File ini dilindungi kata sandi. Masukkan kata sandi untuk melihatnya, hanya diekstrak di memori (kata sandi tidak disimpan).
+Kata sandi salah
+Lihat
+Dokumen ini berkata sandi. Masukkan kata sandi untuk menampilkan teksnya, dibuka hanya di memori (tidak disimpan)
+Ini kata sandi pada dokumen itu sendiri (terpisah dari kata sandi arsip).\nHanya dipakai untuk tampilan teks ini dan dihapus dari memori setelahnya.\nTidak disimpan atau dicatat, dan isi yang terbuka tetap di memori tanpa file sementara.\nAkan ditanya lagi setelah pratinjau ditutup atau file lain dipilih
+Jenis ini tidak dapat dipratinjau. Hanya gambar (jpg, png, gif, bmp, webp), teks (txt, md, log, csv, json, ini, …), adegan video, dan teks dokumen (docx, xlsx, pptx, hwpx, HWP 5.0) yang ditampilkan. File program tidak dibuka
+Ini folder. Pilih satu file untuk pratinjau.
+{a0} item dipilih. Pilih satu file saja untuk pratinjau.
+Pilih satu file untuk menampilkan gambar, teks, adegan video, atau teks dokumen di sini
+Pratinjau dokumen default-nya mati di mode terperinci. Nyalakan di Pengaturan untuk menampilkannya di jendela dan proses terpisah.
+Dokumen ini ditampilkan di jendela terpisah dengan program pratinjau yang sudah terpasang. Menutup jendela menghapus file sementara dan juga menutup jendela pratinjau.
+Tidak bisa pratinjau: {a0}
+Adegan video hanya dapat dibuat di Windows
+Daftar nama disalin
+{a0} baris. Bisa ditempel di mana saja
+Informasi arsip
+Lokasi
+Isi
+{a0} file · {a1} folder
+Ukuran setelah diekstrak
+Ukuran arsip
+{a0} file dikunci dengan kata sandi
+Tidak termasuk {a0} file yang ukurannya tidak diketahui
+Tidak ada komentar
+Tidak ada nomor yang disamakan
+Nama yang dipilih sudah sama panjang nomornya atau tidak memuat nomor. Tidak ada yang diganti
+Hanya nama di dalam arsip yang berubah. Isinya tetap sama
+Nama ini tidak dapat dipakai. Kosong atau memuat \\ / : * ? " < > |
+Nama yang sama sudah ada
+Ganti nama
+🔢 Samakan nomor
+Menyamakan nomor pertama pada setiap nama ({a0}). Akan berubah seperti ini:
+… dan {a0} lainnya
+Hasil pemeriksaan
+Hasil ekstrak
+Tampilkan:
+Tidak ada yang ditampilkan
+Status
+Alasan
+Menyalin baris yang tampil (status, nama, alasan)
+Program
+Skrip
+Pintasan
+Ekstensi ganda
+Spasi panjang berderet
+Karakter tak terlihat
+Nama yang menyerupai crack atau keygen
+{a0} file program
+{a0} skrip
+{a0} pintasan
+⚠ Berisi file yang berjalan saat dibuka: {a0}
+⚠ {a0} nama dengan ekstensi ganda — mungkin program yang menyamar sebagai dokumen (mis. laporan.pdf.exe)
+⚠ {a0} file dengan spasi panjang berderet di nama — ekstensi asli mungkin tersembunyi
+⚠ {a0} item dengan karakter tak terlihat atau pembalik arah teks di nama — nama yang tampil berbeda dari nama asli
+⚠ Namanya mengandung kata seperti crack, keygen, atau aktivasi lisensi. File seperti ini sering berisi program berbahaya. Harap hati-hati.
+⚠ Ada arsip lain yang ditempel di depan ZIP ini. Daftar hanya menampilkan ZIP di bagian belakang
+File ini adalah dua ZIP yang disambung. Tiap program hanya menampilkan salah satunya, yang depan atau yang belakang. Bagian depan tidak ada di daftar dan tidak diekstrak. Pastikan file ini berasal dari sumber tepercaya
+⚠ Setelah kata sandi dilepas, muncul lagi file yang perlu diperhatikan. Periksa sekali lagi sebelum mengekstrak.
+Jangan buka jika bukan dari sumber tepercaya. Ekstrak tetap bisa dilakukan.
+Detail…
+File yang perlu diwaspadai
+Hanya berdasarkan nama
+Hanya dari nama; isi file tidak dibaca. Karakter tak terlihat ditampilkan seperti [U+202E] dan spasi panjang seperti [U+0020×6].
+Sebagian arsip ini rusak
+Unduhan mungkin terputus, atau perangkat penyimpanan bermasalah.
+File asli dibiarkan apa adanya. Tekan “Coba selamatkan” untuk mengeluarkan hanya file yang masih bisa diselamatkan, tanpa menyentuh file asli.
+Coba selamatkan
+Ruang kosong sudah diperiksa. Jika ruang habis saat mengekstrak, proses berhenti dan dibersihkan.
+Tetap ekstrak
+Hanya ekstrak file dari sumber tepercaya. Jika ruang habis, proses berhenti dan dibersihkan.
+Hanya menerima sebanyak yang sanggup ditangani memori komputer ini. Bisa dibatalkan kapan saja
+Ada file yang rusak
+Anda bisa mengekstrak semuanya kecuali file yang rusak. File yang dilewati dicantumkan di hasil.
+Ekstrak kecuali yang rusak
+File asli dibiarkan, penyelamatan dimulai
+File asli dibiarkan apa adanya
+Tidak diekstrak (tidak ada file yang tertinggal)
+Buka arsip terlebih dahulu
+File ini tidak bisa dimasukkan kembali ke arsip. Gunakan 'Simpan salinan'.
+✏ Ada file yang diubah
+File yang dibuka dari arsip telah diubah. Apa yang ingin dilakukan?
+Masukkan kembali
+Simpan salinan
+Buang
+Simpan file yang diubah
+Gagal menyimpan (file yang diubah masih ada)
+Lokasi penyimpanan file yang diperbaiki
+Salinan file yang diubah telah disimpan
+{a0} file yang diubah disimpan, tidak dihapus
+File yang diubah setelah dibuka dari arsip harus dibersihkan tanpa sempat bertanya, jadi dipindahkan ke sini alih-alih dihapus: {a0}
+Folder ini bisa tersinkron ke OneDrive. Jika file berasal dari arsip berkata sandi, periksa lalu hapus.
+Lokasi penyimpanan tidak ditemukan
+Tidak bisa menulis ke lokasi penyimpanan
+Folder hilang, atau drive USB atau jaringan dicabut.
+Folder dihapus atau dipindahkan. Jika ada di drive USB atau jaringan, drive itu mungkin terputus.
+Tidak bisa membuat file di folder ini.
+Folder ada, tetapi file tidak bisa dibuat di dalamnya (tidak ada izin atau hanya-baca).
+Sudah diperiksa lagi, tapi belum berubah
+Periksa lagi
+Tekan setelah drive dicolokkan lagi
+Buat lagi di tempat yang sama
+Pilih folder lain…
+Folder yang sama dengan asal, kali ini saja
+Pilih lokasi penyimpanan
+Lokasi penyimpanan
+Selalu tanya
+Folder yang sama dengan asal
+⚠ Folder ini sekarang tidak ditemukan atau tidak bisa ditulisi. Perbaiki dengan “Ubah lokasi…”
+Naikkan
+Turunkan
+Ubah lokasi…
+Hapus dari favorit (folder tidak dihapus)
+Folder ini sudah ada di favorit
+Jadwal “{a0}” memakai folder ini. Ubah atau hapus jadwal itu dulu
+📁 Tambah folder…
+Ini dapat diubah di mode terperinci.
+Dengan folder favorit, arsip langsung disimpan di sana tanpa jendela simpan.\nJika nama sudah ada, dipakai “nama (2)”.\nJika folder tidak ada atau tidak bisa ditulisi, Anda akan ditanya; tidak diam-diam disimpan di tempat lain
+💾 Lokasi penyimpanan
+Folder ini sekarang tidak ditemukan atau tidak bisa ditulisi
+Tempat lain…
+Pilih lokasi dan nama di jendela simpan
+📅 Kalender jadwal
+Bulan sebelumnya
+{a1}/{a0}
+Bulan berikutnya
+Sen
+Sel
+Rab
+Kam
+Jum
+Sab
+Min
+Jadwal
+Jadwal: {a0}
+Tidak ada catatan untuk hari ini
+Catatan hanya dibaca dari schedule-log.txt di PC ini. Tidak ada file baru yang dibuat
+Klik tanggal untuk melihat catatan hari itu
+Maksimal {a0} jadwal
+Tidak bisa didaftarkan ke Task Scheduler, jadi dimatikan: {a0}
+Tersimpan. Berikutnya: {a0}
+Namanya terlalu panjang, jadi hanya bagian depannya yang disimpan
+Waktunya berdekatan dengan jadwal lain, “{a0}” ({a1}). Jika berjalan bersama, mereka memakai disk yang sama dan bisa lebih lambat. Lebih baik memberi jeda sedikit
+Jadwal dihapus (tugas Task Scheduler juga; arsip yang dibuat tetap)
+Tidak bisa menghapus dari Task Scheduler: {a0}
+Semua jadwal dihapus ({a0} tugas)
+Ada tugas yang tidak bisa dihapus: {a0}
+Beritahu saat cadangan terjadwal selesai?
+Jika gagal, Anda diberi tahu. Nanti ini dapat dinyalakan atau dimatikan di Pengaturan.
+Beritahu saya
+Tidak, terima kasih
+Kompresi terjadwal gagal
+{a0} kompresi terjadwal gagal
+Dijalankan: {a0}
+Alasan: {a0}
+▶ Coba lagi sekarang
+Tidak ada arsip lama yang dihapus.
+Mengerti
+Lihat kompresi terjadwal…
+Jadwal yang sama sedang berjalan, jadi kali ini dilewati
+Belum ada jadwal
+Nyalakan
+Terakhir
+Belum pernah berjalan
+Berikutnya: {a0}
+▶ Jalankan sekarang
+📅 Kalender
+Ubah
+🗑 Hapus
+Hapus jadwal ini? (Arsip yang dibuat tidak dihapus)
+Hapus
+Log hanya disimpan di PC ini (schedule-log.txt). Jadwal tidak bisa memakai kata sandi.
+➕ Jadwal baru…
+Yakin hapus semua
+Hapus semua
+🔒 Kompres terjadwal diblokir kunci pengaturan. Buka di Pengaturan › Kunci pengaturan
+Dijalankan. Baris “Terakhir” berubah setelah selesai (buka ulang jendela untuk menyegarkan)
+Kompres terjadwal hanyalah alat bantu
+Mengerti
+Kompres terjadwal terlewat
+Waktu terlewat: {a0}
+PC mungkin mati atau sedang tidur.
+Lewati kali ini
+Tidak bisa menjalankan kompres terjadwal
+Jadwal baru
+Jadwal yang terlewat saat PC mati langsung berjalan begitu PC menyala (log: “Berjalan terlambat”).\nJika tetap gagal, Hamsooni Zip akan bertanya saat dibuka berikutnya.
+Folder asal
+Tambah folder asal
+Tambah lokasi penyimpanan
+Awalan nama file
+Kosongkan untuk memakai nama folder sumber
+Nama yang akan dibuat: {a0}
+Jika awalan diubah, file dengan nama lama keluar dari pembersihan retensi. File itu tetap ada; Anda sendiri yang harus menghapusnya.
+Setiap hari
+Setiap minggu
+Setiap beberapa jam
+Beberapa kali sehari
+jam
+Waktu
+Hapus waktu ini
+Tambah waktu
+Simpan
+terbaru
+Hanya menghapus arsip dari jadwal ini
+Tetap jalan saat memakai baterai
+Bangunkan PC untuk menjalankan (mungkin tidak berhasil di beberapa PC)
+{a0}: {a1} (di mode ini paling banyak {a2})
+Jumlah yang disimpan
+Ada nilai yang ditetapkan di mode terperinci. Di mode ini tidak dapat diubah.
+Hapus folder ini
+{a0} jadwal tidak cocok dengan Penjadwal Tugas. Jadwal mungkin tidak berjalan tepat waktu.
+Ini bisa terjadi jika pembaruan Windows atau program lain menghapus atau mengubah tugas terjadwal.\n“Daftarkan lagi” akan memasukkannya kembali dengan pengaturan saat ini.
+Daftarkan lagi
+Penjadwal Tugas tidak tersedia saat ini. Jadwal Anda tetap ada di daftar.
+Ini bisa terjadi jika layanan “Penjadwal Tugas” Windows mati atau diblokir. Setelah layanan hidup lagi, buka jendela ini untuk menyesuaikannya.
+{a0} jadwal telah didaftarkan lagi
+Tidak diperbaiki karena pendaftaran ke Task Scheduler gagal: {a0}
+Periksa sebelum mengirim
+Ada yang perlu diperiksa sebelum mengirim
+Pemeriksaan ini hanya berjalan di PC ini. Tidak terhubung ke internet dan tidak menyimpan catatan. Hanya melihat nama dan ukuran file, dan tidak memblokir pengiriman.
+Berisi file yang dapat dijalankan atau skrip ({a0})
+Layanan email penerima bisa memblokirnya atau mengira itu virus. Hanya ekstensi nama (.exe .bat .ps1 .js .lnk .docm, dll.) yang dilihat; isinya tidak dibaca.
+Folder besar, jadi hanya sebagian yang diperiksa
+Tidak ada kata sandi. Selama pengiriman, orang lain selain penerima bisa membukanya.
+Anda dapat memasang kata sandi dengan “Pasang kata sandi” di jendela pengaturan. Sampaikan kata sandi lewat jalur lain selain email (telepon, pesan instan, dll.).
+Perkiraan ukurannya sekitar {a0}. Itu besar untuk email: bisa terbagi menjadi banyak pesan atau melewati batas penerima.
+Anda diberi tahu jika perkiraan ukuran {a0} atau lebih. Angkanya diperkirakan dari kompresi percobaan dan bisa berbeda dari ukuran sebenarnya.
+Kembali ke pengaturan
+Tetap kirim
+Kelola pengaturan
+Hanya memindahkan pilihan Anda sebagai file teks .hzset. Tanpa jalur folder, bahasa, kata sandi, dan riwayat
+Ekspor pengaturan…
+Impor pengaturan…
+Atur ulang pengaturan…
+Pengaturan sebelumnya yang disimpan: 1 ({a0})
+Pengaturan sebelumnya yang disimpan: tidak ada
+Hapus semua pengaturan dan catatan…
+Impor pengaturan
+Pengaturan Hamsooni Zip
+Gagal mengimpor pengaturan (tidak ada yang diubah)
+File tidak bisa dibaca
+Pengaturan sebelumnya sudah disimpan
+Tidak bisa memulihkan pengaturan sebelumnya
+Tidak ada pengaturan sebelumnya yang disimpan
+Pengaturan baru langsung diterapkan
+Pengaturan yang baru dipakai sudah disimpan (bisa dipulihkan lagi)
+Pengaturan sebelumnya dipulihkan
+Atur ulang pengaturan
+Semua sudah bernilai awal
+Pengaturan berikut kembali ke nilai awal
+Simpan pengaturan sebelumnya (bisa dipulihkan nanti)
+Atur ulang
+Pengaturan dikembalikan ke nilai awal
+{a0} dikembalikan
+Ekspor pengaturan
+Isi file ini
+Nama yang Anda ketik (favorit, nama jadwal, dan semacamnya) juga ikut. Periksa sebelum dibagikan
+Sertakan favorit lokasi simpan (path folder)
+Sertakan {a0} kompres terjadwal (diimpor dalam keadaan mati)
+Yang tidak disertakan
+Bahasa, jalur folder, file terbaru, riwayat hasil, kata sandi, instalasi dan asosiasi file PC ini
+Ini file teks (.hzset) yang bisa dibuka dengan Notepad
+Simpan ke file…
+Pengaturan diekspor
+Di PC lain, buka pengaturan Hamsooni Zip lalu pilih “Impor pengaturan…”
+Gagal mengekspor pengaturan
+File: {a0}
+File ini dari versi lebih baru, jadi hanya pengaturan yang ada di versi ini yang disesuaikan
+Ada nilai yang terlalu berat untuk PC ini atau menurunkan keamanan (baris merah)
+Tidak ada pengaturan yang berubah
+Pengaturan yang berubah (sekarang → diimpor)
+{a0}: nilai keamanan lemah. Versi ini tidak memakainya
+Disesuaikan dengan PC ini: {a0}
+Jika disesuaikan dengan aman
+{a0} item dilewati
+Tidak diimpor demi keamanan ({a0}): {a1}
+Hati-hati dengan file pengaturan dari orang yang tidak dikenal
+Terapkan dengan penyesuaian aman
+Terapkan apa adanya
+Terapkan
+{a0} diubah
+{a0} kompres terjadwal ditambahkan dalam keadaan mati. Periksa dan nyalakan di Pengaturan › Kompres terjadwal
+Kunci pengaturan ikut diimpor. Buka dengan kata sandi dari PC pengekspor
+Pengaturan diimpor
+Hapus semua pengaturan dan catatan
+Menghapus yang ditinggalkan Hamsooni Zip di PC ini:
+• Pengaturan (tema, bahasa, bawaan kompresi – semuanya)
+• Pengaturan sebelumnya yang disimpan
+• Laporan crash dan folder sementara sisa
+Dihapus: {a0} tugas kompres terjadwal
+Tutup lalu buka lagi Hamsooni Zip untuk mulai dari awal
+Semua pengaturan dan catatan dihapus
+Jika diserahkan lewat USB, membagi dengan “USB 4 GB” menghasilkan jauh lebih sedikit potongan
+Dengan 7Z potongannya bisa lebih sedikit
+Ukuran potongan lebih besar berarti lebih sedikit potongan
+Kompresi terbagi
+Bisa terbagi hingga {a0} potongan. Jika bukan foto/video, biasanya lebih sedikit.
+Setiap potongan adalah satu email
+Bahasa serta file yang dikompresi atau diekstrak tetap seperti semula
+Bahasa tidak berubah
+File yang dikompresi atau diekstrak tetap seperti semula. Saat aplikasi dibuka lagi, aplikasi dimulai seperti pertama kali.
+Instal, pembaruan, dan pencopotan dilakukan lewat Microsoft Store dan Pengaturan Windows › Aplikasi.
+Unduhan
+Desktop
+Dokumen
+Folder ini dipakai Windows atau program terpasang, jadi tidak bisa dicari
+Bukan alamat folder jaringan (mis. {a0} atau drive {a1})
+{a0} foto
+{a0} video
+{a0} lagu
+{a0} dokumen
+{a0} program
+{a0} kode sumber
+{a0} lainnya
+{a1}–{a2}/{a0}
+{a0}–{a1}
++{a0} lainnya
+Tampaknya foto kamera
+Tampaknya tangkapan layar
+Tampaknya file pemasang program
+Tampaknya proyek pengembangan
+Dilindungi kata sandi, isinya tidak bisa dilihat
+File tampaknya rusak
+Hanya di cloud (tidak diunduh)
+Bagian kurang ({a1} dari {a0})
+Tidak bisa membuat ringkasan
+Arsip kosong
+Hari ini
+{a0} hari lalu
+{a0} bulan lalu
+{a0} tahun lalu
+Tempat mencari
+🌐 Jaringan
++ Tambah folder
+Folder jaringan (mis. {a0})
++ Folder jaringan
+Folder jaringan bisa lambat. Lokasi yang terputus dilewati dan dihitung. Bisa dihentikan kapan saja.
+Hanya nama dan ukuran yang dibaca, dan hanya yang Anda pilih yang dikirim ke Keranjang Sampah. Daftar tidak disimpan di mana pun.
+Anda bisa mencari setelah tugas saat ini selesai
+Mulai mencari
+Pilih folder untuk dicari
+{a0}/{a1} arsip diperiksa
+{a0} arsip telah diperiksa
+Di {a0} arsip
+Diperiksa {a0}/{a1}
+{a0} arsip ditemukan · memeriksa {a1}
+0 arsip
+{a0} arsip · {a1}
+Terlalu banyak. Tambahkan kata lagi (maksimal 1.000 ditampilkan)
+{a0} arsip tidak diperiksa karena kata sandi
+Arsip di dalam arsip tidak dicari
+{a0} file khusus cloud dilewati
+{a0} file yang tidak bisa dibuka dilewati
+Terlalu banyak — hanya 5.000 pertama yang ditampilkan
+Dikirim ke Keranjang Sampah: {a0} ({a1}) / Dibiarkan karena isi berbeda: {a2} / Gagal dikirim: {a3}
+Ruang disk baru bertambah setelah Keranjang Sampah dikosongkan. Untuk membatalkan, pulihkan dari Keranjang Sampah.
+{a0} {a1} · {a2}
+Tampilkan format ini saja
+Urutkan
+Tanggal
+Folder yang sudah diekstrak
+Duplikat
+Foto
+Video
+Lebih dari 1 tahun
+Lebih dari 1 GB
+Cari nama file di dalam arsip
+Hapus pencarian
+mis. laporan 2024 · *.pdf
+Ada folder yang sudah diekstrak
+Sepertinya ada folder yang sudah diekstrak
+⚠ Folder program
+Cloud
+{a0} sama · simpan
+Nama · Isi
+Pilih: {a0}
+({a0} bagian)
+📋 tanda terima arsip
+Memeriksa…
+Sepertinya ada folder yang sudah diekstrak (periksa sendiri)
+{a0} sama
+Cadangan terjadwal ({a0})
+File ditandai jika namanya cocok dengan pola nama jadwal yang tersimpan. Nama hanya dibandingkan saat pencarian; tidak ada yang dicatat atau diawasi di latar belakang. File lain dengan nama serupa mungkin ikut ditandai.
+Anda bisa memindahkan ke Keranjang Sampah setelah tugas saat ini selesai
+Pilihan ke Keranjang Sampah ({a0})
+Bandingkan dua yang dipilih
+Menampilkan perbedaan isi kedua arsip
+Rapikan yang diekstrak · {a0} {a1}
+Rapikan duplikat · {a0} selain yang disimpan
+Memilih semua kecuali salinan tertua. Anda akan ditanya lagi sebelum ada yang dihapus.
+Cari lagi
+Cari di seluruh server?
+Mencari di seluruh server bisa sangat lama dan membebani jaringan. Sebaiknya pilih folder yang perlu saja.
+Bisa dihentikan kapan saja.
+Pilih folder
+Tetap cari
+Penghapusan di folder NAS/server diblokir. Bisa dipakai setelah diubah di Pengaturan.
+Tidak ada yang dihapus.
+Buka Pengaturan
+Kirim ke Keranjang Sampah?
+⚠ Mungkin file yang dipakai program
+Beberapa arsip yang dipilih ada di folder program atau bersifat baca-saja/tersembunyi. Jika dipakai program, menghapusnya bisa merusak program itu.
+⚠ File ini dibuat oleh kompresi terjadwal
+Sebagian file yang dipilih dibuat oleh kompresi terjadwal. Jika dihapus, cadangan jadwal itu berkurang. Anda bisa memulihkannya dari Keranjang Sampah.
+Saya mengerti. Tetap kirim ke Keranjang Sampah
+Kirim {a0} arsip ({a1}) ke Keranjang Sampah?
+Tepat sebelum dikirim, setiap file di folder hasil ekstrak dibandingkan lagi. Jika satu saja berbeda, arsip itu dibiarkan.
+{a0} di antaranya ada di tempat tanpa Keranjang Sampah (USB atau drive jaringan) atau hanya di cloud, jadi dibiarkan apa adanya
+{a0} di antaranya ada di folder jaringan. Folder jaringan tidak punya Keranjang Sampah, jadi penghapusan tidak bisa dibatalkan.
+Jika boleh dihapus permanen, ketik jumlah file yang akan dihapus ({a0})
+Hanya file yang sama dengan folder hasil ekstrak yang dihapus. Folder jaringan tidak punya Keranjang Sampah, jadi yang terhapus tidak bisa dipulihkan. Baru aktif jika Anda mengetik jumlahnya sendiri
+Jika tidak dicentang, file di folder jaringan dibiarkan
+Kirim ke Keranjang Sampah
+Dapat ditambahkan ke arsip yang terbuka (ke folder yang sedang dilihat)
+Dapat ditambahkan ke '{name}' yang terbuka (ke folder yang sedang dilihat)
+Memperbaiki… {a0}
+{a0} item yang bisa diperiksa tanpa kata sandi telah diekstrak penuh dan checksum-nya dicocokkan. Tidak ada file baru yang dibuat
+{a0} item berkata sandi tidak bisa diperiksa tanpa kata sandi. Akan diperiksa saat diekstrak
+Tidak ditemukan masalah
+Tidak ada yang perlu diperbaiki ✅
+Semua {a0} item sudah didekompresi penuh dan checksum-nya dicek. Tidak ada file baru yang dibuat.
+{a1} dari {a0} item diselamatkan ke file baru. File asli dibiarkan apa adanya.
+{a0} item rusak tidak dimasukkan (alasannya ada di daftar hasil).
+{a0} item berkata sandi tidak bisa dicek tanpa kata sandi, jadi dimasukkan apa adanya (dicek saat diekstrak).
+Daftar di akhir file hilang atau rusak, jadi item dicari dengan memindai file dari awal.
+Sudah diperbaiki 🔧
+Perbaikan dihentikan. Tidak ada file baru yang dibuat.
+Tidak bisa diperbaiki
+Arsip ini tidak dapat diubah
+Menambahkan ke arsip…
+Menghapus dari arsip…
+Mengganti nama…
+➕ {a0} file · {a1} folder ditambahkan
+{a0} file bernama sama diganti dengan yang baru
+🗑 {a0} item dihapus
+✏ Item yang diganti namanya: {a0}
+Ukuran baru {a0} · Diganti sekaligus dengan file baru, dirancang agar jika gagal di tengah jalan, file asli tetap dibiarkan apa adanya
+Arsip diperbarui ✅
+Dibatalkan (file asli tidak berubah)
+Gagal mengubah (file asli tidak berubah)
+🗑 Hapus?
+Hapus {a0} item terpilih dari arsip.
+Memilih folder juga menghapus semua isinya. Tidak bisa dibatalkan.
+{a0} item dilepas
+Tambahkan ke arsip yang terbuka
+Anda menjatuhkan {a0} arsip dan {a1} item lain sekaligus
+Anda bisa mengekstrak arsipnya saja, atau mengemas semuanya ke satu arsip baru
+Program dan skrip tidak dibuka langsung
+'{name}' bisa berjalan saat dibuka. Ekstrak dengan 'Ekstrak pilihan', pastikan file tepercaya, lalu jalankan sendiri
+'{name}' dibuka
+Ini salinan sementara. Jika Anda mengubah dan menyimpannya, saat menutup atau membuka arsip lain Anda akan ditanya apakah ingin memasukkannya kembali.
+Gagal membuka
+Program atau skrip dalam pilihan dilewati
+Aplikasi musik tidak ditemukan di PC ini
+Silakan gunakan Buka dengan saja
+Dibuka dengan program yang dipilih
+Program tidak ditemukan
+Gunakan program ini untuk jenis ini lain kali
+Program terakhir digunakan
+Cari program…
+Pilih di Windows
+Tidak dapat membuka dialog Buka dengan
+Menguji…
+{a0} file · {a1} folder · {a2} didekode penuh dan diperiksa (tidak ada yang ditulis ke disk)
+🔗 {a0} tautan dikecualikan dari uji
+⚠ Dilindungi enkripsi lama yang lemah (ZipCrypto)
+Tidak ada masalah ✅
+Masalah ditemukan
+Mengonversi format…
+Gunakan 'Ekstrak yang dipilih' untuk konfirmasi lalu ekstrak.
+Gagal menyeret keluar
+Berhasil diseret keluar 🎉
+Disalin ke tempat Anda melepasnya. Melewati pemeriksaan keamanan yang sama dengan ekstrak biasa; file sementara dihapus saat arsip ini ditutup
+Gagal mulai menyeret keluar
+Seret dan lepas Windows tidak tersedia. Gunakan 'Ekstrak pilihan'
+Rusak, tidak bisa dibaca
+Pemindaian antivirus (AMSI) tidak tersedia di PC ini. Antivirus mati atau tidak mendukung AMSI
+Ukuran '{a0}' tidak sesuai catatan arsip (rusak atau terpotong)
+Bagian '{a0}' dari arsip terpecah ini tidak ada. Taruh semua bagian (.z01, .z02 … .zip) di folder yang sama lalu buka file .zip terakhir
+{a0} dikunci dengan enkripsi khusus yang tidak didukung ({a1}) dan tidak bisa diekstrak. Buka dengan program yang membuatnya
+sertifikat
+7Z ini berisi tautan atau nama yang tidak bisa dipakai Windows apa adanya, jadi mengeditnya akan mengubah item lain. File asli dibiarkan apa adanya (gunakan Alat › “Konversi…”)
+Dilewati: sedang dipakai program lain (terkunci)
+Tujuan ({a0}) terlepas. Colokkan kembali, lalu tekan “Coba lagi sekarang”.
+Dikembalikan ↩
+Arsip dikembalikan seperti sebelum diubah
+Tidak bisa dikembalikan
+Arsip diubah. Bisa dibatalkan selama {a0} detik lagi
+File asli ditahan sebentar di drive yang sama dengan hard link, jadi tidak ada yang disalin.\nSetelah waktu habis atau aplikasi ditutup, file dikirim ke Keranjang Sampah.\nDi drive yang tidak mendukung hard link (FAT, jaringan, dll.) tidak bisa dibatalkan
+Urungkan (Ctrl+Z)
+Menulis file {a0}/{a1}
+Memeriksa isi {a0}/{a1}
+Menyelesaikan file
+Memulihkan tanggal folder
+Memindahkan ke tempatnya
+Menambahkan tanda unduhan Internet
+Memulihkan atribut file
+Memeriksa hasil antivirus
+Membersihkan file sementara
+Sedang membaca daftar file
+Sedang menyimpan ke disk
+Sedang membagi menjadi beberapa bagian
+Folder pengaturan tidak bisa dipakai. Pekerjaan bisa gagal.
+Taruh di sini! Untuk arsip, saya tanya mau diekstrak atau dikompres; file dan folder lain langsung dikompres
+Lepas di sini! (arsip akan dibuka, file/folder lain akan dikompres)
+Menyelesaikan…
+Sekitar {n} detik lagi
+Sekitar {m} menit {n} detik lagi
+Sekitar {h} jam {m} menit lagi
+Bersih
+⚠ Ditandai berbahaya
+⚠ Diblokir oleh kebijakan administrator
+Dilewati: memakai kata sandi
+Dilewati: terlalu besar (lebih dari {a0})
+Dilewati: tautan
+Dilewati: {a0}
+Pemindaian antivirus (AMSI) tidak tersedia di PC ini. Hanya di Windows 10 atau lebih baru
+Antivirus tidak dapat memindainya (galat {a0})
+File
+Nilai tidak dikenal: {a0}
+Kata sandi (tidak ditampilkan):
+Tidak dibandingkan: lebih dari 500.000 item
+Kiri
+Kanan
+Jalur
+Ukuran kiri
+Ukuran kanan
+Folder terlalu dalam: {name}
+Tautan simbolik/junction dilewati tanpa diikuti
+Dilewati karena bukan file biasa
+Jalur tanpa nama tidak dapat dikompres
+Total ukuran yang ditambahkan melebihi batas
+Tidak ada file untuk dikompres
+Tidak ada yang bisa dikompres (semua file sedang dipakai program lain atau tidak bisa dibaca)
+Total ukuran yang dikompres melebihi batas
+TAR tidak mendukung kata sandi (gunakan ZIP atau 7Z)
+Ukuran bagian minimal {a0} byte
+Terlalu banyak bagian. Perbesar ukuran bagian
+'{a0}' terus membesar saat dibaca
+Dilewati: tidak ada izin membaca
+Dilewati: hilang saat dikompres
+Menu klik kanan telah dihidupkan lagi
+Menu Windows 11 yang baru telah dihidupkan lagi
+{a0} asosiasi file telah dihidupkan lagi
+Lokasi program Hamsooni Zip tidak ditemukan: {a0}
+Pintasan tidak bisa dibuat. Coba lagi; jika terus terjadi, kirim catatan diagnostik
+Folder Desktop tidak ditemukan
+Pintasan diperbaiki ke lokasi sekarang
+Entri startup diperbaiki ke lokasi sekarang
+Asosiasi file diperbaiki ke lokasi sekarang
+Menu klik kanan diperbaiki ke lokasi sekarang
+Lokasi pemasangan tidak ditemukan
+Folder pemasangan tidak bisa dibuat: {a0}
+Program tidak bisa disalin ke folder pemasangan: {a0}
+Hamsooni Zip terpasang tidak bisa diperbarui. Tutup semua jendelanya lalu coba lagi ({a0})
+Disalin: {a0}
+Terdaftar: Pengaturan › Aplikasi › Aplikasi terinstal (Hamsooni Zip)
+Terdaftar: Pengaturan › Aplikasi default (Hamsooni Zip, termasuk jenis file yang didukung)
+{a0} (build {a1})
+Hamsooni Zip terpasang tidak ditemukan
+Hamsooni Zip terpasang tidak di lokasi biasa, jadi tidak diubah: {a0}
+Ini sudah Hamsooni Zip yang terpasang
+Hamsooni Zip terpasang ({a0}) lebih baru daripada ini ({a1}), jadi tidak diganti
+Gagal memindahkan Hamsooni Zip terpasang: {a0}
+Jendela Hamsooni Zip lama yang terbuka tetap bisa dipakai. File lama dibersihkan pada pembukaan berikutnya setelah ditutup.
+Gagal memulihkan file asli: {a0} — {a1}
+Pintasan: {a0}
+Menu klik kanan Explorer diaktifkan ({a0})
+Juga ditambahkan ke menu klik kanan baru Windows 11
+Tidak bisa menambahkan ke menu baru Windows 11: {a0} (menu klasik di "Tampilkan opsi lainnya" tetap ada)
+Portabel: tidak ada yang didaftarkan. Exe ini bisa dipakai sendiri
+Dihapus: program terinstal ({a0})
+Tidak bisa dihapus: {a0} ({a1}) — {a2}
+program terinstal
+Dibiarkan: folder instalasi berisi file lain ({a0})
+Dihapus: {a0} ({a1})
+Dihapus: pintasan {a0}
+Dihapus: entri startup
+Tidak terhapus: tugas kompres terjadwal {a0}
+Dipulihkan: {a0} asosiasi jenis file (program default semula dikembalikan)
+Dihapus: {a0} entri menu klik kanan Explorer
+Dihapus: item menu baru Windows 11
+Dihapus: pendaftaran di Aplikasi terinstal dan Aplikasi default
+Dihapus: folder sementara (portabel) ({a0})
+Dihapus: {a0} laporan crash (portabel) ({a1})
+Disimpan: file pengaturan ({a0})
+Dihapus: file pengaturan (portabel)
+Dihapus: file penanda portabel
+Dihapus: folder sementara dan laporan crash ({a0})
+folder aplikasi (file sementara dan laporan crash)
+Tidak ada yang perlu dihapus (sudah bersih)
+Exe tidak bisa dihapus karena lokasinya tidak diketahui
+Program akan menghapus dirinya sendiri sesaat setelah ditutup ({a0})
+Dijadwalkan untuk dihapus saat Windows dinyalakan ulang berikutnya
+Silakan hapus exe-nya sendiri: {a0}
+Penjadwalan hanya bisa setelah dipasang dengan “Pasang semua”
+Pengaturan Windows (asosiasi file atau menu) tidak bisa diubah. Coba lagi; jika terus terjadi, kirim catatan diagnostik
+Tidak bisa membaca bagian awal dokumen terenkripsi
+Jenis enkripsi ini tidak didukung. Hanya dokumen Office 2007 ke atas yang dilindungi kata sandi yang dapat dibuka
+Pratinjau dokumen hanya tersedia di Windows
+Pratinjau dokumen
+Dokumen ini terlalu besar untuk menampilkan teks saja
+Tidak ada teks yang ditemukan dalam dokumen ini
+Tidak dapat membaca paket dokumen
+Ini bukan dokumen HWP 5.0, atau teksnya tidak dapat dibaca
+Dokumen HWP berkata sandi tidak bisa dipratinjau sebagai teks (spesifikasi publik tidak menjelaskan cara membukanya)
+Tidak ada item untuk diekstrak
+Terjadi masalah yang tidak terduga
+Nilai pemeriksaan tidak cocok (file rusak)
+MSI/dokumen majemuk
+Image FAT
+Image NTFS
+Image EXT
+Image HFS
+Image APFS
+Penginstal NSIS
+Image disk
+7Z (ekstrak sendiri)
+Lainnya
+Format arsip ini tidak didukung
+Arsip rusak atau tidak dapat dibaca
+Metode kompresi ini tidak didukung
+'{a0}': nilai pemeriksaan tidak cocok (file rusak)
+Data '{a0}' rusak
+Daftar berubah
+Terjadi kesalahan saat mengekstrak (file mungkin rusak)
+Ekstrak dihentikan karena file di dalam terlalu besar (perlindungan bom zip)
+Gagal mengeluarkan file di dalam (mungkin rusak atau perlu kata sandi)
+Arsip ini hanya bisa dibaca dengan mengekstraknya sementara
+Ruang kosong drive tidak cukup. Kosongkan ruang lalu coba lagi. (File yang sedang dibuat sudah dihapus)
+File terlalu besar untuk drive ini. Drive seperti FAT32 hanya mengizinkan 4 GB per file, pilih drive NTFS. (File yang sedang dibuat sudah dihapus)
+Data arsip rusak (checksum tidak cocok). Silakan unduh ulang file. (File yang setengah tertulis sudah dihapus)
+Tidak dapat membaca arsip: {s}
+Tidak didukung: {s}
+Dihentikan karena arsip berbahaya: {s}
+Dihentikan karena diduga bom zip: {s}
+Perlu kata sandi
+Ini file yang sangat besar ({a0}). Tetap ekstrak?
+Rasio kompresinya sangat tinggi ({a0} → {a1}). Mungkin bom zip. Tetap ekstrak?
+Ada sangat banyak file ({a0}). Bisa lama dan memakai banyak memori. Tetap ekstrak?
+Sudah ada {a0} file dengan nama yang sama
+Ruang drive tidak cukup: perlu {a0}, tersisa {a1}. Kosongkan ruang atau ekstrak di tempat lain.
+Program lain sedang memakai file itu. Tutup program tersebut lalu coba lagi
+Tidak bisa membaca atau menulis file karena akses ditolak. Mungkin folder terlindungi atau sedang dipakai program lain
+File atau folder tidak ditemukan (mungkin sudah dipindah atau dihapus)
+Sudah ada file dengan nama yang sama
+Nama atau jalurnya terlalu panjang, atau nama itu tidak bisa dipakai Windows
+Drive tidak bisa dibaca (USB dicabut atau ada masalah drive/jaringan)
+Terjadi kesalahan saat membaca drive. Periksa kondisi disk
+Drive ini tidak bisa ditulisi (hanya-baca)
+metode kompresi ZIP ini
+metode enkripsi ZIP ini
+fitur ZIP ini
+Struktur ZIP rusak, atau ini bukan file ZIP
+Item itu tidak ditemukan di dalam arsip
+Metode kompresi 7Z {m}
+Struktur 7Z rusak, atau ada bagian pecahan yang hilang
+Terlalu banyak file untuk diekstrak dengan aman memakai memori komputer ini ({a0}; batas komputer ini {a1})
+Tautan simbolik tidak diekstrak demi keamanan
+File '{a0}' terlalu besar ({a1} > batas {a2})
+Jika diekstrak totalnya lebih dari {a0} (batas {a1})
+Nama file dan folder bentrok: {clash}
+Jumlah ukuran terkompresi yang tercatat melebihi file sebenarnya (file rusak atau dimanipulasi)
+'{a0}' menghasilkan data lebih banyak dari ukuran tercatat (file dimanipulasi)
+Data hasil ekstrak melebihi batas
+Terjadi masalah saat membaca {a0}, jadi file ini dilewati (file rusak)
+Arsip ini kosong. Tidak ada file di dalamnya
+Isinya hanya tautan simbolik. Demi keamanan tautan tidak diekstrak, jadi tidak ada file untuk diekstrak
+{a0} memakai metode kompresi ZIP yang tidak dikenal program ini (nomor metode {a1})
+Informasi enkripsi '{a0}' rusak
+Ekstrak
+Drive ini (FAT32, exFAT, dll.) tidak bisa menyimpan tanda unduhan dari internet, jadi tanda itu tidak ditambahkan ke {a0} file. Pastikan file tepercaya sebelum dibuka
+Tanda unduhan dari internet tidak bisa ditambahkan ke {a0} file. Pastikan file tepercaya sebelum dibuka
+File pengaturan terlalu besar (maks. 64 KB)
+File pengaturan rusak dan tidak bisa dibaca (baris {a0})
+Ada baris dengan nama atau nilai terlalu panjang (baris {a0})
+Ini bukan file pengaturan Hamsooni Zip
+File pengaturan ini dibuat oleh versi Hamsooni Zip yang lebih baru. Perbarui Hamsooni Zip
+Kecerahan
+Metode ZIP
+Tingkat kompresi
+Info yang dihapus
+Tanggal hari ini di belakang nama
+Ukuran potongan untuk dikirim
+Ekstrak juga file pembantu Mac
+Panel pratinjau
+Aturan filter file
+Enkripsi ZIP
+Sembunyikan nama file 7Z
+Pengodean nama file
+Item tidak dikenal
+Hapus file asli
+Timpa tanpa bertanya
+Pemeriksaan keamanan
+Buka otomatis
+Jalankan otomatis
+Panduan pertama kali
+Pengingat versi baru
+Jalur folder
+File terbaru
+Riwayat hasil
+Bawaan
+Dilewati: versi ini tidak mengenalnya
+Dilewati: nilai di luar rentang
+Nilai PC ini dipertahankan
+Kata sandi tidak diimpor
+Dilewati: belum ada di versi ini
+Dihapus: file pengaturan
+Dihapus: pengaturan sebelumnya yang disimpan
+Dihapus: {a0} laporan crash
+Dihapus: {a0} folder sementara sisa
+Asli
+Asli {n}
+Posisi di dalam ISO melewati ukuran file (rusak)
+Folder ISO terlalu dalam
+Folder ISO menunjuk dirinya sendiri (berulang)
+Info folder ISO besar secara tidak wajar
+Catatan folder ISO rusak
+Panjang nama ISO tidak valid
+Terlalu banyak file untuk dibuka dengan aman (batas {a0})
+Informasi cakram ISO tidak ditemukan. Jika formatnya lain, coba buka lagi
+Daftar ISO berubah
+Folder saya
+Hanya isi ZIP dan 7Z yang bisa diubah. Konversi ke ZIP dengan Alat › “Konversi…” terlebih dahulu
+Arsip yang terbagi beberapa bagian tidak bisa diubah (konversi dulu)
+Arsip ini ada di dalam format lain sehingga tidak bisa diubah
+File ekstrak sendiri (exe) tidak bisa diubah
+Tidak diganti karena nama tidak dapat dipakai: {p}
+Tidak diganti karena nama yang sama sudah ada: {p}
+Tidak dihapus karena jalurnya tidak wajar: {p}
+Item yang akan diganti namanya tidak ditemukan di arsip
+Item yang akan dihapus tidak ditemukan di arsip
+Menghapus semua item akan membuat arsip kosong. Hapus file-nya saja
+Jumlah entri ZIP baru tidak cocok, jadi file asli dibiarkan
+Sudah ada file bernama '{a0}' di dalam arsip, jadi folder dengan nama yang sama tidak bisa dibuat
+Sudah ada folder bernama '{a0}' di dalam arsip, jadi file dengan nama yang sama tidak bisa ditambahkan
+Jalur tidak wajar
+Tidak ada yang diubah
+Musik
+Program
+Kode sumber
+Hamsooni sudah tinggal di rumah ini selama {a0} bulan. Yuk, lihat apakah ada rumah baru?
+Versi ini dibuat {a0} bulan lalu. Silakan periksa apakah ada versi baru
+Itu folder. Pilih arsip di dalamnya
+File kosong (0 byte)
+Arsip ini hanya bisa dibaca dengan menggabungkan bagiannya sementara
+Data terkompresi rusak atau terpotong
+Bagian terpisah format ini hanya bisa dibuka lewat jalur khusus
+Ada daftar file lain yang disembunyikan di dalam komentar di akhir ZIP ini. File ini mungkin dimanipulasi agar tiap program menampilkan isi yang berbeda, jadi tidak dibuka
+File ganda di jalur yang sama: {a0}
+Tidak ada program atau file untuk dibuka
+Jalurnya terlalu panjang ({a0} karakter)
+Nama ini menunjuk ke jalur lengkap di luar arsip: {raw}
+Nama ini menunjuk ke drive lain (C: dll.): {raw}
+Jalur keluar ke folder induk (..): {raw}
+Lokasi ini tidak punya Keranjang Sampah, jadi tidak ada yang dihapus
+Gagal memindahkan ke Keranjang Sampah (sedang dipakai atau dibatalkan)
+File lama tidak bisa dipindah ke Keranjang Sampah, jadi tidak ditimpa
+Gambar tidak bisa dibaca: {a0}
+Bagian RAR berikutnya tidak ditemukan. Taruh semua bagian (.part1, .part2 …) di folder yang sama
+Tidak dapat membuka file RAR (bagian hilang atau file tidak valid)
+Data RAR rusak (nilai pemeriksaan tidak cocok)
+File RAR rusak
+Terjadi kesalahan saat membaca RAR
+File RAR tidak bisa dibaca (rusak atau memakai fitur yang tidak didukung)
+{a0} isinya sama dengan file lain dalam arsip, {a1}. Pilih file itu juga dan ekstrak bersama
+Berhasil
+Gagal
+Dilewati
+Diganti nama
+Datanya rusak
+Nilai pemeriksaan tidak cocok (isi rusak)
+File terpotong
+Ruang disk tidak cukup
+Nama atau jalur terlalu panjang
+Diganti: tidak diizinkan di Windows
+Nama sama, diberi nomor
+Diganti nama agar keduanya disimpan
+File lama dipindah ke Keranjang Sampah
+Diblokir: jalur atau tautan berbahaya
+File pendamping Mac dilewati
+Dilewati sesuai pilihan
+Membuat {a0} folder kosong (tidak ada file di dalamnya)
+{a0} diekstrak
+{a0} diganti nama
+{a0} gagal
+{a0} dilewati
+Setiap hari {a0}
+Setiap minggu {a0} {a1}
+Setiap {a1} jam mulai {a0}
+Pilih folder sumber dan lokasi penyimpanan
+Folder asal yang sama ditambahkan dua kali
+Lokasi penyimpanan yang sama masuk dua kali
+Lokasi penyimpanan harus di luar folder sumber (kalau di dalam, arsip akan masuk berulang kali)
+Pilih minimal satu hari
+Pilih setidaknya satu waktu
+Awalan nama berisi karakter yang tidak boleh dipakai
+Awalan nama tidak boleh diakhiri titik (.)
+Bagian awal nama file adalah nama yang tidak dapat dipakai Windows (CON, NUL, COM1, dan semacamnya)
+Normal
+Berjalan terlambat
+Terlewat
+Mulai
+Jadwal yang terlewat dilewati kali ini
+Ruang di lokasi penyimpanan tidak cukup
+Folder atau file tidak ada
+Tidak ada izin (hanya-baca atau akses diblokir)
+Program lain sedang membuka file
+Tidak bisa disimpan ke {a0}: {a1}
+Sumber dan tujuan terlepas. Colokkan kembali, lalu tekan “Coba lagi sekarang”.
+Sumber ({a0}) terlepas. Colokkan kembali, lalu tekan “Coba lagi sekarang”.
+Lokasi penyimpanan tidak ada (tidak dibuat): {a0}
+Tidak bisa menulis ke lokasi penyimpanan (tanpa izin atau hanya-baca): {a0}
+Folder sumber tidak ada: {a0}
+Pemeriksaan tidak bisa selesai
+Arsip baru gagal diperiksa dan dihapus (arsip lama tetap): {a0}
+{a0} dibuat dan diperiksa ({a1} file)
+{a0} file yang terbuka atau tak terbaca dilewati
+{a0} arsip lama dibersihkan
+Cadangan lama dihapus sesuai jumlah yang disimpan
+Kompres terjadwal selesai
+File pengaturan terlalu besar
+File pengaturan tidak dapat dibaca ({a0})
+Versi ini tidak bisa membaca file pengaturan ini
+Nilai '{a0}' tidak valid
+File ZIP terlalu kecil
+File ekstrak sendiri hanya bisa dibuat dari ZIP. Konversi ke ZIP dengan Alat › “Konversi…” terlebih dahulu
+File berakhir di tengah jalan
+beberapa detik
+sekitar {a0} detik
+sekitar {a0} menit
+sekitar {a0} jam
+Sekitar {a0} · {a1} (asli {a2})
+Rasio kompresi keseluruhan tidak wajar
+Informasi file di dalam arsip rusak, jadi tidak bisa dibaca lebih lanjut
+Hamsooni merasakan perubahan mencurigakan di dalam rumah.
+Tidak sesuai dengan tanda terima arsip (file berubah)
+Hamsooni sedang mencari biji bunga matahari yang ia sembunyikan…
+Menemukan {a0} biji bunga matahari! Total {a1}
+Tidak ada biji tersembunyi. Semuanya rapi!
+Hamsooni sedang mengobrak-abrik kantong pipinya…
+Mengeluarkan {a0} dari kantong pipi!
+Tidak ada di arsip mana pun
+Hamsooni sedang memeriksa kedua sarang bergantian…
+Kedua arsip berisi sama
+Memperkirakan ukuran…
+Sepertinya Hamsooni kaget waktu terakhir. Ada {a0} catatan diagnostik
+Pada waktu yang dijadwalkan Hamsooni sedang tidur. Kompres sekarang?
+Hamsooni tidak bisa menjalankan kompresi terjadwal “{a0}”
+Mencari arsip…
+Ditemukan {a0} arsip · total {a1}
+Tidak ada arsip
+Mencari di dalam arsip…
+Ditemukan {a0}
+Membandingkan kedua arsip…
+Terjadi masalah waktu terakhir. Ada {a0} catatan diagnostik
+Tidak berjalan pada waktu yang dijadwalkan. Jalankan sekarang?
+Kompresi terjadwal “{a0}” gagal
+{a0} item gagal dalam pemeriksaan
+Membuat adegan video terlalu lama
+Tidak dapat membuat adegan dari video ini. Coba Buka dengan.
+Tahan untuk melihat kata sandi
+File eksekusi ini tidak berisi fitur menu baru Windows 11
+Hanya tersedia di Windows 11
+Hanya Hamsooni Zip yang terpasang yang bisa menyalakannya (exe portabel tidak bisa didaftarkan di menu baru)
+PC ini tidak bisa menambahkan menu baru Windows 11. Menu klasik (di "Tampilkan opsi lainnya") tetap jalan.
+Windows menolak mendaftarkan menu baru: {a0}
+Otomatis (Korea)
+Ukuran item ini dicatat setelah datanya, dan tanpa daftar di akhir ukurannya tidak bisa diketahui.
+diperbaiki
+Bukan file ZIP atau terlalu pendek
+Tidak ditemukan item yang bisa diselamatkan (bukan ZIP atau rusak parah).
+Daftar yang dibuat ulang tidak bisa dibaca: {a0}
+Tidak ada yang bisa diselamatkan (semua item rusak).
+File hasil perbaikan tidak bisa dibaca ulang: {a0}
+Jumlah item pada file hasil perbaikan tidak cocok
+File dengan nama yang sama sudah ada: {a0}
+Berkata sandi — isinya dicek saat diekstrak
+Bagian terakhir ZIP terpecah terpotong atau rusak
+Bagian terakhir ZIP besar terpecah terpotong atau rusak
+Posisi daftar di ZIP besar terpecah salah (file rusak)
+Daftar di ZIP besar terpecah rusak
+Jumlah bagian arsip terpecah tidak cocok. Taruh semua bagian di folder yang sama lalu buka lagi
+Posisi daftar di ZIP terpecah salah (rusak atau tercampur bagian arsip lain)
+Daftar di ZIP terpecah rusak
+Informasi file di ZIP terpecah terpotong (file rusak)
+Nomor bagian di ZIP terpecah salah (file rusak)
+Posisi file di dalam ZIP terpecah salah (file rusak)
+Informasi file di ZIP terpecah terlalu panjang (file rusak)
+File diagnostik yang Anda kirim hanya dipakai untuk mencari dan memperbaiki penyebab kesalahan, dan langsung dihapus setelah pemeriksaan selesai. Tidak dipakai untuk hal lain dan tidak diberikan kepada siapa pun.
+Merah muda
+Biru
+Hijau muda
+Putih
+Merah marun
+Kompres…
+ZIP langsung
+Ekstrak ke folder baru
+Ekstrak di sini
+Buka
+Korea
+Jepang
+Tionghoa (Sederhana)
+Tionghoa (Tradisional)
+Eropa Barat (DOS lama)
+Eropa Barat (Windows)
+Sirilik (DOS lama)
+Sirilik (Windows)
+Tanda terima arsip Hamsooni Zip
+Tanda terima Hamsooni Zip
+Dibuat: {a0}
+Arsip: {a0} ({a1} bagian)
+Arsip: {a0}
+Ukuran: {a0} byte
+tanpa kata sandi
+kata sandi ({a0}, termasuk nama file)
+kata sandi ({a0})
+Isi: {a0} file, {a1} folder, total {a2} byte
+Hapus info arsip: aktif (ukuran dan SHA-256 di bawah adalah setelah dihapus)
+File (nama · ukuran · SHA-256)
+File (nama · ukuran)
+… {a0} lainnya
+Untuk sha256sum -c (Linux):
+Hamsooni Zip {a0} · File ini dibuat hanya di PC ini dan tidak dikirim ke mana pun. Ini adalah catatan pribadi.
+Periksa
+Bisa ditekan sebentar lagi, agar tidak tertekan tanpa sengaja
+Terlalu banyak file dengan nama yang sama
+Arsip ZIP Hamsooni Zip
+Arsip 7Z Hamsooni Zip
+Arsip RAR Hamsooni Zip
+Image disk Hamsooni Zip
+Arsip TAR Hamsooni Zip
+Bagian ZIP Hamsooni Zip
+Bagian 7Z Hamsooni Zip
+Bagian RAR Hamsooni Zip
+Bagian Hamsooni Zip
+Arsip GZ Hamsooni Zip
+Arsip XZ Hamsooni Zip
+Arsip ZST Hamsooni Zip
+Arsip Hamsooni Zip
+Hamsooni Zip — alat kompres
+Alat kompres — ekstrak ZIP, 7Z, RAR, dan lainnya; buat ZIP dan 7Z
+Program berhenti secara tak terduga.\n\nAlasan:\n{a0}
+Tidak dapat membuka jendela.\n\nAlasan:\n{a0}
+Tidak ada file untuk dikompres: {a0}
+Kompres terjadwal Hamsooni Zip: {a0}
+Tabel simbol kompresi tidak mengikuti aturan
+Simbol kompresi tidak valid
+Panjang blok tersimpan tidak sesuai
+Jumlah simbol tidak sesuai
+Tidak ada panjang untuk diulang
+Panjang simbol terlalu panjang
+Jenis blok kompresi tidak dikenal
+Simbol panjang tidak valid
+Simbol jarak tidak valid
+Jarak terlalu jauh
+Ini bukan penanda awal file .Z
+Format .Z ini tidak didukung
+Data .Z rusak
+Ini bukan penanda awal file lzip
+Ukuran kamus lzip tidak sesuai
+Ini bukan penanda awal blok
+Tabel simbol kosong
+Jumlah tabel simbol tidak sesuai
+Nilai pemilihan simbol tidak ada
+Nilai pemilihan simbol tidak valid
+Panjang simbol tidak sesuai
+Nilai pemilihan simbol tidak cukup
+Kode simbol tidak valid
+Posisi simbol tidak valid
+Run terlalu panjang
+Blok terlalu besar
+Nilai urutan simbol tidak valid
+Posisi awal blok tidak valid
+Tidak dapat membuat nama sementara untuk entri tanpa nama
+Nama sementara dan nama asli berbeda panjangnya
+Daftar arsip terpotong
+Tanda daftar arsip tidak cocok
+Nama di daftar arsip terpotong
+File ZIP terlalu pendek
+Catatan akhir ZIP tidak ditemukan
+Informasi posisi ZIP64 tidak ada
+Tanda tangan locator ZIP64 tidak ada
+Catatan akhir ZIP64 tidak ada
+Tanda di awal file tidak cocok
+Nama di awal file terpotong
+Tidak dapat memulai tugas kompresi
+Datanya lebih banyak daripada ukuran yang tercatat
+Ukuran file tidak sesuai dengan yang tercatat
+Nilai pemeriksaan tidak cocok
+Pilih dari favorit lokasi simpan, atau gunakan “Telusuri…” untuk memilih folder
+Telusuri…
+Daftar favorit kosong
+Folder ini tidak ditemukan
+Colokkan lagi, atau pilih folder lain dengan “Telusuri…”
+Tampilan waktu
+AM/PM
+24 jam
+{a0} AM
+{a0} PM
+AM
+PM
+⚠ Cadangan terjadwal adalah salinan tambahan.
+Simpan juga file penting di tempat lain. Jika gagal, Anda akan diberi tahu.
+Folder dipakai langsung, dan ditambahkan ke favorit jika masih ada ruang.
+Nama dan nyala
+Pengulangan, hari, dan waktu
+Menampilkan lebih banyak pengaturan terperinci
+⚠ Jika lupa kata sandi, tidak bisa dipulihkan
+Hanya yang dipilih yang dikirim ke Keranjang Sampah
+Sebelum mengirim, isi file akan dicek lagi
+Tidak dapat menutup file {name}: {msg}
+Pembuat tidak menguasai semua bahasa, jadi sebagian terjemahan dibuat dengan alat terjemahan. Jika ada yang terasa aneh atau salah, beri tahu kami dan akan kami perbaiki.
+Sekitar {a0} · {a1}
+Video yang lebih besar dari ini dikonfirmasi sebelum adegan dibuat. Baku {a0}, maksimum {a1}.
+Menaikkan di atas baku ({a0}) dapat memakai waktu dan disk lebih banyak saat video besar dibuka sebentar.
+Mudah
+Normal
+Terperinci
+Ini bukan arsip
+Yunani (DOS lama)
+Yunani (Windows)
+Turki (DOS lama)
+Turki (Windows)
+Arab (DOS lama)
+Arab (Windows)
+Ibrani (DOS lama)
+Ibrani (Windows)
+Thai
+Vietnam
+Bahasa lain
+Diganti: folder terlalu dalam, folder bagian dalam digabung jadi satu nama
+Meski memilih Maksimum, foto dan video tidak dikompres lagi selama “Simpan apa adanya file yang sudah terkompres” masih nyala. Matikan itu untuk mengompresnya lagi.
+Nilai awal adalah “Folder yang sama dengan asal”. Jika nama sudah ada, dipakai “nama (2)”.
+Gagal menambahkan
+Arsip ini sudah punya file dengan nama yang sama. Bagaimana?
+Membiarkan file yang ada tetap utuh dan tidak menambahkan file yang Anda pilih
+Mengganti file yang ada di dalam arsip dengan yang baru
+Arsip tidak berubah
+File dengan nama yang sama tidak ditambahkan
+Tugas lain sedang memakai arsip ini. Harap tunggu sampai selesai
+Tidak bisa membaca catatan suntingan yang belum selesai
+Catatan suntingan yang belum selesai tidak cocok
+Informasi di dalam file ZIP tidak cocok
+ZIP daftar isi
+ZIP daftar isi: menaruh file daftar isi (AI_INDEX.json) di paling depan, sehingga nama, jenis, dan catatan bisa dicari tanpa mengekstrak semuanya.\nProgram lain tetap bisa mengekstraknya.\nTidak bisa dipecah.\nMode biasa tidak memakai kata sandi.\nDi mode terperinci, Anda bisa memilih daftar isi terbuka atau tersembunyi.
+ZIP daftar isi memakai metode yang sudah ditetapkan (Deflate maksimum · tiap file terpisah)
+ZIP daftar isi tidak bisa dipecah. Mode biasa tidak memakai kata sandi.
+Ada file bernama '{a0}' di tingkat teratas, jadi ZIP daftar isi tidak bisa dibuat. Silakan ganti namanya
+ZIP daftar isi hanya bisa dibuat dalam format ZIP
+Di mode biasa, ZIP daftar isi tidak memakai kata sandi. Untuk memakai kata sandi, pindah ke mode terperinci dan pilih daftar isi terbuka atau tersembunyi.
+ZIP daftar isi tidak bisa dipecah
+'{a0}' berubah saat dibaca
+Ada daftar isi, jadi nama, jenis, dan catatan bisa dicari tanpa mengekstrak semuanya
+'{a0}' terlalu besar untuk dikompres dengan pengaturan ini
+Arsip ini kecil dan tidak perlu daftar isi, jadi disimpan sebagai ZIP biasa.
+Masukkan daftar isi
+Jika diaktifkan, kompresi bisa memakan waktu lebih lama
+Sandi ZIP daftar isi hanya boleh memakai AES-256.
+Untuk melindungi ZIP daftar isi dengan sandi, pilih daftar isi terbuka atau tersembunyi di mode terperinci.
+Daftar isi terbuka atau tersembunyi hanya dipakai bersama sandi.
+Daftar isi terbuka
+Daftar isi tersembunyi
+Jika daftar isi terbuka, daftar isi dan catatan tetap terlihat meskipun kata sandinya tidak diketahui.
+Catatan
+Catatan paling banyak 5.000 karakter.
+Ada daftar isi
+Tetap masukkan daftar isi pada arsip kecil
+Secara baku, arsip yang sangat kecil disimpan sebagai ZIP biasa. Jika diaktifkan, daftar isi tetap dimasukkan.
+Jika daftar isi tersembunyi, mengeluarkan satu file saja pun bisa memakan waktu lebih lama.
+Pengekstrak bawaan Windows hanya bisa membuka jika tidak ada kata sandi. Jika ada kata sandi, diperlukan program arsip.
+Pilih daftar isi terbuka atau tersembunyi
+Jika daftar isi terbuka, orang yang tidak tahu kata sandi tetap bisa melihat daftar isi dan catatan.\nIsi file tidak bisa dibuka tanpa kata sandi.\nPilih ini jika daftar boleh dibagikan, atau jika Anda hanya ingin pencarian nanti lebih mudah.
+Jika daftar isi tersembunyi, daftar isi dan catatan juga ada di balik kata sandi. Pilih ini jika nama dan catatan tidak boleh terlihat.
+Daftar isi terkunci
+Daftar isi
+Daftar isi rusak
+Dapat dipulihkan
+Rusak
+Perlu kata sandi
+Daftar isi rusak, jadi kami memeriksa file satu per satu untuk mencari yang masih bisa dipulihkan. Anda hanya dapat memilih item yang jumlah periksanya benar.
+Jumlah periksa luar arsip ini tidak cocok. Kami memeriksa item di dalamnya secara terpisah, agar Anda dapat memulihkan yang benar.
+Mencari file yang dapat dipulihkan…
+Jumlah periksa tidak cocok, jadi item ini tidak dapat dipulihkan
+Hanya item yang dapat dipulihkan dari pilihan Anda yang akan diekstrak
+Kata sandi diperlukan untuk memperbaiki ZIP daftar isi tersembunyi
+Daftar isi arsip ini rusak, jadi isinya tidak dapat diubah. Ekstrak item yang dapat dipulihkan, lalu kompres ulang.
+Metode kompresi 7Z ini tidak bisa disalin apa adanya, jadi arsip tidak bisa diubah
+ZIP daftar isi tersembunyi tidak dapat diubah. Ekstrak, lakukan perubahan, lalu kompres lagi.
+File ini hanya-baca, jadi tidak bisa diubah. Matikan hanya-baca di properti file, lalu coba lagi.
+Perangkat grafis dimulai ulang (bangun dari mode tidur, pembaruan driver, dll.). Silakan buka Hamsooni Zip lagi
+Terjadi kesalahan karena akses memori yang salah
+Koneksi ke drive tempat program dijalankan (USB atau jaringan) terputus
+Program kehabisan ruang kerja (stack)
+Terjadi kesalahan yang tidak dapat ditangani Windows
+Ada pemberitahuan baru
+Pemberitahuan penting terbaru
+Belum ada pemberitahuan
+File sementara yang tertinggal dari tadi sudah dibersihkan
+Anda dapat membuka folder untuk melihat catatannya. Jika tidak diperlukan, catatannya boleh dihapus
+{a0} folder sementara dihapus. File asli Anda tidak berubah
+({a0} kali, terakhir {a1})
+Hamsooni Zip tertutup secara tak terduga terakhir kali
+Catatan diagnostik disimpan: {a0}
+Saat itu tidak ada tugas yang berjalan.
+Hanya sedang membaca arsip. Tidak ada file yang berubah.
+Sedang membuat arsip ({a0}). Belum selesai.
+File asli Anda hanya dibaca, jadi tetap utuh. Tidak ada arsip setengah jadi yang tertinggal.
+Kompres lagi jika perlu.
+Sedang mengekstrak arsip ({a0}). Belum selesai.
+Arsip hanya dibaca, jadi tetap utuh. Folder tujuan mungkin baru berisi sebagian file.
+Buka arsip dan ekstrak lagi.
+Sedang memeriksa arsip ({a0}). Belum selesai.
+Pemeriksaan hanya membaca, jadi arsip tetap utuh. Silakan periksa lagi.
+Sedang mengubah arsip ({a0}). Belum selesai.
+Buka arsip dan periksa apakah file di dalamnya benar.
+Tugas mungkin belum selesai. Silakan periksa hasilnya.
+Berhenti pada file "{a0}": {a1}
+Terakhir kali Hamsooni Zip tampaknya berhenti mendadak di tengah tugas. Mungkin memori habis atau program ditutup paksa.
+Baris perintah tidak bisa memberi sandi pada ZIP daftar isi. Buat di mode terperinci aplikasi dan pilih daftar isi terbuka atau tersembunyi
+File berubah saat dikompres sehingga tidak ditambahkan. Kompres lagi saat file tidak lagi berubah
+⚠ {a0} file yang tidak bisa dibuka atau berubah saat ditambahkan tidak disertakan
+Sedang ada tugas yang berjalan, jadi file yang dijatuhkan tidak diterima. Jatuhkan lagi setelah selesai
+Ada jendela yang terbuka, jadi file yang dijatuhkan tidak diterima. Tutup jendela itu lalu jatuhkan lagi
+Arsip ini diubah di tempat lain. Muat ulang untuk melihat isi terbaru
+Kondisi
+Status: {a0}
+Jenis: {a0}
+Kondisi: {a0}
+Folder ini tidak memiliki Keranjang Sampah. Timpa tidak tersedia, karena file aslinya akan <<dihapus permanen>>.
+Cari biji bunga matahari di folder ini
+Demi keamanan, folder Windows tidak bisa dicari
+Cari di lokasi ini?
+Lokasi ini luas dan bisa lama. Sebaiknya pilih hanya folder yang diperlukan.
+Berkata sandi
+Nama juga terkunci, jadi isinya tidak dibaca
+Nama terkunci
+Pilih
+Pilih duplikat
+Pilih yang diekstrak di folder yang sama
+Batal pilih semua
+Bandingkan
+Centang dulu file yang akan dihapus
+Folder ini
+{a1} file dari arsip semuanya ada di folder “{a0}”, di lokasi yang sama dan dengan ukuran yang sama.
+Mengapa tampil seperti ini
+Belum diperiksa
+Untuk sekarang hanya nama dan ukuran yang dibandingkan. Bisa jadi file lain yang kebetulan ukurannya sama.
+Sebelum menghapus
+Tepat sebelum dikirim ke Keranjang Sampah, setiap file dibuka dan nilai periksa isinya dibandingkan. Jika satu saja berbeda, tidak ada yang dikirim.
+Jika file diubah setelah diekstrak, akan dilaporkan “Dibiarkan karena isi berbeda” dan tidak dikirim.
+File masuk Keranjang Sampah, jadi Anda dapat memulihkannya.
+Folder “{a0}” berisi {a1} file dengan nama dan ukuran yang sama.
+Yang tidak dapat diperiksa
+Format ini tidak punya checksum, jadi tidak dapat dipastikan apakah isinya sama. Karena itu tidak ikut dalam “Pilih yang diekstrak di folder yang sama.”
+Sebelum menghapus
+Buka sendiri dan hapus hanya setelah Anda yakin.
+Folder yang sudah diekstrak hanya dikenali jika berada di folder yang sama dengan arsip.
+Folder yang dipindah ke tempat lain atau diganti nama tidak dikenali.
+Hanya yang diekstrak di folder yang sama dengan arsip yang dipilih.
+Penerima cukup klik ganda tanpa program · bertambah sekitar 10 MB
+Menaruh file daftar isi di depan agar nama, jenis, dan catatan bisa dicari tanpa mengekstrak semuanya.
+File asli tetap utuh.
+File Explorer mungkin tidak bisa membukanya. Kalau ragu, pilih ZIP.
+Saran: “⚡ Cepat” untuk hemat waktu
+Ini bisa terjadi setelah pembaruan.
+Isi file tidak dibaca. Karakter tak terlihat ditampilkan seperti [U+202E] dan spasi panjang seperti [U+0020×6].
+Ini tempat memilih di mana file arsip baru disimpan. “Folder yang sama dengan asal” menaruhnya di samping yang Anda pilih, dan “Tempat lain…” membiarkan Anda memilih foldernya sendiri.
+ZIP mudah dibuka di banyak lingkungan. 7Z sering bisa dibuat lebih kecil, tetapi penerima perlu program yang bisa membuka 7Z. Keluarga TAR menyimpan hak file apa adanya.
+Ini tempat memilih cara mengompres. Deflate juga terbuka dengan baik di alat ekstrak bawaan Windows. Cara lain bisa lebih cepat atau lebih lama, mengubah ukuran, dan mungkin perlu program untuk membukanya.
+Ini tempat memilih berapa lama kompresi boleh berlangsung. “Cepat” lebih singkat, dan “Maksimal” bisa lebih lama.
+Jika Anda memasang kata sandi, orang lain tidak mudah membuka isinya. Pada ZIP, nama file masih bisa terlihat. Pada 7Z, nama pun bisa disembunyikan.
+Ini membagi file besar menjadi beberapa potongan. Pakai saat surel atau USB FAT32 membatasi ukuran satu file. File yang dibagi mungkin tidak bisa dibuka hanya dengan alat ekstrak bawaan Windows.
+Klik untuk menampilkan butir ini di panel penjelasan di kanan
+Penjelasan bagian “{a0}”
+Blokir penghapusan di drive USB
+Jika aktif, arsip di drive tanpa Keranjang Sampah, seperti USB, hanya dicari dan dilihat. Jika mati, setiap penghapusan melalui konfirmasi hapus permanen.
+{a0} di antaranya ada di drive tanpa Keranjang Sampah, seperti USB. Penghapusan tidak bisa dibatalkan.
+Hanya yang isinya sama dengan folder hasil ekstrak yang dihapus. Di sana tidak ada Keranjang Sampah, jadi penghapusan tidak bisa dibatalkan. Ketik jumlahnya sendiri untuk mengaktifkan.
+Jika tidak dicentang, file di drive tanpa Keranjang Sampah dibiarkan
+Aktifkan penghapusan di folder NAS/server?
+Hanya alamat berbagi SMB ({a0}) dan drive jaringan yang terhubung yang dikenali sebagai NAS/server. Tidak ada Keranjang Sampah, jadi penghapusan bersifat permanen.
+Disk yang dipasang lewat iSCSI terlihat seperti disk PC ini sehingga tidak dikenali sebagai NAS (ke Keranjang Sampah jika ada, jika tidak mengikuti “Blokir penghapusan di drive USB”). Untuk cloud, hanya file khusus online di folder sinkron yang dikenali, dan file itu dilewati. Setiap kali Anda mengetik jumlahnya sendiri, dan hanya yang sama dengan folder hasil ekstrak yang dihapus.
+Aktifkan penghapusan di drive USB?
+Hanya drive PC ini tanpa Keranjang Sampah, seperti USB. Tidak ada Keranjang Sampah, jadi penghapusan bersifat permanen.
+Drive jaringan mengikuti “Blokir penghapusan di folder NAS/server”, dan file yang hanya ada di cloud dilewati. Setiap kali Anda mengetik jumlahnya sendiri, dan hanya yang sama dengan folder hasil ekstrak yang dihapus.
+Aktifkan penghapusan
+Blokir penghapusan di NAS/USB
+⭐ Favorit
+Lainnya ({a0})
+Tambah folder
+Menambahkan folder ke favorit. Namanya bisa diubah nanti.
+Folder untuk favorit
+Hapus
+Mengubah warna jendela dan tombol, kecerahan, dan ukuran huruf.
+Pilih warna dan ukuran yang nyaman dilihat. Bisa diubah lagi kapan saja.
+Warna Merah muda, kecerahan mengikuti Windows, ukuran huruf Normal.
+Kompres dan ekstrak dengan tombol besar. Tampilannya sederhana.
+Pilih ini jika baru pertama kali memakai, atau hanya ingin melakukan tugas yang sering dipakai.
+Saat baru dipasang, modenya Mode normal.
+Gunakan fitur yang sering dipakai dalam satu layar.
+Mode ini cukup untuk sebagian besar tugas.
+Saat baru dipasang, mode ini yang dipakai.
+Menampilkan opsi terperinci lainnya, seperti mesin dan jumlah inti.
+Pilih ini jika ingin mengatur secara rinci. Jika ragu, pakai Mode normal.
+Saat baru dipasang, modenya Mode normal. Pemeriksaan keamanan sama di semua mode.
+Menampilkan jendela dan tombol dengan warna {a0}.
+Bawaannya Merah muda.
+Jendela mengikuti tampilan terang atau gelap komputer.
+Pilih ini jika ingin program ini ikut berubah saat kecerahan Windows diubah.
+Ini nilai bawaan.
+Menampilkan jendela dengan latar terang.
+Pilih ini jika lebih nyaman dipakai siang hari.
+Bawaannya “Ikuti Windows”.
+Menampilkan jendela dengan latar gelap.
+Pilih ini jika lebih nyaman di mata pada malam hari.
+Memperkecil huruf agar lebih banyak yang muat di satu layar.
+Pilih ini jika ingin melihat banyak baris. Jika sulit dibaca, pilih Normal atau Besar.
+Bawaannya Normal.
+Menampilkan huruf lebih besar.
+Pilih ini jika lebih mudah dibaca.
+Ini ukuran huruf bawaan.
+Bentangkan
+Arahkan mouse ke item atau klik untuk melihat penjelasannya di sini.
+Saran Hamsooni
+Arahkan mouse ke item atau klik untuk melihat fungsi pengaturan itu di sini.
+Fungsinya
+Kapan dipakai
+Bawaan
+Anda dapat menambahkan hingga {a0} favorit
+Pilih warna yang nyaman di mata. Warna ini cocok untuk tampilan terang maupun gelap.
+Saat baru dipasang, ukuran ini yang dipakai. Cocok untuk sebagian besar layar.
+⚠ {a0} file khusus (perangkat, pipa) tidak dimasukkan: {a1}
+⚠ {a0} item khusus (perangkat, pipa) dikecualikan dari uji
+Dilewati: file khusus (perangkat atau pipa)
+Tidak diekstrak: file yang ditunjuk tautan keras ini tidak ada di arsip
+File perangkat tidak diekstrak demi keamanan
+File pipa (FIFO) tidak diekstrak demi keamanan
+Tidak diekstrak: item dengan jenis tidak dikenal
+Isinya hanya tautan, perangkat, atau pipa. Demi keamanan semuanya tidak diekstrak, jadi tidak ada file untuk diekstrak
+Isinya hanya tautan keras. File yang ditunjuk tidak ada di arsip, jadi tidak ada file untuk diekstrak
+Isinya hanya file perangkat. Demi keamanan tidak diekstrak, jadi tidak ada file untuk diekstrak
+Isinya hanya file pipa. Demi keamanan tidak diekstrak, jadi tidak ada file untuk diekstrak
+File pengaturan rusak, jadi dibuka dengan nilai bawaan.
+Tidak bisa menyimpan ke sini
+File menu klik kanan berbeda, jadi tidak didaftarkan
+Asosiasi file menunjuk ke program lain
+Asosiasi file sudah diperbaiki
+Nilai yang diubah tidak diterapkan. Tugas kompresi terjadwal ({a0}) dan folder favorit perlu dibuat lagi.
+Anda bisa menghubungkannya lagi ke aplikasi ini.
+Perbaiki asosiasi
+Ini folder Windows atau bagian paling atas drive seperti C:. Silakan pilih folder lain.
+Batal
+Tentang ekstraksi
+Sebelum mengekstrak, aplikasi memeriksa ruang yang dibutuhkan drive. Ruang yang dibutuhkan adalah ukuran hasil ekstrak ditambah cadangan (1 GB pada drive tempat Windows terpasang, 256 MB pada drive lain). Ruang ini dibiarkan kosong agar drive yang penuh tidak membuat Windows dan program lain tidak stabil.
+Jika program tertutup tiba-tiba saat mengompresi atau mengekstrak, file sementara yang sedang dikerjakan bisa tertinggal. Saat dijalankan berikutnya, program hanya menghapus file sementara yang dibuat Hamsooni Zip dan menampilkan ukurannya di ‘Pemberitahuan penting terbaru’.
+Arsip terpecah membutuhkan semua bagiannya di folder yang sama. Jika ada bagian yang hilang, program akan memberi tahu bagian yang mana.
+{a0} folder sementara dihapus (sekitar {a1}). File asli Anda tidak berubah
+Bagian '{a0}' dari arsip terpecah ini tidak ada
+Ada bagian yang hilang
+'{a0}' tidak dapat diekstrak karena datanya tidak ditemukan. Bagian awal arsip mungkin terpotong atau rusak
+{a1} dari {a0} file dalam daftar tidak dapat diekstrak. Arsip mungkin terpotong atau rusak
+Data arsip rusak (checksum tidak cocok). Silakan unduh ulang file
+Struktur ZIP ini rusak sehingga isinya tidak dapat diubah. Gunakan "🔧 Perbaiki ZIP…" untuk menyimpan file yang bisa diselamatkan ke ZIP baru, lalu kerjakan di sana
+Informasi file ini tidak ditemukan di dalam arsip (bagian awal mungkin terpotong)
+{a0} byte pertama arsip tidak ada. Unduhan mungkin terputus atau file terpotong. "🔧 Perbaiki ZIP…" dapat menyelamatkan file yang tersisa ke ZIP baru
+Melewati {a0} dokumen rusak yang tidak dapat dibaca dalam pencarian isi
+Dilewati karena program keamanan (antivirus) memblokirnya. Silakan periksa berkasnya
+Program keamanan (antivirus) memblokir file ini. Periksa filenya lalu coba lagi
+Windows tidak mengizinkan aplikasi mengubah aplikasi default untuk Anda. Tekan tombol dan pilih Hamsooni Zip untuk setiap format. Di Windows 10, pilih di Aplikasi default › Atur default menurut aplikasi › Hamsooni Zip › Kelola. Format yang dipilih untuk aplikasi lain tetap memakai ikon aplikasi itu.
+Ikon berubah jika Hamsooni Zip adalah aplikasi default untuk format itu
+Ikon Hamsooni Zip
+Terbuka dengan Hamsooni Zip tetapi menampilkan ikon aplikasi. Pilih lagi di Aplikasi default agar ikon format muncul
+File exe yang memuat ikon tidak ada di tempatnya
+Windows mencadangkan format ini, jadi edisi Store tidak dapat membukanya: {a0}
+Masih dibuka oleh aplikasi lain: {a0}
+Tidak ada aplikasi yang membukanya
+Pilih Hamsooni Zip di Aplikasi default
+Lihat status lagi
+Lihat status per format
+{a0}/{a1} format menampilkan ikon Hamsooni Zip
+Semua format yang dipilih terbuka dengan Hamsooni Zip
+{n} format sudah terbuka dengan Hamsooni Zip
+Edisi Store tidak dapat membuka beberapa format yang dipilih
+Pengaturan Aplikasi default sudah dibuka. Belum ada yang berubah
+Tidak dapat membuka pengaturan Aplikasi default
+Windows tidak mengizinkan aplikasi mengubah aplikasi default secara langsung. Setelah selesai, kami tunjukkan format yang masih dibuka aplikasi lain dan membuka Pengaturan › Aplikasi default
+File yang akan dikompres tidak ditemukan
+Mungkin sudah dipindahkan, diganti namanya, atau dihapus. Silakan pilih lagi di File Explorer
+Tutup jendela setelah “ZIP langsung” selesai
+Secara default menyala.\nSaat Anda memilih “ZIP langsung” di File Explorer, jendela progres kecil akan terbuka. Jika selesai dengan normal, jendela ditutup dan program ikut berhenti.\nJika gagal, dibatalkan, atau ada hal yang perlu diberitahukan, jendela tetap terbuka dan menampilkan alasannya. Jika dimatikan, jendela tetap terbuka setelah selesai normal, dengan pemberitahuan selesai dan tombol “Tutup”
+{a0} dan {a1} lainnya
+Membatalkan…
+Item yang dikompres: {a0}
+File yang dibuat: {a0}
+Ukuran tidak dapat diperkirakan sebelumnya
+Perkiraan tidak selesai dalam waktu yang ditentukan. Proses kompresi tidak terpengaruh
+📄 Lihat catatan cadangan
+File cadangan tidak ditemukan di lokasi penyimpanan
+📄 Catatan cadangan
+Sedang membaca…
+Catatan cadangan tidak dapat dibaca: {a0}
+Daftar ini hilang saat jendela ditutup. Daftar tidak disimpan sebagai file
+Tambahkan file catatan cadangan
+File “catatan cadangan” ditambahkan di dalam cadangan. File ini mencatat nama file yang tidak termasuk beserta alasannya, sehingga Anda dapat memeriksanya nanti lewat pratinjau. Catatan ini hanya ada di dalam file cadangan, dan Hamsooni Zip tidak mengirimkannya ke luar. Jika Anda membagikan cadangan atau menyimpannya di folder cloud atau folder bersama, siapa pun yang membuka file itu dapat melihat catatannya. Anda dapat mematikannya untuk setiap jadwal.
+Lokasi yang dipilih tampaknya folder yang dibagikan dengan perangkat lain atau cloud. Catatan cadangan berisi nama file, jadi orang lain yang melihat folder ini dapat membukanya. Anda juga dapat mematikan catatan hanya untuk jadwal ini.
+Arsip ini tidak memiliki catatan cadangan
+Catatan cadangan Hamsooni Zip
+Jadwal: {a0}
+Folder yang dicadangkan: {a0}
+Cadangan ini: {a0}
+Dibandingkan dengan: {a0} (cadangan terakhir yang memuat semuanya)
+Tidak ada cadangan pembanding (ini yang pertama, atau tidak ada cadangan sebelumnya yang terbaca)
+Cadangan sebelumnya dilewati karena tidak terbaca: {a0}
+File ini ditambahkan oleh cadangan terjadwal. Anda dapat mematikannya di pengaturan jadwal
+{a0} file tidak termasuk (terbuka atau tak terbaca, jadi tidak ada di cadangan ini)
+File ini ada di cadangan tanggal {a0}. Cadangan itu disimpan
+Tidak ditemukan cadangan sebelumnya yang memuat file ini
+{a0} file baru
+{a0} file berubah (ukuran atau waktu ubahnya berbeda)
+Diubah {a0}
+{a0} file hilang dari sumber (dihapus atau dipindahkan)
+Masih ada di cadangan tanggal {a0}
+Perlu dicek
+{a0} tidak termasuk
+Nama file tercantum di file catatan di dalam cadangan
+Tanda tidak dapat ditambahkan ke nama file
+Mohon periksa pencadangan terjadwal
+Nama file yang tidak termasuk dicatat. Catatan tidak dikirim ke mana pun.
+Menaruh file daftar isi (AI_INDEX.json) di depan, jadi Anda bisa mencari nama, jenis, dan catatan tanpa membuka semuanya. Daftar isi berupa teks biasa, jadi program lain juga bisa membacanya.
+Jika Anda mengunggah arsip ini atau file daftar isinya ke AI atau cloud, nama dan catatan di dalamnya bisa sampai ke layanan itu. Hamsooni Zip tidak mengunggah apa pun untuk Anda.
+Dengan daftar isi terbuka, nama file, struktur folder, ukuran, dan catatan terlihat tanpa kata sandi. Yang dikunci hanya isi file. Untuk menyembunyikan daftar nama juga, pilih daftar isi tersembunyi.
+Dengan daftar isi tersembunyi, nama dan catatan juga ada di balik kata sandi. Tanpa kata sandi, daftar isi tidak bisa dibaca. Jika dibuat begini, mengeluarkan satu file pun bisa memakan waktu lebih lama.
+Catatan ikut masuk ke daftar isi. Dengan daftar isi terbuka atau tanpa kata sandi, siapa pun yang melihat arsip ini juga bisa membaca catatannya. Jangan tulis kata sandi atau hal yang tidak ingin dilihat orang lain.
+Kata sandi yang diingat dihapus
+Tidak dipakai selama 15 menit, jadi kata sandi yang diingat untuk sesi ini dihapus. Masukkan lagi kata sandi saat membuka atau mengekstrak
+Catatan hanya tersimpan di PC ini (schedule-log.txt). Kata sandi cadangan terjadwal dikunci agar hanya pengguna Windows ini di PC ini yang bisa memakainya, dan disimpan terpisah.
+7Z (nama file juga disembunyikan)
+ZIP hanya mengunci isi; nama file tetap terlihat. Untuk menyembunyikan nama juga, pilih 7Z.
+Jika aktif, file daftar isi berisi daftar nama file dimasukkan ke dalam cadangan. Tanpa kata sandi, siapa pun yang membuka cadangan juga bisa membaca daftar isinya. Jika cadangan dibagikan atau disimpan di folder cloud atau folder bersama, daftarnya ikut terlihat.
+Kunci cadangan dengan kata sandi
+Kata sandi dikunci dengan perlindungan data Windows dan disimpan agar hanya pengguna Windows ini di PC ini yang bisa memakainya. Ini tidak bisa menghentikan program jahat yang berjalan dengan hak pengguna yang sama.
+Jika kata sandi dimatikan, cadangan yang dibuat mulai sekarang tidak dikunci. Untuk mematikannya, masukkan kata sandi saat ini.
+Tanpa kata sandi, siapa pun yang membuka file cadangan bisa melihat file di dalamnya.
+Kata sandi sudah tersimpan
+Ganti kata sandi
+Saya lupa kata sandi
+Anda mulai lagi dengan kata sandi baru. Cadangan yang dibuat dengan kata sandi lama hanya bisa dibuka dengan kata sandi lama. Kata sandi yang tersimpan tidak ditampilkan.
+Kata sandi baru
+Terlalu pendek. Gunakan minimal 8 karakter.
+Kata sandi ini mudah ditebak. Kami sarankan 12 karakter atau lebih dan kata yang tidak umum.
+Sedang. 12 karakter atau lebih lebih baik.
+Bagus.
+Jika lupa kata sandi, cadangan ini tidak bisa diekstrak. Kami juga tidak bisa memulihkannya. Catat di kertas atau di pengelola kata sandi.
+Kata sandi saat ini tidak cocok
+Anda bisa memasang kata sandi baru lewat “Saya lupa kata sandi”.
+Kata sandi yang ditulis di baris perintah bisa terlihat oleh program lain atau di catatan tugas. Dengan --password-stdin atau --password tanpa nilai, Anda bisa memasukkannya tanpa terlihat
+File kata sandi yang tersimpan tidak ada. Dihentikan, tidak membuat cadangan tanpa kata sandi. Buka jadwal dan masukkan lagi kata sandinya
+Kata sandi jadwal ini disimpan di PC lain atau oleh pengguna Windows lain, atau info akun Windows berubah, jadi tidak bisa dipakai di sini. Buka jadwal dan masukkan lagi kata sandinya
+File kata sandi yang tersimpan tidak cocok dengan jadwal ini. Dihentikan, tidak membuat cadangan tanpa kata sandi. Buka jadwal dan masukkan lagi kata sandinya
+File jadwal sepertinya telah diubah. Dihentikan, tidak membuat cadangan tanpa kata sandi. Buka jadwal dan periksa
+Tidak bisa membaca file kata sandi yang tersimpan: {a0}
+Mulai cadangan ini dikunci dengan kata sandi baru. Cadangan lama dibuka dengan kata sandi lama
+Dikunci dengan kata sandi
+Pakai metode input: menyalakan IME untuk kolom ini. IME bisa menyimpan yang Anda ketik
+IME
+Baca catatan bahwa tanpa kata sandi cadangan tidak bisa diekstrak, lalu centang “Mengerti”
+Catatan keamanan
+Perlindungan real-time mati. Untuk melindungi kata sandi yang tersimpan, sebaiknya Keamanan Windows atau antivirus Anda tetap menyala.
+Jangan tampilkan lagi
+Ada debugger (alat untuk melihat isi program) yang terpasang pada program ini, jadi kata sandi jadwal tidak dibuka dan proses dihentikan. Tutup debugger lalu jalankan lagi
+Ada yang namanya sama, jadi diberi nomor ({a0})
+Beberapa item menunjuk ke data yang sama. File arsip ini tampaknya telah diubah
+Cari di dalam arsip
+Tidak bisa diperiksa: {a0}
+Tidak bisa diperiksa
+Dilewati karena hanya ada di cloud (tidak diunduh)
+Sudah punya daftar isi
+Lebih kecil dari 16KB, jadi daftar isi tidak ditambahkan
+Daftar isi tidak bisa ditambahkan ke format ini
+Daftar isi hanya bisa ditambahkan ke file ZIP, 7Z, dan RAR
+Menambahkan daftar isi ke arsip lama yang belum punya, lalu membuat ZIP baru berisi daftar isi.
+File asli tetap seperti semula, dan file baru dibuat di folder yang sama.
+Batalkan semua pilihan
+File baru: {a0}
+{a0} file dipilih
+File 7Z dan RAR diekstrak lalu dibuat ulang sebagai ZIP. Ini lebih lama, dan ukuran ZIP baru bisa berbeda dari aslinya.
+Perkiraan ukuran: file baru {a0}
+Perkiraan waktu: {a0} (tergantung PC)
+Ruang kosong yang dibutuhkan: sekitar {a0} (termasuk file sementara)
+Ruang kosong tidak cukup. Dibutuhkan {a0}, tersedia {a1}
+Ada file yang memakai kata sandi. Masukkan kata sandi untuk membuat daftar isi.
+Kata sandi yang sama dipakai untuk semua file yang memakai kata sandi. File yang tidak cocok dilewati dan Anda akan diberi tahu.
+Dalam hal ini, SHA-256 tidak dimasukkan ke daftar isi.
+Menambahkan daftar isi… {a0} file
+Menambahkan daftar isi… {a0}
+Daftar isi tidak bisa ditambahkan
+File baru: {a0} ({a1})
+File asli tidak berubah: {a0}
+Dilewati {a0}: {a1}
+Semua file asli tidak berubah
+Daftar isi ditambahkan
+Daftar isi ditambahkan ({a0}/{a1})
+Sekarang “Cari di dalam arsip” langsung membaca daftar isi file ini
+Tambahkan daftar isi…
+Menambahkan daftar isi ke arsip lama yang belum punya, dengan membuat ZIP baru berisi daftar isi di sebelahnya (file asli tetap seperti semula)
+{a0} arsip tanpa daftar isi
+Menambahkan daftar isi hanya ke file yang Anda pilih. Klik untuk membuka jendela pemilihan file
+Tambahkan daftar isi ke arsip ini…
+Membuat ZIP baru berisi daftar isi di sebelahnya. File asli tetap seperti semula
+{a0} (daftar isi).zip
+Dilewati karena hanya ada di cloud (tidak diunduh)
+Lebih kecil dari 16KB, jadi daftar isi tidak ditambahkan
+File ini memakai kata sandi. Masukkan kata sandinya
+Tidak bisa dibuka karena sedang dipakai program lain
+File asli berubah saat file baru dibuat, jadi file baru tidak disimpan. Silakan coba lagi
+Dibatalkan. File yang sedang dibuat tidak disimpan
+Tidak dikerjakan karena dibatalkan
+Sekitar {a0}
+⚠ Nilai periksa di akhir file ini tidak cocok. Daftar dan file yang sudah diekstrak tetap disimpan. Isinya mungkin berubah, silakan periksa.
+Ada yang namanya sama, jadi diberi nomor ({a0})
+⚠ File ini terputus di tengah. Hanya entri yang sudah terbaca yang ditampilkan.
+Entri terlalu banyak, jadi pemeriksaan berhenti di sini (batas {a0}). Entri sisanya belum diperiksa.
+Nilai periksa di akhir kompresi luar tidak cocok, jadi pemeriksaan tidak lolos. Isi file mungkin berubah.

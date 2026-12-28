@@ -1,0 +1,2341 @@
+Quá nhiều tệp để mở an toàn
+Giới thiệu Hamsooni Zip
+Hamsooni Zip
+Phiên bản {a0} · Bản dựng {a1}
+Lên ý tưởng và thiết kế: Wholog · Phát triển với sự hỗ trợ của Grok Bot
+Câu chuyện về cái tên ‘Hamsooni Zip’
+Hamsooni (햄순이) là tên của một chú chuột hamster thật được nuôi trong nhà. Trong tiếng Hàn, '-sooni' là đuôi tên đáng yêu, trìu mến dành cho bé gái, nên Hamsooni có nghĩa đại loại là 'cô bé hamster nhỏ'. Còn 'zip' nghe giống 'jip' (집), nghĩa là 'nhà' trong tiếng Hàn — vậy Hamsooni Zip đúng nghĩa đen là 'nhà của Hamsooni', một mái ấm để cất tệp của bạn.
+Bình thường không ghi bất kỳ nhật ký nào ra tệp.
+Chỉ lưu 1 tệp chẩn đoán khi chương trình bị treo hoặc tắt đột ngột.
+(Không có tên tệp hay đường dẫn, và không gửi qua mạng)
+⚠ Từng có tác vụ bị treo hơn 60 giây. Lưu bây giờ sẽ kèm cả thông tin lúc đó.
+Lưu thông tin chẩn đoán
+Mở thư mục chẩn đoán
+Giấy phép mã nguồn mở
+Chương trình dùng các thành phần mã nguồn mở như 7-Zip, unRAR. Mở thông báo này không ảnh hưởng chức năng hay tốc độ.
+📜 Xem giấy phép mã nguồn mở
+Hiện thông báo có sẵn trong tệp thực thi. Chưa nhấn Lưu thì không tạo tệp
+Điều khoản sử dụng
+Miễn phí, không bảo hành; phần LGPL có thể sửa và liên kết lại
+Bạn có thể lấy mã nguồn 7-Zip và công cụ liên kết lại từ trang phát hành chính thức
+Gói cửa hàng có sẵn hướng dẫn SOURCE-AVAILABILITY.txt
+Mặc định khi nén
+Tương thích tên tiếng Hàn (CP949) làm mặc định
+Khi tạo ZIP, lưu tên bằng mã cũ của Windows tiếng Hàn. Mặc định là UTF-8.
+Bật sẵn tùy chọn này trong cửa sổ nén để tên tiếng Hàn hiển thị trong thư mục nén của Windows và chương trình cũ. Chỉ nhớ trong lần chạy này.
+Văn bản này có sẵn trong tệp thực thi. Chưa nhấn Lưu thì không ghi tệp nào xuống đĩa.
+Lưu…
+Lưu nội dung thông báo thành tệp văn bản
+Đóng
+Văn bản
+Đã lưu thông báo giấy phép
+Đã lưu thông báo giấy phép mã nguồn mở của bên thứ ba.
+Không lưu được thông báo giấy phép
+Có lỗi khi đọc tệp nén này (tệp bị hỏng)
+Không bắt đầu được tác vụ: {e}
+Không bắt đầu được tác vụ
+☁ Tệp này trước đó chỉ có trên đám mây
+Khi mở, Windows (OneDrive…) đã tải tệp về máy này. Bản thân Hamsooni Zip không kết nối Internet.
+☁ Đang mở trong khi tải từ đám mây… (mạng chậm có thể lâu)
+Đang mở…
+Đang giải nén…
+Lưu tệp tự giải nén
+Lưu tệp nén
+Đang tạo tệp tự giải nén…
+Đang nén…
+Chọn thư mục để giải nén các tệp
+Không phải tệp nén hoặc định dạng không được hỗ trợ
+Không có tệp nén nào để giải nén
+Đang kiểm tra… ({idx}/{a0}) {name}
+Đang giải nén… ({idx}/{a0}) {name}
+Đang giải nén… {name}
+Đã giải nén {a1}/{a0} tệp nén
+Đã bỏ qua vì không nhập mật khẩu
+Chưa giải nén (bạn đã dừng)
+Đã hủy
+Không giải nén được (không để lại tệp nào)
+Đã xong
+Giải nén xong! 🎉
+Chỉ giải nén được một phần
+Đã kiểm tra {a0} tệp nén: {a1} ổn · {a2} có vấn đề
+Tất cả đều ổn
+Tất cả tệp nén đã kiểm tra đều có vấn đề
+Có tệp nén gặp vấn đề
+Đang quét bằng phần mềm diệt virus đã cài… (không giải nén)
+Không dùng được quét virus
+Đã dừng kiểm tra
+Không quét được
+Tệp nén có mật khẩu. Hãy mở bằng mật khẩu trước rồi quét
+Kết quả quét mã độc
+Quét bởi: {a0}
+⚠ Phần mềm diệt virus đánh dấu {a0} tệp là nguy hiểm. Đừng giải nén hay mở; nên xóa
+Đã dừng quét. Đây là kết quả đến lúc đó
+Không có tệp nào được quét
+Phần mềm diệt virus không thấy tệp nguy hiểm
+Nguy hiểm {a0} · Sạch {a1} · Bỏ qua {a2}
+Việc đánh giá do phần mềm diệt virus trên PC này thực hiện. Nếu tắt bảo vệ thời gian thực, có thể không tìm thấy gì
+Tất cả ({a0})
+Nguy hiểm ({a0})
+Bỏ qua ({a0})
+Đã sao chép danh sách
+Sao chép danh sách
+Giọng điệu
+Giọng dễ thương của Hamsooni
+Giọng bình thường
+vd: {a0}
+Theo Windows
+Sáng
+Tối
+Ngôn ngữ hệ thống (mặc định) · {a0}
+{name} (sắp có)
+Bắt đầu với Hamsooni Zip ({a0}/{a1})
+Ngôn ngữ
+Màu giao diện
+Tóm tắt điều khoản
+Miễn phí sử dụng và chia sẻ. Không quảng cáo, không mạng, không chạy nền.
+Dùng các thành phần mã nguồn mở như bộ máy 7-Zip (LGPL).
+Toàn văn điều khoản sử dụng
+Thông báo mã nguồn mở
+OK
+Tiếp
+Quay lại
+Bỏ qua
+Bỏ qua tất cả
+Bạn muốn dùng thế nào?
+Dùng đơn giản
+Chỉ hiện hai nút lớn [Nén] và [Giải nén]
+Xem chi tiết
+Hiện danh sách bên trong tệp nén và mọi tính năng
+Bạn có thể đổi bất cứ lúc nào trong menu Xem hoặc Cài đặt
+Cài đặt
+Chế độ
+Chế độ dễ
+Chế độ thường
+Chế độ chi tiết
+⚠ Hiện thêm các thiết lập chi tiết. Nếu không chắc, hãy dùng chế độ thường
+Cửa sổ nén hiện thêm thiết lập bộ máy nén, số lõi (tối đa bằng số lõi logic của PC này), exe tự giải nén và bản xem trước dòng lệnh
+Mọi chế độ đều kiểm tra an toàn như nhau
+Giao diện
+Cỡ chữ
+Nhỏ
+Vừa
+Lớn
+Mật khẩu
+Xác nhận mật khẩu hai lần
+Mặc định được bật. Nhập mật khẩu hai lần để tránh gõ nhầm. Mật khẩu chỉ hiện khi bạn giữ nút hình mắt cạnh ô nhập
+Giải nén
+Giải nén cả tệp phụ của Mac (__MACOSX, ._tên, .DS_Store)
+Hiện kết quả giải nén chi tiết
+Sau khi giải nén, hiện thành công, lỗi hoặc bỏ qua của từng tệp kèm lý do.
+Hỏi có chuyển tệp nén đã giải nén xong vào Thùng rác không
+Chỉ hỏi khi mọi tệp đều được giải nén không lỗi.\nTệp được chuyển vào Thùng rác, không xóa hẳn (cả mọi phần chia nhỏ).\nKhông hỏi trên ổ không có Thùng rác.
+Mở thư mục sau khi giải nén
+Mặc định được bật.\nSau khi giải nén xong, thư mục sẽ mở trong File Explorer.\nNếu giải nén nhiều tệp cùng lúc, chỉ mở một cửa sổ.\nTắt nếu bạn không muốn vậy (trong cửa sổ kết quả vẫn dùng được “Mở thư mục”)
+Nén
+Kiểm tra sau khi nén
+Giải nén thử toàn bộ tệp mới và tính SHA-256. Với ZIP mất thêm vài giây mỗi GB.
+⏰ Nén theo lịch
+Nén theo lịch…
+{a0} lịch
+Thông báo cả khi lịch thành công
+Mặc định là tắt. Thông báo khi thất bại hiện.
+Giọng Hamsooni
+Khi bật, lúc chờ và lúc xong dùng giọng Hamsooni. Cảnh báo, xác nhận và lỗi dùng lời bình thường.
+Gợi ý tên
+Hiện “Tên này thì sao?” khi nén
+Dọn tệp nén
+Chặn xóa trong thư mục NAS/máy chủ
+Khi bật, tệp nén trong thư mục NAS/máy chủ chỉ được tìm và xem. Khi tắt, mỗi lần xóa phải qua bước xác nhận xóa vĩnh viễn.
+Điều chỉnh chi tiết thêm
+Chương trình đã lưu theo loại tệp
+Việc này không thay đổi ứng dụng mặc định của Windows. Không dùng tùy chọn “Luôn dùng ứng dụng này”.
+Không có
+Xóa loại này
+Xóa tất cả chương trình đã lưu theo loại
+Trợ giúp
+Lịch sử cập nhật
+Xem trước thông tin chẩn đoán
+Không có tên tệp, đường dẫn, tên người dùng hay tên máy. Tệp chẩn đoán chỉ nhận qua email.
+Lưu
+Hủy
+Đã lưu thông tin chẩn đoán
+Không thể lưu thông tin chẩn đoán
+Không rõ
+\n[Màn hình]\nTỷ lệ: {a0}% / Màn hình: {scr}\n
+Khuyên dùng
+Giữ nguyên các tệp đã nén sẵn
+Tệp không nhỏ hơn được như ảnh, video, tệp nén sẽ được thêm mà không nén, nên nhanh hơn.
+Dùng nhiều nhân
+Nén nhiều tệp cùng lúc khi tạo ZIP/7Z. Tắt để chỉ dùng một nhân.
+{a0} lõi đã đặt trong chế độ chi tiết sẽ thay đổi.
+Đổi
+Giữ lại
+Tự động ({a0})
+Tự chọn
+{a0}
+Dùng vân tay để biết tệp đã bị thay đổi hay chưa.
+Biên nhận là gì
+Biên nhận là tờ ghi vân tay (SHA-256) của tệp nén.
+Chỉ cần một ký tự trong tệp thay đổi, vân tay cũng đổi hoàn toàn.
+Biên nhận được lưu ở chế độ chỉ đọc.
+Nếu cất biên nhận ở chỗ khác với tệp nén (thư hoặc điện thoại), bạn cũng biết khi cả hai bị đổi tráo.
+Cách kiểm tra
+Khi kiểm tra, tệp được đọc lại từ đầu, tính vân tay mới và so với biên nhận.
+Nếu trùng, đó đúng là lúc mới tạo.
+Cách dùng
+Kéo thả biên nhận lưu trữ cùng với tệp lưu trữ.
+Hoặc mở tệp lưu trữ trước, rồi kéo thả biên nhận lưu trữ.
+Nếu chỉ thả biên nhận lưu trữ, chương trình tìm tệp trùng tên trong cùng thư mục.
+Ví dụ) Khi phát hành
+Khi phát hành chương trình, hãy đăng tệp nén và biên nhận cùng nhau ở nơi đăng đầu tiên.
+Nếu ai đó sao chép rồi cài virus hoặc sửa nội dung, vân tay sẽ đổi dù dung lượng vẫn giống.
+Người nhận kiểm tra bằng biên nhận ở nơi đăng đầu tiên thì biết là đã bị sửa.
+Lưu ý
+Hãy lấy biên nhận ở nơi đăng đầu tiên. Biên nhận ở nơi sao chép có thể đã bị sửa cho khớp với tệp bị làm giả.
+Biên nhận cho biết đã có thay đổi, nhưng không chặn được việc thay đổi.
+Vân tay trùng nghĩa là vẫn như lúc tạo. Không có nghĩa tệp gốc là an toàn.
+Khớp với biên nhận lưu trữ
+Không có tệp nén cạnh biên nhận lưu trữ
+Không đọc được biên nhận lưu trữ này
+Không đối chiếu được với biên nhận lưu trữ
+Biên nhận lưu trữ
+Tạo “tên.receipt.txt” cạnh tệp nén: thời điểm, kích thước, SHA-256, định dạng và số lượng. Không ghi tên PC, đường dẫn đầy đủ hay mật khẩu. Đây là ghi chép cá nhân
+Không tạo
+Chỉ tóm tắt
+Kèm danh sách tệp
+Kèm SHA-256 từng tệp (chậm hơn)
+Vì có mật khẩu, biên nhận lưu trữ chỉ có phần tóm tắt (danh sách tệp và SHA-256 từng tệp bị chặn)
+Tệp nén có mật khẩu chỉ có biên nhận tóm tắt
+⚠ Biên nhận lưu trữ ghi nguyên tên tệp. Đừng gửi kèm cùng tệp nén
+Ghi chi tiết vào biên nhận lưu trữ của tệp nén có mật khẩu?
+Biên nhận lưu trữ là tệp văn bản ai cũng đọc được mà không cần mật khẩu.
+Chỉ cần tên tệp hoặc SHA-256 từng tệp cũng đoán được bên trong có gì.
+Đừng gửi biên nhận lưu trữ cùng với tệp nén.
+Vẫn ghi
+Xóa thông tin tệp nén
+Khi bật, chọn mục cần xóa: tệp phụ, thời gian, chú thích, vị trí ảnh.
+Trợ giúp: Xóa thông tin tệp nén
+Bỏ tệp phụ
+Không thêm các tệp tự sinh như Thumbs.db, desktop.ini, ~$, .~lock#.
+Giảm thông tin thời gian
+Chỉ lưu thời gian sửa; không lưu thời gian mở, tạo hay múi giờ.
+Xóa chú thích và thông tin kèm
+Khi thêm tệp, chú thích cũ của tệp nén (người tạo, tên PC…) bị xóa.
+Xóa vị trí ảnh (GPS)
+Chỉ xóa vị trí trong bản sao JPEG/PNG đưa vào tệp nén; ảnh gốc giữ nguyên.
+Tinh chỉnh tìm kiếm
+Tăng các giá trị này có thể lâu hơn hoặc làm chậm máy tính và mạng.
+Có thể mất nhiều thời gian
+Độ sâu thư mục
+Số tệp nén tối đa
+Tốc độ đọc mạng
+Chậm
+Giới hạn thời gian mỗi tệp
+giây
+Mặc định
+Chế độ Thường và Dễ dùng giá trị mặc định (độ sâu 4 · 5.000 · chậm · 2 giây).
+Chế độ Thường và Dễ dùng giá trị mặc định
+Giới hạn bộ nhớ 7Z
+Tự động (phù hợp PC này)
+Nếu đặt quá thấp, việc nén có thể thất bại hoặc rất chậm
+Xác nhận giải nén: tệp lớn
+Nếu một tệp lớn bằng hoặc hơn mức này, sẽ hỏi trước khi giải nén
+Xác nhận giải nén: nhiều tệp
+tệp
+Nếu số tệp nhiều hơn mức này, sẽ hỏi trước khi giải nén
+Thông báo xong khi cửa sổ ở phía sau
+chỉ với việc kéo dài ít nhất
+Nếu cửa sổ ở phía trước, hoặc việc ngắn hơn, sẽ không hiện gì. Không có tiến trình nào ở lại.
+Số cửa sổ xem trước tối đa
+cửa sổ
+Mặc định là 4. Tăng lên có thể dùng thêm bộ nhớ. Bộ nhớ PC này: {a0} GB.
+Cảnh video: hỏi từ dung lượng
+Cảnh video: thời gian chờ
+Thời gian chờ Windows tạo cảnh. Mặc định 3 giây, tối đa 60 giây.
+Chờ lâu hơn mặc định (3 giây) có thể làm xem trước chậm hơn.
+Trợ giúp xem trước tài liệu
+Xem trước tài liệu trong cửa sổ riêng
+Chỉ tải chương trình xem trước đã cài trong tiến trình riêng. Không mở tài liệu macro hoặc tập tin chạy được. Nếu không có chương trình thì sẽ có thông báo.
+Thông báo khi nén theo lịch thành công
+Các tùy chỉnh chi tiết bạn đã đổi vẫn được lưu. Hiện tại chương trình dùng giá trị mặc định.
+Các tùy chỉnh chi tiết hiện dùng giá trị mặc định.
+Để dùng lại, hãy chuyển sang chế độ chi tiết.
+{a0}: {a1} (mặc định: {a2})
+Bật
+Tắt
+Tự động
+🔒 Đang khóa (khóa cài đặt)
+Đang kiểm tra tệp nén mới…
+Đang tính SHA-256…
+Đang chuyển sang USB…
+Đang lưu…
+Tiếp tục
+Tạm dừng
+Tạm dừng công việc rồi tiếp tục sau. Dừng ở điểm an toàn kế tiếp, ví dụ giữa hai tệp
+{a0} · {a1} · {a2} mục · kích thước {a3}
+Đã chọn {a0}
+Sẵn sàng 🐹
+Khôi phục
+Xem và sao chép SHA-256 của tệp mới
+Chi tiết
+Hiện trong Explorer
+Chuyển tệp nén đã giải nén (cả {a0} phần) vào Thùng rác?
+Chuyển tệp nén đã giải nén vào Thùng rác?
+🗑 Vào Thùng rác
+Nếu người nhận ra cùng giá trị thì tệp không bị thay đổi trên đường.
+Sao chép
+Sao chép tất cả
+Đã chuyển vào Thùng rác
+{a0} tệp nén · Muốn hoàn tác, hãy khôi phục từ Thùng rác
+Đã chuyển {a0} tệp vào Thùng rác; các tệp dưới đây vẫn giữ nguyên
+Không chuyển được vào Thùng rác
+Mở thư mục
+Xóa
+Không thể so sánh tệp nén bị mã hóa cả tên tệp
+Đã dừng
+Không so sánh được
+Không kiểm tra được nội dung: {a0}
+1/2 Đang đọc danh sách trái
+2/2 Đang đọc danh sách phải
+Đang đối chiếu danh sách
+Đã qua {a0}
+So sánh hai tệp nén
+Trái: {a0}
+Phải: {a0}
+Mở thư mục trong Explorer
+Mở thư mục chứa tệp nén này trong File Explorer và chọn tệp nén
+Vị trí: {a0}
+Đang đọc hai danh sách… (không giải nén)
+Chỉ bên trái {a0} · Chỉ bên phải {a1} · Khác {a2} · Chưa kiểm {a3} · Giống {a4}
+Đang so sánh nội dung trong bộ nhớ… (không ghi ra đĩa)
+Có điểm khác nhau
+Có tệp chưa kiểm tra được nội dung
+Sai mật khẩu. Hãy nhập lại
+Có tệp được đặt mật khẩu. Hãy nhập mật khẩu (chỉ dùng cho lần kiểm tra này, không lưu)
+Chỉ bên trái
+Chỉ bên phải
+Nội dung khác nhau
+Cùng kích thước (chưa kiểm nội dung)
+Giống nhau
+Kiểm tra nội dung ({a0})
+Chỉ giải nén trong bộ nhớ các tệp chưa kiểm và so sánh SHA-256. Không ghi gì ra đĩa.
+Dừng
+Lưu kết quả…
+Lưu kết quả so sánh
+Kết quả so sánh
+Đã lưu: {a0}
+Không lưu được: {a0}
+Trái {a0} · Phải {a1}
+Chỉ khác ngày
+Đến vị trí
+Xem ở bên trái
+Xem ở bên phải
+Mở tệp nén này, đến thư mục chứa tệp này và chọn nó
+Bạn muốn xem bên nào?
+khoảng {a0} phần
+Có rất nhiều tệp hoặc có tệp chỉ nằm trên đám mây nên chỉ ước tính theo loại tệp (±30%)
+Ước tính bằng cách nén thử một phần vài tệp lớn. Kích thước thực có thể chênh lệch đôi chút
+Có lẽ không vừa một email (mảnh {a0} MB). Hãy chia nhỏ bằng “📮 Sẵn sàng gửi”
+Ảnh, video và tệp nén đã được nén sẵn nên hầu như không nhỏ đi
+Chuyển định dạng
+Tùy chọn nén
+💡 Gợi ý của Hamsooni
+Mở khung 💡
+🛠 {first} → exe tự giải nén
+🔁 {first} → chuyển sang định dạng khác
+Tệp gốc giữ nguyên, tạo một tệp mới riêng
+📦 Nén {first}
+📦 Nén {first} và {a0} mục khác
+Vị trí gốc: {a0}
+Tên này thì sao?
+Chỉ dựa trên tên, loại và ngày của tệp. Bấm lần nữa để quay lại tên ban đầu.
+…và {a0} tệp khác
+🛠 Có thư mục phát triển: {a0}
+Bỏ qua các thư mục này (nhỏ và nhanh hơn)
+Các thư mục như node_modules, target có thể tạo lại. .git chứa lịch sử thay đổi, hãy giữ nếu cần.
+Có quá nhiều thư mục nên chỉ kiểm tra một phần
+📮 Sẵn sàng gửi
+Đặt cùng lúc ZIP mở được ở mọi nơi (Deflate) + xóa thông tin tệp nén + chia nhỏ để gửi email
+Định dạng
+ZIP (mở được ở mọi nơi)
+7Z (nhỏ hơn)
+🔒 7Z mật khẩu + ẩn tên
+Chế độ bảo mật 7Z: 7Z + mật khẩu AES-256 + mã hóa tên tệp
+TAR (chỉ gom lại)
+Họ TAR
+Zstd (nhanh và nhỏ)
+Deflate (mở được ở mọi nơi)
+Chỉ lưu (không nén)
+Phương thức
+Nhanh
+Tối đa
+Mức
+ℹ Zstd có thể không mở được bằng trình giải nén của Windows. Để mở mọi nơi hãy chọn Deflate
+Đặt mật khẩu
+Xác nhận mật khẩu
+Nhập lại
+Hãy nhập mật khẩu hoặc tắt 'Đặt mật khẩu'
+Hai mật khẩu không khớp. Hãy kiểm tra lại
+Mật khẩu này có ký tự mà ứng dụng khác không đọc được (emoji…). Nên dùng 7Z.
+Trợ giúp: mật khẩu và chế độ bảo mật
+ZIP vẫn để lộ tên tệp dù có mật khẩu. Muốn ẩn cả tên, hãy dùng “🔒 7Z mật khẩu + ẩn tên”.
+Cho phép mở cả trong File Explorer của Windows (mật khẩu kiểu cũ)
+⚠ Mật khẩu kiểu cũ yếu hơn AES-256 rất nhiều và dễ bị bẻ khóa. Đừng dùng cho tệp quan trọng.
+Chia nhỏ
+Không chia
+Cho email (mảnh {a0} MB)
+Mỗi mảnh là một email. Kích thước mảnh theo dịch vụ email
+USB định dạng FAT32 không chứa được tệp từ 4 GB trở lên, nên mỗi mảnh là 4095 MB
+Tùy chỉnh
+Dịch vụ email
+Email giới hạn đính kèm 10 MB (mảnh 9 MB)
+Dành cho dịch vụ email chuyển tệp trên 10 MB thành tệp đính kèm dung lượng lớn (liên kết). Mảnh được làm 9 MB để gửi như đính kèm thường
+Gmail / Outlook (mảnh 13 MB)
+Khi gửi, email làm tệp đính kèm to lên khoảng 1,37 lần.\nOutlook thường là 20 MB, Gmail thường là 25 MB, nên mỗi mảnh là 13 MB để vừa cả hai
+ℹ Họ TAR phổ biến trên Linux và Mac, không hỗ trợ mật khẩu (cần mật khẩu thì dùng ZIP/7Z)
+Ẩn cả tên tệp (không có mật khẩu thì không xem được danh sách)
+Thêm
+Tạo exe tự giải nén
+Tạo exe tự giải nén (người nhận nhấp đúp là giải nén, không cần chương trình · tăng khoảng 10 MB)
+Nếu gửi tệp tự giải nén, PC của người nhận có thể hiện cảnh báo. Hãy báo trước cho người nhận khi gửi.
+Gmail và nhiều dịch vụ email khác chặn exe và tệp nén có chứa exe.
+Tương thích tên tiếng Hàn (cho thư mục nén của Windows và chương trình cũ, CP949)
+Mặc định là UTF-8. Khi bật, tên được lưu bằng mã cũ của Windows tiếng Hàn (CP949) để tiếng Hàn hiển thị trong thư mục nén của Explorer. Mục có ký tự không lưu được sẽ giữ UTF-8 và được thông báo.
+Thêm ngày hôm nay vào tên (vd: {a0})
+Nén liền khối (cả thảy một khối → nhỏ hơn nhưng giải nén một phần chậm hơn)
+Thiết lập chi tiết
+🔓 Mật khẩu kiểu cũ · mở được cả trong File Explorer của Windows
+🔒 AES-256 · Quên mật khẩu thì không lấy lại được
+✂ Khi chia nhỏ, trong lúc tạo sẽ tạm dùng thêm dung lượng đĩa bằng cỡ tệp nén
+Hãy nhập kích thước phần (MB) từ 1 trở lên
+Bắt đầu chuyển đổi (chọn nơi lưu)
+Bắt đầu chuyển đổi
+Bắt đầu nén (chọn nơi lưu)
+Bắt đầu nén
+Bộ máy nén: {a0}
+Kích thước từ điển: tối đa {a0} (tự chọn theo dung lượng dữ liệu và bộ nhớ của PC này)
+Cùng thiết lập dưới dạng dòng lệnh (không kèm mật khẩu; sẽ hỏi khi chạy)
+Đang tìm nội dung…
+Đã dừng tìm nội dung giữa chừng
+Đã bỏ qua {a0} tài liệu có mật khẩu khi tìm nội dung
+Đã bỏ qua {a0} tài liệu quá lớn khi tìm nội dung
+Mật khẩu tài liệu không đúng. Hãy nhập lại
+Đã tìm thấy trong tài liệu này
+Không có nội dung cần tìm trong tài liệu này
+Tìm trong tài liệu có mật khẩu
+Các tài liệu này đã bị bỏ qua khi tìm theo nội dung. Chọn một tài liệu và nhập mật khẩu của nó để chỉ tìm trong đó
+Mật khẩu chỉ dùng cho tài liệu đã chọn và được xóa khỏi bộ nhớ sau đó.\nKhông lưu hay ghi lại và không tạo tệp tạm.\nMục bị khóa bằng mật khẩu tệp nén và tài liệu HWP (đặc tả công khai không có cách mở khóa) không có trong danh sách này
+Tìm
+Số lõi dùng để nén
+Càng nhiều lõi càng nhanh, nhưng PC có thể chậm đi khi nén. Tệp kết quả giống nhau dù dùng bao nhiêu lõi
+/ {a0}
+Thử nghiệm
+Cài đặt ghi {a0}, nhưng chế độ này chỉ dùng tối đa 32
+PC này: {a0} lõi logic
+(chế độ thường tối đa 32, nhiều hơn thì dùng chế độ chi tiết)
+🔒 Cần mật khẩu
+Tệp nén này cần mật khẩu để xem danh sách
+Cần mật khẩu để giải nén
+Tác vụ này cần mật khẩu của tệp nén
+Sai mật khẩu. Hãy nhập lại
+Mật khẩu đã nhập trước đó không mở được tệp này
+Không lưu mật khẩu, chỉ giữ trong bộ nhớ trong lần chạy này rồi xóa
+Dùng mật khẩu này cho {a0} tệp nén còn lại
+Tác vụ kết thúc mà không có kết quả
+Tác vụ kết thúc bất ngờ
+Vui lòng thử lại (đã lưu bản chẩn đoán)
+Ổn · {a0} tệp
+⚠ Tệp này dùng mã hóa cũ, yếu (ZipCrypto…). Giải nén được nhưng không an toàn; khi nén lại hãy dùng AES-256
+Không tính được SHA-256
+📦 Đây là tệp tự giải nén
+Nhấn '📤 Giải nén' để giải nén cạnh tệp này. Qua cùng bước kiểm tra an toàn như mọi tệp nén (đường dẫn nguy hiểm, bom nén). Tệp lớn hơn vì có kèm Hamsooni Zip
+Hãy thử "🔧 Sửa ZIP…" để chép các mục còn cứu được sang tệp mới (tệp gốc giữ nguyên).
+Không mở được
+⚠ Phần mềm diệt virus coi {a0} tệp là nguy hiểm và đã chặn mở: {a1}
+☁ Đã giải nén vào thư mục đồng bộ {a0}. Nhiều tệp có thể đồng bộ lâu và cũng sẽ lên đám mây và các thiết bị khác.
+Đã đánh dấu tệp giải nén là tải từ Internet (Windows sẽ kiểm tra lại trước khi mở)
+Không giải nén được
+Không nén được (không để lại tệp nào)
+Không nén được
+Có thể còn sót một tệp tạm. Tệp sẽ được xóa khi ổ được cắm lại.
+{a0} tệp · {a1} → {a2} ({a3}%)
+🔗 Đã bỏ qua {a0} liên kết, không đi theo
+⚠ Đã tạo mà bỏ {a0} tệp không mở được
+🛠 Đã bỏ qua {a0} thư mục phát triển: {a1}
+📋 Đã tạo biên nhận lưu trữ: {a0}
+Không tạo được biên nhận lưu trữ: {a0}
+🔒 Đã khóa bằng mật khẩu kiểu cũ. Mở được cả trong File Explorer của Windows nhưng yếu hơn AES-256 rất nhiều
+🔒 Đã mã hóa AES-256. Quên mật khẩu thì không lấy lại được
+Không cần chia: đã tạo thành một tệp duy nhất.
+Thực tế đã chia thành {a0} mảnh. Tức là {a0} email.
+Thực tế đã chia thành {a0} mảnh.
+✂ Đã chia thành {a0} phần (.z01, .z02 … cuối cùng là .zip). Để các phần chung một thư mục và mở phần bất kỳ
+✂ Đã chia thành {a0} phần (đuôi .001, .002 …). Chỉ cần mở phần đầu tiên
+Một số tên ({a0}) không lưu được bằng mã cũ tiếng Hàn (CP949) nên đã lưu UTF-8. Có thể bị lỗi chữ trong thư mục nén của Windows
+Zstd có thể không mở được bằng trình giải nén của Windows. Nếu cần mở ở mọi nơi, hãy nén bằng “Deflate (mở được ở mọi nơi)”
+{a0} tệp đã nén sẵn như ảnh, video được giữ nguyên, không nén lại.
+Có nhiều tệp nhỏ nên đã đóng gói theo cách giúp tệp nén nhỏ hơn
+Đã chia thành nhiều khối để nhiều lõi cùng nén nhanh
+Nén xong! 🎉
+✅ Kiểm tra đạt: đã giải nén thử trọn vẹn {a0} tệp
+Đã nén nhưng kiểm tra phát hiện lỗi
+⚠ Kiểm tra thất bại: {a0}
+Tệp vẫn được giữ lại. Đừng tin dùng tệp này, hãy nén lại. Có thể do lỗi ổ đĩa hoặc bộ nhớ.
+Đã dừng kiểm tra. Tệp nén đã được tạo đầy đủ.
+🗑 Xóa thông tin tệp nén
+✔ Thời gian: chỉ lưu thời gian sửa; không có thời gian mở/tạo, múi giờ.
+✔ Thời gian: tệp mới thêm chỉ có thời gian sửa (không có thời gian mở, thời gian tạo hay múi giờ).
+✔ Đã bỏ {a0} tệp phụ (Thumbs.db, desktop.ini, tệp tạm ~$…)
+✔ Đã xóa chú thích gốc của tệp nén
+✔ Đã xóa vị trí (GPS) khỏi {a0} ảnh (ảnh gốc giữ nguyên)
+{a0} ảnh định dạng HEIC, WebP, RAW…
+{a0} ảnh lớn hơn 64 MB
+{a0} ảnh không thể sửa an toàn
+⚠ Không xóa được vị trí của {a0} ảnh — đã thêm nguyên trạng ({a1})
+⚠ {a0} ảnh có vị trí được thêm nguyên trạng (chưa chọn xóa vị trí ảnh)
+Không kiểm tra được vị trí của {a0} ảnh
+tệp phụ
+thông tin thời gian
+chú thích
+vị trí ảnh
+Không chọn, giữ nguyên: {a0}
+Thông tin bên trong tệp (tác giả tài liệu, vị trí video…) không bị xóa. {a0} tài liệu, PDF, video… chưa được kiểm tra
+Thông tin khác trong tệp, như tác giả tài liệu hay vị trí video, không bị xóa.
+Đang đối chiếu với biên nhận lưu trữ…
+So sánh với tệp nào?
+Không tìm thấy tệp nén cạnh biên nhận lưu trữ. Nếu đã đổi tên hoặc chuyển chỗ, hãy tự chọn.
+Có {a0} phần. Hãy chọn cả {a0} phần cùng lúc (so theo thứ tự tên).
+Chọn tệp…
+Số tệp đã chọn khác số phần
+Cần chọn đủ {a0} phần mới so được (đã chọn {a1})
+Tệp nén bên cạnh giống như lúc tạo biên nhận lưu trữ
+Công việc đã xong
+Mất {a0} giây
+Có vẻ USB đã bị rút. Hãy cắm lại rồi thử lại.
+Có vẻ ổ nguồn (USB) đã bị rút. Hãy cắm lại rồi thử lại.
+Có vẻ ổ lưu (USB) đã bị rút. Hãy cắm lại rồi thử lại.
+Không đọc hoặc ghi được tệp. Hãy thử lại; nếu vẫn bị, hãy gửi bản ghi trong ℹ Thông tin → thư mục chẩn đoán
+Không đọc hoặc ghi được tệp. Đã lưu bản ghi chẩn đoán để tìm nguyên nhân (ℹ Giới thiệu → Mở thư mục chẩn đoán).
+Đã lưu bản chẩn đoán để tìm nguyên nhân (ℹ Giới thiệu → Mở thư mục chẩn đoán). Không chứa tên tệp
+Vị trí lưu có thể không đủ dung lượng trống
+Kích thước gốc: {a0} · Dung lượng trống: {a1}
+Nén thường làm nhỏ hơn, nhưng nếu hết chỗ sẽ dừng lại và xóa tệp đang tạo dở.
+Vẫn nén
+Ổ đĩa này chỉ chứa được mỗi tệp tối đa 4 GB
+Đây là ổ FAT32 như trên USB. Chia thành từng phần 4 GB thì sẽ chứa được.
+Chia thành từng phần 4 GB
+Sẽ chia thành tối đa {a0} phần ({a0} email). Số thực tế sẽ báo sau khi xong.
+Sẽ chia thành từng phần {a0} MB. Số thực tế sẽ báo sau khi xong.
+Có thể không vừa trong một email (mảnh {a0} MB)
+Chia nhỏ
+Bạn muốn làm gì?
+📦 Nén
+Chọn tệp và gộp thành một tệp nén
+📂 Giải nén
+Chọn tệp nén và giải nén ngay cạnh tệp gốc
+Để nén một thư mục, hãy bấm vào đây
+Bạn cũng có thể kéo thả vào đây
+Với tệp nén sẽ hỏi giải nén hay nén; tệp và thư mục khác sẽ được nén
+Kết quả được lưu cạnh tệp gốc. Tệp gốc vẫn giữ nguyên.
+Chuyển sang chế độ thường
+Chọn tệp để nén
+Chọn thư mục để nén
+Chọn tệp nén để giải nén
+Tất cả tệp nén
+Tất cả tệp
+Bạn muốn làm gì?
+{a0} tệp nén
+Khi giải nén, tệp sẽ được đặt gọn cạnh tệp gốc. Tệp gốc vẫn giữ nguyên.
+Giải nén tất cả
+Tạo tệp nén mới
+Nén
+{name} và {a0} mục khác
+Cạnh tệp gốc
+Màn hình nền (không thể lưu cạnh tệp gốc)
+Vị trí lưu: {a0}
+Tạo theo định dạng nào?
+ZIP (mở được trên mọi PC)
+7Z (nhỏ hơn)
+Windows 11 phiên bản gần đây có thể mở 7Z không mật khẩu trong Explorer. Windows cũ hơn hoặc 7Z có mật khẩu cần chương trình nén. Nếu không chắc, hãy chọn ZIP.
+Tôi sẽ gửi qua email
+Nếu không vừa một email, tôi sẽ hỏi có chia nhỏ không.
+Vui lòng kiểm tra
+Chưa nén
+Giải nén gọn cạnh tệp nén (không tạo thư mục lồng hai lớp; nếu trùng tên sẽ thêm (2))
+Giải nén ngay
+Mở ra xem
+Đang tính…
+Còn khoảng {a0} giây
+Còn khoảng {a0} phút
+Còn khoảng {a0} giờ
+📮 Gửi qua email
+📦 Tiết kiệm dung lượng
+⚡ Nhanh
+💾 Cho USB
+ZIP Deflate chia mảnh {a0} MB và xóa thông tin tệp nén.\nMỗi mảnh là một email.\nNgười nhận cần chương trình nén để mở các mảnh đã chia
+Tạo 7Z nén tối đa. Ảnh, video và tệp nén đã được nén sẵn nên dung lượng có thể gần như không đổi
+7Z nén tối đa để rất nhỏ. Mất thêm thời gian
+Làm ZIP ở mức nhanh thì xong sớm. Kích thước lớn hơn một chút
+ZIP mở được ở mọi nơi; nếu quá 4 GB sẽ chia thành phần 4 GB để vừa USB FAT32
+Nhiều tệp đã nén sẵn nên lần này gần như không nhỏ đi
+Nhanh và giảm khá nhỏ
+Vì dùng Zstd, trình giải nén có sẵn của Windows có thể không mở được
+ZIP đã chia nhỏ không mở được bằng tính năng giải nén có sẵn của Windows. Người nhận cần có chương trình nén
+ZIP có mật khẩu AES-256 không mở được bằng tính năng giải nén có sẵn của Windows. Người nhận cần có chương trình nén
+Mã hóa nội dung bằng mật khẩu AES-256
+Mở được trên mọi PC
+Có thể đặt mật khẩu AES-256
+Lớn hơn 7Z một chút
+Tên tệp vẫn thấy được dù đã đặt mật khẩu
+Thường giảm kích thước nhiều
+Mật khẩu AES-256 có thể ẩn cả tên tệp
+PC người nhận cần có chương trình mở được 7Z
+Mất nhiều thời gian hơn để tạo
+Phổ biến trên Linux và Mac, giữ nguyên quyền tệp
+Không thể đặt mật khẩu
+Có thể lạ với người chỉ dùng Windows
+Nhiều tệp đã nén sẵn (ảnh, video, tệp nén) nên gần như không nhỏ đi. Nên chọn “⚡ Nhanh” để tiết kiệm thời gian
+Đủ nhỏ để gửi một email. Có thể gửi ZIP như vậy
+Để gửi, chọn “📮 Gửi qua email”; để lưu trữ, chọn “📦 Tiết kiệm dung lượng”
+Đang ước tính kích thước. Gợi ý có thể thay đổi sau ít phút
+Quá 4 GB. Nếu chép vào USB FAT32, hãy bấm “💾 Cho USB”
+Thu gọn
+Gợi ý của Hamsooni 💡
+Thu gọn khung 💡
+Định dạng đang chọn: {a0}
+Chọn theo mục đích
+Có thể đổi các giá trị bên trái bất cứ lúc nào. Kiểm tra an toàn vẫn giữ nguyên
+Giờ {n} phần mở rộng sẽ mở bằng Hamsooni Zip
+Đã bật liên kết tệp
+Windows đã mở {n} định dạng. Bạn có thể chọn Hamsooni Zip trong Cài đặt › Ứng dụng mặc định
+Ngôn ngữ, liên kết tệp, menu chuột phải và tệp của bạn giữ nguyên
+Ngôn ngữ, liên kết tệp và menu chuột phải không đổi
+Tệp của bạn, liên kết tệp và menu chuột phải giữ nguyên. Lần sau sẽ bắt đầu như lần đầu
+Liên kết · chuột phải
+Hãy cài đặt trước bằng “Cài đặt tất cả”
+Chỉ bật được nén theo lịch sau khi cài bằng “Cài đặt tất cả”
+Có thể dùng nén theo lịch sau khi cài bằng “Cài đặt tất cả” (ℹ Thông tin)
+Bản này đang chạy mà chưa cài đặt nên không tạo được lịch mới. Hãy cài đặt trước bằng “Cài đặt tất cả”
+Lịch hoạt động vì Trình lập lịch tác vụ gọi chương trình này đúng giờ.\nNếu exe chưa cài bị di chuyển hoặc xóa, lịch sẽ dừng âm thầm, nên chỉ tạo được khi có bản đã cài.\nHãy bấm “Cài đặt tất cả” (hoặc cài chương trình trong cài đặt tùy chọn) ở cửa sổ “ℹ Giới thiệu”.\nLịch đã có vẫn xem và xóa được
+Liên kết & cài đặt
+Xem lại hướng dẫn lần đầu
+Tùy chọn cài đặt & liên kết (cửa sổ Giới thiệu)
+Mở các định dạng này bằng Hamsooni Zip
+Các định dạng Windows đã mở được có thể chọn trong Cài đặt › Ứng dụng mặc định
+Nhập liên kết từ chương trình nén khác
+Không có định dạng nào gắn với chương trình khác
+Đã chọn {n} nhóm
+⚠ Chế độ di động: di chuyển exe sẽ làm mất liên kết
+Không thể thay đổi liên kết tệp
+Tùy chọn cài đặt
+Liên kết tệp mặc định tắt. Mọi mục đã bật đều có thể hoàn tác bằng Gỡ bỏ hoàn toàn (không cần quyền quản trị).
+Cài đặt đầy đủ
+Cài đặt tùy chọn
+Không cài (di động)
+Bật menu chuột phải của Explorer, lối tắt màn hình nền và cài chương trình (chép vào thư mục cố định + đăng ký ứng dụng).
+Cài đặt tất cả
+Chỉ chọn những mục cần.
+Menu chuột phải của Explorer
+Lối tắt trên màn hình nền
+Cài chương trình (chép vào thư mục cố định + đăng ký ứng dụng)
+Áp dụng mục đã chọn
+Dùng riêng tệp thực thi này, không cài đặt. Nếu muốn, có thể chỉ thêm lối tắt hoặc menu chuột phải trỏ tới exe này.
+Exe di động không thể thêm vào menu mới của Windows 11 (màn hình đầu). Menu chuột phải nằm trong "Hiển thị thêm tùy chọn".
+Chỉ tạo lối tắt
+Chỉ bật menu chuột phải
+Đã cài chương trình
+Chưa cài chương trình
+Không có lối tắt
+Có lối tắt
+Chuột phải: bật
+Chuột phải: tắt
+Hiện tại: {inst} · {sc} · {cx}
+Thêm vào menu mới của Windows 11 (màn hình đầu)
+Ghi đè bản đã cài
+🗑 Gỡ bỏ hoàn toàn…
+Xóa lối tắt, mục khởi động, liên kết, menu chuột phải, thư mục tạm và bản đã cài nếu có
+Tùy chọn khác
+Mở cửa sổ Hamsooni Zip mỗi khi bật Windows
+⚠ Khi bật, cửa sổ sẽ mở mỗi lần đăng nhập. Bình thường hãy tắt (dù bật cũng không chạy nền)
+Hamsooni Zip hiện nằm trong thư mục “Tải xuống”. Thư mục này dễ bị dọn nhầm, nên mục khởi động có thể trỏ tới nơi không còn. Hãy cài bằng “Cài đặt tất cả” hoặc chuyển sang thư mục khác rồi hãy bật
+Hamsooni Zip hiện nằm trong thư mục tạm. Windows hoặc công cụ dọn dẹp có thể xóa sạch thư mục này, nên mục khởi động có thể trỏ tới nơi không còn. Hãy cài bằng "Cài đặt tất cả" hoặc chuyển sang thư mục khác rồi hãy bật
+📎 Mở tệp ZIP·7Z·RAR… bằng Hamsooni Zip
+Mặc định tắt. Chỉ thay đổi cài đặt của tài khoản người dùng này (không cần quyền quản trị).
+📎 Đã liên kết {a0} định dạng
+Mở cài đặt Ứng dụng mặc định
+Hủy liên kết (khôi phục)
+Để mở cả .zip bằng Hamsooni Zip: chọn Hamsooni Zip trong Ứng dụng mặc định, hoặc nhấp chuột phải vào tệp › Mở bằng › Chọn ứng dụng khác › Hamsooni Zip › “Luôn luôn”
+Cửa sổ đang chạy này vẫn giữ nguyên. Bản đã cài mở được từ tìm kiếm menu Start hoặc lối tắt
+Đã áp dụng! 🎉
+Giữ bản di động
+Không cài được
+Hamsooni Zip này ({a0}) mới hơn bản đã cài ({a1}). Thay bản đã cài bằng bản này? Cài đặt, liên kết tệp và menu vẫn giữ nguyên.
+Hamsooni Zip này ({a0}) cũ hơn bản đã cài ({a1}). Bản đã cài được giữ nguyên.
+Cập nhật
+Để sau
+Chuyển về bản cũ…
+Chuyển về bản cũ?
+Hamsooni Zip đã cài ({a0}) sẽ được thay bằng bản cũ này ({a1}). Các tính năng chỉ có ở bản mới sẽ mất. Cài đặt và liên kết tệp vẫn giữ.
+Chuyển về bản cũ
+Hamsooni Zip đã cài giờ là {a0}. Cài đặt, liên kết tệp và menu không đổi.
+Đã cập nhật 🎉
+Không cập nhật được
+Bản đã cài không thay đổi.
+🗑 Gỡ bỏ hoàn toàn
+Đã dọn dẹp
+Xóa mọi dấu vết Hamsooni Zip đã tạo:
+• Lối tắt trên màn hình nền/menu Start
+• Mục khởi động cùng Windows
+• Liên kết tệp (trả về chương trình mặc định ban đầu)
+• Mục trong menu chuột phải của Explorer
+• Đăng ký ứng dụng đã cài/ứng dụng mặc định và bản sao đã cài (nếu có)
+• Thư mục tạm và báo cáo sự cố (%LOCALAPPDATA%\\HamsooniZip, bản di động là thư mục cạnh exe)
+Xóa luôn tệp chương trình (exe)
+Xóa cả cài đặt và cài đặt trước đã lưu
+Thư mục cài đặt: {a0}
+Không động đến các tệp bạn đã nén hay giải nén
+Gỡ bỏ hoàn toàn
+Menu mới của Windows 11 (màn hình đầu) có thể không thêm được trên máy này. Hiện menu nằm trong "Hiển thị thêm tùy chọn".
+Thêm cả vào menu mới của Windows 11 (màn hình đầu)
+Hiện ngay mà không cần bấm "Hiển thị thêm tùy chọn". Chỉ cho bản đã cài; tắt đi sẽ xóa sạch.
+Mở tệp nén
+Hãy thử kéo tệp nén vào đây
+Mở được ZIP · 7Z · RAR · TAR · ISO(UDF) · CAB · LZH · ARJ · WIM · DMG · RPM · DEB …, thả tệp hoặc thư mục vào để nén
+Lên thư mục trên
+Tệp nén
+— {a1} kết quả cho '{a0}'
+Tìm bằng mật khẩu tài liệu…
+Loại
+Thư mục tệp
+Tệp {a0}
+Ngày sửa
+Kích thước
+Tên
+Không đọc được thư mục này: {a0}
+🖥 Máy tính này
+Làm mới
+Ổ đĩa
+Trống
+Thả để giải nén vào '{l}'
+Hãy thả lên một thư mục
+📦 Nén mục đã chọn ({a0})
+Đưa các tệp và thư mục đã chọn vào tệp nén mới
+🔍 Kiểm tra ({a0})
+Lần lượt kiểm tra các tệp nén đã chọn có bị hỏng không (không giải nén)
+Quá nhiều mục, chỉ hiện một phần
+📦 {a0} mục
+📎 {a0} mục
+Nén theo lịch
+Nơi lưu yêu thích
+Lưu/tải cài đặt
+Đổi chế độ
+🔒 Bị khóa cài đặt chặn
+{a0} đang bị khóa. Mở bằng mật khẩu trong Cài đặt › Khóa cài đặt
+Bản ghi khóa cài đặt đã bị xóa
+Không đọc được bản ghi khóa cài đặt
+Cài đặt bị khóa đã bị đổi bên ngoài Hamsooni Zip
+Không thể tin cài đặt bị khóa nên đã xóa
+Đã xóa nén theo lịch ({a0} tác vụ) và nơi lưu yêu thích, bỏ khóa. Hãy tạo lại nếu cần
+🔒 Khóa cài đặt
+Không thể đổi các cài đặt đã chọn nếu không có mật khẩu. Dùng để tránh người khác vô tình thay đổi
+Tất cả
+Không khóa
+Khóa…
+Không đọc được bản ghi khóa. Chỉ đặt lại cài đặt mới gỡ được
+🔓 Đã mở đến khi đóng ứng dụng ({a0})
+Khóa lại
+🔒 Đang khóa ({a0})
+Đổi mật khẩu · phạm vi…
+Bỏ khóa…
+🔒 Đang khóa
+Khóa cài đặt
+Mở khóa cài đặt
+Đổi mật khẩu · phạm vi
+Bỏ khóa cài đặt
+Mật khẩu hiện tại
+Khóa những gì?
+Khóa tất cả
+Tự chọn
+Mật khẩu mới (hai lần)
+Mật khẩu (hai lần)
+Hai mật khẩu không khớp
+⚠ Quên mật khẩu thì không lấy lại được. Chỉ đặt lại cài đặt hoặc cài lại mới gỡ khóa, và khi đó nén theo lịch cùng nơi lưu yêu thích cũng bị xóa
+Không có khóa thì ai cũng đổi được mọi cài đặt
+Khóa
+Mở khóa
+Bỏ khóa
+Sai quá nhiều lần. Thử lại sau {a0} giây
+Sai mật khẩu. Thử lại sau {a0} giây
+Sai mật khẩu
+Chọn ít nhất một mục
+Hãy nhập mật khẩu
+Mật khẩu cần ít nhất 4 ký tự
+Không tạo được khóa (thiếu bộ nhớ)
+Không lưu được khóa: {a0}
+📂 Mở
+Nén tệp…
+Nén thư mục…
+📤 Giải nén
+Giải nén tới…
+Gộp và giải nén…
+Giải nén mục đã chọn
+Giải nén nhiều tệp vào một thư mục…
+Thông tin tệp nén…
+Sao chép danh sách tên
+🔍 Mở
+Mở bằng
+Mở trong ứng dụng nhạc
+Thoát
+➕ Thêm tệp
+📁 Thêm thư mục
+➖ Xóa mục đã chọn
+✏ Đổi tên
+🔢 Căn số thứ tự…
+Chọn tất cả
+🔍 Tìm tên
+👁 Xem trước
+☀ Sáng
+🌙 Tối
+Tải lại
+Chế độ chữ
+Chế độ biểu tượng
+✔ Kiểm tra
+🛡 Quét mã độc
+⇄ So sánh…
+🔁 Chuyển đổi…
+🛠 Exe tự giải nén
+🔧 Sửa ZIP…
+Tìm bên trong tệp nén…
+⚙ Cài đặt
+? Trợ giúp
+ℹ Giới thiệu
+Giải nén thư mục tự động: nhiều mục ở cấp trên cùng thì vào thư mục mới, chỉ một mục thì giải nén tại chỗ
+Giải nén vào thư mục có sẵn và gộp lại. Hỏi từng tệp trùng tên
+Chỉ giải nén mục đã chọn vào thư mục hiện bên trái (kéo thả cũng được)
+Hiển thị số tệp, kích thước và ghi chú của tệp nén đang mở
+Sao chép tên các mục đã chọn (tất cả nếu chưa chọn), mỗi tên một dòng
+Chọn nhiều tệp nén và giải nén tất cả vào một thư mục. Tệp trùng tên mặc định không bị ghi đè, sẽ thêm (2)
+Hiện/ẩn khung 'Máy tính này' bên trái (tự ẩn khi cửa sổ hẹp)
+Hiện ảnh, chữ, video hoặc tài liệu đã chọn bên phải (Space).\nẢnh, chữ và chữ tài liệu chỉ giải nén trong bộ nhớ; video được giải nén trong chốc lát để tạo cảnh
+Thêm tệp vào thư mục đang xem (kéo thả cũng được)
+Thêm cả thư mục
+Xóa các mục đã chọn khỏi tệp nén (hỏi lại một lần)
+Đổi tên mục đã chọn bên trong tệp nén. Nội dung không bị nén lại
+Thêm số 0 vào số đầu tiên trong mỗi tên đã chọn để cùng độ dài (1, 2, 10 → 01, 02, 10). Hiện kết quả trước khi đổi
+Tạm lấy ra và mở bằng chương trình mặc định (đóng là xóa). Nhấp đúp cũng vậy
+Mở các tệp đã chọn bằng chương trình bạn chọn. Việc này không thay đổi ứng dụng mặc định của Windows.
+Mở nhạc đã chọn trong ứng dụng nhạc của máy này. Việc này không thay đổi ứng dụng mặc định của Windows.
+Kiểm tra toàn bộ tệp nén mà không giải nén gì
+Tính và hiển thị SHA-256 của tệp nén này (từng phần). Dùng để so xem tệp nhận được có bị đổi không.
+Cho phần mềm diệt virus trên PC này xem từng tệp trong tệp nén. Không giải nén, chỉ đọc trong bộ nhớ
+Chỉ quét mục đã chọn bằng phần mềm diệt virus trên PC này. Không giải nén, chỉ trong bộ nhớ
+So sánh với tệp nén khác và xem khác nhau ở đâu (không giải nén)
+Lưu thành tệp mới ở định dạng khác như ZIP · 7Z · TAR.GZ · TAR.XZ · TAR.ZST (tệp gốc giữ nguyên)
+Biến ZIP này thành một exe tự giải nén, không cần chương trình
+Chuyển sang ZIP rồi tạo exe tự giải nén
+Tạo tệp "(đã sửa).zip" mới chỉ gồm các tệp cứu được từ ZIP bị hỏng. Tệp gốc không bị thay đổi.
+Tìm các tệp nén tồn đọng và cho bạn biết bên trong có gì.
+Chọn nơi giải nén
+Chọn thư mục để gộp vào
+Chọn các tệp nén để giải nén vào một thư mục
+Chọn tệp để thêm vào tệp nén
+Chọn thư mục để thêm vào tệp nén
+Chọn tệp nén khác để so sánh
+Chọn tệp ZIP cần sửa
+Giải nén tại đây
+Thanh công cụ
+Bảng mã tên
+Nếu tên tệp bị lỗi font, hãy chọn ngôn ngữ của nước đã tạo tệp nén
+Tệp
+Sửa
+Xem
+Công cụ
+Trợ giúp
+Tìm trong nội dung
+Cũng tìm trong chữ của tài liệu, không chỉ tên. Tài liệu có mật khẩu và quá lớn sẽ được bỏ qua.
+Kiểu thanh công cụ
+Các nút hiện tên bằng chữ
+Chỉ hiện nút hình nhỏ. Rê chuột lên để xem tên
+Bạn có thể đổi bất cứ lúc nào trong Cài đặt
+Đã có tệp trùng tên
+Thư mục này đã có tệp trùng tên. Bạn muốn làm gì?
+Làm giống vậy cho {a0} tệp còn lại
+Giữ cả hai
+Thêm (2) vào cuối tên tệp mới
+Giữ nguyên tệp cũ và không giải nén tệp mới
+Thay thế
+Chuyển tệp cũ vào Thùng rác và thay bằng tệp mới
+Dừng lại
+Chưa giải nén (không tệp nào bị thay đổi)
+Có vẻ chương trình đã được di chuyển
+Hamsooni Zip đã đăng ký trong Windows đang trỏ tới vị trí cũ. Nếu để nguyên, bấm đúp vào tệp nén có thể không mở được
+Vị trí cũ: {a0}
+Vị trí hiện tại: {a0}
+Liên kết tệp
+Mục khởi động
+Bản sao đã cài đã mất (nén theo lịch cũng có thể đã dừng)
+Bấm "Sửa về vị trí này" sẽ cài lại (giống "Cài đặt tất cả")
+Không bật thêm gì mới. Chỉ ghi lại vị trí hiện tại cho những mục bạn đã bật
+Sửa về vị trí này
+Đã sửa vị trí ✅
+Không sửa được vị trí
+Một số mục bạn đã bật hiện đang tắt
+Một số mục đã đăng ký với Windows hiện đang tắt. Đôi khi việc này xảy ra sau bản cập nhật.
+Nếu bạn đã chọn ứng dụng mặc định khác, điều đó được giữ nguyên. Bật lại các mục này không đổi ứng dụng mặc định.
+Menu chuột phải
+Menu mới của Windows 11
+{a0} liên kết tệp
+Bật lại
+Đã bật lại các mục
+Không bật lại được
+Mở trang phát hành chính thức trên GitHub bằng trình duyệt. Bản thân Hamsooni Zip không kết nối internet
+Đi xem
+Để sau
+Không hỏi trong 6 tháng
+Tôi sẽ nhắc thêm một lần sau 6 tháng. Nếu bạn dùng phiên bản mới hơn, việc đếm bắt đầu lại từ ngày của phiên bản đó
+Đã có tối đa {a0} cửa sổ xem trước. Hãy đóng một cửa sổ.
+Đang tạm lấy ra…
+Không mở được vì không phải tệp
+Không tìm thấy chương trình để xem trước tài liệu này. Hãy dùng Mở bằng.
+Xem trước chữ cho định dạng tài liệu này sẽ có ở phiên bản sau
+Không xem trước được loại này. Chỉ hiện ảnh (jpg, png, gif, bmp, webp) và văn bản (txt, md, log, csv, json, ini…). Không mở chương trình.
+Xem trước
+Đóng xem trước
+Đóng xem trước (Space)
+Bỏ ghim
+Khi bỏ ghim, bản xem trước lại thay đổi theo mục bạn chọn
+Ghim
+Giữ nguyên bản xem trước này dù bạn chọn mục khác
+Đang giải nén trong bộ nhớ…
+Kích thước gốc {a0} × {a1}
+Chỉ hiện chữ. Bố cục có thể trông khác.
+chỉ phần đầu
+Bảng mã: {a0}
+Xem trước trong cửa sổ riêng
+Tệp khá lớn ({a0}) nên chưa tạo cảnh ngay (mặc định 500MB, tối đa 4GB). Chỉ giải nén tệp này trong chốc lát, tạo cảnh Windows rồi xóa tệp
+Tệp khá lớn ({a0}) nên chưa giải nén ngay (trên 64 MB). Chỉ giải nén vào bộ nhớ.
+Vẫn xem
+{a0} — quá lớn để xem trước. Hãy giải nén để xem.
+Tệp này có mật khẩu. Nhập mật khẩu để xem, chỉ giải nén trong bộ nhớ (không lưu mật khẩu).
+Sai mật khẩu
+Xem
+Tài liệu này có mật khẩu. Nhập mật khẩu để xem chữ, chỉ mở trong bộ nhớ (không lưu)
+Đây là mật khẩu đặt trên chính tài liệu (khác mật khẩu tệp nén).\nChỉ dùng cho phần xem chữ này và được xóa khỏi bộ nhớ sau đó.\nKhông lưu hay ghi lại, nội dung đã mở chỉ nằm trong bộ nhớ, không tạo tệp tạm.\nSẽ hỏi lại khi đóng phần xem trước hoặc chọn tệp khác
+Không xem trước được loại này. Chỉ hiện ảnh (jpg, png, gif, bmp, webp), chữ (txt, md, log, csv, json, ini, …), cảnh video và chữ trong tài liệu (docx, xlsx, pptx, hwpx, HWP 5.0). Không mở tệp chương trình
+Đây là thư mục. Chọn một tệp để xem trước.
+Đã chọn {a0} mục. Chỉ chọn một tệp để xem trước.
+Chọn một tệp để hiện ảnh, chữ, cảnh video hoặc chữ tài liệu ở đây
+Xem trước tài liệu mặc định tắt trong chế độ chi tiết. Bật trong Cài đặt để hiện ở cửa sổ và tiến trình riêng.
+Tài liệu này được hiện trong cửa sổ riêng bằng chương trình xem trước đã cài. Đóng cửa sổ sẽ xóa tệp tạm và cũng đóng cửa sổ xem trước.
+Không thể xem trước: {a0}
+Chỉ có thể tạo cảnh video trên Windows
+Đã sao chép danh sách tên
+{a0} dòng. Có thể dán ở bất kỳ đâu
+Thông tin tệp nén
+Vị trí
+Nội dung
+{a0} tệp · {a1} thư mục
+Kích thước khi giải nén
+Kích thước tệp nén
+{a0} tệp bị khóa bằng mật khẩu
+Không tính {a0} tệp chưa rõ kích thước
+Không có ghi chú
+Không có số cần căn
+Các tên đã chọn đã cùng độ dài số hoặc không có số. Không có gì bị đổi
+Chỉ tên trong tệp nén thay đổi. Nội dung giữ nguyên
+Không dùng được tên này. Tên trống hoặc có \\ / : * ? " < > |
+Đã có tên giống vậy
+Đổi tên
+🔢 Căn số thứ tự
+Căn số đầu tiên trong mỗi tên ({a0}). Sẽ đổi như sau:
+… và {a0} mục khác
+Kết quả kiểm tra
+Kết quả giải nén
+Hiện:
+Không có mục nào để hiện
+Trạng thái
+Lý do
+Sao chép các dòng đang hiện (trạng thái, tên, lý do)
+Tệp thực thi
+Tập lệnh
+Lối tắt
+Phần mở rộng kép
+Chuỗi khoảng trắng dài
+Ký tự ẩn
+Tên trông giống crack hoặc keygen
+{a0} tệp thực thi
+{a0} tập lệnh
+{a0} lối tắt
+⚠ Có tệp sẽ chạy khi mở: {a0}
+⚠ {a0} tên có phần mở rộng kép — có thể là chương trình giả làm tài liệu (vd: baocao.pdf.exe)
+⚠ {a0} tệp có chuỗi khoảng trắng dài trong tên — phần mở rộng thật có thể bị che
+⚠ {a0} mục có ký tự ẩn hoặc ký tự đổi hướng chữ trong tên — tên hiển thị khác tên thật
+⚠ Tên có chữ như crack, keygen hoặc kích hoạt bản quyền. Loại tệp này thường chứa chương trình độc hại, hãy cẩn thận.
+⚠ Có một tệp nén khác được gắn phía trước tệp ZIP này. Danh sách chỉ hiện tệp ZIP phía sau
+Tệp này gồm hai tệp ZIP nối liền nhau. Mỗi chương trình chỉ hiện một trong hai, phía trước hoặc phía sau. Phần phía trước không có trong danh sách và không được giải nén. Hãy kiểm tra tệp có đến từ nguồn tin cậy không
+⚠ Sau khi gỡ mật khẩu, xuất hiện thêm tệp cần lưu ý. Hãy kiểm tra lại trước khi giải nén.
+Đừng mở nếu không đến từ nguồn tin cậy. Vẫn giải nén bình thường được.
+Chi tiết…
+Tệp cần cẩn thận
+Chỉ dựa trên tên
+Chỉ dựa vào tên; không đọc nội dung tệp. Ký tự ẩn hiện dạng [U+202E], khoảng trắng dài dạng [U+0020×6].
+Một phần của tệp nén này bị hỏng
+Có thể việc tải xuống bị ngắt giữa chừng hoặc thiết bị lưu trữ gặp sự cố.
+Tệp gốc vẫn được giữ nguyên. Nhấn “Thử cứu” để chỉ lấy ra những tệp còn cứu được mà không đụng đến tệp gốc.
+Thử cứu
+Đã kiểm tra dung lượng trống. Nếu hết chỗ khi giải nén, sẽ dừng lại và dọn dẹp.
+Vẫn giải nén
+Chỉ giải nén tệp từ nguồn đáng tin cậy. Nếu hết chỗ, sẽ dừng lại và dọn dẹp.
+Chỉ nhận số lượng mà bộ nhớ máy này xử lý được. Bạn có thể hủy bất cứ lúc nào
+Có tệp bị hỏng
+Bạn có thể giải nén mọi thứ trừ các tệp bị hỏng. Các tệp bị bỏ qua sẽ được liệt kê trong kết quả.
+Giải nén trừ tệp hỏng
+Giữ nguyên tệp gốc và bắt đầu cứu
+Tệp gốc được giữ nguyên
+Chưa giải nén (không để lại tệp nào)
+Hãy mở tệp nén trước
+Không thể đưa tệp này trở lại tệp nén. Hãy dùng “Lưu bản sao”.
+✏ Có tệp đã được sửa
+Tệp bạn mở từ tệp nén đã bị thay đổi. Bạn muốn làm gì?
+Đưa lại vào tệp nén
+Lưu bản sao
+Bỏ đi
+Lưu tệp đã sửa
+Không lưu được (tệp đã sửa vẫn còn)
+Vị trí lưu tệp đã sửa
+Đã lưu bản sao các tệp đã sửa
+Đã giữ lại {a0} tệp đã sửa thay vì xóa
+Các tệp bạn đã sửa sau khi mở từ tệp nén phải được dọn mà không kịp hỏi, nên đã được chuyển vào đây thay vì xóa: {a0}
+Thư mục này có thể được đồng bộ lên OneDrive. Nếu tệp lấy từ tệp nén có mật khẩu, hãy kiểm tra rồi xóa đi.
+Không tìm thấy vị trí lưu
+Không ghi được vào vị trí lưu
+Thư mục đã mất, hoặc ổ USB hay ổ mạng đã bị rút.
+Thư mục đã bị xóa hoặc di chuyển. Nếu ở ổ USB hay ổ mạng, có thể đã mất kết nối.
+Không thể tạo tệp trong thư mục này.
+Thư mục có tồn tại nhưng không tạo được tệp (không có quyền hoặc chỉ đọc).
+Đã kiểm tra lại nhưng vẫn như cũ
+Kiểm tra lại
+Nhấn sau khi cắm lại ổ đĩa
+Tạo lại ở cùng chỗ
+Chọn thư mục khác…
+Chỉ lần này lưu vào cùng thư mục với tệp gốc
+Chọn vị trí lưu
+Vị trí lưu
+Lần nào cũng hỏi
+Cùng thư mục với tệp gốc
+⚠ Hiện không tìm thấy thư mục này hoặc không ghi được. Sửa bằng “Đổi vị trí…”
+Lên
+Xuống
+Đổi vị trí…
+Bỏ khỏi yêu thích (không xóa thư mục)
+Thư mục này đã có trong mục yêu thích
+Lịch nén “{a0}” đang dùng thư mục này. Hãy sửa hoặc xóa lịch trước
+📁 Thêm thư mục…
+Bạn có thể đổi trong chế độ chi tiết.
+Khi chọn thư mục yêu thích, tệp được lưu thẳng vào đó, không có hộp thoại lưu.\nNếu trùng tên sẽ dùng “tên (2)”.\nNếu thư mục không có hoặc không ghi được, chương trình sẽ hỏi; không tự lưu sang nơi khác
+💾 Vị trí lưu
+Hiện không tìm thấy thư mục này hoặc không ghi được
+Nơi khác…
+Chọn vị trí và tên trong hộp thoại lưu
+📅 Lịch hẹn giờ
+Tháng trước
+{a1}/{a0}
+Tháng sau
+T2
+T3
+T4
+T5
+T6
+T7
+CN
+Dự kiến
+Theo lịch: {a0}
+Không có bản ghi cho ngày này
+Bản ghi chỉ được đọc từ schedule-log.txt trên máy này. Không tạo tệp mới
+Bấm vào một ngày để xem bản ghi của ngày đó
+Tối đa {a0} lịch
+Không đăng ký được vào Task Scheduler nên đã tắt: {a0}
+Đã lưu. Lần sau: {a0}
+Tên quá dài nên chỉ giữ phần đầu
+Giờ này sát với lịch nén khác “{a0}” ({a1}). Nếu chạy cùng lúc sẽ dùng chung ổ đĩa và có thể chậm hơn. Nên cách ra một chút
+Đã xóa lịch (cả tác vụ trong Task Scheduler; tệp nén đã tạo vẫn giữ)
+Không xóa được khỏi Task Scheduler: {a0}
+Đã xóa tất cả lịch ({a0} tác vụ)
+Có tác vụ không xóa được: {a0}
+Báo khi bản sao lưu theo lịch xong?
+Khi thất bại, bạn được báo. Sau này có thể bật hoặc tắt trong Cài đặt.
+Hãy báo cho tôi
+Không cần
+Một lần nén theo lịch thất bại
+{a0} lần nén theo lịch thất bại
+Đã chạy: {a0}
+Lý do: {a0}
+▶ Thử lại ngay
+Không xóa tệp nén cũ nào.
+Đã hiểu
+Xem nén theo lịch…
+Lịch này đang chạy nên lần này được bỏ qua
+Chưa có lịch nào
+Bật
+Lần trước
+Chưa chạy lần nào
+Lần sau: {a0}
+▶ Chạy ngay
+📅 Lịch
+Sửa
+🗑 Xóa
+Xóa lịch này? (Không xóa các tệp nén đã tạo)
+Xóa
+Nhật ký chỉ lưu trên máy này (schedule-log.txt). Lịch không dùng được mật khẩu.
+➕ Lịch mới…
+Thật sự xóa tất cả
+Xóa tất cả
+🔒 Nén theo lịch đang bị khóa cài đặt chặn. Mở trong Cài đặt › Khóa cài đặt
+Đã chạy. Dòng “Lần trước” sẽ đổi khi xong (mở lại cửa sổ để làm mới)
+Nén theo lịch chỉ là phương tiện hỗ trợ
+Đã hiểu
+Đã lỡ một lần nén theo lịch
+Giờ bị lỡ: {a0}
+Có thể máy đã tắt hoặc đang ngủ.
+Bỏ qua lần này
+Không chạy được nén theo lịch
+Lịch mới
+Lịch bị lỡ khi máy tắt sẽ chạy ngay khi bật máy (nhật ký: “Chạy muộn”).\nNếu vẫn không được, lần mở Hamsooni Zip tiếp theo sẽ hỏi bạn.
+Thư mục gốc
+Thêm thư mục gốc
+Thêm vị trí lưu
+Phần đầu tên tệp
+Để trống thì dùng tên thư mục nguồn
+Tên sẽ được tạo: {a0}
+Nếu đổi phần đầu, các tệp tên cũ sẽ không bị dọn theo số bản giữ lại. Các tệp đó vẫn còn; bạn phải tự xóa nếu muốn.
+Mỗi ngày
+Mỗi tuần
+Vài giờ một lần
+Nhiều lần trong ngày
+giờ
+Giờ
+Bỏ giờ này
+Thêm giờ
+Giữ
+bản mới nhất
+Chỉ xóa tệp do lịch này tạo
+Chạy cả khi dùng pin
+Đánh thức máy để chạy (một số máy có thể không được)
+{a0}: {a1} (chế độ này tối đa {a2})
+Số lượng giữ lại
+Có giá trị đã đặt trong chế độ chi tiết. Ở chế độ này không đổi được.
+Bỏ thư mục này
+{a0} lịch không khớp với Bộ lập lịch tác vụ. Chúng có thể không chạy đúng giờ.
+Điều này có thể xảy ra nếu bản cập nhật Windows hoặc chương trình khác xóa hay đổi tác vụ đã lên lịch.\n“Đăng ký lại” sẽ đưa tác vụ trở lại với cài đặt hiện tại.
+Đăng ký lại
+Hiện không dùng được Bộ lập lịch tác vụ. Các lịch vẫn còn trong danh sách.
+Điều này có thể xảy ra nếu dịch vụ “Bộ lập lịch tác vụ” của Windows đang tắt hoặc bị chặn. Sau khi dịch vụ bật lại, hãy mở cửa sổ này để chỉnh cho khớp.
+Đã đăng ký lại {a0} lịch
+Không sửa được vì đăng ký với Task Scheduler thất bại: {a0}
+Vui lòng kiểm tra trước khi gửi
+Có một số điều cần kiểm tra trước khi gửi
+Việc kiểm tra này chỉ chạy trên máy này. Không kết nối internet và không ghi lại gì. Chỉ xem tên và kích thước tệp, và không chặn việc gửi.
+Có tệp thực thi hoặc tập lệnh ({a0})
+Dịch vụ thư của người nhận có thể chặn chúng hoặc nhầm là virus. Chỉ xem phần mở rộng của tên (.exe .bat .ps1 .js .lnk .docm, v.v.); không đọc nội dung.
+Thư mục lớn nên chỉ kiểm tra một phần
+Chưa đặt mật khẩu. Trong lúc gửi, người khác ngoài người nhận cũng có thể mở được.
+Bạn có thể đặt mật khẩu bằng “Đặt mật khẩu” trong cửa sổ cài đặt. Hãy báo mật khẩu qua cách khác ngoài thư (điện thoại, ứng dụng nhắn tin, v.v.).
+Dung lượng dự kiến khoảng {a0}. Như vậy là lớn đối với email: có thể bị chia thành nhiều thư hoặc vượt giới hạn của người nhận.
+Bạn sẽ được báo khi dung lượng dự kiến từ {a0} trở lên. Con số được ước tính bằng nén thử nên có thể khác thực tế.
+Quay lại cài đặt
+Vẫn gửi
+Quản lý cài đặt
+Chỉ chuyển các lựa chọn dưới dạng tệp văn bản .hzset. Không gồm đường dẫn, ngôn ngữ, mật khẩu, lịch sử
+Xuất cài đặt…
+Nhập cài đặt…
+Đặt lại cài đặt…
+Cài đặt trước đã lưu: 1 ({a0})
+Cài đặt trước đã lưu: không có
+Xóa mọi cài đặt và bản ghi…
+Nhập cài đặt
+Cài đặt Hamsooni Zip
+Không nhập được cài đặt (không thay đổi gì)
+Không đọc được tệp
+Đã lưu cài đặt trước
+Không khôi phục được cài đặt trước
+Không có cài đặt trước đã lưu
+Cài đặt mới đã được áp dụng ngay
+Đã lưu cài đặt vừa dùng (có thể khôi phục lại)
+Đã khôi phục cài đặt trước
+Đặt lại cài đặt
+Mọi thứ đã ở mặc định
+Các cài đặt sau sẽ về mặc định
+Lưu cài đặt trước (có thể khôi phục sau)
+Đặt lại
+Đã đặt lại cài đặt về mặc định
+Đã đặt lại {a0} mục
+Xuất cài đặt
+Những gì có trong tệp này
+Tên bạn tự nhập (mục yêu thích, tên lịch nén, v.v.) cũng được lưu. Hãy kiểm tra trước khi chia sẻ
+Gồm vị trí lưu yêu thích (đường dẫn thư mục)
+Gồm {a0} lịch nén (khi nhập sẽ ở trạng thái tắt)
+Những gì không có
+Ngôn ngữ, đường dẫn, tệp gần đây, lịch sử kết quả, mật khẩu, cài đặt và liên kết tệp của PC này
+Đây là tệp văn bản (.hzset), mở được bằng Notepad
+Lưu thành tệp…
+Đã xuất cài đặt
+Trên PC khác, mở cài đặt Hamsooni Zip và chọn “Nhập cài đặt…”
+Không xuất được cài đặt
+Tệp: {a0}
+Tệp do phiên bản mới hơn tạo nên chỉ khớp các cài đặt có trong phiên bản này
+Có giá trị quá nặng cho PC này hoặc làm giảm an toàn (dòng đỏ)
+Không có cài đặt nào thay đổi
+Cài đặt thay đổi (hiện tại → nhập vào)
+{a0}: giá trị bảo mật yếu. Phiên bản này không dùng
+Đã điều chỉnh cho PC này: {a0}
+Khi điều chỉnh an toàn
+Đã bỏ qua {a0} mục
+Không nhập vì an toàn ({a0}): {a1}
+Hãy cẩn thận với tệp cài đặt từ người lạ
+Áp dụng có điều chỉnh an toàn
+Áp dụng nguyên trạng
+Áp dụng
+Đã đổi {a0} mục
+Đã thêm {a0} lịch nén ở trạng thái tắt. Hãy kiểm tra và bật ở Cài đặt › Nén theo lịch
+Đã nhập cả khóa cài đặt. Mở bằng mật khẩu của máy đã xuất
+Đã nhập cài đặt
+Xóa mọi cài đặt và bản ghi
+Xóa những gì Hamsooni Zip để lại trên PC này:
+• Cài đặt (giao diện, ngôn ngữ, mặc định nén – tất cả)
+• Cài đặt trước đã lưu
+• Báo cáo lỗi và thư mục tạm còn sót
+Đã xóa: {a0} tác vụ nén theo lịch
+Đóng rồi mở lại Hamsooni Zip để bắt đầu từ đầu
+Đã xóa mọi cài đặt và bản ghi
+Nếu chuyển bằng USB, chia theo “USB 4 GB” sẽ ít mảnh hơn nhiều
+Đổi sang 7Z có thể ít mảnh hơn
+Mảnh lớn hơn thì số mảnh ít hơn
+Nén chia nhỏ
+Có thể chia tối đa {a0} mảnh. Nếu không phải ảnh/video thì thường ít hơn.
+Mỗi mảnh là một email
+Ngôn ngữ, tệp đã nén hoặc giải nén vẫn giữ nguyên
+Ngôn ngữ không thay đổi
+Tệp đã nén hoặc giải nén vẫn giữ nguyên. Lần mở sau, ứng dụng sẽ bắt đầu như lần chạy đầu tiên.
+Cài đặt, cập nhật và gỡ cài đặt được thực hiện qua Microsoft Store và Cài đặt Windows › Ứng dụng.
+Tải xuống
+Màn hình nền
+Tài liệu
+Thư mục này do Windows hoặc chương trình đã cài sử dụng nên không thể tìm
+Không phải địa chỉ thư mục mạng (vd: {a0} hoặc ổ {a1})
+{a0} ảnh
+{a0} video
+{a0} bài nhạc
+{a0} tài liệu
+{a0} chương trình
+{a0} mã nguồn
+{a0} khác
+{a1}–{a2}/{a0}
+{a0}–{a1}
++{a0} khác
+Có vẻ là ảnh chụp từ máy ảnh
+Có vẻ là ảnh chụp màn hình
+Có vẻ là tệp cài đặt chương trình
+Có vẻ là dự án phát triển
+Có mật khẩu nên không xem được nội dung
+Tệp có vẻ bị hỏng
+Chỉ có trên đám mây (chưa tải về)
+Thiếu phần ({a1}/{a0})
+Không tạo được tóm tắt
+Tệp nén rỗng
+Hôm nay
+{a0} ngày trước
+{a0} tháng trước
+{a0} năm trước
+Nơi tìm
+🌐 Mạng
++ Thêm thư mục
+Thư mục mạng (vd: {a0})
++ Thư mục mạng
+Thư mục mạng có thể chậm. Chỗ bị ngắt kết nối sẽ được bỏ qua và đếm lại. Có thể dừng bất cứ lúc nào.
+Chỉ đọc tên và kích thước, chỉ những gì bạn chọn mới vào Thùng rác. Danh sách không lưu ở đâu cả.
+Có thể tìm sau khi tác vụ hiện tại xong
+Bắt đầu tìm
+Chọn thư mục để tìm
+Đã xem {a0}/{a1} tệp nén
+Đã xem {a0} tệp nén
+Trong {a0} tệp nén
+Đã kiểm tra {a0}/{a1}
+Tìm thấy {a0} tệp nén · đang xem {a1}
+0 tệp nén
+{a0} tệp nén · {a1}
+Quá nhiều. Hãy thêm từ (chỉ hiện tối đa 1.000)
+{a0} tệp nén không xem được vì mật khẩu
+Không tìm trong tệp nén nằm bên trong tệp nén
+Đã bỏ qua {a0} tệp chỉ có trên đám mây
+Đã bỏ qua {a0} tệp không mở được
+Quá nhiều — chỉ hiển thị 5.000 tệp đầu
+Đã đưa vào Thùng rác: {a0} ({a1}) / Giữ lại vì nội dung khác: {a2} / Không gửi được: {a3}
+Dung lượng chỉ được giải phóng khi dọn sạch Thùng rác. Để hoàn tác, hãy khôi phục từ Thùng rác.
+{a0} {a1} · {a2}
+Chỉ xem định dạng này
+Sắp xếp
+Ngày
+Thư mục đã giải nén
+Trùng lặp
+Ảnh
+Video
+Hơn 1 năm
+Trên 1 GB
+Tìm tên tệp trong tệp nén
+Xóa tìm kiếm
+vd: báo cáo 2024 · *.pdf
+Có thư mục đã giải nén
+Có vẻ có thư mục đã giải nén
+⚠ Thư mục chương trình
+Đám mây
+{a0} giống nhau · giữ
+Tên · Nội dung
+Chọn: {a0}
+({a0} phần)
+📋 có biên nhận lưu trữ
+Đang xem…
+Có vẻ có thư mục đã giải nén (hãy tự kiểm tra)
+{a0} giống nhau
+Bản sao lưu theo lịch ({a0})
+Tệp được đánh dấu khi tên khớp với mẫu tên của một lịch đã lưu. Tên chỉ được so sánh trong lúc tìm; không ghi lại hay theo dõi nền. Tệp khác có tên giống cũng có thể bị đánh dấu.
+Bạn có thể chuyển vào Thùng rác sau khi tác vụ hiện tại xong
+Đưa mục đã chọn vào Thùng rác ({a0})
+So sánh hai tệp đã chọn
+Cho biết hai tệp nén khác nhau ở đâu
+Dọn tệp đã giải nén · {a0} {a1}
+Dọn trùng lặp · {a0} trừ tệp giữ lại
+Chọn tất cả trừ bản cũ nhất. Bạn sẽ được hỏi lại trước khi xoá.
+Tìm lại
+Tìm trên toàn bộ máy chủ?
+Tìm trên toàn bộ máy chủ có thể rất lâu và làm nặng mạng. Nên chỉ chọn những thư mục cần thiết.
+Có thể dừng bất cứ lúc nào khi đang tìm.
+Chọn thư mục
+Vẫn tìm
+Xóa trong thư mục NAS/máy chủ đang bị chặn. Có thể dùng sau khi đổi trong Cài đặt.
+Chưa xóa gì cả.
+Mở Cài đặt
+Đưa vào Thùng rác?
+⚠ Có thể là tệp mà chương trình đang dùng
+Một số tệp nén đã chọn nằm trong thư mục chương trình hoặc chỉ đọc/ẩn. Nếu chương trình dùng chúng, xoá đi có thể làm hỏng chương trình đó.
+⚠ Các tệp này do nén theo lịch tạo ra
+Trong các tệp đã chọn có bản sao lưu do nén theo lịch tạo ra. Xóa chúng sẽ làm giảm số bản sao lưu của lịch đó. Bạn có thể khôi phục từ Thùng rác.
+Tôi hiểu. Vẫn đưa vào Thùng rác
+Đưa {a0} tệp nén ({a1}) vào Thùng rác?
+Ngay trước khi gửi, từng tệp trong thư mục đã giải nén được so lại. Chỉ cần một tệp khác, tệp nén đó sẽ được giữ lại.
+{a0} mục trong số này nằm ở nơi không có Thùng rác (USB, ổ mạng) hoặc chỉ có trên đám mây nên sẽ được giữ nguyên
+{a0} tệp trong số này ở thư mục mạng. Thư mục mạng không có Thùng rác nên xóa là không hoàn tác được.
+Nếu đồng ý xóa vĩnh viễn, hãy nhập số tệp sẽ xóa ({a0})
+Chỉ xóa các tệp giống hệt thư mục đã giải nén. Thư mục mạng không có Thùng rác nên không khôi phục được. Chỉ bật khi bạn tự nhập số lượng
+Nếu không chọn, tệp trong thư mục mạng được giữ nguyên
+Đưa vào Thùng rác
+Có thể thêm vào tệp nén đang mở (vào thư mục đang xem)
+Có thể thêm vào '{name}' đang mở (vào thư mục đang xem)
+Đang sửa… {a0}
+{a0} mục kiểm tra được mà không cần mật khẩu đã được giải nén hết và xác minh mã kiểm tra. Không tạo tệp mới
+{a0} mục có mật khẩu không thể kiểm tra khi chưa có mật khẩu. Sẽ được kiểm tra khi giải nén
+Không tìm thấy chỗ cần sửa
+Không có gì cần sửa ✅
+Đã giải nén hết {a0} mục và kiểm tra mã kiểm tra. Không tạo tệp mới.
+Đã cứu {a1}/{a0} mục vào tệp mới. Tệp gốc giữ nguyên.
+Đã bỏ {a0} mục bị hỏng (lý do có trong danh sách kết quả).
+{a0} mục có mật khẩu không thể kiểm tra khi thiếu mật khẩu nên được giữ nguyên (sẽ kiểm tra khi giải nén).
+Danh mục ở cuối tệp bị thiếu hoặc hỏng, nên đã dò tệp từ đầu để tìm các mục.
+Đã sửa 🔧
+Đã dừng sửa. Không tạo tệp mới.
+Không sửa được
+Không thể sửa tệp nén này
+Đang thêm vào tệp nén…
+Đang xóa khỏi tệp nén…
+Đang đổi tên…
+➕ Đã thêm {a0} tệp · {a1} thư mục
+Đã thay {a0} tệp trùng tên bằng tệp mới
+🗑 Đã xóa {a0} mục
+✏ Số mục đã đổi tên: {a0}
+Kích thước mới {a0} · Thay thế một lần bằng tệp mới, được làm để nếu có lỗi giữa chừng thì tệp gốc được để nguyên
+Đã cập nhật tệp nén ✅
+Đã hủy (tệp gốc giữ nguyên)
+Không sửa được (tệp gốc giữ nguyên)
+🗑 Xóa nhé?
+Xóa {a0} mục đã chọn khỏi tệp nén.
+Chọn thư mục thì mọi tệp bên trong cũng bị xóa. Không thể hoàn tác.
+{a0} mục được thả vào
+Thêm vào tệp nén đang mở
+Bạn đã thả {a0} tệp nén cùng {a1} mục khác
+Bạn có thể chỉ giải nén các tệp nén, hoặc gói tất cả vào một tệp nén mới
+Chương trình và script không được mở trực tiếp
+'{name}' có thể chạy khi mở. Hãy dùng 'Giải nén mục đã chọn', kiểm tra tệp đáng tin rồi tự chạy
+Đã mở '{name}'
+Đây là bản sao tạm. Nếu bạn sửa và lưu, khi đóng hoặc mở tệp nén khác sẽ hỏi có đưa lại vào tệp nén không.
+Không mở được
+Các chương trình hoặc tập lệnh trong phần chọn đã được bỏ qua
+Không tìm thấy ứng dụng nhạc trên máy này
+Hãy dùng Mở bằng.
+Đã mở bằng chương trình đã chọn
+Không tìm thấy chương trình
+Lần sau cũng dùng chương trình này cho loại này
+Chương trình dùng lần trước
+Tìm chương trình…
+Chọn trong Windows
+Không mở được hộp thoại Mở bằng
+Đang kiểm tra…
+Đã giải mã và kiểm tra đầy đủ {a0} tệp · {a1} thư mục · {a2} (không ghi gì xuống đĩa)
+🔗 Đã loại {a0} liên kết khỏi kiểm tra
+⚠ Đang dùng mã hóa cũ, yếu (ZipCrypto)
+Không có vấn đề ✅
+Phát hiện vấn đề
+Đang chuyển đổi định dạng…
+Dùng “Giải nén mục đã chọn” để xác nhận và giải nén.
+Không kéo ra được
+Đã kéo ra 🎉
+Đã sao chép tới nơi thả. Đã qua cùng bước kiểm tra an toàn như giải nén thường; tệp tạm sẽ bị xóa khi đóng tệp nén này
+Không bắt đầu kéo ra được
+Không dùng được kéo thả của Windows. Hãy dùng 'Giải nén mục đã chọn'
+Bị hỏng, không đọc được
+PC này không dùng được quét virus (AMSI). Phần mềm diệt virus đang tắt hoặc không hỗ trợ AMSI
+Kích thước '{a0}' khác với ghi trong tệp nén (bị hỏng hoặc bị cắt)
+Thiếu phần '{a0}' của tệp nén chia nhỏ. Hãy để mọi phần (.z01, .z02 … .zip) trong cùng thư mục và mở tệp .zip cuối cùng
+{a0} bị khóa bằng kiểu mã hóa đặc biệt chưa được hỗ trợ ({a1}) nên không giải nén được. Hãy mở bằng chương trình đã tạo tệp
+chứng chỉ
+Tệp 7Z này có liên kết hoặc tên mà Windows không dùng nguyên vẹn được, nên sửa sẽ làm thay đổi các mục khác. Tệp gốc vẫn giữ nguyên (hãy dùng Công cụ › “Chuyển đổi…”)
+Đã bỏ qua: chương trình khác đang dùng (bị khóa)
+Vị trí lưu ({a0}) đã bị rút. Hãy cắm lại rồi nhấn “Thử lại ngay”.
+Đã hoàn tác ↩
+Tệp nén đã trở lại như trước khi sửa
+Không hoàn tác được
+Đã sửa tệp nén. Có thể hoàn tác trong {a0} giây nữa
+Tệp gốc được giữ tạm trên cùng ổ bằng liên kết cứng nên không phải sao chép.\nHết thời gian hoặc khi đóng ứng dụng, tệp sẽ vào Thùng rác.\nTrên ổ không tạo được liên kết cứng (FAT, mạng...) thì không hoàn tác được
+Hoàn tác (Ctrl+Z)
+Đang ghi tệp {a0}/{a1}
+Đang kiểm tra nội dung {a0}/{a1}
+Đang hoàn tất tệp
+Đang khôi phục ngày thư mục
+Đang chuyển vào chỗ
+Đang gắn dấu tải từ Internet
+Đang khôi phục thuộc tính tệp
+Đang xem kết quả diệt virus
+Đang dọn tệp tạm
+Đang đọc danh sách tệp
+Đang ghi ra đĩa
+Đang chia thành từng phần
+Không dùng được thư mục cài đặt. Công việc có thể thất bại.
+Thả vào đây! Nếu là tệp nén, tôi sẽ hỏi giải nén hay nén; tệp và thư mục khác sẽ được nén
+Thả vào đây! (tệp nén sẽ được mở, tệp/thư mục khác sẽ được nén)
+Đang hoàn tất…
+Còn khoảng {n} giây
+Còn khoảng {m} phút {n} giây
+Còn khoảng {h} giờ {m} phút
+Sạch
+⚠ Bị đánh dấu nguy hiểm
+⚠ Bị chặn bởi chính sách quản trị
+Bỏ qua: có mật khẩu
+Bỏ qua: quá lớn (trên {a0})
+Bỏ qua: liên kết
+Bỏ qua: {a0}
+PC này không dùng được quét virus (AMSI). Chỉ có trên Windows 10 trở lên
+Phần mềm diệt virus không quét được (lỗi {a0})
+Tệp
+Giá trị không xác định: {a0}
+Mật khẩu (không hiện trên màn hình):
+Không so sánh: hơn 500.000 mục
+Trái
+Phải
+Đường dẫn
+Kích thước trái
+Kích thước phải
+Thư mục quá sâu: {name}
+Đã bỏ qua liên kết tượng trưng/điểm nối, không đi theo
+Bỏ qua vì không phải tệp thông thường
+Không thể nén đường dẫn không có tên
+Tổng kích thước cần thêm vượt giới hạn
+Không có tệp để nén
+Không có gì để nén (mọi tệp đang bị chương trình khác dùng hoặc không đọc được)
+Tổng kích thước cần nén vượt giới hạn
+TAR không hỗ trợ mật khẩu (hãy dùng ZIP hoặc 7Z)
+Kích thước phần tối thiểu là {a0} byte
+Quá nhiều phần. Hãy tăng kích thước phần
+'{a0}' cứ lớn dần trong lúc đọc
+Đã bỏ qua: không có quyền đọc
+Đã bỏ qua: tệp biến mất trong lúc nén
+Đã bật lại menu chuột phải
+Đã bật lại menu mới của Windows 11
+Đã bật lại {a0} liên kết tệp
+Không tìm thấy vị trí chương trình Hamsooni Zip: {a0}
+Không tạo được lối tắt. Hãy thử lại; nếu vẫn bị, hãy gửi bản ghi chẩn đoán
+Không tìm thấy thư mục Màn hình nền
+Đã sửa lối tắt về vị trí hiện tại
+Đã sửa mục khởi động về vị trí hiện tại
+Đã sửa liên kết tệp về vị trí hiện tại
+Đã sửa menu chuột phải về vị trí hiện tại
+Không tìm thấy vị trí cài đặt
+Không tạo được thư mục cài đặt: {a0}
+Không chép được chương trình vào thư mục cài đặt: {a0}
+Không cập nhật được Hamsooni Zip đã cài. Hãy đóng mọi cửa sổ của bản đã cài rồi thử lại ({a0})
+Đã sao chép: {a0}
+Đã đăng ký: Cài đặt › Ứng dụng › Ứng dụng đã cài đặt (Hamsooni Zip)
+Đã đăng ký: Cài đặt › Ứng dụng mặc định (Hamsooni Zip, kèm các loại tệp được hỗ trợ)
+{a0} (bản dựng {a1})
+Không tìm thấy Hamsooni Zip đã cài
+Hamsooni Zip đã cài không ở vị trí thông thường nên không thay đổi: {a0}
+Đây đã là Hamsooni Zip đã cài
+Hamsooni Zip đã cài ({a0}) mới hơn bản này ({a1}) nên không bị thay
+Không di chuyển được Hamsooni Zip đã cài: {a0}
+Cửa sổ Hamsooni Zip cũ đang mở vẫn dùng được. Tệp cũ sẽ được dọn ở lần mở sau khi đã đóng.
+Không khôi phục được tệp gốc: {a0} — {a1}
+Lối tắt: {a0}
+Đã bật menu chuột phải của Explorer ({a0})
+Đã thêm cả vào menu chuột phải mới của Windows 11
+Không thêm được vào menu mới của Windows 11: {a0} (menu cổ điển trong "Hiển thị thêm tùy chọn" vẫn giữ nguyên)
+Di động: không đăng ký gì cả. Chỉ cần tệp exe này là dùng được
+Đã xóa: chương trình đã cài ({a0})
+Không xóa được: {a0} ({a1}) — {a2}
+chương trình đã cài
+Đã giữ lại: thư mục cài đặt còn tệp khác ({a0})
+Đã xóa: {a0} ({a1})
+Đã xóa: lối tắt {a0}
+Đã xóa: mục khởi động cùng Windows
+Không xóa được: tác vụ nén theo lịch {a0}
+Đã khôi phục: {a0} liên kết loại tệp (trả về chương trình mặc định ban đầu)
+Đã xóa: {a0} mục trong menu chuột phải của Explorer
+Đã xóa: mục menu mới của Windows 11
+Đã xóa: đăng ký trong Ứng dụng đã cài đặt và Ứng dụng mặc định
+Đã xóa: thư mục tạm (bản di động) ({a0})
+Đã xóa: {a0} báo cáo sự cố (bản di động) ({a1})
+Đã giữ lại: tệp cài đặt ({a0})
+Đã xóa: tệp cài đặt (bản di động)
+Đã xóa: tệp đánh dấu bản di động
+Đã xóa: thư mục tạm và báo cáo lỗi ({a0})
+thư mục ứng dụng (tệp tạm và báo cáo sự cố)
+Không có gì để xóa (đã sạch rồi)
+Không xóa được tệp exe vì không biết vị trí của nó
+Chương trình sẽ tự xóa ngay sau khi đóng ({a0})
+Đã hẹn xóa vào lần khởi động lại Windows tới
+Vui lòng tự xóa tệp exe: {a0}
+Chỉ lên lịch được sau khi cài bằng “Cài đặt tất cả”
+Không đổi được cài đặt Windows (liên kết tệp hoặc menu). Hãy thử lại; nếu vẫn bị, hãy gửi bản ghi chẩn đoán
+Không đọc được phần đầu của tài liệu đã mã hóa
+Chưa hỗ trợ kiểu mã hóa này. Chỉ mở được tài liệu Office 2007 trở lên đã khóa bằng mật khẩu
+Xem trước tài liệu chỉ dùng được trên Windows
+Xem trước tài liệu
+Tài liệu này quá lớn nên không chỉ hiện chữ
+Không tìm thấy chữ trong tài liệu này
+Không đọc được gói tài liệu
+Đây không phải tài liệu HWP 5.0, hoặc không đọc được chữ
+Không xem trước dạng chữ được tài liệu HWP có mật khẩu (đặc tả công khai không mô tả cách mở khóa)
+Không có mục để giải nén
+Đã xảy ra sự cố không mong muốn
+Giá trị kiểm tra không khớp (tệp bị hỏng)
+MSI/tài liệu ghép
+Ảnh FAT
+Ảnh NTFS
+Ảnh EXT
+Ảnh HFS
+Ảnh APFS
+Trình cài đặt NSIS
+Ảnh đĩa
+7Z (tự giải nén)
+Khác
+Định dạng nén này không được hỗ trợ
+Tệp nén bị hỏng hoặc không đọc được
+Không hỗ trợ phương thức nén này
+'{a0}': giá trị kiểm tra không khớp (tệp bị hỏng)
+Dữ liệu của '{a0}' bị hỏng
+Danh sách đã thay đổi
+Lỗi khi giải nén (tệp có thể bị hỏng)
+Đã dừng giải nén vì tệp bên trong quá lớn (chống bom nén)
+Không lấy được tệp bên trong (có thể hỏng hoặc cần mật khẩu)
+Tệp nén này chỉ đọc được khi giải nén tạm
+Ổ đĩa không đủ dung lượng trống. Hãy giải phóng rồi thử lại. (Đã xóa tệp đang tạo dở)
+Tệp quá lớn để ghi vào ổ này. Ổ FAT32 chỉ cho mỗi tệp tối đa 4 GB, hãy chọn ổ NTFS. (Đã xóa tệp đang tạo dở)
+Dữ liệu tệp nén bị hỏng (mã kiểm tra không khớp). Hãy tải lại tệp. (Đã xóa các tệp đang ghi dở)
+Không đọc được tệp nén: {s}
+Không hỗ trợ: {s}
+Đã dừng vì tệp nén nguy hiểm: {s}
+Đã dừng vì nghi là bom nén: {s}
+Cần mật khẩu
+Đây là tệp rất lớn ({a0}). Vẫn giải nén chứ?
+Tỷ lệ nén rất cao ({a0} → {a1}). Có thể là bom nén. Vẫn giải nén chứ?
+Có rất nhiều tệp ({a0}). Có thể mất nhiều thời gian và tốn nhiều bộ nhớ. Vẫn giải nén?
+Đã có {a0} tệp trùng tên
+Không đủ dung lượng: cần {a0} nhưng chỉ còn {a1}. Hãy giải phóng dung lượng hoặc giải nén ở nơi khác.
+Một chương trình khác đang dùng tệp đó. Hãy đóng chương trình đó rồi thử lại
+Không đọc hoặc ghi được tệp vì không có quyền. Có thể là thư mục được bảo vệ hoặc đang được chương trình khác dùng
+Không tìm thấy tệp hoặc thư mục (có thể đã bị chuyển hoặc xóa)
+Đã có tệp trùng tên
+Tên hoặc đường dẫn quá dài, hoặc Windows không dùng được tên này
+Không đọc được ổ đĩa (USB đã bị rút hoặc ổ đĩa/mạng gặp sự cố)
+Có lỗi khi đọc từ ổ đĩa. Hãy kiểm tra tình trạng ổ đĩa
+Ổ đĩa này không cho phép ghi (chỉ đọc)
+phương thức nén của ZIP này
+phương thức mã hóa của ZIP này
+một tính năng của ZIP này
+Cấu trúc ZIP bị hỏng hoặc đây không phải tệp ZIP
+Không tìm thấy mục đó trong tệp nén
+Phương thức nén 7Z {m}
+Cấu trúc 7Z bị hỏng hoặc thiếu một phần tệp chia
+Quá nhiều tệp để giải nén an toàn với bộ nhớ máy này ({a0}; giới hạn của máy là {a1})
+Vì lý do bảo mật, không giải nén liên kết tượng trưng
+Tệp '{a0}' quá lớn ({a1} > giới hạn {a2})
+Giải nén ra sẽ vượt {a0} (giới hạn {a1})
+Tên tệp và thư mục bị trùng: {clash}
+Tổng kích thước nén được ghi lớn hơn tệp thật (tệp bị hỏng hoặc bị sửa đổi)
+'{a0}' cho ra nhiều dữ liệu hơn kích thước được ghi (tệp bị sửa đổi)
+Dữ liệu giải nén vượt giới hạn
+Đọc “{a0}” bị lỗi nên đã bỏ qua tệp này (tệp hỏng)
+Tệp nén này trống. Bên trong không có tệp nào
+Chỉ có liên kết tượng trưng. Vì an toàn nên không giải nén liên kết, do đó không có tệp nào để giải nén
+“{a0}” dùng kiểu nén ZIP mà chương trình này không biết (số kiểu {a1})
+Thông tin mã hóa của '{a0}' bị hỏng
+Giải nén
+Ổ đĩa này (FAT32, exFAT, v.v.) không lưu được dấu tải từ internet nên không gắn được cho {a0} tệp. Hãy chắc chắn tệp đáng tin trước khi mở
+Không gắn được dấu tải từ internet cho {a0} tệp. Hãy chắc chắn tệp đáng tin trước khi mở
+Tệp cài đặt quá lớn (tối đa 64 KB)
+Tệp cài đặt bị hỏng, không đọc được (dòng {a0})
+Có dòng có tên hoặc giá trị quá dài (dòng {a0})
+Đây không phải tệp cài đặt Hamsooni Zip
+Tệp cài đặt này do phiên bản Hamsooni Zip mới hơn tạo. Hãy cập nhật Hamsooni Zip
+Độ sáng
+Phương thức ZIP
+Mức nén
+Thông tin cần xóa
+Ngày hôm nay sau tên
+Kích thước mảnh để gửi
+Giải nén cả tệp phụ của Mac
+Khung xem trước
+Quy tắc lọc tệp
+Mã hóa ZIP
+Ẩn tên tệp 7Z
+Mã hóa tên tệp
+Mục không rõ
+Xóa tệp gốc
+Ghi đè không hỏi
+Kiểm tra an toàn
+Tự động mở
+Tự động chạy
+Hướng dẫn lần đầu
+Nhắc phiên bản mới
+Đường dẫn thư mục
+Tệp gần đây
+Lịch sử kết quả
+Mặc định
+Đã bỏ qua: phiên bản này không biết mục này
+Đã bỏ qua: giá trị ngoài phạm vi
+Giữ nguyên giá trị của PC này
+Không nhập kèm mật khẩu
+Đã bỏ qua: phiên bản này chưa có
+Đã xóa: tệp cài đặt
+Đã xóa: cài đặt trước đã lưu
+Đã xóa: {a0} báo cáo lỗi
+Đã xóa: {a0} thư mục tạm còn sót
+Bản gốc
+Bản gốc {n}
+Vị trí trong ISO vượt kích thước tệp (hỏng)
+Thư mục ISO quá sâu
+Thư mục ISO trỏ lại chính nó (vòng lặp)
+Thông tin thư mục ISO lớn bất thường
+Bản ghi thư mục ISO bị hỏng
+Độ dài tên ISO không hợp lệ
+Quá nhiều tệp để mở an toàn (giới hạn {a0})
+Không tìm thấy thông tin đĩa ISO. Nếu là định dạng khác, hãy thử mở lại
+Danh sách ISO đã thay đổi
+Thư mục của tôi
+Chỉ đổi được nội dung của ZIP và 7Z. Hãy chuyển sang ZIP bằng Công cụ › “Chuyển đổi…” trước
+Không sửa được tệp nén chia nhiều phần (hãy chuyển đổi trước)
+Tệp nén này nằm trong định dạng khác nên không sửa được
+Không sửa được tệp tự giải nén (exe)
+Không đổi vì tên không dùng được: {p}
+Không đổi vì đã có tên giống vậy: {p}
+Không xóa vì đường dẫn bất thường: {p}
+Không tìm thấy mục cần đổi tên trong tệp nén
+Không tìm thấy mục cần xóa trong tệp nén
+Xóa hết mọi mục sẽ thành tệp nén rỗng. Hãy xóa chính tệp đó
+Số mục trong ZIP mới không khớp nên đã giữ nguyên tệp gốc
+Trong tệp nén đã có tệp tên '{a0}', nên không thể tạo thư mục cùng tên
+Trong tệp nén đã có thư mục tên '{a0}', nên không thể thêm tệp cùng tên
+Đường dẫn bất thường
+Không có gì để thay đổi
+Nhạc
+Chương trình
+Mã nguồn
+Hamsooni đã sống ở ngôi nhà này {a0} tháng rồi. Mình đi xem có nhà mới chưa nhé?
+Phiên bản này được tạo cách đây {a0} tháng. Hãy kiểm tra xem đã có phiên bản mới chưa
+Đó là thư mục. Hãy chọn một tệp nén bên trong
+Tệp trống (0 byte)
+Tệp nén này chỉ đọc được khi tạm ghép các phần
+Dữ liệu nén bị hỏng hoặc bị cắt
+Phần chia nhỏ của định dạng này chỉ mở được qua đường riêng
+Có một danh sách tệp khác bị giấu trong phần chú thích ở cuối tệp ZIP này. Tệp có thể đã bị chỉnh sửa để mỗi chương trình hiển thị nội dung khác nhau, nên không được mở
+Trùng tệp ở cùng đường dẫn: {a0}
+Không có chương trình hoặc tệp để mở
+Đường dẫn quá dài ({a0} ký tự)
+Tên này trỏ tới đường dẫn đầy đủ bên ngoài tệp nén: {raw}
+Tên này trỏ tới ổ đĩa khác (C:…): {raw}
+Đường dẫn thoát ra thư mục cha (..): {raw}
+Nơi này không có Thùng rác nên không xóa gì cả
+Không chuyển được vào Thùng rác (đang dùng hoặc đã hủy)
+Không chuyển được tệp cũ vào Thùng rác nên không thay thế
+Không đọc được ảnh: {a0}
+Không tìm thấy phần RAR tiếp theo. Hãy để mọi phần (.part1, .part2 …) trong cùng thư mục
+Không mở được tệp RAR (thiếu phần hoặc tệp không hợp lệ)
+Dữ liệu RAR bị hỏng (giá trị kiểm tra không khớp)
+Tệp RAR bị hỏng
+Lỗi khi đọc RAR
+Không đọc được tệp RAR (bị hỏng hoặc dùng tính năng chưa hỗ trợ)
+“{a0}” có cùng nội dung với tệp khác trong bản nén, “{a1}”. Hãy chọn cả tệp đó rồi giải nén cùng nhau
+Thành công
+Lỗi
+Bỏ qua
+Đổi tên
+Dữ liệu bị hỏng
+Giá trị kiểm tra không khớp (nội dung bị hỏng)
+Tệp bị cắt giữa chừng
+Không đủ dung lượng đĩa
+Tên hoặc đường dẫn quá dài
+Đã đổi: Windows không cho phép
+Trùng tên, đã thêm số
+Đổi tên để giữ cả hai
+Tệp cũ đã vào Thùng rác
+Đã chặn: đường dẫn/liên kết nguy hiểm
+Đã bỏ tệp phụ của Mac
+Đã bỏ qua theo lựa chọn
+Đã tạo {a0} thư mục trống (không có tệp bên trong)
+Đã giải nén {a0}
+{a0} đổi tên
+{a0} lỗi
+{a0} bỏ qua
+Mỗi ngày {a0}
+Mỗi tuần {a0} {a1}
+Mỗi {a1} giờ từ {a0}
+Hãy chọn thư mục gốc và vị trí lưu
+Cùng một thư mục gốc được thêm hai lần
+Cùng một vị trí lưu xuất hiện hai lần
+Vị trí lưu phải ở ngoài thư mục gốc (nếu để bên trong, tệp nén sẽ bị đưa vào lại mãi)
+Hãy chọn ít nhất một ngày
+Hãy chọn ít nhất một giờ
+Phần đầu tên tệp có ký tự không dùng được
+Phần đầu tên tệp không được kết thúc bằng dấu chấm (.)
+Phần đầu tên tệp là tên Windows không dùng được (CON, NUL, COM1, v.v.)
+Bình thường
+Chạy muộn
+Bỏ lỡ
+Bắt đầu
+Lần này đã bỏ qua lịch bị lỡ
+Vị trí lưu không đủ dung lượng
+Thư mục hoặc tệp không tồn tại
+Không có quyền (chỉ đọc hoặc bị chặn truy cập)
+Chương trình khác đang mở tệp
+Không lưu được vào {a0}: {a1}
+Thư mục gốc và vị trí lưu đã bị rút. Hãy cắm lại rồi nhấn “Thử lại ngay”.
+Thư mục gốc ({a0}) đã bị rút. Hãy cắm lại rồi nhấn “Thử lại ngay”.
+Vị trí lưu không tồn tại (không tạo mới): {a0}
+Không ghi được vào vị trí lưu (không có quyền hoặc chỉ đọc): {a0}
+Thư mục nguồn không tồn tại: {a0}
+Không kiểm tra xong được
+Tệp nén mới không qua kiểm tra nên đã xóa (tệp cũ vẫn giữ): {a0}
+Đã tạo {a0} và kiểm tra xong ({a1} tệp)
+Đã bỏ qua {a0} tệp đang mở hoặc không đọc được
+Đã dọn {a0} tệp cũ
+Đã xóa bản sao lưu cũ theo số lượng cần giữ
+Nén theo lịch đã xong
+Tệp cài đặt quá lớn
+Không đọc được tệp cài đặt ({a0})
+Phiên bản này không đọc được tệp cài đặt này
+Giá trị của '{a0}' không hợp lệ
+Tệp ZIP quá nhỏ
+Tệp tự giải nén chỉ tạo được từ ZIP. Hãy chuyển sang ZIP bằng Công cụ › “Chuyển đổi…” trước
+Tệp kết thúc giữa chừng
+vài giây
+khoảng {a0} giây
+khoảng {a0} phút
+khoảng {a0} giờ
+Khoảng {a0} · {a1} (gốc {a2})
+Tỷ lệ nén tổng thể bất thường
+Thông tin tệp bên trong tệp nén bị hỏng nên không thể đọc tiếp
+Hamsooni đã cảm nhận một thay đổi đáng ngờ trong nhà.
+Không khớp biên nhận lưu trữ (tệp đã thay đổi)
+Hamsooni đang tìm hạt hướng dương đã giấu…
+Đã tìm thấy {a0} hạt hướng dương! Tổng {a1}
+Không có hạt nào được giấu. Gọn gàng rồi!
+Hamsooni đang lục túi má…
+Đã lấy {a0} ra từ túi má!
+Không có trong tệp nén nào
+Hamsooni đang ngó qua lại hai cái tổ…
+Hai tệp nén có nội dung giống nhau
+Đang ước lượng kích thước…
+Lần trước Hamsooni có vẻ bị giật mình. Có {a0} bản chẩn đoán
+Đến giờ đã hẹn thì Hamsooni đang ngủ. Nén ngay bây giờ?
+Hamsooni không thể nén theo lịch “{a0}”
+Đang tìm tệp nén…
+Đã tìm thấy {a0} tệp nén · tổng {a1}
+Không có tệp nén
+Đang tìm trong tệp nén…
+Đã tìm thấy {a0}
+Đang so sánh hai tệp nén…
+Lần trước đã có sự cố. Có {a0} bản chẩn đoán
+Không chạy đúng giờ đã hẹn. Chạy ngay bây giờ?
+Nén theo lịch “{a0}” thất bại
+{a0} mục không qua kiểm tra
+Tạo cảnh video mất quá nhiều thời gian
+Không tạo được cảnh từ video này. Hãy thử Mở bằng.
+Nhấn giữ để xem mật khẩu
+Tệp chạy này không có tính năng menu mới của Windows 11
+Chỉ dùng được trên Windows 11
+Chỉ Hamsooni Zip đã cài mới bật được (exe di động không đăng ký được vào menu mới)
+Máy này không thể thêm menu mới của Windows 11. Menu cổ điển (trong "Hiển thị thêm tùy chọn") vẫn dùng được.
+Windows từ chối đăng ký menu mới: {a0}
+Tự động (tiếng Hàn)
+Mục này ghi kích thước sau dữ liệu, và khi thiếu danh mục cuối thì không biết được kích thước.
+đã sửa
+Không phải tệp ZIP hoặc quá ngắn
+Không tìm thấy mục nào cứu được (không phải ZIP hoặc hỏng quá nặng).
+Không đọc được danh mục đã dựng lại: {a0}
+Không cứu được mục nào (tất cả đều hỏng).
+Không đọc lại được tệp đã sửa: {a0}
+Số mục trong tệp đã sửa không khớp
+Đã có tệp cùng tên: {a0}
+Có mật khẩu — nội dung được kiểm tra khi giải nén
+Phần cuối của ZIP chia nhỏ bị cắt hoặc bị hỏng
+Phần cuối của ZIP lớn chia nhỏ bị cắt hoặc bị hỏng
+Vị trí danh sách trong ZIP lớn chia nhỏ bị sai (tệp bị hỏng)
+Danh sách trong ZIP lớn chia nhỏ bị hỏng
+Số phần của tệp nén chia nhỏ không khớp. Hãy để mọi phần trong cùng thư mục rồi mở lại
+Vị trí danh sách trong ZIP chia nhỏ bị sai (bị hỏng hoặc lẫn phần của tệp khác)
+Danh sách trong ZIP chia nhỏ bị hỏng
+Thông tin tệp trong ZIP chia nhỏ bị cắt (tệp bị hỏng)
+Số thứ tự phần trong ZIP chia nhỏ bị sai (tệp bị hỏng)
+Vị trí một tệp bên trong ZIP chia nhỏ bị sai (tệp bị hỏng)
+Thông tin tệp trong ZIP chia nhỏ quá dài (tệp bị hỏng)
+Tệp chẩn đoán bạn gửi chỉ dùng để tìm và sửa nguyên nhân lỗi, và được xóa ngay khi kiểm tra xong. Không dùng vào việc khác và không chuyển cho ai.
+Hồng
+Xanh dương
+Xanh lá nhạt
+Trắng
+Đỏ rượu vang
+Nén…
+Nén ZIP ngay
+Giải nén vào thư mục mới
+Giải nén tại đây
+Mở
+Tiếng Hàn
+Tiếng Nhật
+Tiếng Trung (giản thể)
+Tiếng Trung (phồn thể)
+Tây Âu (DOS cũ)
+Tây Âu (Windows)
+Kirin (DOS cũ)
+Kirin (Windows)
+Biên nhận lưu trữ Hamsooni Zip
+Biên nhận Hamsooni Zip
+Tạo lúc: {a0}
+Tệp nén: {a0} ({a1} phần)
+Tệp nén: {a0}
+Kích thước: {a0} byte
+không có mật khẩu
+có mật khẩu ({a0}, cả tên tệp)
+có mật khẩu ({a0})
+Nội dung: {a0} tệp, {a1} thư mục, tổng cộng {a2} byte
+Xóa thông tin tệp nén: bật (kích thước và SHA-256 bên dưới là sau khi xóa)
+Danh sách tệp (tên · kích thước · SHA-256)
+Danh sách tệp (tên · kích thước)
+… và {a0} mục khác
+Dùng cho sha256sum -c (Linux):
+Hamsooni Zip {a0} · Tệp này chỉ được tạo trên máy tính này và không gửi đi đâu. Đây là bản ghi cá nhân.
+Kiểm tra
+Nút sẽ bấm được sau giây lát để tránh bấm nhầm
+Có quá nhiều tệp cùng tên
+Tệp nén ZIP Hamsooni Zip
+Tệp nén 7Z Hamsooni Zip
+Tệp nén RAR Hamsooni Zip
+Ảnh đĩa Hamsooni Zip
+Tệp nén TAR Hamsooni Zip
+Mảnh ZIP Hamsooni Zip
+Mảnh 7Z Hamsooni Zip
+Mảnh RAR Hamsooni Zip
+Mảnh Hamsooni Zip
+Tệp nén GZ Hamsooni Zip
+Tệp nén XZ Hamsooni Zip
+Tệp nén ZST Hamsooni Zip
+Tệp nén Hamsooni Zip
+Hamsooni Zip — công cụ nén
+Công cụ nén — giải nén ZIP, 7Z, RAR và khác; tạo ZIP và 7Z
+Chương trình đột ngột dừng lại.\n\nLý do:\n{a0}
+Không mở được cửa sổ.\n\nLý do:\n{a0}
+Không có tệp để nén: {a0}
+Nén theo lịch Hamsooni Zip: {a0}
+Bảng ký hiệu nén không đúng quy tắc
+Ký hiệu nén không hợp lệ
+Độ dài khối lưu không khớp
+Số lượng ký hiệu không khớp
+Không có độ dài để lặp
+Độ dài ký hiệu quá dài
+Đây là loại khối nén không rõ
+Ký hiệu độ dài không hợp lệ
+Ký hiệu khoảng cách không hợp lệ
+Khoảng cách quá xa
+Đây không phải dấu bắt đầu tệp .Z
+Không hỗ trợ định dạng .Z này
+Dữ liệu .Z bị hỏng
+Đây không phải dấu bắt đầu tệp lzip
+Kích thước từ điển lzip không khớp
+Đây không phải dấu bắt đầu khối
+Bảng ký hiệu trống
+Số bảng ký hiệu không khớp
+Thiếu giá trị chọn ký hiệu
+Giá trị chọn ký hiệu không hợp lệ
+Độ dài ký hiệu không khớp
+Không đủ giá trị chọn ký hiệu
+Mã ký hiệu không hợp lệ
+Vị trí ký hiệu không hợp lệ
+Chuỗi lặp quá dài
+Khối quá lớn
+Giá trị thứ tự ký hiệu không hợp lệ
+Vị trí bắt đầu khối không hợp lệ
+Không tạo được tên tạm cho mục chưa có tên
+Tên tạm và tên thật khác độ dài
+Danh sách tệp nén bị cắt cụt
+Dấu của danh sách tệp nén không khớp
+Tên trong danh sách tệp nén bị cắt cụt
+Tệp ZIP quá ngắn
+Không tìm thấy bản ghi cuối ZIP
+Thiếu thông tin vị trí ZIP64
+Thiếu chữ ký định vị ZIP64
+Thiếu bản ghi cuối ZIP64
+Dấu ở đầu tệp không khớp
+Tên ở đầu tệp bị cắt cụt
+Không bắt đầu được việc nén
+Có nhiều dữ liệu hơn kích thước đã ghi
+Kích thước tệp không khớp với phần đã ghi
+Giá trị kiểm tra không khớp
+Chọn từ vị trí lưu yêu thích, hoặc dùng “Duyệt…” để chọn thư mục
+Duyệt…
+Danh sách yêu thích đang trống
+Không tìm thấy thư mục này
+Hãy cắm lại, hoặc chọn thư mục khác bằng “Duyệt…”
+Cách hiện giờ
+SA/CH
+24 giờ
+{a0} SA
+{a0} CH
+SA
+CH
+⚠ Sao lưu theo lịch chỉ là bản sao thêm.
+Hãy giữ thêm bản quan trọng ở nơi khác. Nếu thất bại, chúng tôi sẽ báo.
+Thư mục được dùng ngay, và được thêm vào mục yêu thích nếu còn chỗ.
+Tên và bật
+Lặp lại, thứ và giờ
+Hiện thêm các thiết lập chi tiết
+⚠ Nếu quên mật khẩu thì không lấy lại được
+Chỉ mục đã chọn được đưa vào thùng rác
+Trước khi gửi sẽ đối chiếu lại nội dung tệp
+Không đóng được tệp “{name}”: {msg}
+Tác giả không biết hết mọi ngôn ngữ nên một số bản dịch được tạo bằng công cụ dịch. Nếu có chỗ nào khó hiểu hoặc sai, hãy cho chúng tôi biết để sửa.
+Khoảng {a0} · {a1}
+Video lớn hơn mức này sẽ được hỏi trước khi tạo cảnh. Mặc định {a0}, tối đa {a1}.
+Tăng trên mức mặc định ({a0}) có thể tốn thêm thời gian và đĩa khi giải nén video lớn trong chốc lát.
+Dễ
+Thường
+Chi tiết
+Đây không phải tệp nén
+Hy Lạp (DOS cũ)
+Hy Lạp (Windows)
+Thổ Nhĩ Kỳ (DOS cũ)
+Thổ Nhĩ Kỳ (Windows)
+Ả Rập (DOS cũ)
+Ả Rập (Windows)
+Do Thái (DOS cũ)
+Do Thái (Windows)
+Tiếng Thái
+Tiếng Việt
+Ngôn ngữ khác
+Đã đổi: thư mục quá sâu, các thư mục bên trong được gộp thành một tên
+Dù chọn Tối đa, ảnh và video vẫn không được nén lại khi “Giữ nguyên các tệp đã nén sẵn” đang bật. Tắt mục đó để nén lại.
+Giá trị ban đầu là “Cùng thư mục với tệp gốc”. Nếu tên đã có, sẽ dùng “tên (2)”.
+Không thêm được
+Tệp nén này đã có tệp trùng tên. Bạn muốn làm gì?
+Giữ nguyên tệp sẵn có và không thêm tệp bạn đã chọn
+Thay tệp sẵn có trong tệp nén bằng tệp mới
+Tệp nén không đổi
+Các tệp trùng tên không được thêm
+Công việc khác đang dùng tệp nén này. Hãy đợi đến khi xong
+Không đọc được bản ghi chỉnh sửa dang dở
+Bản ghi chỉnh sửa dang dở không khớp
+Thông tin bên trong tệp ZIP không khớp
+ZIP mục lục
+ZIP mục lục: đặt tệp mục lục (AI_INDEX.json) ở đầu để tra tên, loại và ghi chú mà không cần giải nén hết.\nChương trình khác vẫn giải nén bình thường.\nKhông chia nhỏ được.\nChế độ thường không dùng mật khẩu.\nỞ chế độ chi tiết, bạn có thể chọn mục lục công khai hoặc không công khai.
+ZIP mục lục dùng cách nén đã định sẵn (Deflate tối đa · nén riêng từng tệp)
+ZIP mục lục không chia nhỏ được. Chế độ thường không dùng mật khẩu.
+Có tệp tên '{a0}' ở cấp trên cùng nên không tạo được ZIP mục lục. Vui lòng đổi tên tệp đó
+ZIP mục lục chỉ tạo được ở định dạng ZIP
+Ở chế độ thường, ZIP mục lục không dùng mật khẩu. Để dùng mật khẩu, hãy chuyển sang chế độ chi tiết và chọn mục lục công khai hoặc không công khai.
+ZIP mục lục không chia nhỏ được
+'{a0}' đã thay đổi trong lúc đọc
+Có mục lục nên bạn có thể tra tên, loại và ghi chú mà không cần giải nén hết
+'{a0}' quá lớn để nén với cài đặt này
+Đây là tệp nén nhỏ không cần mục lục, nên đã được lưu thành ZIP thường.
+Thêm mục lục
+Bật mục này thì việc nén có thể lâu hơn
+Mật khẩu của ZIP mục lục chỉ dùng được AES-256.
+Để đặt mật khẩu cho ZIP mục lục, hãy chọn mục lục công khai hoặc không công khai ở chế độ chi tiết.
+Mục lục công khai hoặc không công khai chỉ dùng cùng mật khẩu.
+Mục lục công khai
+Mục lục không công khai
+Nếu chọn mục lục công khai, người khác vẫn thấy mục lục và ghi chú dù không biết mật khẩu.
+Ghi chú
+Ghi chú tối đa 5.000 ký tự.
+Có mục lục
+Vẫn thêm mục lục vào tệp nén nhỏ
+Mặc định, tệp nén rất nhỏ được lưu thành ZIP thường. Bật mục này thì vẫn thêm mục lục.
+Khi mục lục không công khai, việc lấy ra chỉ một tệp cũng có thể mất nhiều thời gian hơn.
+Bộ giải nén có sẵn của Windows chỉ mở được khi không có mật khẩu. Nếu đặt mật khẩu, cần một chương trình nén.
+Hãy chọn mục lục công khai hoặc không công khai
+Nếu chọn mục lục công khai, người không biết mật khẩu vẫn xem được mục lục và ghi chú.\nNội dung tệp thì không mở được khi không có mật khẩu.\nHãy chọn khi chỉ cần chia sẻ danh sách, hoặc khi chỉ muốn tìm kiếm dễ hơn về sau.
+Nếu chọn mục lục không công khai, mục lục và ghi chú cũng nằm sau mật khẩu. Hãy chọn khi bạn không muốn tên và ghi chú bị nhìn thấy.
+Mục lục đang bị khóa
+Mục lục
+Mục lục bị hỏng
+Có thể khôi phục
+Bị hỏng
+Cần mật khẩu
+Mục lục bị hỏng, nên chúng tôi đã xem từng tệp để tìm các mục có thể khôi phục. Bạn chỉ có thể chọn các mục có giá trị kiểm tra đúng.
+Giá trị kiểm tra bên ngoài của tệp nén này không khớp. Chúng tôi đã kiểm tra riêng các mục bên trong để bạn có thể khôi phục những mục đúng.
+Đang tìm các tệp có thể khôi phục…
+Giá trị kiểm tra không khớp, nên không thể khôi phục mục này
+Chỉ giải nén những mục có thể khôi phục trong phần bạn đã chọn
+Cần mật khẩu để sửa ZIP mục lục không công khai
+Tệp nén này bị hỏng mục lục nên không thể sửa nội dung. Hãy giải nén các mục có thể khôi phục, rồi nén lại.
+Không thể giữ nguyên phương thức nén 7Z này nên không thể chỉnh sửa tệp lưu trữ
+Không thể thay đổi ZIP mục lục không công khai. Hãy giải nén, chỉnh sửa rồi nén lại.
+Tệp này ở chế độ chỉ đọc nên không thể thay đổi. Hãy tắt chỉ đọc trong thuộc tính tệp rồi thử lại.
+Thiết bị đồ họa đã khởi động lại (thức dậy từ chế độ ngủ, cập nhật trình điều khiển, v.v.). Vui lòng mở lại Hamsooni Zip
+Đã xảy ra lỗi do truy cập bộ nhớ sai cách
+Đã mất kết nối với ổ đĩa chứa chương trình đang chạy (USB hoặc mạng)
+Chương trình đã hết vùng làm việc (ngăn xếp)
+Đã xảy ra lỗi mà Windows không xử lý được
+Có thông báo mới
+Thông báo quan trọng gần đây
+Chưa có thông báo nào
+Các tệp tạm còn lại từ lần trước đã được dọn
+Bạn có thể mở thư mục để xem nhật ký. Nếu không cần thì có thể xóa
+Đã xóa {a0} thư mục tạm. Tệp gốc của bạn vẫn giữ nguyên
+({a0} lần, gần nhất {a1})
+Lần trước Hamsooni Zip đã đột ngột đóng
+Đã lưu bản ghi chẩn đoán: {a0}
+Lúc đó không có tác vụ nào đang chạy.
+Chương trình chỉ đang đọc tệp nén. Không có tệp nào bị thay đổi.
+Đang tạo tệp nén ({a0}). Chưa xong.
+Các tệp gốc chỉ được đọc nên vẫn nguyên vẹn. Không để lại tệp nén làm dở.
+Hãy nén lại nếu cần.
+Đang giải nén tệp nén ({a0}). Chưa xong.
+Tệp nén chỉ được đọc nên vẫn nguyên vẹn. Thư mục đích có thể chỉ có một phần các tệp.
+Hãy mở tệp nén và giải nén lại.
+Đang kiểm tra tệp nén ({a0}). Chưa xong.
+Kiểm tra chỉ đọc nên tệp nén vẫn nguyên vẹn. Vui lòng kiểm tra lại.
+Đang sửa tệp nén ({a0}). Chưa xong.
+Hãy mở tệp nén và kiểm tra các tệp bên trong có đúng không.
+Tác vụ có thể chưa xong. Vui lòng kiểm tra kết quả.
+Đã dừng ở tệp "{a0}": {a1}
+Lần trước Hamsooni Zip có dấu hiệu bị tắt đột ngột giữa lúc đang làm việc. Có thể đã hết bộ nhớ hoặc bị buộc đóng.
+Dòng lệnh không thể đặt mật khẩu cho ZIP mục lục. Hãy tạo trong chế độ chi tiết của ứng dụng và chọn mục lục công khai hoặc không công khai
+Tệp đã thay đổi trong lúc nén nên không được thêm vào. Hãy nén lại khi tệp không còn thay đổi
+⚠ {a0} tệp không mở được hoặc đã thay đổi trong lúc thêm nên đã bị bỏ qua
+Đang có một tác vụ chạy nên các tệp bạn thả vào chưa được nhận. Hãy thả lại sau khi tác vụ xong
+Đang mở một cửa sổ nên các tệp bạn thả vào chưa được nhận. Hãy đóng cửa sổ rồi thả lại
+Tệp nén này đã được thay đổi ở nơi khác. Hãy tải lại để xem nội dung mới nhất
+Điều kiện
+Trạng thái: {a0}
+Loại: {a0}
+Điều kiện: {a0}
+Thư mục này không có Thùng rác. Không thể ghi đè vì tệp gốc sẽ bị <<xóa vĩnh viễn>>.
+Tìm hạt hướng dương trong thư mục này
+Vì an toàn, không thể tìm trong thư mục Windows
+Tìm ở vị trí này?
+Vị trí này rộng nên có thể mất nhiều thời gian. Nên chỉ chọn những thư mục cần thiết.
+Có mật khẩu
+Tên cũng bị khóa nên không xem được bên trong
+Tên bị khóa
+Chọn
+Chọn tệp trùng lặp
+Chọn mục đã giải nén trong cùng thư mục
+Bỏ chọn tất cả
+So sánh
+Trước hết hãy đánh dấu tệp muốn xóa
+Thư mục này
+Cả {a1} tệp trong tập tin nén đều nằm trong thư mục “{a0}”, cùng vị trí và cùng dung lượng.
+Vì sao lại hiện như vậy
+Chưa kiểm tra
+Hiện chỉ so sánh tên và dung lượng. Cũng có thể là tệp khác tình cờ cùng dung lượng.
+Trước khi xóa
+Ngay trước khi đưa vào Thùng rác, từng tệp được mở và đối chiếu giá trị kiểm tra nội dung. Chỉ cần một tệp khác là sẽ không đưa gì cả.
+Nếu tệp đã được sửa sau khi giải nén, sẽ báo “Giữ lại vì nội dung khác” và không gửi đi.
+Các tệp được đưa vào Thùng rác nên bạn có thể khôi phục.
+Thư mục “{a0}” có {a1} tệp cùng tên và cùng kích thước.
+Phần không kiểm tra được
+Định dạng này không có giá trị kiểm tra, nên không biết nội dung có giống nhau không. Vì thế chúng bị loại khỏi “Chọn mục đã giải nén trong cùng thư mục”.
+Trước khi xóa
+Hãy tự mở ra xem, rồi chỉ xóa khi đã chắc chắn.
+Chỉ nhận ra thư mục đã giải nén khi nó ở cùng thư mục với tệp nén.
+Thư mục đã chuyển đi chỗ khác hoặc đổi tên thì không nhận ra.
+Chỉ chọn những mục đã giải nén trong cùng thư mục với tệp nén.
+Người nhận nhấp đúp là giải nén, không cần chương trình · tăng khoảng 10 MB
+Đặt tệp mục lục ở đầu để xem tên, loại và ghi chú mà không cần giải nén hết.
+Tệp gốc vẫn giữ nguyên.
+Explorer có thể không mở được. Nếu không chắc, hãy chọn ZIP.
+Nên chọn “⚡ Nhanh” để tiết kiệm thời gian
+Đôi khi việc này xảy ra sau bản cập nhật.
+Không đọc nội dung tệp. Ký tự ẩn hiện dạng [U+202E], khoảng trắng dài dạng [U+0020×6].
+Đây là chỗ chọn nơi để tệp nén mới. “Cùng thư mục với tệp gốc” đặt tệp cạnh vị trí bạn đang chọn, còn “Nơi khác…” để bạn tự chọn thư mục.
+ZIP dễ mở trong nhiều môi trường. 7Z thường có thể làm nhỏ hơn, nhưng người nhận cần chương trình mở được 7Z. Nhóm TAR giữ nguyên quyền của tệp.
+Đây là chỗ chọn cách nén. Deflate cũng mở tốt với công cụ giải nén có sẵn của Windows. Cách khác có thể nhanh hơn hoặc chậm hơn, đổi dung lượng, và có thể cần chương trình để mở.
+Đây là chỗ chọn việc nén sẽ mất bao lâu. “Nhanh” thì ngắn hơn, còn “Tối đa” có thể lâu hơn.
+Nếu đặt mật khẩu, người khác sẽ khó mở nội dung. Với ZIP, tên tệp vẫn có thể hiện. Với 7Z, bạn cũng có thể ẩn tên.
+Chia một tệp lớn thành nhiều phần. Dùng khi thư hoặc USB FAT32 giới hạn dung lượng một tệp. Tệp đã chia có thể không mở được chỉ với công cụ giải nén có sẵn của Windows.
+Bấm để hiện mục này ở khung giải thích bên phải
+Giải thích phần “{a0}”
+Chặn xóa trên ổ USB
+Khi bật, tệp nén trên ổ không có Thùng rác, như USB, chỉ được tìm và xem. Khi tắt, mỗi lần xóa phải qua bước xác nhận xóa vĩnh viễn.
+{a0} tệp trong số này ở ổ không có Thùng rác, như USB. Xóa là không hoàn tác được.
+Chỉ xóa tệp có nội dung giống thư mục đã giải nén. Ở đó không có Thùng rác nên xóa là không hoàn tác được. Hãy tự nhập số lượng để bật.
+Nếu không chọn, tệp trên ổ không có Thùng rác được giữ nguyên
+Bật xóa trong thư mục NAS/máy chủ?
+Chỉ địa chỉ chia sẻ SMB ({a0}) và ổ mạng đã kết nối được nhận là NAS/máy chủ. Không có Thùng rác nên xóa là vĩnh viễn.
+Ổ đĩa gắn qua iSCSI trông như ổ của PC này nên không được nhận là NAS (vào Thùng rác nếu có, nếu không thì theo “Chặn xóa trên ổ USB”). Với đám mây, chỉ nhận tệp chỉ trực tuyến trong thư mục đồng bộ, và các tệp đó được bỏ qua. Mỗi lần bạn tự nhập số lượng, và chỉ xóa tệp giống thư mục đã giải nén.
+Bật xóa trên ổ USB?
+Chỉ áp dụng cho ổ của PC này không có Thùng rác, như USB. Không có Thùng rác nên xóa là vĩnh viễn.
+Ổ mạng theo “Chặn xóa trong thư mục NAS/máy chủ”, và tệp chỉ có trên đám mây được bỏ qua. Mỗi lần bạn tự nhập số lượng, và chỉ xóa tệp giống thư mục đã giải nén.
+Bật xóa
+Chặn xóa trên NAS/USB
+⭐ Yêu thích
+Thêm ({a0})
+Thêm thư mục
+Thêm thư mục vào mục yêu thích. Bạn có thể đổi tên sau.
+Thư mục để thêm vào yêu thích
+Bỏ
+Đổi màu cửa sổ và nút, độ sáng và cỡ chữ.
+Chọn màu và cỡ dễ nhìn với bạn. Bạn có thể đổi lại bất cứ lúc nào.
+Màu Hồng, độ sáng theo Windows, cỡ chữ Vừa.
+Nén và giải nén bằng các nút lớn. Màn hình đơn giản.
+Chọn chế độ này nếu bạn mới dùng, hoặc chỉ muốn làm những việc thường dùng.
+Khi mới cài đặt, chế độ là Chế độ thường.
+Dùng các tính năng thường dùng trên một màn hình.
+Chế độ này đủ cho hầu hết công việc.
+Khi mới cài đặt, chế độ này được dùng.
+Hiện thêm các mục chi tiết như bộ máy nén và số lõi.
+Chọn khi bạn muốn chỉnh chi tiết. Nếu không chắc, hãy dùng Chế độ thường.
+Khi mới cài đặt, chế độ là Chế độ thường. Kiểm tra an toàn giống nhau ở mọi chế độ.
+Hiện cửa sổ và nút bằng màu {a0}.
+Mặc định là Hồng.
+Cửa sổ theo giao diện sáng hoặc tối của máy tính.
+Chọn khi bạn muốn chương trình này đổi theo độ sáng của Windows.
+Đây là mặc định.
+Hiện cửa sổ với nền sáng.
+Chọn khi bạn thấy dễ dùng vào ban ngày.
+Mặc định là “Theo Windows”.
+Hiện cửa sổ với nền tối.
+Chọn khi bạn muốn dịu mắt vào buổi tối.
+Thu nhỏ chữ để hiện được nhiều hơn trên một màn hình.
+Chọn khi muốn xem nhiều dòng. Nếu khó đọc, hãy chọn Vừa hoặc Lớn.
+Mặc định là Vừa.
+Hiện chữ lớn hơn.
+Chọn khi bạn thấy dễ đọc hơn.
+Đây là cỡ chữ mặc định.
+Mở rộng
+Trỏ chuột vào hoặc bấm một mục để xem mô tả ở đây.
+Gợi ý của Hamsooni
+Trỏ chuột vào hoặc bấm một mục để xem cài đặt đó làm gì ở đây.
+Làm gì
+Khi nào dùng
+Mặc định
+Bạn có thể thêm tối đa {a0} mục yêu thích
+Chọn màu dễ chịu cho mắt. Màu hợp với cả giao diện sáng và tối.
+Khi mới cài đặt, cỡ này được dùng. Cỡ này hợp với hầu hết màn hình.
+⚠ Đã không thêm {a0} tệp đặc biệt (thiết bị, ống): {a1}
+⚠ Đã loại {a0} mục đặc biệt (thiết bị, ống) khỏi kiểm tra
+Bỏ qua: tệp đặc biệt (thiết bị hoặc ống)
+Không giải nén: tệp mà liên kết cứng này trỏ tới không có trong tệp nén
+Vì lý do bảo mật, không giải nén tệp thiết bị
+Vì lý do bảo mật, không giải nén tệp ống (FIFO)
+Không giải nén: mục thuộc loại không xác định
+Chỉ có liên kết, thiết bị hoặc ống. Vì an toàn nên không giải nén chúng, do đó không có tệp nào để giải nén
+Chỉ có liên kết cứng. Các tệp chúng trỏ tới không có trong tệp nén, do đó không có tệp nào để giải nén
+Chỉ có tệp thiết bị. Vì an toàn nên không giải nén chúng, do đó không có tệp nào để giải nén
+Chỉ có tệp ống. Vì an toàn nên không giải nén chúng, do đó không có tệp nào để giải nén
+Tệp cài đặt bị hỏng, nên đã mở bằng giá trị mặc định.
+Không thể lưu vào đây
+Tệp menu chuột phải khác nên không được đăng ký
+Liên kết tệp đang trỏ tới chương trình khác
+Đã sửa liên kết tệp
+Các giá trị đã thay đổi không được áp dụng. Cần tạo lại {a0} lệnh nén theo lịch và thư mục yêu thích.
+Bạn có thể liên kết lại chúng với ứng dụng này.
+Sửa liên kết
+Đây là thư mục Windows hoặc phần trên cùng của ổ đĩa như C:. Hãy chọn thư mục khác.
+Hủy
+Lưu ý khi giải nén
+Trước khi giải nén, ứng dụng kiểm tra dung lượng ổ đĩa cần có. Dung lượng cần có là kích thước sau khi giải nén cộng thêm một phần dự phòng (1 GB trên ổ đĩa cài Windows, 256 MB trên các ổ khác). Phần này được để trống để ổ đĩa đầy không làm Windows và các chương trình khác kém ổn định.
+Nếu chương trình đóng đột ngột khi đang nén hoặc giải nén, tệp tạm đang làm việc có thể còn sót lại. Lần khởi động sau, chương trình chỉ xóa các tệp tạm do Hamsooni Zip tạo ra và cho bạn biết dung lượng trong ‘Thông báo quan trọng gần đây’.
+Tệp nén chia nhỏ cần có đủ mọi phần trong cùng một thư mục. Nếu thiếu phần nào, chương trình sẽ cho biết đó là phần nào.
+Đã xóa {a0} thư mục tạm (khoảng {a1}). Tệp gốc của bạn vẫn giữ nguyên
+Thiếu phần '{a0}' của tệp nén chia nhỏ
+Thiếu một phần
+Không giải nén được '{a0}' vì không tìm thấy dữ liệu của tệp. Phần đầu tệp nén có thể bị cắt hoặc bị hỏng
+Không giải nén được {a1} trong số {a0} tệp trong danh sách. Tệp nén có thể bị cắt hoặc bị hỏng
+Dữ liệu tệp nén bị hỏng (mã kiểm tra không khớp). Hãy tải lại tệp
+Cấu trúc của ZIP này bị hỏng nên không thể thay đổi nội dung. Hãy dùng “🔧 Sửa ZIP…” để lưu các tệp cứu được vào ZIP mới rồi làm việc trên đó
+Không tìm thấy thông tin của tệp này trong tệp nén (phần đầu tệp nén có thể bị cắt)
+Thiếu {a0} byte đầu của tệp nén. Có thể việc tải xuống bị ngắt hoặc tệp bị cắt. “🔧 Sửa ZIP…” có thể cứu các tệp còn lại vào ZIP mới
+Đã bỏ qua {a0} tài liệu bị hỏng không đọc được khi tìm nội dung
+Đã bỏ qua vì chương trình bảo mật (diệt virus) đã chặn tệp. Hãy kiểm tra tệp
+Chương trình bảo mật (diệt virus) đã chặn tệp này. Hãy kiểm tra tệp rồi thử lại
+Windows không cho ứng dụng tự đổi ứng dụng mặc định thay bạn. Nhấn nút và chọn Hamsooni Zip cho từng định dạng. Trên Windows 10, chọn trong Ứng dụng mặc định › Đặt mặc định theo ứng dụng › Hamsooni Zip › Quản lý. Định dạng đã chọn ứng dụng khác giữ biểu tượng của ứng dụng đó.
+Biểu tượng đổi khi Hamsooni Zip là ứng dụng mặc định của định dạng đó
+Biểu tượng Hamsooni Zip
+Mở bằng Hamsooni Zip nhưng hiện biểu tượng ứng dụng. Chọn lại trong Ứng dụng mặc định để có biểu tượng định dạng
+Tệp exe chứa biểu tượng không còn ở chỗ cũ
+Windows giữ riêng định dạng này nên bản Store không mở được: {a0}
+Ứng dụng khác vẫn mở: {a0}
+Không có ứng dụng nào mở
+Chọn Hamsooni Zip trong Ứng dụng mặc định
+Xem lại trạng thái
+Xem trạng thái theo định dạng
+{a0}/{a1} định dạng hiện biểu tượng Hamsooni Zip
+Mọi định dạng đã chọn đều mở bằng Hamsooni Zip
+{n} định dạng đã mở bằng Hamsooni Zip
+Bản Store không mở được một số định dạng đã chọn
+Đã mở cài đặt Ứng dụng mặc định. Chưa có gì thay đổi
+Không mở được cài đặt Ứng dụng mặc định
+Windows không cho ứng dụng đổi trực tiếp ứng dụng mặc định. Khi xong, chúng tôi cho biết định dạng nào ứng dụng khác vẫn mở và mở Cài đặt › Ứng dụng mặc định
+Không tìm thấy tệp cần nén
+Có thể chúng đã bị di chuyển, đổi tên hoặc xóa. Hãy chọn lại trong File Explorer
+Đóng cửa sổ khi “Nén ZIP ngay” hoàn tất
+Mặc định được bật.\nKhi bạn chọn “Nén ZIP ngay” trong File Explorer, một cửa sổ tiến trình nhỏ sẽ mở ra. Nếu kết thúc bình thường, cửa sổ này sẽ đóng và chương trình cũng thoát.\nNếu có lỗi, bị hủy, hoặc có điều cần báo, cửa sổ vẫn được giữ lại và cho biết lý do. Nếu tắt tùy chọn này, cửa sổ vẫn mở sau khi kết thúc bình thường, kèm thông báo hoàn tất và nút “Đóng”
+{a0} và {a1} mục khác
+Đang hủy…
+Mục cần nén: {a0}
+Tệp sẽ tạo: {a0}
+Không thể ước tính trước kích thước
+Việc ước tính không xong trong thời gian đã định. Việc nén không bị ảnh hưởng
+📄 Xem ghi chép sao lưu
+Không tìm thấy tệp sao lưu ở vị trí lưu
+📄 Ghi chép sao lưu
+Đang đọc…
+Không đọc được ghi chép sao lưu: {a0}
+Danh sách sẽ biến mất khi bạn đóng cửa sổ này. Danh sách không được lưu thành tệp
+Thêm tệp ghi chép sao lưu
+Một tệp “ghi chép sao lưu” được thêm vào trong bản sao lưu. Tệp này ghi tên các tệp chưa được đưa vào và lý do, để bạn xem lại sau bằng chế độ xem trước. Ghi chép chỉ nằm trong tệp sao lưu, Hamsooni Zip không gửi nó ra ngoài. Nếu bạn chia sẻ bản sao lưu hoặc để trong thư mục đám mây hay thư mục dùng chung, bất kỳ ai mở tệp đó cũng thấy được ghi chép. Bạn có thể tắt cho từng lịch.
+Vị trí bạn chọn có vẻ là thư mục dùng chung với thiết bị khác hoặc đám mây. Ghi chép sao lưu có chứa tên tệp, nên người khác nhìn thấy thư mục này cũng mở được. Bạn cũng có thể chỉ tắt ghi chép cho lịch này.
+Tệp nén này không có ghi chép sao lưu
+Ghi chép sao lưu của Hamsooni Zip
+Lịch: {a0}
+Thư mục đã sao lưu: {a0}
+Bản sao lưu này: {a0}
+So sánh với: {a0} (bản sao lưu gần nhất có đủ mọi thứ)
+Không có bản sao lưu để so sánh (đây là bản đầu tiên hoặc không đọc được bản trước)
+Bản sao lưu trước bị bỏ qua vì không đọc được: {a0}
+Tệp này do bản sao lưu theo lịch thêm vào. Bạn có thể tắt trong phần cài đặt lịch
+{a0} tệp chưa được đưa vào (đang mở hoặc không đọc được nên không có trong bản sao lưu này)
+Tệp này có trong bản sao lưu lúc {a0}. Bản sao lưu đó đã được giữ lại
+Không tìm thấy bản sao lưu trước nào có tệp này
+{a0} tệp mới
+{a0} tệp đã thay đổi (kích thước hoặc thời gian sửa khác đi)
+Sửa lúc {a0}
+{a0} tệp không còn ở nguồn (đã bị xóa hoặc di chuyển)
+Vẫn còn trong bản sao lưu lúc {a0}
+Cần kiểm tra
+{a0} chưa vào
+Tên tệp được ghi trong tệp ghi chép nằm trong bản sao lưu
+Không thể thêm dấu vào tên tệp
+Hãy kiểm tra bản sao lưu theo lịch
+Tên các tệp chưa được đưa vào được ghi lại. Ghi chép không được gửi đi đâu cả.
+Đặt tệp mục lục (AI_INDEX.json) ở đầu để bạn tra tên, loại và ghi chú mà không cần giải nén hết. Mục lục là văn bản thường nên chương trình khác cũng đọc được.
+Nếu bạn tải tệp nén này hoặc tệp mục lục lên AI hay đám mây, tên và ghi chú bên trong có thể đến dịch vụ đó. Hamsooni Zip không tự tải lên thay bạn.
+Với mục lục công khai, tên tệp, cấu trúc thư mục, kích thước và ghi chú vẫn thấy được khi không có mật khẩu. Chỉ nội dung tệp bị khóa. Để ẩn cả danh sách tên, hãy chọn mục lục không công khai.
+Với mục lục không công khai, tên và ghi chú cũng nằm sau mật khẩu. Không có mật khẩu thì không đọc được mục lục. Tạo theo cách này, lấy ra dù chỉ một tệp cũng có thể mất thêm thời gian.
+Ghi chú được đưa vào mục lục. Nếu mục lục công khai hoặc không có mật khẩu, ai xem tệp nén này cũng đọc được ghi chú. Đừng ghi mật khẩu hay điều bạn không muốn người khác thấy.
+Đã xóa mật khẩu đã nhớ
+Không dùng trong 15 phút nên mật khẩu đã nhớ trong phiên này đã bị xóa. Hãy nhập lại mật khẩu khi mở hoặc giải nén
+Nhật ký chỉ ở trên PC này (schedule-log.txt). Mật khẩu sao lưu theo lịch được khóa để chỉ người dùng Windows này trên PC này dùng được, và lưu riêng.
+7Z (ẩn cả tên tệp)
+ZIP chỉ khóa nội dung, tên tệp vẫn thấy được. Để ẩn cả tên, hãy chọn 7Z.
+Khi bật, một tệp mục lục chứa danh sách tên tệp được đặt vào trong bản sao lưu. Nếu không bật mật khẩu, ai mở bản sao lưu cũng đọc được mục lục. Nếu bạn chia sẻ bản sao lưu hoặc để trong thư mục đám mây hay thư mục dùng chung, danh sách cũng đi theo.
+Đặt mật khẩu cho bản sao lưu
+Mật khẩu được khóa bằng tính năng bảo vệ dữ liệu của Windows và lưu để chỉ người dùng Windows này trên PC này dùng được. Nó không chặn được phần mềm độc hại chạy với quyền của cùng người dùng.
+Nếu tắt mật khẩu, các bản sao lưu tạo từ giờ sẽ không bị khóa. Để tắt, hãy nhập mật khẩu hiện tại.
+Nếu không bật mật khẩu, ai mở tệp sao lưu cũng xem được các tệp bên trong.
+Đã lưu mật khẩu
+Đổi mật khẩu
+Tôi quên mật khẩu
+Bạn sẽ bắt đầu lại với mật khẩu mới. Bản sao lưu tạo bằng mật khẩu cũ chỉ mở được bằng mật khẩu cũ. Mật khẩu đã lưu không được hiển thị.
+Mật khẩu mới
+Quá ngắn. Hãy dùng ít nhất 8 ký tự.
+Mật khẩu này dễ đoán. Nên dùng từ 12 ký tự trở lên và từ ngữ không phổ biến.
+Trung bình. Từ 12 ký tự trở lên sẽ tốt hơn.
+Tốt.
+Nếu quên mật khẩu, bạn không thể giải nén bản sao lưu này. Chúng tôi cũng không lấy lại được. Hãy ghi lại trên giấy hoặc trong trình quản lý mật khẩu.
+Mật khẩu hiện tại không đúng
+Bạn có thể đặt mật khẩu mới bằng “Tôi quên mật khẩu”.
+Mật khẩu viết trên dòng lệnh có thể bị chương trình khác hoặc nhật ký tác vụ nhìn thấy. Dùng --password-stdin hoặc --password không kèm giá trị để nhập mà không hiện ra
+Không thấy tệp mật khẩu đã lưu. Đã dừng thay vì sao lưu không có mật khẩu. Hãy mở lịch và nhập lại mật khẩu
+Mật khẩu của lịch này được lưu trên PC khác hoặc bởi người dùng Windows khác, hoặc thông tin tài khoản Windows đã thay đổi, nên không dùng được ở đây. Hãy mở lịch và nhập lại mật khẩu
+Tệp mật khẩu đã lưu không khớp với lịch này. Đã dừng thay vì sao lưu không có mật khẩu. Hãy mở lịch và nhập lại mật khẩu
+Có vẻ tệp lịch đã bị thay đổi. Đã dừng thay vì sao lưu không có mật khẩu. Hãy mở lịch để kiểm tra
+Không đọc được tệp mật khẩu đã lưu: {a0}
+Từ bản sao lưu này đã khóa bằng mật khẩu mới. Bản sao lưu cũ mở bằng mật khẩu cũ
+Đã khóa bằng mật khẩu
+Dùng bộ gõ: bật IME cho ô này. Bộ gõ có thể giữ lại những gì bạn gõ
+IME
+Hãy đọc lưu ý rằng quên mật khẩu thì không giải nén được, rồi đánh dấu “Đã hiểu”
+Lưu ý bảo mật
+Bảo vệ thời gian thực đang tắt. Để bảo vệ mật khẩu đã lưu, bạn nên bật Bảo mật Windows hoặc phần mềm diệt virus đang dùng.
+Không hiện lại
+Có trình gỡ lỗi (công cụ nhìn vào bên trong chương trình) đang gắn vào chương trình này nên mật khẩu của lịch không được mở và việc chạy đã dừng. Hãy tắt trình gỡ lỗi rồi chạy lại
+Có mục trùng tên nên đã thêm số ({a0})
+Nhiều mục đang trỏ đến cùng một dữ liệu. Tệp nén này có vẻ đã bị sửa đổi
+Tìm bên trong tệp nén
+Không kiểm tra được: {a0}
+Không kiểm tra được
+Bỏ qua vì tệp chỉ có trên đám mây (không tải xuống)
+Đã có mục lục
+Nhỏ hơn 16KB nên không thêm mục lục
+Không thể thêm mục lục cho định dạng này
+Chỉ có thể thêm mục lục cho tệp ZIP, 7Z và RAR
+Thêm mục lục vào tệp nén cũ chưa có mục lục và tạo một ZIP mới có mục lục.
+Tệp gốc giữ nguyên, tệp mới được tạo trong cùng thư mục.
+Bỏ chọn tất cả
+Tệp mới: {a0}
+Đã chọn {a0} tệp
+Tệp 7Z và RAR sẽ được giải nén rồi tạo lại thành ZIP. Việc này lâu hơn, và kích thước ZIP mới có thể khác tệp gốc.
+Kích thước dự kiến: tệp mới {a0}
+Thời gian dự kiến: {a0} (tùy máy tính)
+Dung lượng trống cần có: khoảng {a0} (gồm cả tệp tạm)
+Không đủ dung lượng trống. Cần {a0}, còn {a1}
+Có tệp đặt mật khẩu. Hãy nhập mật khẩu để tạo mục lục.
+Cùng một mật khẩu được dùng cho mọi tệp có mật khẩu. Tệp nào không khớp sẽ được bỏ qua và bạn sẽ được báo.
+Khi đó, mục lục không có SHA-256.
+Đang thêm mục lục… {a0} tệp
+Đang thêm mục lục… {a0}
+Không thêm được mục lục
+Tệp mới: {a0} ({a1})
+Tệp gốc vẫn giữ nguyên: {a0}
+Bỏ qua {a0}: {a1}
+Mọi tệp gốc vẫn giữ nguyên
+Đã thêm mục lục
+Đã thêm mục lục ({a0}/{a1})
+Giờ “Tìm bên trong tệp nén” đọc trực tiếp mục lục của tệp này
+Thêm mục lục…
+Thêm mục lục vào tệp nén cũ chưa có mục lục, tạo một ZIP mới có mục lục bên cạnh (tệp gốc giữ nguyên)
+{a0} tệp nén chưa có mục lục
+Chỉ thêm mục lục vào các tệp bạn chọn. Bấm để mở cửa sổ chọn tệp
+Thêm mục lục vào tệp nén này…
+Tạo một ZIP mới có mục lục bên cạnh. Tệp gốc giữ nguyên
+{a0} (mục lục).zip
+Đã bỏ qua vì tệp chỉ có trên đám mây (chưa tải xuống)
+Nhỏ hơn 16KB nên đã không thêm mục lục
+Tệp này có mật khẩu. Hãy nhập mật khẩu
+Không mở được vì chương trình khác đang dùng tệp
+Tệp gốc đã thay đổi trong lúc tạo nên tệp mới không được giữ lại. Hãy thử lại
+Đã hủy. Tệp đang tạo không được giữ lại
+Không thực hiện vì đã hủy
+Khoảng {a0}
+⚠ Giá trị kiểm tra ở cuối tệp này không khớp. Danh sách và các tệp đã giải vẫn được giữ. Nội dung có thể đã thay đổi, hãy kiểm tra lại.
+Có mục trùng tên nên đã thêm số ({a0})
+⚠ Tệp này bị cắt giữa chừng. Chỉ hiện các mục đã đọc được đến đây.
+Có quá nhiều mục, nên việc kiểm tra dừng ở đây (giới hạn {a0} mục). Các mục còn lại chưa được kiểm tra.
+Giá trị kiểm tra ở cuối lớp nén ngoài không khớp, nên bước kiểm tra không đạt. Nội dung tệp có thể đã thay đổi.

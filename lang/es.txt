@@ -1,0 +1,2341 @@
+Hay demasiados archivos para abrirlo con seguridad
+Acerca de Hamsooni Zip
+Hamsooni Zip
+Versión {a0} · Compilación {a1}
+Planificación y diseño: Wholog · Desarrollo con ayuda de Grok Bot
+La historia del nombre ‘Hamsooni Zip’
+Hamsooni (햄순이) es el nombre de una hámster de verdad. En coreano, '-sooni' es una terminación tierna y cariñosa para nombres de niña, así que Hamsooni viene a ser algo como 'hamstercita'. Y 'zip' suena como 'jip' (집), la palabra coreana para 'casa': Hamsooni Zip es literalmente 'la casa de Hamsooni', un hogar acogedor para tus archivos.
+Normalmente no se escribe ningún registro en archivos.
+Solo se guarda un archivo de diagnóstico cuando algo se bloquea o falla.
+(No incluye nombres de archivo ni rutas, y no se envía por la red)
+⚠ Una tarea estuvo detenida más de 60 segundos. Si guarda ahora, se incluye información de ese momento.
+Guardar diagnóstico
+Abrir carpeta de diagnóstico
+Licencias de código abierto
+Este programa usa componentes de código abierto como 7-Zip y unRAR. Ver estos avisos no cambia las funciones ni la velocidad.
+📜 Ver licencias de código abierto
+Muestra los avisos incluidos en el ejecutable. No se crea ningún archivo hasta hacer clic en Guardar
+Condiciones de uso
+Uso gratuito, sin garantía; las partes LGPL se pueden modificar y volver a enlazar
+El código de 7-Zip y las herramientas para volver a enlazar están en la página oficial de publicaciones
+El paquete de la Tienda incluye la guía SOURCE-AVAILABILITY.txt
+Compresión predeterminada
+Compatibilidad de nombres en coreano (CP949) de forma predeterminada
+Guarda los nombres en la codificación coreana antigua de Windows al crear un ZIP. UTF-8 es lo predeterminado.
+Activa esta opción por defecto en la ventana de compresión para que los nombres coreanos se vean en la carpeta comprimida de Windows y programas antiguos. Solo durante esta sesión.
+Este texto está incluido en el ejecutable. No se escribe nada en el disco hasta hacer clic en Guardar.
+Guardar…
+Guardar el texto de los avisos como archivo de texto
+Cerrar
+Texto
+Avisos de licencia guardados
+Se guardaron los avisos de licencias de código abierto de terceros.
+No se pudieron guardar los avisos de licencia
+Hubo un problema al leer este archivo comprimido (archivo dañado)
+No se pudo empezar la tarea: {e}
+No se pudo iniciar la tarea
+☁ Este archivo solo estaba en la nube
+Windows (OneDrive, etc.) lo descargó en este equipo al abrirlo. Hamsooni Zip no se conecta a internet por sí mismo.
+☁ Abriendo mientras se descarga de la nube… (puede tardar con una conexión lenta)
+Abriendo…
+Extrayendo…
+Guardar archivo autoextraíble
+Guardar archivo comprimido
+Creando archivo autoextraíble…
+Comprimiendo…
+Elige la carpeta donde extraer los archivos
+No es un archivo comprimido o el formato no es compatible
+No hay archivos comprimidos que extraer
+Comprobando… ({idx}/{a0}) {name}
+Extrayendo… ({idx}/{a0}) {name}
+Extrayendo… {name}
+Se extrajeron {a1} de {a0} {a0|archivo|archivos} comprimidos
+Omitido porque no se escribió contraseña
+No se extrajo (elegiste detener)
+Cancelado
+No se pudo extraer (no quedó ningún archivo)
+¡Listo!
+¡Todo extraído! 🎉
+Extraído solo en parte
+{a0} {a0|archivo|archivos} comprobados: {a1} {a1|correcto|correctos} · {a2} con problemas
+Todo correcto
+Todos los archivos comprobados tienen problemas
+Algunos archivos tienen problemas
+Analizando con el antivirus instalado… (no se extrae nada)
+El análisis antivirus no está disponible
+Prueba detenida
+No se pudo analizar
+Este archivo tiene contraseña. Ábrelo primero con la contraseña y luego analízalo
+Resultados del análisis de malware
+Analizado por: {a0}
+⚠ El antivirus marcó {a0} {a0|archivo|archivos} como {a0|peligroso|peligrosos}. No {a0|lo extraigas ni lo abras|los extraigas ni los abras}; se recomienda {a0|eliminarlo|eliminarlos}
+Análisis detenido. Estos son los resultados hasta ese momento
+No se analizó ningún archivo
+El antivirus no encontró archivos peligrosos
+Peligrosos {a0} · Limpios {a1} · Omitidos {a2}
+Decide el antivirus instalado en este PC. Si tu protección en tiempo real está desactivada, puede que no encuentre nada
+Todos ({a0})
+Peligrosos ({a0})
+Omitidos ({a0})
+Lista copiada
+Copiar lista
+Tono
+Tono tierno de Hamsooni
+Tono sencillo
+p. ej. {a0}
+Según Windows
+Claro
+Oscuro
+Idioma del sistema (predeterminado) · {a0}
+{name} (próximamente)
+Primeros pasos con Hamsooni Zip ({a0}/{a1})
+Idioma
+Color del tema
+Resumen de condiciones
+Gratis para usar y compartir. Sin anuncios, sin red, sin programas en segundo plano.
+Usa componentes de código abierto como el motor 7-Zip (LGPL).
+Condiciones de uso completas
+Avisos de código abierto
+Aceptar
+Siguiente
+Atrás
+Omitir
+Omitir todo
+¿Cómo quieres usarlo?
+Lo quiero fácil
+Solo muestra los botones grandes [Comprimir] y [Extraer]
+Quiero ver todo
+Muestra el contenido de los archivos comprimidos y todas las funciones
+Puedes cambiarlo cuando quieras en el menú Ver o en Configuración
+Configuración
+Modo
+Modo fácil
+Modo normal
+Modo detallado
+⚠ Muestra más ajustes detallados. Si no estás seguro, usa el modo normal
+La ventana de compresión muestra además los ajustes del motor, el número de núcleos (hasta los núcleos lógicos de este PC), el exe autoextraíble y una vista previa de la línea de comandos
+Todos los modos hacen las mismas comprobaciones de seguridad
+Tema
+Tamaño de letra
+Pequeño
+Normal
+Grande
+Contraseña
+Confirmar la contraseña dos veces
+Activado de forma predeterminada. Escribe la contraseña dos veces para evitar errores. Solo se muestra mientras mantienes pulsado el botón del ojo junto al campo
+Extracción
+Extraer también los archivos auxiliares de Mac (__MACOSX, ._nombre, .DS_Store)
+Mostrar resultados detallados
+Tras extraer, muestra por archivo si salió bien, falló o se omitió, y por qué.
+Preguntar si enviar a la Papelera un archivo comprimido ya extraído por completo
+Solo se pregunta si todos los archivos se extrajeron sin fallos.\nVa a la Papelera, no se borra (también todas las partes).\nNo se ofrece en unidades sin Papelera.
+Abrir la carpeta tras extraer
+Activado de forma predeterminada.\nAl terminar de extraer, la carpeta se abre en el Explorador.\nSi extraes varios archivos a la vez, solo se abre una ventana.\nDesactívalo si no lo quieres (en la ventana de resultado puedes seguir usando «Abrir carpeta»)
+Comprimir
+Comprobar después de comprimir
+Extrae de prueba todo el archivo nuevo y calcula su SHA-256. Con ZIP añade unos segundos por GB.
+⏰ Compresión programada
+Compresión programada…
+{a0} programaciones
+Avisar también cuando la programación termine bien
+Por defecto está desactivado. Los avisos de error aparecen.
+Tono de Hamsooni
+Si se activa, las esperas y los finales usan el tono de Hamsooni. Avisos, confirmaciones y errores son sencillos.
+Sugerencias de nombre
+Mostrar «¿Qué tal este nombre?» al comprimir
+Ordenar archivos comprimidos
+Bloquear borrado en carpetas NAS/servidor
+Activado: los archivos en carpetas NAS/servidor solo se buscan y se ven. Desactivado: cada borrado pide confirmar el borrado permanente.
+Ajustes detallados adicionales
+Programas por tipo de archivo
+Esto no cambia las aplicaciones predeterminadas de Windows. No se usa «Usar siempre esta aplicación».
+Ninguno
+Quitar este tipo
+Quitar todos los programas guardados por tipo
+Ayuda
+Novedades
+Vista previa del diagnóstico
+No incluye nombres de archivo, rutas, nombre de usuario ni nombre del PC. Los diagnósticos solo se reciben por correo.
+Guardar
+Cancelar
+Diagnóstico guardado
+No se pudo guardar el diagnóstico
+Desconocido
+\n[Pantalla]\nEscala: {a0}% / Monitor: {scr}\n
+Recomendado
+Guardar tal cual los archivos ya comprimidos
+Los archivos que no se reducen (fotos, videos, comprimidos) se guardan sin comprimir y va más rápido.
+Usar varios núcleos
+Comprime varios archivos a la vez al crear ZIP o 7Z. Desactívalo para usar un solo núcleo.
+Los {a0} núcleos fijados en el modo detallado van a cambiar.
+Cambiar
+Conservar
+Automático ({a0})
+Elegir
+{a0}
+Comprueba con la huella si el archivo ha cambiado.
+Qué es un recibo de archivo
+El recibo de archivo es una notita con la huella (SHA-256) del archivo comprimido.
+Si cambia aunque sea un solo carácter, la huella cambia por completo.
+Los recibo de archivos se guardan como solo lectura.
+Si guarda el recibo de archivo en otro sitio distinto al archivo (correo o el teléfono), también puede notar si se sustituyeron los dos.
+Cómo se comprueba
+Al comprobar, se lee el archivo desde el principio, se calcula una huella nueva y se compara con el recibo de archivo.
+Si coinciden, está tal como se creó.
+Cómo usarlo
+Suelte el recibo de archivo junto con el archivo.
+O abre primero el archivo y luego suelta el recibo de archivo.
+Si suelta solo el recibo de archivo, se busca un archivo con el nombre coincidente en la misma carpeta.
+Ej.) Al publicar
+Al publicar un programa, suba el archivo comprimido y el recibo de archivo juntos en el lugar original.
+Si alguien lo copia e introduce un virus o cambia el contenido, la huella cambia aunque el tamaño sea el mismo.
+Quien lo reciba puede notar el cambio comprobándolo con el recibo de archivo del lugar original.
+Atención
+Obtén el recibo de archivo en el lugar original. El recibo de archivo que acompaña a una copia puede haberse cambiado para coincidir con un archivo manipulado.
+El recibo de archivo avisa de que algo cambió, pero no puede impedir el cambio.
+Que las huellas coincidan significa que está tal como se creó. No significa que el archivo original sea seguro.
+Coincide con el recibo de archivo
+El archivo no está junto al recibo de archivo
+Este recibo de archivo no se puede leer
+No se pudo comprobar con el recibo de archivo
+Recibo de archivo
+Crea «nombre.receipt.txt» junto al archivo: fecha, tamaño, SHA-256, formato y recuentos. Sin nombre del PC, rutas completas ni contraseñas. Es un registro personal
+No crear
+Solo resumen
+Con lista de archivos
+Con SHA-256 por archivo (más lento)
+Como hay contraseña, el recibo de archivo solo incluye el resumen (la lista de archivos y el SHA-256 por archivo están bloqueados)
+Los archivos con contraseña solo tienen recibo de resumen
+⚠ El recibo de archivo muestra los nombres de archivo tal cual. No lo envíes junto con el archivo
+¿Añadir detalles al recibo de archivo de un archivo con contraseña?
+El recibo de archivo es un archivo de texto que cualquiera puede leer sin contraseña.
+Solo con los nombres o el SHA-256 de cada archivo se puede deducir qué hay dentro.
+No envíes el recibo de archivo junto con el archivo comprimido.
+Añadir de todos modos
+Quitar información del archivo
+Al activarlo, elige qué quitar: archivos auxiliares, horas, comentarios, ubicación de fotos.
+Ayuda: Quitar información del archivo
+Omitir archivos auxiliares
+No se añaden archivos creados solos, como Thumbs.db, desktop.ini, ~$ y .~lock#.
+Reducir datos de hora
+Solo se guarda la hora de modificación; sin hora de acceso, de creación ni zona horaria.
+Quitar comentarios e info adicional
+Al añadir archivos, se borra el comentario anterior del archivo (autor, nombre del PC…).
+Quitar ubicación de fotos (GPS)
+La ubicación se quita solo de las copias JPEG/PNG del archivo; tus fotos originales no cambian.
+Ajuste fino de la búsqueda
+Subir estos valores puede tardar más o ralentizar el equipo y la red.
+Puede tardar mucho
+Profundidad de carpetas
+Máx. de archivos a buscar
+Ritmo de lectura en red
+Lento
+Límite de tiempo por archivo
+s
+Valores predeterminados
+Los modos Normal y Fácil usan los valores predeterminados (profundidad 4 · 5.000 · lento · 2 s).
+Los modos Normal y Fácil usan los valores predeterminados
+Límite de memoria 7Z
+Automático (se adapta a este PC)
+Si lo pone demasiado bajo, la compresión puede fallar o hacerse muy lenta
+Confirmación al extraer: archivo grande
+Si un archivo tiene este tamaño o más, se pregunta antes de extraer
+Confirmación al extraer: muchos archivos
+archivos
+Si hay más archivos que este número, se pregunta antes de extraer
+Aviso de fin cuando la ventana está detrás
+solo en trabajos de al menos
+Si la ventana está delante, o el trabajo fue más corto, no se muestra nada. No queda nada en ejecución.
+Máximo de ventanas de vista previa
+ventanas
+El valor predeterminado es 4. Subirlo puede usar más memoria. Memoria de este PC: {a0} GB.
+Escena de vídeo: preguntar a partir del tamaño
+Escena de vídeo: tiempo de espera
+Tiempo de espera para que Windows cree una escena. Predeterminado 3 segundos, máximo 60 segundos.
+Esperar más que el valor predeterminado (3 segundos) puede ralentizar la vista previa.
+Ayuda de vista previa de documentos
+Vista previa de documentos en una ventana aparte
+Solo se carga en un proceso aparte un programa de vista previa ya instalado. No se abren documentos con macros ni ejecutables. Si no hay programa, se muestra un aviso.
+Aviso cuando una compresión programada termina bien
+Los ajustes detallados que cambió siguen guardados. Por ahora se usan los valores predeterminados.
+Los ajustes detallados usan por ahora los valores predeterminados.
+Para volver a usarlos, cambie al modo detallado.
+{a0}: {a1} (predeterminado: {a2})
+Activado
+Desactivado
+Automático
+🔒 Bloqueado (bloqueo de ajustes)
+Comprobando el archivo nuevo…
+Calculando SHA-256…
+Moviendo al USB…
+Guardando…
+Continuar
+Pausar
+Pausa el trabajo y lo continúa después. Se detiene en el siguiente punto seguro, por ejemplo entre archivos
+{a0} · {a1} · {a2} {a2|elemento|elementos} · tamaño {a3}
+{a0} {a0|seleccionado|seleccionados}
+Listo 🐹
+Restaurar
+Ver y copiar el SHA-256 del archivo nuevo
+Detalles
+Mostrar en el Explorador
+¿Enviar a la Papelera el archivo extraído (las {a0} {a0|parte|partes})?
+¿Enviar a la Papelera el archivo extraído?
+🗑 A la Papelera
+Si quien lo recibe obtiene el mismo valor, el archivo no cambió por el camino.
+Copiar
+Copiar todo
+Enviado a la Papelera
+{a0} {a0|archivo|archivos} · Para deshacer, restáuralo desde la Papelera
+{a0} {a0|enviado|enviados} a la Papelera; los archivos de abajo siguen igual
+No se pudo enviar a la Papelera
+Abrir carpeta
+Eliminar
+No se pueden comparar archivos con nombres cifrados
+Detenido
+No se pudo comparar
+No se pudo comprobar el contenido: {a0}
+1/2 Leyendo lista izquierda
+2/2 Leyendo lista derecha
+Cotejando las listas
+{a0} transcurrido
+Comparar dos archivos
+Izquierda: {a0}
+Derecha: {a0}
+Abrir carpeta en el Explorador
+Abre en el Explorador la carpeta que contiene este archivo comprimido y lo selecciona
+Ubicación: {a0}
+Leyendo ambas listas… (no se extrae nada)
+Solo izq. {a0} · Solo der. {a1} · Distintos {a2} · Sin comprobar {a3} · Iguales {a4}
+Comparando el contenido en memoria… (no se escribe nada en disco)
+Hay diferencias
+Hay archivos cuyo contenido no se comprobó
+Contraseña incorrecta. Inténtalo de nuevo
+Hay archivos con contraseña. Escríbela (solo se usa para esta comprobación y no se guarda)
+Solo a la izquierda
+Solo a la derecha
+Contenido distinto
+Mismo tamaño (contenido sin comprobar)
+Iguales
+Comprobar contenido ({a0})
+Descomprime en memoria solo los archivos sin comprobar y compara su SHA-256. No se escribe nada en disco.
+Detener
+Guardar resultado…
+Guardar resultado de la comparación
+Resultado de la comparación
+Guardado: {a0}
+No se pudo guardar: {a0}
+Izq. {a0} · Der. {a1}
+Solo cambia la fecha
+Ir a la ubicación
+Ver en el izquierdo
+Ver en el derecho
+Abre este archivo comprimido, va a la carpeta de este archivo y lo selecciona
+¿Qué lado quieres ver?
+unas {a0} {a0|parte|partes}
+Hay muchísimos archivos o algunos solo están en la nube, así que se estimó solo por los tipos de archivo (±30 %)
+Estimado comprimiendo de prueba partes de algunos archivos grandes. El tamaño real puede variar un poco
+Probablemente no quepa en un correo (partes de {a0} MB). Prueba a dividirlo con «📮 Listo para enviar»
+Las fotos, los videos y los archivos comprimidos ya están comprimidos, así que apenas se reducen
+Convertir formato
+Opciones de compresión
+💡 Ideas de Hamsooni
+Abrir el panel 💡
+🛠 {first} → exe autoextraíble
+🔁 {first} → convertir a otro formato
+El original no cambia; se crea un archivo nuevo aparte
+📦 Comprimir {first}
+📦 Comprimir {first} y {a0} más
+Ubicación del original: {a0}
+¿Qué tal este nombre?
+Creado solo con nombres, tipos y fechas de archivo. Haz clic de nuevo para volver al nombre original.
+…y {a0} más
+🛠 Contiene carpetas de desarrollo: {a0}
+Excluir estas carpetas (más pequeño y rápido)
+Carpetas como node_modules y target se pueden regenerar. .git guarda el historial de cambios; consérvalo si lo necesitas.
+Hay tantas carpetas que solo se revisó una parte
+📮 Listo para enviar
+Configura de una vez un ZIP que se abre en cualquier sitio (Deflate) + borrar información del archivo + división para correo
+Formato
+ZIP (se abre en todas partes)
+7Z (más pequeño)
+🔒 7Z contraseña + nombres ocultos
+Modo seguro 7Z: 7Z + contraseña AES-256 + nombres de archivo cifrados
+TAR (solo agrupar)
+Familia TAR
+Zstd (rápido y pequeño)
+Deflate (se abre en todas partes)
+Solo almacenar (sin comprimir)
+Método
+Rápido
+Máximo
+Nivel
+ℹ Zstd puede no abrirse con el extractor de Windows. Para abrirlo en todas partes elige Deflate
+Poner contraseña
+Confirmar contraseña
+Otra vez
+Escribe una contraseña o desactiva 'Poner contraseña'
+Las contraseñas no coinciden. Revísalas
+Esta contraseña tiene caracteres que otros programas no leen (emojis, etc.). Recomendamos 7Z.
+Ayuda: contraseñas y modo seguro
+ZIP muestra los nombres de archivo aunque tenga contraseña. Para ocultarlos también, usa «🔒 7Z contraseña + nombres ocultos».
+Abrir también en el Explorador de Windows (contraseña de tipo antiguo)
+⚠ La contraseña de tipo antiguo es mucho más débil que AES-256 y se puede romper fácilmente. No la uses para archivos importantes.
+Dividir
+Sin dividir
+Para correo (partes de {a0} MB)
+Cada parte es un correo. El tamaño de la parte depende del servicio de correo
+Una USB con formato FAT32 no admite archivos de 4 GB o más, así que cada trozo mide 4095 MB
+Personalizado
+Servicio de correo
+Correo con límite de 10 MB por adjunto (partes de 9 MB)
+Para servicios de correo que convierten cualquier archivo de más de 10 MB en un adjunto grande (enlace). Las partes son de 9 MB para enviarse como adjuntos normales
+Gmail / Outlook (partes de 13 MB)
+El correo agranda los adjuntos unas 1,37 veces al enviar.\nOutlook suele ser 20 MB y Gmail 25 MB, así que cada trozo mide 13 MB para caber en ambos
+ℹ TAR es habitual en Linux y Mac y no admite contraseñas (para contraseña, ZIP/7Z)
+Ocultar también los nombres (sin contraseña no se ve la lista)
+Más
+Crear exe autoextraíble
+Crear exe autoextraíble (quien lo reciba lo extrae con doble clic, sin programas · unos 10 MB más)
+Si envías un archivo autoextraíble, el PC de quien lo reciba puede mostrar una advertencia. Avísale antes de enviarlo.
+Gmail y muchos otros servicios de correo bloquean los exe y los archivos comprimidos que los contienen.
+Compatibilidad de nombres coreanos (carpeta comprimida de Windows y programas antiguos, CP949)
+UTF-8 es lo predeterminado. Si se activa, los nombres se guardan en la codificación coreana antigua de Windows (CP949) para que el coreano se vea en la carpeta comprimida del Explorador. Los elementos con caracteres no admitidos quedan en UTF-8 y se te avisa.
+Añadir la fecha de hoy al nombre (p. ej. {a0})
+Compresión sólida (todo en un bloque → más pequeño, pero más lento al extraer solo una parte)
+Ajustes detallados
+🔓 Contraseña de tipo antiguo · también se abre en el Explorador de Windows
+🔒 AES-256 · Si olvidas la contraseña, no se puede recuperar
+✂ Al dividir se usa temporalmente espacio extra del tamaño del archivo comprimido
+Escribe un tamaño de parte (MB) de 1 o más
+Empezar a convertir (elegir dónde guardar)
+Empezar conversión
+Empezar a comprimir (elegir dónde guardar)
+Empezar a comprimir
+Motor: {a0}
+Tamaño del diccionario: hasta {a0} (se ajusta automáticamente según el tamaño de los datos y la memoria de este PC)
+Los mismos ajustes como línea de comandos (sin la contraseña; se pide al ejecutarla)
+Buscando en el contenido…
+La búsqueda de contenido se detuvo a medias
+Se omitieron {a0} documentos con contraseña en la búsqueda de contenido
+Se omitieron {a0} documentos demasiado grandes en la búsqueda de contenido
+La contraseña del documento no es correcta. Inténtalo de nuevo
+Encontrado en este documento
+El texto buscado no está en este documento
+Buscar dentro de un documento con contraseña
+Estos documentos se omitieron en la búsqueda de contenido. Elige uno e introduce su contraseña para buscar solo en él
+La contraseña se usa solo para el documento elegido y se borra de la memoria después.\nNo se guarda ni se registra y no se crean archivos temporales.\nLos casos con contraseña del archivo y los documentos HWP (la especificación pública no indica cómo desbloquearlos) no aparecen en esta lista
+Buscar
+Núcleos para comprimir
+Más núcleos es más rápido, pero el PC puede ir más lento mientras comprime. El archivo resultante es igual sea cual sea el número de núcleos
+de {a0}
+Experimental
+Los ajustes indican {a0}, pero este modo usa como máximo 32
+Este PC: {a0} {a0|núcleo lógico|núcleos lógicos}
+(el modo normal usa hasta 32; más, en el modo detallado)
+🔒 Se necesita contraseña
+Este archivo comprimido necesita contraseña para ver la lista
+Se necesita contraseña para extraer
+Esta tarea necesita la contraseña del archivo comprimido
+Contraseña incorrecta. Escríbela de nuevo
+La contraseña que introdujo antes no abre este archivo
+La contraseña no se guarda; solo está en memoria durante esta sesión y luego se borra
+Usar esta contraseña también para los {a0} {a0|archivo|archivos} {a0|restante|restantes}
+La tarea terminó sin un resultado
+La tarea terminó de forma inesperada
+Inténtalo de nuevo (se guardó un diagnóstico)
+Correcto · {a0} {a0|archivo|archivos}
+⚠ Este archivo usaba cifrado antiguo y débil (ZipCrypto, etc.). Se puede extraer, pero no es seguro; al volver a comprimir usa AES-256
+No se pudo calcular el SHA-256
+📦 Es un archivo autoextraíble
+'📤 Extraer' lo extrae junto a este archivo. Pasa las mismas comprobaciones que cualquier archivo comprimido (rutas peligrosas, bombas zip). Es más grande porque incluye Hamsooni Zip
+Puedes probar «🔧 Reparar ZIP…» para copiar los elementos recuperables a un archivo nuevo (el original no se toca).
+No se puede abrir
+⚠ Tu antivirus marcó {a0} {a0|archivo|archivos} como peligrosos y bloqueó su apertura: {a1}
+☁ Extraído en una carpeta sincronizada de {a0}. Muchos archivos pueden tardar en sincronizarse y también irán a la nube y a tus otros dispositivos.
+También marqué los archivos extraídos como descargados de internet (Windows los revisará antes de abrirlos)
+No se pudo extraer
+No se pudo comprimir (no quedó ningún archivo)
+No se pudo comprimir
+Puede que haya quedado un archivo temporal. Se borrará al volver a conectar la unidad.
+{a0} {a0|archivo|archivos} · {a1} → {a2} ({a3}%)
+🔗 Se omitieron {a0} {a0|enlace|enlaces} sin seguirlos
+⚠ Se creó sin {a0} {a0|archivo|archivos} que no se pudieron abrir
+🛠 Se excluyeron {a0} {a0|carpeta|carpetas} de desarrollo: {a1}
+📋 Recibo de archivo creado: {a0}
+No se pudo crear el recibo de archivo: {a0}
+🔒 Protegido con la contraseña de tipo antiguo. También se abre en el Explorador de Windows, pero es mucho más débil que AES-256
+🔒 Cifrado con AES-256. Si olvidas la contraseña, no se puede recuperar
+No hizo falta dividir: se creó un solo archivo.
+Se dividió en {a0} {a0|parte|partes}. Son {a0} {a0|correo|correos}.
+Se dividió en {a0} {a0|parte|partes}.
+✂ Dividido en {a0} {a0|parte|partes} (.z01, .z02 … y por último .zip). Guarda las partes en una carpeta y abre cualquiera
+✂ Dividido en {a0} {a0|parte|partes} (terminan en .001, .002 …). Basta con abrir la primera
+Algunos nombres ({a0}) no caben en la codificación coreana antigua (CP949) y se guardaron en UTF-8. Pueden verse mal en la carpeta comprimida de Windows
+Zstd puede no abrirse con el extractor de Windows. Si debe abrirse en cualquier sitio, comprime con «Deflate (se abre en todas partes)»
+{a0} {a0|archivo|archivos} ya {a0|comprimido|comprimidos}, como fotos y videos, se guardaron sin comprimir.
+Hay muchos archivos pequeños, así que se empaquetaron para que el archivo ocupe menos
+Se dividió en varios bloques para que varios núcleos lo empaquetaran rápido
+¡Comprimido! 🎉
+✅ Comprobación superada: se extrajeron de prueba los {a0} {a0|archivo|archivos} completos
+Comprimido, pero la comprobación encontró un problema
+⚠ Comprobación fallida: {a0}
+Se conservó el archivo. No confíes en él y vuelve a comprimir. Puede ser un problema de disco o de memoria.
+Se detuvo la comprobación. El archivo se creó por completo.
+🗑 Quitar información del archivo
+✔ Horas: solo la de modificación; sin acceso, creación ni zona horaria.
+✔ Horas: los archivos añadidos solo llevan la hora de modificación.
+✔ Se omitieron {a0} {a0|archivo|archivos} {a0|auxiliar|auxiliares} (Thumbs.db, desktop.ini, temporales ~$…)
+✔ Se quitó el comentario original del archivo
+✔ Se quitó la ubicación (GPS) de {a0} {a0|foto|fotos} (los originales no cambian)
+{a0} en formatos como HEIC, WebP o RAW
+{a0} de más de 64 MB
+{a0} que no se pudieron cambiar con seguridad
+⚠ No se pudo quitar la ubicación de {a0} {a0|foto|fotos}: se añadieron sin cambios ({a1})
+⚠ Se añadieron sin cambios {a0} {a0|foto|fotos} con ubicación (no se eligió quitarla)
+No se pudo comprobar la ubicación de {a0} {a0|foto|fotos}
+archivos auxiliares
+datos de hora
+comentarios
+ubicación de fotos
+No elegido, sin cambios: {a0}
+La información dentro de los archivos (autores de documentos, ubicación de videos, etc.) no se quita. No se revisaron {a0} {a0|documento|documentos}, PDF, videos, etc.
+No se quita otra información dentro de los archivos, como autores de documentos o ubicación de videos.
+Comprobando con el recibo de archivo…
+¿Con qué archivo lo comparo?
+No se encontró el archivo comprimido junto al recibo de archivo. Si cambió de nombre o de lugar, elígelo tú.
+Hay {a0} {a0|parte|partes}. Elige las {a0} a la vez (se comparan por orden de nombre).
+Elegir archivo…
+El número de archivos elegidos no coincide con el de partes
+Para comparar hay que elegir las {a0} {a0|parte|partes} ({a1} elegidos)
+El archivo de al lado es igual que cuando se creó el recibo de archivo
+El trabajo ha terminado
+Tardó {a0} s
+Parece que se quitó la unidad USB. Vuelve a conectarla e inténtalo otra vez.
+Parece que se quitó la unidad de origen (USB). Vuelve a conectarla e inténtalo otra vez.
+Parece que se quitó la unidad de destino (USB). Vuelve a conectarla e inténtalo otra vez.
+No se pudo leer ni escribir un archivo. Vuelve a intentarlo y, si sigue pasando, envía el registro de ℹ Información → carpeta de diagnóstico
+No se pudo leer ni escribir un archivo. Se guardó un registro de diagnóstico para hallar la causa (ℹ Acerca de → Abrir carpeta de diagnóstico).
+Se guardó un diagnóstico para buscar la causa (ℹ Acerca de → Abrir carpeta de diagnóstico). Sin nombres de archivo
+Puede que no haya suficiente espacio libre en la ubicación de guardado
+Tamaño original: {a0} · Espacio libre: {a1}
+Al comprimir suele quedar más pequeño, pero si falta espacio se detiene y borra el archivo a medias.
+Comprimir de todos modos
+Esta unidad solo admite archivos de hasta 4 GB
+Es una unidad FAT32, como las memorias USB. Si se divide en partes de 4 GB, cabe.
+Dividir en partes de 4 GB
+Se dividirá en un máximo de {a0} {a0|parte|partes} ({a0} {a0|correo|correos}). El número real se muestra al terminar.
+Se dividirá en partes de {a0} MB. El número real se muestra al terminar.
+Puede que no quepa en un solo correo (partes de {a0} MB)
+Dividir
+¿Qué quieres hacer?
+📦 Comprimir
+Elige archivos y júntalos en un archivo comprimido
+📂 Extraer
+Elige un archivo comprimido y extráelo junto al original
+Para comprimir una carpeta, haz clic aquí
+También puedes arrastrar y soltar aquí
+Con archivos comprimidos se pregunta si extraer o comprimir; otros archivos y carpetas se comprimen
+El resultado se guarda junto al original. El original no se toca.
+Cambiar al modo normal
+Elige archivos para comprimir
+Elige una carpeta para comprimir
+Elegir archivos comprimidos para extraer
+Todos los archivos comprimidos
+Todos los archivos
+¿Qué quieres hacer?
+{a0} {a0|archivo|archivos} comprimidos
+Al extraer, los archivos quedan bien ordenados junto al original. El original no se toca.
+Extraer todo
+Crear un archivo comprimido nuevo
+Comprimir
+{name} y {a0} más
+Junto al original
+Escritorio (no se puede guardar junto al original)
+Ubicación de guardado: {a0}
+¿En qué formato?
+ZIP (se abre en cualquier PC)
+7Z (queda más pequeño)
+Windows 11 reciente puede abrir un 7Z sin contraseña en el Explorador. Un Windows anterior o un 7Z con contraseña necesita un programa de compresión. Si no estás seguro, elige ZIP.
+Lo voy a enviar por correo
+Si no cabe en un correo, te preguntaré si quieres dividirlo.
+Compruébalo, por favor
+No se ha comprimido
+Extrae bien ordenado junto al archivo (sin carpetas dobles; si el nombre ya existe, se añade (2))
+Extraer ahora
+Abrir y ver
+Calculando…
+Quedan unos {a0} s
+Quedan unos {a0} min
+Quedan unas {a0} h
+📮 Enviar por correo
+📦 Ahorrar espacio
+⚡ Rápido
+💾 Para USB
+Un ZIP Deflate en partes de {a0} MB y sin información del archivo.\nCada parte es un correo.\nQuien lo reciba necesita un programa de compresión para las partes
+Crea un 7Z con compresión máxima. Las fotos, los videos y los archivos comprimidos ya están comprimidos, así que el tamaño puede quedar casi igual
+7Z con compresión máxima lo deja muy pequeño. Tarda más
+Hacer un ZIP rápido termina pronto. Algo más grande
+Un ZIP que se abre en todas partes; si supera 4 GB se divide en partes de 4 GB para caber en un USB FAT32
+Hay muchos archivos ya comprimidos, así que esta vez apenas se reducirá
+Rápido y reduce bastante
+Al usar Zstd, puede que el descompresor integrado de Windows no lo abra
+Un ZIP dividido no se puede abrir con la extracción integrada de Windows. Quien lo reciba necesita un programa de compresión
+Un ZIP con contraseña AES-256 no se puede abrir con la extracción integrada de Windows. Quien lo reciba necesita un programa de compresión
+Cifra el contenido con una contraseña AES-256
+Se abre en cualquier PC
+Se puede proteger con contraseña AES-256
+Algo más grande que 7Z
+Los nombres de archivo se ven aunque haya contraseña
+Suele reducir bastante el tamaño
+Una contraseña AES-256 puede ocultar hasta los nombres de archivo
+El PC del destinatario necesita un programa que abra 7Z
+Tarda más en crearse
+Habitual en Linux y Mac, y conserva los permisos de archivo
+No admite contraseña
+Puede resultar extraño para quien solo usa Windows
+Hay muchos archivos ya comprimidos (fotos, videos, archivos comprimidos), así que apenas se reducirá. Te recomiendo «⚡ Rápido» para ahorrar tiempo
+Es tan pequeño que cabe en un correo. Puedes enviar el ZIP tal cual
+Para enviarlo, «📮 Enviar por correo»; para guardarlo, «📦 Ahorrar espacio»
+Calculando el tamaño. La recomendación puede cambiar en un momento
+Supera 4 GB. Si vas a un USB FAT32, haz clic en «💾 Para USB»
+Ocultar
+Ideas de Hamsooni 💡
+Ocultar el panel 💡
+Formato elegido: {a0}
+Elegir por objetivo
+Puedes cambiar los valores a la izquierda cuando quieras. Las comprobaciones de seguridad no cambian
+Ahora {n} {n|extensión|extensiones} se abren con Hamsooni Zip
+Asociaciones de archivos activadas
+Windows ya abre {n} {n|formato|formatos}. Puedes elegir Hamsooni Zip en Configuración › Aplicaciones predeterminadas
+El idioma, las asociaciones, el menú contextual y tus archivos no cambian
+El idioma, las asociaciones y el menú contextual no cambian
+Tus archivos, asociaciones y menú contextual se mantienen. La próxima vez empezará como la primera
+Asociaciones · clic derecho
+Instala primero con «Instalar todo»
+La compresión programada solo se puede activar después de instalar con «Instalar todo»
+La compresión programada se puede usar tras instalar con «Instalar todo» (ℹ Información)
+Esta copia se ejecuta sin instalar, así que no se pueden crear programaciones nuevas. Instálala primero con «Instalar todo»
+Las programaciones funcionan porque el Programador de tareas inicia este programa a la hora indicada.\nSi se mueve o borra un exe no instalado, las programaciones se detienen sin avisar, por eso solo se pueden crear con una copia instalada.\nPulsa «Instalar todo» (o la instalación del programa en la instalación personalizada) en la ventana «ℹ Acerca de».\nLas programaciones existentes se pueden ver y borrar
+Asociaciones e instalación
+Ver de nuevo la guía inicial
+Opciones de instalación y asociación (ventana Acerca de)
+Abrir estos formatos con Hamsooni Zip
+Los formatos que Windows ya abre se pueden elegir en Configuración › Aplicaciones predeterminadas
+Importar asociaciones de otro compresor
+No hay formatos asociados a otros programas
+{n} {n|grupo|grupos} {n|seleccionado|seleccionados}
+⚠ Modo portátil: si mueves el exe, se pierden las asociaciones
+No se pudieron cambiar las asociaciones de archivos
+Opciones de instalación
+Las asociaciones están desactivadas por defecto. Todo lo que actives se puede deshacer con Eliminación completa (sin permisos de administrador).
+Instalación completa
+Instalación personalizada
+Sin instalar (portátil)
+Activa el menú contextual del Explorador, un acceso directo en el escritorio y la instalación (copia en carpeta fija + registro como aplicación).
+Instalar todo
+Elige solo lo que necesites.
+Menú contextual del Explorador
+Acceso directo en el escritorio
+Instalación del programa (copia en carpeta fija + registro como aplicación)
+Aplicar selección
+Usar solo este ejecutable sin instalar. Si quieres, puedes añadir solo un acceso directo o un menú contextual para este exe.
+El exe portátil no puede añadirse al nuevo menú de Windows 11 (primera pantalla). Su menú aparece en «Mostrar más opciones».
+Solo crear acceso directo
+Solo activar menú contextual
+Programa instalado
+Programa no instalado
+Sin acceso directo
+Con acceso directo
+Menú contextual activado
+Menú contextual desactivado
+Ahora: {inst} · {sc} · {cx}
+Añadir al nuevo menú de Windows 11 (primera pantalla)
+Sobrescribir la copia instalada
+🗑 Eliminación completa…
+Elimina accesos directos, inicio automático, asociaciones, menú contextual y carpeta temporal, y la copia instalada si existe
+Otras opciones
+Abrir Hamsooni Zip cada vez que se inicie Windows
+⚠ Si se activa, la ventana se abre en cada inicio de sesión. Normalmente déjalo desactivado (no queda en segundo plano)
+Hamsooni Zip está ahora en la carpeta Descargas. Esa carpeta se vacía con facilidad, así que la entrada de inicio podría quedar sin destino. Instálalo con «Instalar todo» o muévelo a otra carpeta y luego actívalo
+Hamsooni Zip está ahora en una carpeta temporal. Windows o los programas de limpieza pueden vaciarla, así que la entrada de inicio podría quedar sin destino. Instálalo con «Instalar todo» o muévelo a otra carpeta y luego actívalo
+📎 Abrir archivos ZIP·7Z·RAR… con Hamsooni Zip
+Desactivado por defecto. Solo cambia la configuración de esta cuenta de usuario (no hacen falta permisos de administrador).
+📎 {a0} {a0|formato|formatos} asociados
+Abrir la configuración de aplicaciones predeterminadas
+Quitar asociaciones (restaurar)
+Para abrir también .zip con Hamsooni Zip: elige Hamsooni Zip en Aplicaciones predeterminadas, o clic derecho en un archivo › Abrir con › Elegir otra aplicación › Hamsooni Zip › «Siempre»
+Esta ventana sigue abierta. La copia instalada se abre desde la búsqueda del menú Inicio o un acceso directo
+¡Aplicado! 🎉
+Se queda portátil
+No se pudo instalar
+Este Hamsooni Zip ({a0}) es más nuevo que el instalado ({a1}). ¿Reemplazar la copia instalada por esta? La configuración, las asociaciones de archivos y los menús se mantienen.
+Este Hamsooni Zip ({a0}) es más antiguo que el instalado ({a1}). La copia instalada no se toca.
+Actualizar
+Más tarde
+Cambiar a la versión anterior…
+¿Cambiar a la versión anterior?
+El Hamsooni Zip instalado ({a0}) se reemplazará por esta versión anterior ({a1}). Se perderán las funciones que solo tiene la versión nueva. La configuración y las asociaciones se mantienen.
+Cambiar a la versión anterior
+El Hamsooni Zip instalado ahora es {a0}. La configuración, las asociaciones y los menús no cambian.
+Actualizado 🎉
+No se pudo actualizar
+La copia instalada no ha cambiado.
+🗑 Eliminación completa
+Limpio
+Elimina todo rastro creado por Hamsooni Zip:
+• Accesos directos del escritorio/menú Inicio
+• Entrada de inicio automático
+• Asociaciones de archivos (vuelven a los programas anteriores)
+• Entradas del menú contextual del Explorador
+• Registro como aplicación instalada/predeterminada y la copia instalada (si la hay)
+• Carpeta temporal e informes de errores (%LOCALAPPDATA%\\HamsooniZip, o junto al exe en modo portátil)
+Eliminar también el programa (exe)
+Borrar también los ajustes y los anteriores guardados
+Carpeta de ajustes: {a0}
+No se tocan los archivos que comprimió o extrajo
+Eliminar por completo
+El nuevo menú de Windows 11 (primera pantalla) puede no estar disponible en este PC. Por ahora el menú está en «Mostrar más opciones».
+Añadir también al nuevo menú de Windows 11 (primera pantalla)
+Aparece al momento sin hacer clic en «Mostrar más opciones». Solo en la versión instalada; al desactivarlo se quita por completo.
+Abrir archivo comprimido
+Arrastra aquí un archivo comprimido
+Abre ZIP · 7Z · RAR · TAR · ISO(UDF) · CAB · LZH · ARJ · WIM · DMG · RPM · DEB … y comprime los archivos o carpetas que sueltes
+Subir un nivel
+Archivos
+— {a1} {a1|resultado|resultados} para '{a0}'
+Buscar con contraseña de documento…
+Tipo
+Carpeta de archivos
+Archivo {a0}
+Fecha de modificación
+Tamaño
+Nombre
+No se puede leer esta carpeta: {a0}
+🖥 Este equipo
+Actualizar
+Unidades
+Vacío
+Suelta para extraer en '{l}'
+Suéltalo sobre una carpeta
+📦 Comprimir selección ({a0})
+Poner los archivos y carpetas seleccionados en un archivo comprimido nuevo
+🔍 Comprobar ({a0})
+Comprueba uno a uno si los archivos elegidos están dañados (no extrae nada)
+Demasiados elementos; solo se muestran algunos
+📦 {a0} {a0|elemento|elementos}
+📎 {a0} {a0|elemento|elementos}
+Compresión programada
+Ubicaciones favoritas
+Guardar/cargar configuración
+Cambiar modo
+🔒 Bloqueado por el bloqueo de ajustes
+{a0} está bloqueado. Desbloquéalo con la contraseña en Configuración › Bloqueo de ajustes
+Se borró el registro del bloqueo
+No se puede leer el registro del bloqueo
+Ajustes bloqueados cambiados fuera de Hamsooni Zip
+Ajustes bloqueados no fiables: se eliminaron
+Se eliminaron las compresiones programadas ({a0} tareas) y las ubicaciones favoritas, y se quitó el bloqueo. Vuelve a crearlas si hace falta
+🔒 Bloqueo de ajustes
+Impide cambiar los ajustes elegidos sin contraseña. Sirve para evitar cambios accidentales de otras personas
+Todo
+Sin bloqueo
+Bloquear…
+Registro ilegible. Solo restablecer la configuración lo quita
+🔓 Desbloqueado hasta cerrar ({a0})
+Volver a bloquear
+🔒 Bloqueado ({a0})
+Cambiar contraseña · alcance…
+Quitar bloqueo…
+🔒 Bloqueado
+Bloquear ajustes
+Desbloquear ajustes
+Cambiar contraseña · alcance
+Quitar bloqueo
+Contraseña actual
+¿Qué bloquear?
+Bloquear todo
+Elegir
+Nueva contraseña (dos veces)
+Contraseña (dos veces)
+Las contraseñas no coinciden
+⚠ Una contraseña olvidada no se puede recuperar. Solo restablecer o reinstalar quita el bloqueo, y también borra compresiones programadas y ubicaciones favoritas
+Sin bloqueo, cualquiera puede cambiar todos los ajustes
+Bloquear
+Desbloquear
+Quitar bloqueo
+Demasiados intentos. Reintenta en {a0} s
+Contraseña incorrecta. Reintenta en {a0} s
+Contraseña incorrecta
+Elige al menos una opción
+Escribe una contraseña
+La contraseña necesita al menos 4 caracteres
+No se pudo crear el bloqueo (memoria insuficiente)
+No se pudo guardar el bloqueo: {a0}
+📂 Abrir
+Comprimir archivos…
+Comprimir una carpeta…
+📤 Extraer
+Extraer en…
+Combinar y extraer…
+Extraer selección
+Extraer varios archivos en una carpeta…
+Información del archivo…
+Copiar lista de nombres
+🔍 Abrir
+Abrir con
+Abrir en la app de música
+Salir
+➕ Añadir archivos
+📁 Añadir carpeta
+➖ Eliminar selección
+✏ Cambiar nombre
+🔢 Igualar números…
+Seleccionar todo
+🔍 Buscar
+👁 Vista previa
+☀ Claro
+🌙 Oscuro
+Volver a cargar
+Modo texto
+Modo iconos
+✔ Probar
+🛡 Buscar malware
+⇄ Comparar…
+🔁 Convertir…
+🛠 Exe autoextraíble
+🔧 Reparar ZIP…
+Buscar dentro de archivos comprimidos…
+⚙ Configuración
+? Ayuda
+ℹ Acerca de
+Extracción automática a carpeta: en una carpeta nueva si hay varios elementos de primer nivel; si hay uno, en el mismo sitio
+Extrae dentro de una carpeta existente y la combina. Pregunta por cada archivo con el mismo nombre
+Extraer solo lo seleccionado en la carpeta mostrada a la izquierda (también arrastrando)
+Muestra el número de archivos, los tamaños y el comentario del archivo abierto
+Copia los nombres de los elementos elegidos (todos si no hay ninguno), uno por línea
+Elige varios archivos y extráelos todos en una carpeta. Los archivos con el mismo nombre no se sobrescriben por defecto; se añade (2)
+Mostrar/ocultar el panel 'Este equipo' (se oculta solo si la ventana es estrecha)
+Muestra a la derecha la imagen, el texto, el vídeo o el documento seleccionado (Espacio).\nLas imágenes, el texto y el texto de documentos se descomprimen solo en memoria; un vídeo se descomprime un momento solo para crear una escena
+Añadir archivos a la carpeta que estás viendo (también arrastrando)
+Añadir una carpeta entera
+Quitar los elementos seleccionados del archivo comprimido (pide confirmación)
+Cambia el nombre del elemento elegido dentro del archivo. El contenido no se vuelve a comprimir
+Rellena con ceros el primer número de cada nombre elegido al mismo ancho (1, 2, 10 → 01, 02, 10). Muestra el resultado antes de cambiar nada
+Extraer a un lugar temporal y abrir con el programa predeterminado (se borra al cerrar). El doble clic hace lo mismo
+Abre los archivos seleccionados con el programa que elijas. No cambia las aplicaciones predeterminadas de Windows.
+Abre la música seleccionada en la aplicación de música de este PC. No cambia las aplicaciones predeterminadas de Windows.
+Comprobar todo el archivo comprimido sin extraer nada
+Calcula y muestra el SHA-256 de este archivo (por parte). Sirve para comprobar que un archivo recibido no cambió.
+Muestra cada archivo al antivirus instalado en este PC. No se extrae nada; solo se lee en memoria
+Analiza solo los elementos elegidos con el antivirus instalado. No se extrae nada; solo en memoria
+Compara con otro archivo y muestra las diferencias (no se extrae nada)
+Guardar como archivo nuevo en otro formato como ZIP · 7Z · TAR.GZ · TAR.XZ · TAR.ZST (el original no cambia)
+Convertir este ZIP en un único exe que se extrae sin ningún programa
+Convertir a ZIP y luego crear un exe autoextraíble
+Crea un nuevo «(reparado).zip» solo con los archivos recuperables de un ZIP dañado. El original no se modifica.
+Busca los archivos comprimidos acumulados y te dice qué contienen.
+Elegir destino
+Elige la carpeta donde combinar
+Elige los archivos para extraer en una carpeta
+Elige archivos para añadir
+Elige una carpeta para añadir
+Elegir otro archivo para comparar
+Elige el ZIP que deseas reparar
+Extraer aquí
+Barra de herramientas
+Codificación de nombres
+Si los nombres se ven mal, elige el idioma del país donde se creó el archivo comprimido
+Archivo
+Editar
+Ver
+Herramientas
+Ayuda
+Buscar en el contenido
+Busca también en el texto de los documentos, no solo en los nombres. Se omiten los documentos con contraseña y los demasiado grandes.
+Estilo de la barra
+Los botones muestran su nombre en texto
+Solo botones pequeños con dibujo. Pasa el ratón por encima para ver el nombre
+Puedes cambiarlo cuando quieras en Configuración
+Archivo con el mismo nombre
+Esta carpeta ya tiene un archivo con este nombre. ¿Qué hago?
+Hacer lo mismo con los {a0} {a0|restante|restantes}
+Conservar ambos
+Añade (2) al final del nombre del archivo nuevo
+Deja el archivo existente como está y no extrae el nuevo
+Reemplazar
+Envía el archivo existente a la Papelera y pone el nuevo en su lugar
+No extraer
+No se extrajo (no se cambió ningún archivo)
+Parece que se movió el programa
+El Hamsooni Zip registrado en Windows apunta a una ubicación antigua. Si lo dejas así, puede que al hacer doble clic en un archivo no se abra
+Ubicación anterior: {a0}
+Ubicación actual: {a0}
+Asociaciones de archivos
+Entrada de inicio
+Falta la copia instalada (la compresión programada también puede estar parada)
+«Corregir a esta ubicación» lo instala de nuevo (igual que «Instalar todo»)
+No se activa nada nuevo. Solo se reescribe, con la ubicación actual, lo que ya tenía activado
+Corregir a esta ubicación
+Ubicación corregida ✅
+No se pudo corregir la ubicación
+Algunos elementos que había activado están desactivados
+Algunos elementos registrados en Windows están desactivados. Esto puede ocurrir después de una actualización.
+Si eligió otra aplicación predeterminada, se mantiene. Volver a activar esto no cambia la aplicación predeterminada.
+Menú del clic derecho
+Nuevo menú de Windows 11
+{a0} asociaciones de archivo
+Volver a activar
+Se volvieron a activar los elementos
+No se pudieron volver a activar
+Abre la página oficial de versiones de GitHub en tu navegador. Hamsooni Zip no se conecta a internet
+Vamos
+Más tarde
+No preguntar durante 6 meses
+Te lo recordaré una vez más dentro de 6 meses. Si obtienes una versión más nueva, la cuenta empieza de nuevo desde su fecha
+Ya hay {a0} ventanas de vista previa, el máximo. Cierra una.
+Extrayendo a un lugar temporal…
+No se puede abrir porque no es un archivo
+No se encontró un programa para previsualizar este documento. Usa Abrir con.
+La vista previa de texto de este formato de documento estará en una versión posterior
+Este tipo no tiene vista previa. Solo se muestran imágenes (jpg, png, gif, bmp, webp) y texto (txt, md, log, csv, json, ini…). No se abren programas.
+Vista previa
+Cerrar vista previa
+Cerrar vista previa (Espacio)
+Soltar
+Al soltarla, la vista previa vuelve a seguir el elemento elegido
+Fijar
+Mantiene esta vista previa aunque elijas otro elemento
+Extrayendo en memoria…
+Tamaño original {a0} × {a1}
+Solo se muestra el texto. El diseño puede verse diferente.
+solo el principio
+Codificación: {a0}
+Vista previa en una ventana aparte
+El archivo es grande ({a0}), así que no se creó una escena de inmediato (predeterminado 500 MB, máximo 4 GB). Solo se descomprime este archivo un momento, se crea una escena de Windows y luego se elimina
+El archivo es grande ({a0}), así que no se extrajo de inmediato (más de 64 MB). Solo se extrae en memoria.
+Mostrar de todos modos
+{a0}: demasiado grande para la vista previa. Extráelo para verlo.
+Este archivo tiene contraseña. Introdúcela para verlo; se extrae solo en memoria (no se guarda la contraseña).
+Contraseña incorrecta
+Ver
+Este documento tiene contraseña. Al introducirla se muestra el texto solo en memoria (no se guarda)
+Es la contraseña del propio documento (distinta de la del archivo comprimido).\nSe usa solo para esta vista de texto y se borra de la memoria después.\nNo se guarda ni se registra, y el contenido descifrado queda en memoria sin archivos temporales.\nSe volverá a pedir al cerrar la vista previa o elegir otro archivo
+Este tipo no se puede previsualizar. Solo se muestran imágenes (jpg, png, gif, bmp, webp), texto (txt, md, log, csv, json, ini, …), escenas de vídeo y texto de documentos (docx, xlsx, pptx, hwpx, HWP 5.0). Los archivos de programa no se abren
+Es una carpeta. Selecciona un archivo para verlo.
+{a0} {a0|elemento|elementos} {a0|seleccionado|seleccionados}. Selecciona solo un archivo para verlo.
+Selecciona un archivo para mostrar aquí una imagen, texto, escena de vídeo o texto de documento
+La vista previa de documentos está desactivada por defecto en el modo detallado. Actívala en Configuración para verlos en una ventana y un proceso aparte.
+Este documento se muestra en una ventana aparte con un programa de vista previa ya instalado. Al cerrar la ventana se elimina el archivo temporal y también se cierra la ventana de vista previa.
+No se puede previsualizar: {a0}
+Las escenas de vídeo solo se pueden crear en Windows
+Lista de nombres copiada
+{a0} líneas. Puedes pegarlas donde quieras
+Información del archivo
+Ubicación
+Contenido
+{a0} archivos · {a1} carpetas
+Tamaño al extraer
+Tamaño del archivo
+{a0} archivos bloqueados con contraseña
+No incluye {a0} archivos de tamaño desconocido
+Sin comentario
+No hay números que igualar
+Los nombres elegidos ya tienen el mismo ancho de número o no contienen números. No se cambió nada
+Solo cambia el nombre dentro del archivo. El contenido no cambia
+Este nombre no se puede usar. Está vacío o contiene \\ / : * ? " < > |
+Ya existe ese nombre
+Cambiar nombre
+🔢 Igualar números
+Iguala el primer número de cada nombre ({a0}). Quedará así:
+… y {a0} más
+Resultados de la comprobación
+Resultados de la extracción
+Mostrar:
+No hay nada que mostrar
+Estado
+Motivo
+Copia las filas visibles (estado, nombre, motivo)
+Ejecutable
+Script
+Acceso directo
+Doble extensión
+Muchos espacios seguidos
+Carácter invisible
+Nombre que parece un crack o un keygen
+{a0} {a0|ejecutable|ejecutables}
+{a0} {a0|script|scripts}
+{a0} {a0|acceso|accesos} {a0|directo|directos}
+⚠ Contiene archivos que se ejecutan al abrirlos: {a0}
+⚠ {a0} {a0|nombre|nombres} con doble extensión: puede ser un programa que se hace pasar por documento (p. ej. informe.pdf.exe)
+⚠ {a0} {a0|archivo|archivos} con muchos espacios seguidos en el nombre: la extensión real puede quedar oculta
+⚠ {a0} {a0|elemento|elementos} con caracteres invisibles o de dirección del texto en el nombre: el nombre mostrado no es el real
+⚠ El nombre parece un crack, un keygen o una activación de licencia. Este tipo de archivo suele esconder programas dañinos. Tenga cuidado.
+⚠ Hay otro archivo comprimido pegado delante de este ZIP. La lista solo muestra el ZIP del final
+Este archivo son dos ZIP unidos. Cada programa muestra solo uno, el de delante o el de detrás. La parte de delante no está en la lista y no se extrae. Comprueba que el archivo viene de una fuente de confianza
+⚠ Después de descifrar con la contraseña aparecieron más archivos a los que conviene prestar atención. Revíselos otra vez antes de extraer.
+No los abras si no vienen de una fuente de confianza. Puedes extraer igualmente.
+Detalles…
+Archivos con los que tener cuidado
+Solo según los nombres
+Solo por los nombres; no se lee el contenido. Los caracteres invisibles se muestran como [U+202E] y los espacios largos como [U+0020×6].
+Una parte de este archivo comprimido está dañada
+Puede que la descarga se cortara o que el dispositivo de almacenamiento tuviera un problema.
+El original se queda como está. Haz clic en «Intentar rescatar» para sacar solo los archivos que se pueden salvar, sin tocar el original.
+Intentar rescatar
+Ya se comprobó el espacio libre. Si se agota durante la extracción, se detiene y limpia.
+Extraer de todos modos
+Extrae solo archivos de fuentes de confianza. Si el espacio se agota, se detiene y limpia.
+Solo acepto tantos como pueda manejar la memoria de este equipo. Puedes cancelar en cualquier momento
+Hay archivos dañados
+Puedes extraer todo excepto los archivos dañados. Los omitidos se indican en el resultado.
+Extraer sin los dañados
+Se deja el original como está y se empieza el rescate
+El original se ha quedado como estaba
+No se extrajo (no quedó ningún archivo)
+Primero abre un archivo comprimido
+Este archivo no se puede volver a meter en el archivo comprimido. Usa «Guardar copia».
+✏ Has editado un archivo
+Se modificó un archivo que abriste desde el archivo comprimido. ¿Qué hacemos?
+Volver a meter
+Guardar copia
+Descartar
+Guardar archivo editado
+No se pudo guardar (el archivo editado sigue ahí)
+Ubicación de guardado de los archivos reparados
+Se guardó una copia de los archivos editados
+Se conservaron {a0} {a0|archivo|archivos} {a0|editado|editados} en lugar de borrarlos
+Los archivos que editaste tras abrirlos desde un archivo comprimido debían limpiarse sin preguntar, así que se movieron aquí en lugar de borrarse: {a0}
+Esta carpeta puede sincronizarse con OneDrive. Si los archivos vienen de un comprimido con contraseña, revísalos y luego elimínalos.
+No se encuentra la ubicación de guardado
+No se puede escribir en la ubicación de guardado
+La carpeta ya no está, o se desconectó una unidad USB o de red.
+La carpeta se borró o se movió. Si está en una unidad USB o de red, puede estar desconectada.
+No se pueden crear archivos en esta carpeta.
+La carpeta existe, pero no se pueden crear archivos en ella (sin permiso o solo lectura).
+Comprobado de nuevo, pero sigue igual
+Comprobar de nuevo
+Pulsa después de volver a conectar la unidad
+Volver a crearla en el mismo sitio
+Elegir otra carpeta…
+La misma carpeta que el origen, solo esta vez
+Elegir ubicación de guardado
+Ubicación de guardado
+Preguntar siempre
+La misma carpeta que el origen
+⚠ Ahora no se encuentra esta carpeta o no se puede escribir en ella. Arréglalo con «Cambiar ubicación…»
+Subir
+Bajar
+Cambiar ubicación…
+Quitar de favoritos (la carpeta no se borra)
+Esta carpeta ya está en favoritos
+La programación «{a0}» usa esta carpeta. Cámbiala o elimínala primero
+📁 Añadir carpeta…
+Puedes cambiarlo en el modo detallado.
+Con una carpeta favorita, se guarda allí directamente, sin ventana de guardar.\nSi el nombre ya existe, se usa «nombre (2)».\nSi la carpeta falta o no se puede escribir, se pregunta; no se guarda en otro sitio a escondidas
+💾 Ubicación de guardado
+Ahora no se encuentra esta carpeta o no se puede escribir en ella
+Otro lugar…
+Elige la ubicación y el nombre en la ventana de guardar
+📅 Calendario de tareas
+Mes anterior
+{a1}/{a0}
+Mes siguiente
+Lun
+Mar
+Mié
+Jue
+Vie
+Sáb
+Dom
+Programado
+Programada: {a0}
+No hay registros de este día
+Los registros solo se leen de schedule-log.txt en este PC. No se crean archivos nuevos
+Pulsa una fecha para ver los registros de ese día
+Hasta {a0} programaciones
+No se pudo registrar en el Programador de tareas, así que quedó desactivada: {a0}
+Guardado. Siguiente: {a0}
+El nombre era demasiado largo, así que solo se conservó la parte inicial
+La hora está cerca de otra tarea programada, «{a0}» ({a1}). Si van a la vez pueden compartir el disco y ir más lentas. Conviene dejar un poco más de margen
+Programación eliminada (también su tarea; los archivos creados se conservan)
+No se pudo eliminar del Programador de tareas: {a0}
+Se eliminaron todas las programaciones ({a0} tareas)
+Algunas tareas no se pudieron eliminar: {a0}
+¿Avisar cuando termine la copia programada?
+Si algo falla, se avisa. Más adelante puedes activarlo o desactivarlo en Configuración.
+Avisarme
+No, gracias
+Falló una compresión programada
+Fallaron {a0} compresiones programadas
+Ejecutada: {a0}
+Motivo: {a0}
+▶ Reintentar ahora
+No se borró ningún archivo comprimido anterior.
+Entendido
+Ver compresiones programadas…
+La misma programación ya se está ejecutando; se omitió esta vez
+Aún no hay programaciones
+Activar
+Última
+Aún no se ha ejecutado
+Siguiente: {a0}
+▶ Ejecutar ahora
+📅 Calendario
+Editar
+🗑 Eliminar
+¿Eliminar esta programación? (Los archivos creados no se eliminan)
+Eliminar
+El registro queda solo en este PC (schedule-log.txt). Las programaciones no admiten contraseñas.
+➕ Nueva programación…
+Eliminar todo de verdad
+Eliminar todo
+🔒 La compresión programada está bloqueada. Desbloquéala en Configuración › Bloqueo de ajustes
+Iniciado. La línea «Última» cambia al terminar (vuelve a abrir la ventana para actualizar)
+Compresión programada: solo una ayuda
+Entendido
+Compresión programada perdida
+Hora perdida: {a0}
+Puede que el PC estuviera apagado o en suspensión.
+Omitir esta vez
+No se pudo ejecutar la compresión programada
+Nueva programación
+Las programaciones perdidas con el PC apagado se ejecutan al encenderlo (registro: «Ejecutado tarde»).\nSi tampoco, se preguntará al abrir Hamsooni Zip.
+Carpeta de origen
+Añadir carpeta de origen
+Añadir ubicación de guardado
+Prefijo del nombre
+Déjelo vacío para usar el nombre de la carpeta de origen
+Nombre que se creará: {a0}
+Si cambias el prefijo, los archivos con el nombre anterior quedan fuera de la limpieza de retención. Esos archivos se quedan; tendrías que borrarlos tú.
+Cada día
+Cada semana
+Cada pocas horas
+Varias veces al día
+horas
+Hora
+Quitar esta hora
+Añadir hora
+Conservar los
+últimos
+Solo borra archivos de esta programación
+Ejecutar también con batería
+Despertar el PC para ejecutar (puede no funcionar en algunos PC)
+{a0}: {a1} (hasta {a2} en este modo)
+Cantidad a conservar
+Hay valores fijados en el modo detallado. En este modo no se pueden cambiar.
+Quitar esta carpeta
+{a0} programaciones no coinciden con el Programador de tareas. Puede que no se ejecuten a tiempo.
+Esto puede ocurrir si una actualización de Windows u otro programa quita o cambia la tarea programada.\n«Volver a registrar» la deja otra vez con la configuración actual.
+Volver a registrar
+El Programador de tareas no está disponible ahora. Las programaciones siguen en la lista.
+Esto puede ocurrir si el servicio «Programador de tareas» de Windows está apagado o bloqueado. Cuando el servicio vuelva a estar activo, abre esta ventana para corregirlo.
+Se volvieron a registrar {a0} programaciones
+No se corrigió porque falló el registro en el Programador de tareas: {a0}
+Revisa antes de enviar
+Hay cosas que revisar antes de enviar
+Esta comprobación se hace solo en este PC. No se conecta a internet ni guarda registros. Solo mira nombres y tamaños de archivo y no impide enviar.
+Contiene archivos ejecutables o scripts ({a0})
+El servicio de correo del destinatario puede bloquearlos o confundirlos con un virus. Solo se mira la extensión del nombre (.exe .bat .ps1 .js .lnk .docm, etc.); no se lee el contenido.
+La carpeta es grande, así que solo se revisó una parte
+No hay contraseña. Mientras viaja, otras personas además del destinatario podrían abrirlo.
+Puedes poner una contraseña con «Poner contraseña» en la ventana de opciones. Comunica la contraseña por otra vía distinta del correo (teléfono, mensajería, etc.).
+El tamaño previsto es de unos {a0}. Es mucho para el correo: puede dividirse en muchos mensajes o superar el límite del destinatario.
+Se avisa cuando el tamaño previsto es de {a0} o más. La cifra se estima con una compresión de prueba y puede diferir del tamaño real.
+Volver a las opciones
+Enviar de todos modos
+Gestionar ajustes
+Traslada solo tus opciones en un archivo de texto .hzset. Sin rutas, idioma, contraseñas ni historial
+Exportar ajustes…
+Importar ajustes…
+Restablecer ajustes…
+Ajustes anteriores guardados: 1 ({a0})
+Ajustes anteriores guardados: ninguno
+Borrar todos los ajustes y registros…
+Importar ajustes
+Ajustes de Hamsooni Zip
+No se pudieron importar los ajustes (no se cambió nada)
+No se puede leer el archivo
+Se guardaron los ajustes anteriores
+No se pudieron restaurar los ajustes anteriores
+No hay ajustes anteriores guardados
+Los nuevos ajustes ya se aplicaron
+Se guardaron los ajustes que tenías (puedes restaurarlos)
+Ajustes anteriores restaurados
+Restablecer ajustes
+Todo ya está en su valor inicial
+Estos ajustes volverán a su valor inicial
+Guardar los ajustes anteriores (restaurables después)
+Restablecer
+Ajustes restablecidos
+{a0} {a0|restablecido|restablecidos}
+Exportar ajustes
+Lo que contiene este archivo
+También incluye los nombres que tú escribiste (favoritos, nombres de tareas programadas, etc.). Revísalos antes de compartir
+Incluir favoritos de ubicación (rutas de carpetas)
+Incluir {a0} compresiones programadas (se importan desactivadas)
+Lo que no se incluye
+Idioma, rutas de carpetas, archivos recientes, historial, contraseñas, instalación y asociaciones de este PC
+Es un archivo de texto (.hzset) que puedes abrir con el Bloc de notas
+Guardar en archivo…
+Ajustes exportados
+En el otro equipo, abre los ajustes de Hamsooni Zip y usa «Importar ajustes…»
+No se pudieron exportar los ajustes
+Archivo: {a0}
+El archivo es de una versión más reciente; solo se ajustaron los ajustes que existen aquí
+Algunos valores son pesados para este PC o reducen la seguridad (líneas rojas)
+No cambia ningún ajuste
+Ajustes que cambian (ahora → importado)
+{a0}: valor de seguridad débil. Esta versión no lo usa
+Ajustado a este PC: {a0}
+Al ajustar con seguridad
+{a0} {a0|elemento|elementos} {a0|omitido|omitidos}
+No importados por seguridad ({a0}): {a1}
+Tenga cuidado con archivos de ajustes de desconocidos
+Aplicar con ajuste seguro
+Aplicar tal cual
+Aplicar
+{a0} {a0|cambiado|cambiados}
+Se añadieron {a0} compresiones programadas desactivadas. Revísalas y actívalas en Configuración › Compresión programada
+También se importó el bloqueo de ajustes. Desbloquéalo con la contraseña del PC de origen
+Ajustes importados
+Borrar todos los ajustes y registros
+Borra lo que Hamsooni Zip dejó en este PC:
+• Ajustes (tema, idioma, valores de compresión: todo)
+• Ajustes anteriores guardados
+• Informes de fallos y carpetas temporales sobrantes
+Eliminado: {a0} tareas de compresión programada
+Cierra y vuelve a abrir Hamsooni Zip para empezar desde cero
+Se borraron todos los ajustes y registros
+Si lo entregas en USB, dividir con «USB 4 GB» crea muchas menos partes
+Con 7Z puede haber menos partes
+Con partes más grandes habrá menos
+Compresión dividida
+Puede dividirse en hasta {a0} {a0|parte|partes}. Si no son fotos ni videos, suelen ser menos.
+Cada parte es un correo
+El idioma y los archivos comprimidos o extraídos se mantienen
+El idioma no cambia
+Los archivos comprimidos o extraídos se mantienen. La próxima vez que abras la aplicación empezará como la primera vez.
+La instalación, las actualizaciones y la desinstalación se hacen desde Microsoft Store y Configuración de Windows › Aplicaciones.
+Descargas
+Escritorio
+Documentos
+Windows o los programas instalados usan esta carpeta, así que no se puede buscar en ella
+No es una dirección de carpeta de red (p. ej. {a0} o una unidad {a1})
+{a0} {a0|foto|fotos}
+{a0} {a0|video|videos}
+{a0} {a0|canción|canciones}
+{a0} {a0|documento|documentos}
+{a0} {a0|programa|programas}
+{a0} {a0|archivo|archivos} de código
+{a0} {a0|otro|otros}
+{a1}–{a2}/{a0}
+{a0}–{a1}
++{a0} más
+Parecen fotos de cámara
+Parecen capturas de pantalla
+Parece un instalador de programa
+Parece un proyecto de desarrollo
+Protegido con contraseña: no se puede ver el contenido
+El archivo parece dañado
+Solo en la nube (no descargado)
+Faltan partes ({a1} de {a0})
+No se pudo crear un resumen
+Archivo comprimido vacío
+Hoy
+hace {a0} {a0|día|días}
+hace {a0} {a0|mes|meses}
+hace {a0} {a0|año|años}
+Dónde buscar
+🌐 Red
++ Añadir carpeta
+Carpeta de red (p. ej. {a0})
++ Carpeta de red
+Las carpetas de red pueden ser lentas. Los sitios desconectados se omiten y se cuentan. Puedes parar cuando quieras.
+Solo se leen nombres y tamaños, y solo lo que elijas va a la Papelera. La lista no se guarda en ningún sitio.
+Podrás buscar cuando termine la tarea actual
+Empezar a buscar
+Elegir carpeta para buscar
+{a0}/{a1} {a1|archivo|archivos} revisados
+Se revisaron {a0} {a0|archivo|archivos}
+En {a0} {a0|archivo|archivos} comprimidos
+Revisados {a0}/{a1}
+{a0} {a0|archivo|archivos} encontrados · revisando {a1}
+0 archivos comprimidos
+{a0} {a0|archivo|archivos} comprimidos · {a1}
+Demasiados. Añade más palabras (se muestran hasta 1.000)
+{a0} {a0|archivo|archivos} sin revisar por contraseña
+No se buscó dentro de archivos comprimidos anidados
+Se omitieron {a0} {a0|archivo|archivos} solo en la nube
+Se omitieron {a0} {a0|archivo|archivos} que no se pudieron abrir
+Demasiados: solo se muestran los primeros 5.000
+A la Papelera: {a0} ({a1}) / Conservados porque el contenido difiere: {a2} / No enviados: {a3}
+El espacio se libera solo al vaciar la Papelera. Para deshacer, restaura desde la Papelera.
+{a0} {a1} · {a2}
+Ver solo este formato
+Ordenar
+Fecha
+Carpeta extraída
+Duplicados
+Fotos
+Videos
+Más de 1 año
+Más de 1 GB
+Buscar nombres dentro de los archivos
+Borrar búsqueda
+p. ej. informe 2024 · *.pdf
+Hay una carpeta extraída
+Parece que hay una carpeta extraída
+⚠ Carpeta de programa
+Nube
+{a0} {a0|igual|iguales} · conservar
+Nombre · Contenido
+Seleccionar: {a0}
+({a0} {a0|parte|partes})
+📋 recibo de archivo
+Revisando…
+Parece que hay una carpeta extraída (compruébalo tú)
+{a0} {a0|igual|iguales}
+Copia programada ({a0})
+Un archivo se marca si su nombre coincide con el patrón de nombre de una programación guardada. Los nombres se comparan solo durante la búsqueda; no se registra ni se vigila nada en segundo plano. También puede marcarse otro archivo con un nombre parecido.
+Podrás enviar a la papelera cuando termine la tarea en curso
+Selección a la Papelera ({a0})
+Comparar los dos elegidos
+Muestra en qué se diferencian los dos archivos comprimidos
+Ordenar extraídos · {a0} {a1}
+Ordenar duplicados · {a0} salvo el que se conserva
+Selecciona todas menos la copia más antigua. Se te preguntará de nuevo antes de quitar nada.
+Buscar de nuevo
+¿Buscar en todo el servidor?
+Buscar en todo el servidor puede tardar muchísimo y cargar la red. Se recomienda elegir solo las carpetas necesarias.
+Puedes parar en cualquier momento.
+Elegir carpetas
+Buscar igualmente
+El borrado en carpetas NAS/servidor está bloqueado. Puedes usarlo tras cambiarlo en Configuración.
+No se borró nada.
+Abrir Configuración
+¿Enviar a la Papelera?
+⚠ Pueden ser archivos que usa un programa
+Algunos archivos seleccionados están en una carpeta de programa o son de solo lectura/ocultos. Si un programa los usa, quitarlos puede estropearlo.
+⚠ Estos archivos los creó una compresión programada
+Entre los archivos elegidos hay copias creadas por una compresión programada. Al borrarlas, esa programación conservará menos copias. Puedes recuperarlas desde la Papelera.
+Lo entiendo. Enviarlos a la Papelera de todos modos
+¿Enviar {a0} {a0|archivo|archivos} comprimidos ({a1}) a la Papelera?
+Justo antes, se vuelve a comparar cada archivo de la carpeta extraída. Si uno solo difiere, ese archivo comprimido se conserva.
+{a0} de ellos están en un lugar sin papelera (USB o red) o solo en la nube, así que se dejarán como están
+{a0} de ellos están en una carpeta de red. Ahí no hay papelera: borrar no se puede deshacer.
+Si se pueden borrar de forma permanente, escribe el número de archivos a borrar ({a0})
+Solo se borran los archivos idénticos a la carpeta extraída. Las carpetas de red no tienen Papelera, así que lo borrado no se puede recuperar. Se activa solo cuando escribes el número tú mismo
+Si no lo marca, los archivos de carpetas de red se quedan como están
+Enviar a la Papelera
+Se pueden añadir al archivo comprimido abierto (en la carpeta que estás viendo)
+Se pueden añadir al '{name}' abierto (en la carpeta que estás viendo)
+Reparando… {a0}
+{a0} {a0|elemento|elementos} que se pueden comprobar sin contraseña se descomprimieron por completo y se verificaron sus sumas de control. No se creó ningún archivo nuevo
+{a0} {a0|elemento|elementos} con contraseña no se pueden comprobar sin la contraseña. Se comprobarán al extraer
+No se encontraron problemas
+No hay nada que reparar ✅
+Los {a0} {a0|elemento|elementos} se descomprimieron por completo y se verificaron sus sumas. No se creó ningún archivo nuevo.
+Se recuperaron {a1} de {a0} {a0|elemento|elementos} en un archivo nuevo. El original no se tocó.
+Se omitieron {a0} {a0|elemento|elementos} dañados (los motivos están en la lista de resultados).
+{a0} {a0|elemento|elementos} con contraseña no se pueden comprobar sin ella y se incluyeron tal cual (se comprueban al extraer).
+La lista del final faltaba o estaba dañada, así que los elementos se buscaron recorriendo el archivo desde el principio.
+Reparado 🔧
+Reparación detenida. No se creó ningún archivo nuevo.
+No se pudo reparar
+Este archivo comprimido no se puede modificar
+Añadiendo al archivo comprimido…
+Quitando del archivo comprimido…
+Cambiando nombres…
+➕ Se añadieron {a0} {a0|archivo|archivos} · {a1} {a1|carpeta|carpetas}
+Se reemplazaron {a0} {a0|archivo|archivos} con el mismo nombre
+🗑 Se quitaron {a0} {a0|elemento|elementos}
+✏ Elementos renombrados: {a0}
+Nuevo tamaño {a0} · Se reemplaza de una sola vez, pensado para que, si algo falla por el camino, el original se quede como está
+Archivo comprimido actualizado ✅
+Cancelado (el original no cambió)
+No se pudo modificar (el original no cambió)
+🗑 ¿Eliminar?
+Quitar {a0} {a0|elemento|elementos} {a0|seleccionado|seleccionados} del archivo comprimido.
+Al elegir una carpeta también se quita todo su contenido. No se puede deshacer.
+{a0} {a0|elemento|elementos} soltados
+Añadir al archivo comprimido abierto
+Ha soltado {a0} {a0|archivo|archivos} {a0|comprimido|comprimidos} y {a1} {a1|elemento|elementos} más
+Puedes extraer solo los archivos comprimidos o empaquetarlo todo en uno nuevo
+Los programas y scripts no se abren directamente
+'{name}' podría ejecutarse al abrirlo. Extráelo con 'Extraer selección', comprueba que es de confianza y ejecútalo tú mismo
+Se abrió '{name}'
+Es una copia temporal. Si la editas y guardas, al cerrar o abrir otro archivo comprimido te preguntaremos si quieres volver a meterla.
+No se pudo abrir
+Se omitieron los programas o scripts de la selección
+No se encontró una aplicación de música en este PC
+Usa Abrir con en su lugar
+Abierto con el programa elegido
+No se encontró el programa
+Usar este programa para este tipo la próxima vez
+Último programa usado
+Buscar un programa…
+Elegir en Windows
+No se pudo abrir el cuadro de diálogo Abrir con
+Probando…
+Se descodificaron y comprobaron {a0} {a0|archivo|archivos} · {a1} {a1|carpeta|carpetas} · {a2} (no se escribió nada en el disco)
+🔗 Se excluyeron {a0} {a0|enlace|enlaces} de la prueba
+⚠ Protegido con cifrado antiguo y débil (ZipCrypto)
+Sin problemas ✅
+Se encontraron problemas
+Convirtiendo formato…
+Usa «Extraer selección» para confirmar y extraer.
+No se pudo arrastrar fuera
+Arrastrado fuera 🎉
+Copiado donde lo soltó. Pasó las mismas comprobaciones de seguridad que una extracción normal; los archivos temporales se borran al cerrar este archivo comprimido
+No se pudo empezar a arrastrar
+El arrastre de Windows no está disponible. Usa 'Extraer selección'
+Dañado, no se pudo leer
+El análisis antivirus (AMSI) no está disponible en este PC. El antivirus está desactivado o no admite AMSI
+'{a0}' no tiene el tamaño que indica el archivo comprimido (dañado o cortado)
+Falta la parte '{a0}' de este archivo dividido. Pon todas las partes (.z01, .z02 … .zip) en la misma carpeta y abre el último archivo .zip
+{a0} está protegido con un cifrado especial no compatible ({a1}) y no se puede extraer. Ábrelo con el programa que lo creó
+certificado
+Este 7Z tiene enlaces o nombres que Windows no puede usar tal cual, así que editarlo cambiaría otros elementos. El original se dejó como estaba (usa Herramientas › «Convertir…»)
+Omitido: en uso por otro programa (bloqueado)
+Se desconectó el destino ({a0}). Vuelve a conectarlo y pulsa “Reintentar ahora”.
+Restaurado ↩
+El archivo vuelve a estar como antes del cambio
+No se pudo restaurar
+Se modificó el archivo. Puedes deshacerlo durante {a0} s más
+El archivo original se mantiene un momento en la misma unidad con un enlace físico, así que no se copia nada.\nAl agotarse el tiempo o cerrar la aplicación, pasa a la Papelera.\nEn unidades sin enlaces físicos (FAT, red, etc.) no se puede deshacer
+Deshacer (Ctrl+Z)
+Escribiendo archivos {a0}/{a1}
+Comprobando el contenido {a0}/{a1}
+Terminando los archivos
+Restaurando fechas de carpetas
+Moviendo a su sitio
+Añadiendo la marca de descarga de Internet
+Restaurando atributos
+Comprobando el antivirus
+Limpiando archivos temporales
+Leyendo la lista de archivos
+Guardando en el disco
+Dividiendo en partes
+No se puede usar la carpeta de configuración. El trabajo puede fallar.
+¡Suéltalo aquí! Si es un archivo comprimido, preguntaré si extraer o comprimir; los demás archivos y carpetas se comprimen
+¡Suéltalo aquí! (los archivos comprimidos se abren; lo demás se comprime)
+Terminando…
+Quedan unos {n} s
+Quedan unos {m} min {n} s
+Quedan unas {h} h {m} min
+Limpio
+⚠ Marcado como peligroso
+⚠ Bloqueado por directiva del administrador
+Omitido: con contraseña
+Omitido: demasiado grande (más de {a0})
+Omitido: enlace
+Omitido: {a0}
+El análisis antivirus (AMSI) no está disponible en este PC. Solo funciona en Windows 10 o posterior
+El antivirus no pudo analizarlo (error {a0})
+Archivo
+Valor desconocido: {a0}
+Contraseña (no se muestra):
+No se comparó: más de 500.000 elementos
+Izquierda
+Derecha
+Ruta
+Tamaño izq.
+Tamaño der.
+Carpeta demasiado profunda: {name}
+Se omitieron enlaces simbólicos/uniones sin seguirlos
+Omitido porque no es un archivo normal
+No se puede comprimir una ruta sin nombre
+El tamaño total a añadir supera el límite
+No hay archivos que comprimir
+No hay nada que comprimir (todos los archivos están en uso por otro programa o no se pueden leer)
+El tamaño total a comprimir supera el límite
+TAR no admite contraseñas (usa ZIP o 7Z)
+El tamaño de parte debe ser al menos {a0} {a0|byte|bytes}
+Demasiadas partes. Usa un tamaño de parte mayor
+'{a0}' sigue creciendo mientras se lee
+Omitido: sin permiso de lectura
+Omitido: desapareció durante la compresión
+Se volvió a activar el menú del clic derecho
+Se volvió a activar el nuevo menú de Windows 11
+Se volvieron a activar {a0} asociaciones de archivo
+No se encuentra la ubicación del programa Hamsooni Zip: {a0}
+No se pudo crear el acceso directo. Vuelve a intentarlo; si sigue pasando, envía el registro de diagnóstico
+No se encuentra la carpeta Escritorio
+Acceso directo corregido a la ubicación actual
+Entrada de inicio corregida a la ubicación actual
+Asociaciones de archivos corregidas a la ubicación actual
+Menú del clic derecho corregido a la ubicación actual
+No se encuentra dónde instalar
+No se puede crear la carpeta de instalación: {a0}
+No se pudo copiar el programa a la carpeta de instalación: {a0}
+No se pudo actualizar el Hamsooni Zip instalado. Cierra todas sus ventanas y vuelve a intentarlo ({a0})
+Copiado: {a0}
+Registrado: Configuración › Aplicaciones › Aplicaciones instaladas (Hamsooni Zip)
+Registrado: Configuración › Aplicaciones predeterminadas (Hamsooni Zip, con los tipos de archivo compatibles)
+{a0} (compilación {a1})
+No se encuentra el Hamsooni Zip instalado
+El Hamsooni Zip instalado no está en la ubicación habitual, así que no se tocó: {a0}
+Este ya es el Hamsooni Zip instalado
+El Hamsooni Zip instalado ({a0}) es más nuevo que este ({a1}), así que no se reemplazó
+No se pudo mover el Hamsooni Zip instalado: {a0}
+Las ventanas abiertas del Hamsooni Zip antiguo siguen funcionando. El archivo antiguo se limpia en un inicio posterior, tras cerrarlas.
+No se pudo restaurar el archivo original: {a0} — {a1}
+Acceso directo: {a0}
+Menú contextual del Explorador activado ({a0})
+Añadido también al nuevo menú contextual de Windows 11
+No se pudo añadir al nuevo menú de Windows 11: {a0} (el menú clásico en «Mostrar más opciones» sigue igual)
+Portátil: no se registró nada. Puedes usar este exe por sí solo
+Borrado: programa instalado ({a0})
+No se pudo borrar: {a0} ({a1}) — {a2}
+programa instalado
+Se conservó: la carpeta de instalación tiene otros archivos ({a0})
+Borrado: {a0} ({a1})
+Borrado: acceso directo {a0}
+Borrado: entrada de inicio
+No se eliminó: tarea de compresión programada {a0}
+Restaurado: {a0} {a0|asociación|asociaciones} de tipo de archivo (se recuperaron los programas predeterminados originales)
+Borrado: {a0} {a0|entrada|entradas} del menú contextual del Explorador
+Eliminado: elemento del nuevo menú de Windows 11
+Borrado: registro en Aplicaciones instaladas y Aplicaciones predeterminadas
+Borrado: carpeta temporal (portátil) ({a0})
+Borrado: {a0} {a0|informe|informes} de errores (portátil) ({a1})
+Conservado: archivo de ajustes ({a0})
+Borrado: archivo de configuración (portátil)
+Borrado: archivo que marca el modo portátil
+Eliminado: carpetas temporales e informes de fallos ({a0})
+carpeta de la aplicación (temporales e informes de errores)
+No había nada que borrar (ya está limpio)
+No se pudo borrar el exe porque no se sabe dónde está
+El programa se borrará solo poco después de cerrarse ({a0})
+Se borrará la próxima vez que se reinicie Windows
+Borra el exe tú mismo: {a0}
+Solo se puede programar después de instalar con «Instalar todo»
+No se pudo cambiar la configuración de Windows (asociaciones de archivo o menús). Vuelve a intentarlo; si sigue pasando, envía el registro de diagnóstico
+No se pudo leer la cabecera del documento cifrado
+Este tipo de cifrado no es compatible. Solo se abren documentos de Office 2007 o posteriores protegidos con contraseña
+La vista previa de documentos solo está disponible en Windows
+Vista previa de documentos
+Este documento es demasiado grande para mostrar solo el texto
+No se encontró texto en este documento
+No se pudo leer el paquete del documento
+No es un documento HWP 5.0, o no se pudo leer su texto
+Los documentos HWP con contraseña no se pueden ver como texto (la especificación pública no describe cómo desbloquearlos)
+Nada que extraer
+Ocurrió un problema inesperado
+El valor de comprobación no coincide (archivo dañado)
+MSI/documento compuesto
+Imagen FAT
+Imagen NTFS
+Imagen EXT
+Imagen HFS
+Imagen APFS
+Instalador NSIS
+Imagen de disco
+7Z (autoextraíble)
+Otros
+Este formato de archivo comprimido no es compatible
+El archivo comprimido está dañado o no se puede leer
+Este método de compresión no es compatible
+'{a0}': el valor de comprobación no coincide (archivo dañado)
+Los datos de '{a0}' están dañados
+La lista ha cambiado
+Error al extraer (el archivo puede estar dañado)
+Extracción detenida: un archivo interior es demasiado grande (protección contra bombas zip)
+No se pudo extraer un archivo interior (puede estar dañado o necesitar contraseña)
+Este archivo solo se puede leer descomprimiéndolo temporalmente
+No queda espacio suficiente en la unidad. Libera espacio e inténtalo de nuevo. (Se borró el archivo a medias)
+El archivo es demasiado grande para esta unidad. Unidades como FAT32 admiten hasta 4 GB por archivo; elige una unidad NTFS. (Se borró el archivo a medias)
+Los datos del archivo están dañados (la suma de comprobación no coincide). Descarga el archivo de nuevo. (Se eliminaron los archivos a medio escribir)
+No se puede leer el archivo comprimido: {s}
+No compatible: {s}
+Detenido porque el archivo comprimido es peligroso: {s}
+Detenido por sospecha de bomba zip: {s}
+Se necesita contraseña
+Es un archivo muy grande ({a0}). ¿Extraer de todos modos?
+La tasa de compresión es altísima ({a0} → {a1}). Podría ser una bomba zip. ¿Extraer de todos modos?
+Hay muchísimos archivos ({a0}). Puede tardar mucho y usar mucha memoria. ¿Extraer de todos modos?
+Ya existen {a0} {a0|archivo|archivos} con los mismos nombres
+No hay espacio suficiente: se necesitan {a0} y quedan {a1}. Libera espacio o extrae en otro lugar.
+Otro programa está usando ese archivo. Ciérralo y vuelve a intentarlo
+No se pudo leer ni escribir el archivo por falta de permisos. Puede ser una carpeta protegida o estar en uso por otro programa
+No se encuentra el archivo o la carpeta (puede que se haya movido o borrado)
+Ya existe un archivo con el mismo nombre
+El nombre o la ruta es demasiado largo, o Windows no puede usar ese nombre
+No se puede leer la unidad (se quitó el USB o hay un problema con la unidad o la red)
+Hubo un error al leer de la unidad. Revisa el estado del disco
+Esta unidad no permite escribir (solo lectura)
+el método de compresión de este ZIP
+el método de cifrado de este ZIP
+una función de este ZIP
+La estructura ZIP está dañada o no es un archivo ZIP
+No encontré ese elemento en el archivo comprimido
+Método de compresión 7Z {m}
+La estructura 7Z está dañada o falta una parte dividida
+Hay demasiados archivos para extraerlos con seguridad con la memoria de este equipo ({a0}; el límite de este equipo es {a1})
+Por seguridad, los enlaces simbólicos no se extraen
+El archivo '{a0}' es demasiado grande ({a1} > límite {a2})
+Al extraer superaría {a0} (límite {a1})
+Un archivo y una carpeta tienen el mismo nombre: {clash}
+Los tamaños comprimidos registrados suman más que el archivo real (archivo dañado o manipulado)
+'{a0}' produce más datos que su tamaño registrado (archivo manipulado)
+Los datos extraídos superaron el límite
+Hubo un problema al leer {a0}, así que se omitió este archivo (archivo dañado)
+El archivo comprimido está vacío. No contiene ningún archivo
+Solo contiene enlaces simbólicos. Por seguridad los enlaces no se extraen, así que no hay archivos que extraer
+{a0} usa un método de compresión ZIP que este programa no conoce (número de método {a1})
+La información de cifrado de '{a0}' está dañada
+Extraer
+Esta unidad (FAT32, exFAT, etc.) no puede guardar la marca de descargado de internet, así que no se añadió a {a0} {a0|archivo|archivos}. Comprueba que son de confianza antes de abrirlos
+No se pudo añadir la marca de descargado de internet a {a0} {a0|archivo|archivos}. Comprueba que son de confianza antes de abrirlos
+El archivo de ajustes es demasiado grande (máx. 64 KB)
+El archivo de ajustes está dañado y no se puede leer (línea {a0})
+Una línea tiene un nombre o valor demasiado largo (línea {a0})
+No es un archivo de ajustes de Hamsooni Zip
+Este archivo de ajustes se creó con una versión más reciente de Hamsooni Zip. Actualiza Hamsooni Zip
+Brillo
+Método ZIP
+Nivel de compresión
+Información a quitar
+Fecha de hoy tras el nombre
+Tamaño de parte para enviar
+Extraer también archivos auxiliares de Mac
+Panel de vista previa
+Reglas de filtro de archivos
+Cifrado ZIP
+Ocultar nombres en 7Z
+Codificación de nombres
+Elemento desconocido
+Borrar originales
+Sobrescribir sin preguntar
+Comprobaciones de seguridad
+Abrir automáticamente
+Ejecutar automáticamente
+Guía de primer inicio
+Aviso de nueva versión
+Rutas de carpetas
+Archivos recientes
+Historial de resultados
+Predeterminado
+Omitido: esta versión no lo conoce
+Omitido: valor fuera de rango
+Se mantiene el valor de este PC
+Las contraseñas no se importan
+Omitido: aún no existe en esta versión
+Eliminado: archivo de ajustes
+Eliminado: ajustes anteriores guardados
+Eliminados: {a0} {a0|informe|informes} de fallos
+Eliminadas: {a0} {a0|carpeta|carpetas} temporales sobrantes
+Original
+Original {n}
+Una posición dentro del ISO supera el tamaño del archivo (dañado)
+Carpetas ISO demasiado profundas
+Una carpeta ISO apunta a sí misma (bucle)
+Información de carpeta ISO anormalmente grande
+Registro de carpeta ISO dañado
+Longitud de nombre ISO no válida
+Hay demasiados archivos para abrirlo con seguridad (límite {a0})
+No se encontró la información del disco ISO. Si es otro formato, prueba a abrirlo de nuevo
+La lista ISO ha cambiado
+Carpeta personal
+Solo se puede cambiar el contenido de ZIP y 7Z. Primero conviértelo a ZIP con Herramientas › «Convertir…»
+Los archivos comprimidos divididos no se pueden modificar (conviértelos primero)
+Este archivo comprimido está dentro de otro formato y no se puede modificar
+Los archivos autoextraíbles (exe) no se pueden modificar
+No se cambió porque el nombre no se puede usar: {p}
+No se cambió porque ya existe ese nombre: {p}
+No se eliminó porque la ruta no es válida: {p}
+No se encontraron en el archivo los elementos a renombrar
+No se encontraron en el archivo comprimido los elementos a eliminar
+Eliminar todo dejaría un archivo comprimido vacío. Elimina el archivo en sí
+El número de entradas del ZIP nuevo no coincidía, así que se conservó el original
+Ya hay un archivo llamado '{a0}' en el archivo comprimido, así que no se puede crear una carpeta con el mismo nombre
+Ya hay una carpeta llamada '{a0}' en el archivo comprimido, así que no se puede añadir un archivo con el mismo nombre
+Ruta no válida
+Nada que cambiar
+Música
+Programas
+Código fuente
+Hamsooni lleva {a0} {a0|mes|meses} viviendo en esta casa. ¿Vamos a ver si hay una casa nueva?
+Esta versión se creó hace {a0} {a0|mes|meses}. Comprueba si hay una versión nueva
+Es una carpeta. Elige un archivo comprimido dentro de ella
+Archivo vacío (0 bytes)
+Este archivo solo se puede leer uniendo sus partes temporalmente
+Los datos comprimidos están dañados o cortados
+Las partes de este formato solo se abren por su vía específica
+Hay otra lista de archivos oculta en el comentario al final de este ZIP. Puede estar manipulado para que cada programa muestre un contenido distinto, así que no se abrió
+Archivo duplicado en la misma ruta: {a0}
+No hay programa o archivo para abrir
+La ruta es demasiado larga ({a0} {a0|carácter|caracteres})
+Este nombre apunta a una ruta completa fuera del archivo comprimido: {raw}
+Este nombre apunta a otra unidad (C:, etc.): {raw}
+La ruta sale a una carpeta superior (..): {raw}
+Este lugar no tiene papelera, así que no se eliminó nada
+No se pudo enviar a la Papelera (en uso o cancelado)
+No se pudo enviar el archivo existente a la Papelera, así que no se reemplazó
+No se puede leer la imagen: {a0}
+No encuentro la siguiente parte del RAR. Pon todas las partes (.part1, .part2 …) en la misma carpeta
+No se puede abrir el RAR (falta una parte o el archivo no es válido)
+Los datos RAR están dañados (el valor de comprobación no coincide)
+El archivo RAR está dañado
+Error al leer el RAR
+No se pudo leer el archivo RAR (está dañado o usa una función no compatible)
+{a0} tiene el mismo contenido que otro archivo del comprimido, {a1}. Selecciona también ese archivo y extráelos juntos
+Correcto
+Error
+Omitido
+Renombrado
+Los datos están dañados
+Valor de control no coincide (dañado)
+El archivo está cortado
+No hay espacio suficiente en el disco
+El nombre o la ruta es demasiado largo
+Renombrado: no permitido en Windows
+Nombre repetido, se añadió un número
+Renombrado para conservar ambos
+Archivo anterior a la Papelera
+Bloqueado: ruta o enlace inseguro
+Archivo auxiliar de Mac omitido
+Omitido según lo elegido
+Se crearon {a0} {a0|carpeta|carpetas} vacías (sin archivos dentro)
+{a0} {a0|extraído|extraídos}
+{a0} {a0|renombrado|renombrados}
+{a0} con error
+{a0} {a0|omitido|omitidos}
+Cada día {a0}
+Cada semana {a0} {a1}
+Cada {a1} h desde {a0}
+Elige la carpeta de origen y la ubicación de guardado
+La misma carpeta de origen se añadió dos veces
+La misma ubicación de guardado aparece dos veces
+La ubicación de guardado debe estar fuera de la carpeta de origen (si no, el archivo se volvería a incluir una y otra vez)
+Elige al menos un día
+Elige al menos una hora
+El prefijo del nombre tiene caracteres que no se pueden usar
+El prefijo del nombre no puede terminar en un punto (.)
+El principio del nombre de archivo es un nombre que Windows no puede usar (CON, NUL, COM1, etc.)
+Correcto
+Ejecutado tarde
+Perdido
+Inicio
+Esta vez se omitió la programación perdida
+No hay suficiente espacio en la ubicación de guardado
+La carpeta o el archivo no existe
+Sin permiso (solo lectura o acceso bloqueado)
+Otro programa tiene el archivo abierto
+No se pudo guardar en {a0}: {a1}
+Se desconectaron el origen y el destino. Vuelve a conectarlos y pulsa “Reintentar ahora”.
+Se desconectó el origen ({a0}). Vuelve a conectarlo y pulsa “Reintentar ahora”.
+La ubicación de guardado no existe (no se creó): {a0}
+No se puede escribir en la ubicación de guardado (sin permiso o solo lectura): {a0}
+La carpeta de origen no existe: {a0}
+No se pudo terminar la comprobación
+El nuevo archivo falló la comprobación y se borró (los anteriores se conservan): {a0}
+Se creó {a0} y se comprobó ({a1} archivos)
+Se omitieron {a0} archivos abiertos o ilegibles
+Se limpiaron {a0} antiguos
+Se borraron copias antiguas según el número a conservar
+La compresión programada ha terminado
+El archivo de ajustes es demasiado grande
+No se puede leer el archivo de ajustes ({a0})
+Esta versión no puede leer este archivo de ajustes
+El valor de '{a0}' no es válido
+El archivo ZIP es demasiado pequeño
+Los autoextraíbles solo se crean desde ZIP. Primero conviértelo con Herramientas › «Convertir…»
+El archivo terminó de forma inesperada
+unos segundos
+unos {a0} s
+unos {a0} min
+unas {a0} h
+Unos {a0} · {a1} (original {a2})
+La tasa de compresión total es anormal
+La información de los archivos dentro del comprimido está dañada y no se puede seguir leyendo
+Hamsooni ha detectado un cambio sospechoso en la casa.
+No coincide con el recibo de archivo (el archivo cambió)
+Hamsooni está buscando sus pipas de girasol escondidas…
+¡Encontré {a0} {a0|pipa|pipas} de girasol! {a1} en total
+No hay pipas escondidas. ¡Todo ordenado!
+Hamsooni está rebuscando en sus mofletes…
+¡Saqué {a0} de los mofletes!
+No está en ningún archivo
+Hamsooni está mirando una madriguera y luego la otra…
+Los dos archivos tienen el mismo contenido
+Estimando el tamaño…
+Parece que Hamsooni se asustó la última vez. Hay {a0} {a0|registro|registros} de diagnóstico
+A la hora prevista Hamsooni estaba dormida. ¿Comprimir ahora?
+Hamsooni no pudo hacer la compresión programada «{a0}»
+Buscando archivos comprimidos…
+{a0} {a0|archivo|archivos} encontrados · {a1} en total
+No hay archivos comprimidos
+Buscando dentro de los archivos…
+Se encontraron {a0}
+Comparando los dos archivos…
+La última vez hubo un problema. Hay {a0} {a0|registro|registros} de diagnóstico
+No se ejecutó a la hora prevista. ¿Ejecutar ahora?
+Falló la compresión programada «{a0}»
+{a0} {a0|elemento|elementos} no superaron la comprobación
+Crear una escena de vídeo tardó demasiado
+No se pudo crear una escena de este vídeo. Prueba Abrir con.
+Mantén pulsado para ver la contraseña
+Este ejecutable no incluye la función del nuevo menú de Windows 11
+Solo disponible en Windows 11
+Solo Hamsooni Zip instalado puede activarlo (el exe portátil no puede registrarse en el nuevo menú)
+Este PC no puede añadir el nuevo menú de Windows 11. El menú clásico (en «Mostrar más opciones») sigue funcionando.
+Windows rechazó registrar el nuevo menú: {a0}
+Automático (coreano)
+Este elemento guarda su tamaño tras los datos y, sin la lista del final, no se puede saber.
+reparado
+No es un ZIP o es demasiado corto
+No se encontraron elementos recuperables (no es un ZIP o está demasiado dañado).
+No se puede leer la lista reconstruida: {a0}
+No se pudo recuperar nada (todos los elementos están dañados).
+No se puede volver a leer el archivo reparado: {a0}
+El archivo reparado no tiene el número correcto de elementos
+Ya existe un archivo con ese nombre: {a0}
+Con contraseña: el contenido se comprueba al extraer
+La última parte del ZIP dividido está cortada o dañada
+La última parte del ZIP dividido grande está cortada o dañada
+La posición de la lista del ZIP dividido grande es incorrecta (archivo dañado)
+La lista del ZIP dividido grande está dañada
+El número de partes del archivo dividido no coincide. Pon todas las partes en la misma carpeta y vuelve a abrirlo
+La posición de la lista del ZIP dividido es incorrecta (dañado o se mezclaron partes de otro archivo)
+La lista del ZIP dividido está dañada
+La información de archivos del ZIP dividido está cortada (archivo dañado)
+Un número de parte del ZIP dividido es incorrecto (archivo dañado)
+La posición de un archivo dentro del ZIP dividido es incorrecta (archivo dañado)
+La información de archivos del ZIP dividido es demasiado larga (archivo dañado)
+Los archivos de diagnóstico que envíes solo se usan para encontrar y corregir la causa de los errores y se borran en cuanto termina la revisión. No se usan para otra cosa ni se entregan a nadie.
+Rosa
+Azul
+Verde claro
+Blanco
+Burdeos
+Comprimir…
+ZIP de inmediato
+Extraer en carpeta nueva
+Extraer aquí
+Abrir
+Coreano
+Japonés
+Chino (simplificado)
+Chino (tradicional)
+Europeo occidental (DOS antiguo)
+Europeo occidental (Windows)
+Cirílico (DOS antiguo)
+Cirílico (Windows)
+Recibo de archivo de Hamsooni Zip
+Recibo de Hamsooni Zip
+Creado: {a0}
+Archivo: {a0} ({a1} partes)
+Archivo: {a0}
+Tamaño: {a0} bytes
+sin contraseña
+contraseña ({a0}, también nombres de archivo)
+contraseña ({a0})
+Contenido: {a0} archivos, {a1} carpetas, {a2} bytes en total
+Quitar información del archivo: activado (los tamaños y SHA-256 de abajo son tras quitarla)
+Archivos (nombre · tamaño · SHA-256)
+Archivos (nombre · tamaño)
+… {a0} más
+Para sha256sum -c (Linux):
+Hamsooni Zip {a0} · Este archivo se creó solo en este PC y no se envió a ninguna parte. Es un registro personal.
+Comprobar
+Se podrá pulsar en un momento, para evitar pulsaciones accidentales
+Hay demasiados archivos con el mismo nombre
+Archivo ZIP de Hamsooni Zip
+Archivo 7Z de Hamsooni Zip
+Archivo RAR de Hamsooni Zip
+Imagen de disco de Hamsooni Zip
+Archivo TAR de Hamsooni Zip
+Pieza ZIP de Hamsooni Zip
+Pieza 7Z de Hamsooni Zip
+Pieza RAR de Hamsooni Zip
+Pieza de Hamsooni Zip
+Archivo GZ de Hamsooni Zip
+Archivo XZ de Hamsooni Zip
+Archivo ZST de Hamsooni Zip
+Archivo de Hamsooni Zip
+Hamsooni Zip: archivador
+Archivador: extrae ZIP, 7Z, RAR y más; crea ZIP y 7Z
+El programa se detuvo de forma inesperada.\n\nMotivo:\n{a0}
+No se pudo abrir la ventana.\n\nMotivo:\n{a0}
+No hay archivos que comprimir: {a0}
+Compresión programada de Hamsooni Zip: {a0}
+La tabla de símbolos de compresión no sigue las reglas
+El símbolo de compresión no es válido
+La longitud del bloque almacenado no coincide
+El número de símbolos no coincide
+No hay una longitud que repetir
+Una longitud de símbolo es demasiado larga
+El tipo de bloque de compresión es desconocido
+El símbolo de longitud no es válido
+El símbolo de distancia no es válido
+La distancia es demasiado grande
+Esto no es la marca de inicio de un archivo .Z
+Este formato .Z no es compatible
+Los datos .Z están dañados
+Esto no es la marca de inicio de un archivo lzip
+El tamaño del diccionario lzip no coincide
+Esto no es una marca de inicio de bloque
+La tabla de símbolos está vacía
+El número de tablas de símbolos no coincide
+Falta un valor de selección de símbolo
+Un valor de selección de símbolo no es válido
+Una longitud de símbolo no coincide
+No hay suficientes valores de selección de símbolo
+El código de símbolo no es válido
+La posición del símbolo no es válida
+La secuencia es demasiado larga
+El bloque es demasiado grande
+El valor de orden de los símbolos no es válido
+La posición de inicio del bloque no es válida
+No se pudo crear un nombre temporal para una entrada sin nombre
+El nombre temporal y el nombre real tienen longitudes distintas
+La lista del archivo está cortada
+La marca de la lista del archivo no coincide
+Un nombre de la lista del archivo está cortado
+El archivo ZIP es demasiado corto
+No se encontró el registro final del ZIP
+Falta la información de posición ZIP64
+Falta la firma del localizador ZIP64
+Falta el registro final ZIP64
+La marca del inicio del archivo no coincide
+El nombre al inicio del archivo está cortado
+No se pudo empezar la tarea de compresión
+Hay más datos que el tamaño registrado
+El tamaño del archivo no coincide con el registrado
+El valor de comprobación no coincide
+Elige en los favoritos de ubicación, o usa «Examinar…» para elegir una carpeta
+Examinar…
+La lista de favoritos está vacía
+No se encuentra esta carpeta
+Vuelve a conectarla, o elige otra carpeta con «Examinar…»
+Formato de hora
+a. m./p. m.
+24 horas
+{a0} a. m.
+{a0} p. m.
+a. m.
+p. m.
+⚠ La copia programada es un respaldo adicional.
+Guarda también lo importante en otro sitio. Si falla, te avisamos.
+La carpeta se usa enseguida y, si hay sitio, se añade a los favoritos.
+Nombre y activación
+Repetición, días y hora
+Muestra más ajustes detallados
+⚠ Si olvida la contraseña, no se puede recuperar
+Solo lo elegido va a la papelera
+Antes de enviar se volverán a comparar los contenidos
+No se pudo cerrar el archivo {name}: {msg}
+El autor no habla todos los idiomas, por lo que algunas traducciones se hicieron con una herramienta de traducción. Si algo suena raro o es incorrecto, avísanos y lo corregiremos.
+Unos {a0} · {a1}
+Los vídeos mayores que este tamaño se confirman antes de crear una escena. Predeterminado {a0}, máximo {a1}.
+Subir esto por encima del valor predeterminado ({a0}) puede usar más tiempo y disco al descomprimir un vídeo grande un momento.
+Fácil
+Normal
+Detallado
+Esto no es un archivo comprimido
+Griego (DOS antiguo)
+Griego (Windows)
+Turco (DOS antiguo)
+Turco (Windows)
+Árabe (DOS antiguo)
+Árabe (Windows)
+Hebreo (DOS antiguo)
+Hebreo (Windows)
+Tailandés
+Vietnamita
+Otros idiomas
+Renombrado: carpetas demasiado profundas, las internas se unieron en un nombre
+Aunque elijas «Máximo», las fotos y los vídeos no se vuelven a comprimir si está activado «Guardar tal cual los archivos ya comprimidos». Desactívalo para volver a comprimirlos.
+El valor inicial es «La misma carpeta que el origen». Si el nombre ya existe, se usa «nombre (2)».
+No se pudo agregar
+Este archivo comprimido ya tiene un archivo con este nombre. ¿Qué hago?
+Deja el archivo existente como está y no agrega el que eligió
+Reemplaza el archivo existente del archivo comprimido por el nuevo
+El archivo comprimido no cambió
+No se agregaron los archivos con el mismo nombre
+Otra tarea está usando este archivo comprimido. Espera a que termine
+No se pudo leer el registro de la edición incompleta
+El registro de la edición incompleta no coincide
+La información interna del archivo ZIP no coincide
+ZIP con índice
+ZIP con índice: pone un archivo de índice (AI_INDEX.json) al principio para consultar nombres, tipos y la nota sin extraer todo.\nOtros programas lo extraen como siempre.\nNo se puede dividir.\nEl modo normal no usa contraseña.\nEn el modo detallado puede elegir un índice visible o un índice oculto.
+El ZIP con índice usa un método fijo (Deflate máximo · cada archivo por separado)
+El ZIP con índice no se puede dividir. El modo normal no usa contraseña.
+Hay un archivo llamado '{a0}' en el nivel superior, así que no se puede crear el ZIP con índice. Cámbiale el nombre
+El ZIP con índice solo se puede crear en formato ZIP
+El ZIP con índice en modo normal no usa contraseña. Para usar una, pasa al modo detallado y elige un índice visible o un índice oculto.
+El ZIP con índice no se puede dividir
+'{a0}' cambió mientras se leía
+Incluye un índice, así que puedes consultar nombres, tipos y la nota sin extraer todo
+'{a0}' es demasiado grande para comprimirlo con este ajuste
+Este archivo es tan pequeño que no necesita un índice, así que se guardó como un ZIP normal.
+Incluir un índice
+Si lo activa, la compresión puede tardar más
+La contraseña de un ZIP con índice solo puede usar AES-256.
+Para poner contraseña a un ZIP con índice, elige índice visible o índice oculto en el modo detallado.
+El índice visible u oculto solo se puede usar con una contraseña.
+Índice visible
+Índice oculto
+Si elige un índice visible, el índice y la nota se ven aunque no se sepa la contraseña.
+Nota
+La nota puede tener hasta 5.000 caracteres.
+Con índice
+Incluir un índice también en archivos pequeños
+Por defecto, un archivo comprimido muy pequeño se guarda como ZIP normal. Si lo activa, se incluye un índice igualmente.
+Con el índice oculto, sacar siquiera un archivo puede llevar más tiempo.
+El extractor incluido en Windows solo puede abrirlo si no hay contraseña. Si pone una contraseña, hace falta un programa de archivos.
+Elige un índice visible o un índice oculto
+Si eliges un índice visible, quienes no sepan la contraseña podrán ver el índice y la nota.\nEl contenido de los archivos no se abre sin la contraseña.\nElígelo si no importa compartir la lista, o si solo quieres facilitar búsquedas más adelante.
+Si eliges un índice oculto, el índice y la nota también quedan detrás de la contraseña. Elígelo si no quieres que se vean los nombres y la nota.
+El índice está bloqueado
+Índice
+Índice dañado
+Recuperable
+Dañado
+Se necesita contraseña
+El índice está dañado, así que revisamos los archivos uno por uno para ver cuáles se pueden recuperar. Solo puede elegir los que tengan la suma de comprobación correcta.
+La suma de comprobación externa de este archivo no coincide. Hemos comprobado por separado los elementos interiores para que pueda recuperar los que están bien.
+Buscando archivos que se puedan recuperar…
+La suma de comprobación no coincide, así que no se puede recuperar este elemento
+Solo se extraerán los elementos recuperables de tu selección
+Se necesita una contraseña para reparar un ZIP con índice oculto
+El índice de este archivo está dañado, así que no se puede cambiar su contenido. Extrae los elementos recuperables y vuelve a comprimirlos.
+Este método de compresión 7Z no se puede conservar tal cual, así que no se puede modificar el archivo
+No se puede cambiar un ZIP con índice oculto. Extráelo, haz los cambios y vuelve a comprimirlo.
+Este archivo es de solo lectura y no se puede cambiar. Desactiva la opción de solo lectura en las propiedades del archivo y vuelve a intentarlo.
+El dispositivo gráfico se reinició (al salir de la suspensión, por una actualización del controlador, etc.). Vuelve a abrir Hamsooni Zip
+Se produjo un error por un acceso incorrecto a la memoria
+Se perdió la conexión con la unidad desde la que se ejecutaba el programa (USB o red)
+El programa se quedó sin espacio de trabajo (pila)
+Se produjo un error que Windows no pudo gestionar
+Hay un aviso nuevo
+Avisos importantes recientes
+Todavía no hay avisos
+Se limpiaron los archivos temporales que habían quedado
+Puedes abrir la carpeta para ver los registros. Si no los necesitas, puedes eliminarlos
+Se eliminaron {a0} {a0|carpeta temporal|carpetas temporales}. Tus archivos originales no se han modificado
+({a0} {a0|vez|veces}, última {a1})
+Hamsooni Zip se cerró inesperadamente la última vez
+Registro de diagnóstico guardado: {a0}
+No había ninguna tarea en curso en ese momento.
+Solo estaba leyendo un archivo comprimido. No se cambió ningún archivo.
+Estaba creando el archivo comprimido ({a0}). No terminó.
+Tus archivos originales solo se leyeron, así que siguen igual. No quedó ningún archivo comprimido a medias.
+Vuelve a comprimir si lo necesitas.
+Estaba extrayendo el archivo comprimido ({a0}). No terminó.
+El archivo comprimido solo se leyó, así que sigue igual. Puede que la carpeta de destino tenga solo algunos archivos.
+Abre el archivo comprimido y vuelve a extraerlo.
+Estaba comprobando el archivo comprimido ({a0}). No terminó.
+La comprobación solo lee, así que el archivo comprimido sigue igual. Vuelve a comprobarlo.
+Estaba modificando el archivo comprimido ({a0}). No terminó.
+Abre el archivo comprimido y revisa que los archivos de dentro estén bien.
+Puede que la tarea no haya terminado. Revisa el resultado.
+Se detuvo en el archivo «{a0}»: {a1}
+La última vez, Hamsooni Zip parece haberse cerrado de golpe en mitad de una tarea. Puede que se quedara sin memoria o que se cerrara a la fuerza.
+Desde la línea de comandos no se puede poner contraseña a un ZIP con índice. Créalo en el modo detallado de la app y elige índice visible o índice oculto
+El archivo cambió mientras se comprimía y no se añadió. Vuelve a comprimirlo cuando ya no cambie
+⚠ Se omitieron {a0} archivos que no se pudieron abrir o que cambiaron mientras se añadían
+Hay una tarea en curso, así que no se aceptaron los archivos soltados. Suéltelos de nuevo cuando termine
+Hay una ventana abierta, así que no se aceptaron los archivos soltados. Ciérrala y suéltalos de nuevo
+Este archivo comprimido se modificó en otro lugar. Vuelve a cargarlo para ver el contenido actual
+Condición
+Estado: {a0}
+Tipo: {a0}
+Condición: {a0}
+Esta carpeta no tiene Papelera de reciclaje. No se puede sobrescribir, porque se eliminaría el archivo original <<de forma permanente>>.
+Buscar pipas de girasol en esta carpeta
+Por seguridad, no se busca en las carpetas de Windows
+¿Buscar en esta ubicación?
+Esta ubicación es amplia y puede tardar mucho. Es mejor elegir solo las carpetas que necesita.
+Con contraseña
+Los nombres también están protegidos, así que no se leyó el interior
+Nombres protegidos
+Seleccionar
+Seleccionar duplicados
+Seleccionar extraídos en la misma carpeta
+Quitar toda la selección
+Comparar
+Marca primero los archivos que quieres borrar
+Esta carpeta
+Los {a1} archivos del archivo comprimido están todos en la carpeta «{a0}», en el mismo lugar y con el mismo tamaño.
+Por qué se mostró así
+Aún no comprobado
+Por ahora solo se compararon el nombre y el tamaño. Podrían ser otros archivos que casualmente tienen el mismo tamaño.
+Antes de borrar
+Justo antes de enviarlos a la Papelera, se abre cada archivo y se compara su comprobación de contenido. Si uno solo es distinto, no se envía nada.
+Si un archivo se modificó tras extraerlo, se informa como «Conservados porque el contenido difiere» y no se envía.
+Van a la Papelera, así que puedes restaurarlos.
+La carpeta «{a0}» tiene {a1} archivos con el mismo nombre y el mismo tamaño.
+Lo que no se puede comprobar
+Este formato no tiene suma de comprobación, así que no se puede saber si el contenido es el mismo. Por eso quedan fuera de «Seleccionar extraídos en la misma carpeta».
+Antes de borrar
+Ábrelos tú y bórralos solo cuando estés seguro.
+Las carpetas extraídas solo se reconocen si están en la misma carpeta que el archivo comprimido.
+Las carpetas que se movieron a otro sitio o se renombraron no se reconocen.
+Solo se seleccionan los que se extrajeron en la misma carpeta que el archivo comprimido.
+Quien lo reciba lo extrae con doble clic, sin programas · unos 10 MB más
+Pone un archivo de índice al principio para consultar nombres, tipos y la nota sin extraer todo.
+El original no se toca.
+El Explorador puede no abrirlo. Si no estás seguro, elige ZIP.
+Te recomiendo «⚡ Rápido» para ahorrar tiempo
+Esto puede ocurrir después de una actualización.
+No se lee el contenido. Los caracteres invisibles se muestran como [U+202E] y los espacios largos como [U+0020×6].
+Aquí eliges dónde poner el archivo comprimido nuevo. «La misma carpeta que el origen» lo deja junto a lo que elegiste, y «Otro lugar…» te permite elegir la carpeta tú.
+ZIP es fácil de abrir en muchos entornos. 7Z a menudo puede hacerse más pequeño, pero quien lo reciba necesita un programa que abra 7Z. La familia TAR guarda los permisos del archivo tal como están.
+Aquí elige cómo comprimir. Deflate también se abre bien con el extractor incluido de Windows. Otros métodos pueden tardar menos o más, cambiar el tamaño y pueden necesitar un programa para abrirlos.
+Aquí elige cuánto puede tardar la compresión. «Rápido» es más corto y «Máximo» puede tardar más.
+Si pone una contraseña, otras personas no pueden abrir el contenido con facilidad. Con ZIP, los nombres de archivo pueden seguir viéndose. Con 7Z también puede ocultar los nombres.
+Divide un archivo grande en varias partes. Úselo cuando el correo o un USB FAT32 limitan el tamaño de un archivo. Los archivos divididos pueden no abrirse solo con el extractor incluido de Windows.
+Pulsa para ver este elemento en el panel de explicación de la derecha
+Explicación de la sección «{a0}»
+Bloquear borrado en unidades USB
+Activado: los archivos en unidades sin papelera, como USB, solo se buscan y se ven. Desactivado: cada borrado pide confirmar el borrado permanente.
+{a0} de ellos están en una unidad sin papelera, como un USB. Borrar no se puede deshacer.
+Solo se borran los que coinciden en contenido con la carpeta extraída. Ahí no hay papelera: borrar no se puede deshacer. Escribe el número para activarlo.
+Si no lo marca, los archivos de unidades sin papelera se quedan como están
+¿Activar el borrado en carpetas NAS/servidor?
+Solo se reconocen como NAS/servidor las rutas SMB ({a0}) y las unidades de red asignadas. No hay papelera: borrar es permanente.
+Los discos conectados por iSCSI se ven como discos de este PC y no se reconocen como NAS (van a la papelera si la tienen; si no, se aplica «Bloquear borrado en unidades USB»). En la nube solo se reconocen los archivos solo en línea de carpetas sincronizadas, y esos se omiten. Cada vez escribes tú el número y solo se borran los que coinciden con la carpeta extraída.
+¿Activar el borrado en unidades USB?
+Solo afecta a unidades de este PC sin papelera, como USB. No hay papelera: borrar es permanente.
+Las unidades de red siguen «Bloquear borrado en carpetas NAS/servidor» y los archivos que solo están en la nube se omiten. Cada vez escribes tú el número y solo se borran los que coinciden con la carpeta extraída.
+Activar borrado
+Bloquear borrado en NAS/USB
+⭐ Favoritos
+Más ({a0})
+Añadir carpeta
+Añade una carpeta a favoritos. Puedes cambiarle el nombre más tarde.
+Carpeta para añadir a favoritos
+Quitar
+Cambia el color de las ventanas y los botones, el brillo y el tamaño de letra.
+Elige los colores y el tamaño que te resulten cómodos. Puedes cambiarlos de nuevo cuando quieras.
+Color Rosa, brillo según Windows y tamaño de letra Normal.
+Comprima y extraiga con botones grandes. La pantalla es sencilla.
+Elígelo si eres nuevo o solo quieres hacer las tareas habituales.
+Al instalar, se usa el modo normal.
+Usa las funciones habituales desde una sola pantalla.
+Este modo basta para la mayoría de las tareas.
+Al instalar, se usa este modo.
+Muestra más opciones detalladas, como el motor y el número de núcleos.
+Elígelo si quieres ajustar los detalles. Si no estás seguro, usa el modo normal.
+Al instalar, se usa el modo normal. Las comprobaciones de seguridad son las mismas en todos los modos.
+Muestra las ventanas y los botones en {a0}.
+El valor predeterminado es Rosa.
+La ventana sigue el aspecto claro u oscuro del equipo.
+Elígelo si quieres que este programa cambie junto con el brillo de Windows.
+Es el valor predeterminado.
+Muestra las ventanas con fondo claro.
+Elígelo si te resulta más cómodo de día.
+El valor predeterminado es «Según Windows».
+Muestra las ventanas con fondo oscuro.
+Elígelo si te resulta más descansado para la vista por la noche.
+Reduce el texto para que quepa más en una pantalla.
+Elígelo si quieres ver muchas filas. Si cuesta leer, elige Normal o Grande.
+El valor predeterminado es Normal.
+Muestra el texto más grande.
+Elígelo si así te resulta más fácil leer.
+Es el tamaño de letra predeterminado.
+Mostrar
+Señala o haz clic en un elemento para ver aquí su descripción.
+Ideas de Hamsooni
+Señala o haz clic en un elemento para ver aquí para qué sirve el ajuste.
+Qué hace
+Cuándo usarlo
+Predeterminado
+Puedes añadir hasta {a0} favoritos
+Elige un color cómodo para la vista. Funciona con pantallas claras y oscuras.
+Al instalar, se usa este tamaño. Sirve para la mayoría de las pantallas.
+⚠ No se incluyeron {a0} {a0|archivo especial|archivos especiales} (dispositivos, tuberías): {a1}
+⚠ Se excluyeron {a0} {a0|elemento especial|elementos especiales} (dispositivos, tuberías) de la prueba
+Omitido: archivo especial (dispositivo o tubería)
+No se extrae: el archivo al que apunta este enlace físico no está en el archivo comprimido
+Por seguridad, los archivos de dispositivo no se extraen
+Por seguridad, los archivos de tubería (FIFO) no se extraen
+No se extrae: es un elemento de tipo desconocido
+Solo contiene enlaces, dispositivos o tuberías. Por seguridad no se extraen, así que no hay archivos que extraer
+Solo contiene enlaces físicos. Los archivos a los que apuntan no están en el archivo comprimido, así que no hay archivos que extraer
+Solo contiene archivos de dispositivo. Por seguridad no se extraen, así que no hay archivos que extraer
+Solo contiene archivos de tubería. Por seguridad no se extraen, así que no hay archivos que extraer
+El archivo de ajustes estaba dañado, así que se abrió con los valores predeterminados.
+No se puede guardar aquí
+El archivo del menú contextual no coincidía, así que no se registró
+Una asociación de archivos apunta a otro programa
+Se reparó la asociación de archivos
+No se aplicaron los valores cambiados. Hay que volver a crear las compresiones programadas ({a0}) y las carpetas favoritas.
+Puedes volver a asociarlas con esta aplicación.
+Reparar asociación
+Es una carpeta de Windows o la parte de arriba de una unidad como C:. Elige otra carpeta.
+Cancelar
+Sobre la extracción
+Antes de extraer, se comprueba el espacio que necesita la unidad. El espacio necesario es el tamaño extraído más un margen (1 GB en la unidad donde está Windows y 256 MB en las demás). Se deja libre para que una unidad llena no vuelva inestables a Windows ni a otros programas.
+Si el programa se cierra de repente mientras comprime o extrae, puede quedar el archivo temporal con el que trabajaba. La próxima vez que se inicie, borra solo los archivos temporales que creó Hamsooni Zip y te cuenta cuánto espacio liberó en «Avisos importantes recientes».
+Un archivo dividido necesita todas sus partes en la misma carpeta. Si falta alguna, te dice cuál.
+Se eliminaron {a0} {a0|carpeta temporal|carpetas temporales} (unos {a1}). Tus archivos originales no se han modificado
+Falta la parte '{a0}' de este archivo dividido
+Falta una parte
+No se pudo extraer '{a0}' porque no se encontraron sus datos. Es posible que falte el principio del archivo comprimido o que esté dañado
+No se pudieron extraer {a1} de los {a0} archivos de la lista. Es posible que el archivo comprimido esté cortado o dañado
+Los datos del archivo están dañados (la suma de comprobación no coincide). Descarga el archivo de nuevo
+La estructura de este ZIP está dañada, así que no se puede cambiar su contenido. Usa «🔧 Reparar ZIP…» para guardar los archivos recuperables en un ZIP nuevo y trabaja con ese
+No se encontró la información de este archivo dentro del archivo comprimido (puede que falte el principio)
+Faltan los primeros {a0} bytes del archivo comprimido. Puede que la descarga se cortara o que el archivo esté recortado. Con «🔧 Reparar ZIP…» puedes rescatar los archivos restantes en un ZIP nuevo
+Se omitieron {a0} documentos dañados que no se pudieron leer en la búsqueda de contenido
+Se omitió porque el programa de seguridad (antivirus) la bloqueó. Revisa el archivo
+El programa de seguridad (antivirus) bloqueó este archivo. Revisa el archivo y vuelve a intentarlo
+Windows no deja que las aplicaciones cambien las aplicaciones predeterminadas por ti. Pulsa el botón y elige Hamsooni Zip para cada formato. En Windows 10, elígelo en Aplicaciones predeterminadas › Establecer valores predeterminados por aplicación › Hamsooni Zip › Administrar. Los formatos asignados a otra aplicación mantienen su icono.
+Los iconos cambian cuando Hamsooni Zip es la aplicación predeterminada de ese formato
+Icono de Hamsooni Zip
+Se abre con Hamsooni Zip pero muestra el icono de la aplicación. Vuelve a elegirlo en Aplicaciones predeterminadas para ver el icono del formato
+El exe que contiene los iconos ya no está en su sitio
+Windows reserva este formato; la versión de la Store no puede abrirlo: {a0}
+Otra aplicación aún abre: {a0}
+Ninguna aplicación lo abre
+Elegir Hamsooni Zip en Aplicaciones predeterminadas
+Volver a ver el estado
+Ver el estado por formato
+{a0}/{a1} formatos muestran el icono de Hamsooni Zip
+Todos los formatos elegidos se abren con Hamsooni Zip
+{n} formatos ya se abren con Hamsooni Zip
+La versión de la Store no puede abrir algunos formatos elegidos
+Se abrió la configuración de aplicaciones predeterminadas. Aún no ha cambiado nada
+No se pudo abrir la configuración de aplicaciones predeterminadas
+Windows no deja que las aplicaciones cambien directamente las aplicaciones predeterminadas. Al terminar, te mostraremos qué formatos abre aún otra aplicación y abriremos Configuración › Aplicaciones predeterminadas
+No se encontraron los archivos que se iban a comprimir
+Es posible que se hayan movido, cambiado de nombre o eliminado. Vuelva a seleccionarlos en el Explorador
+Cerrar la ventana al terminar «ZIP de inmediato»
+Activado de forma predeterminada.\nAl elegir «ZIP de inmediato» en el Explorador, se abre una pequeña ventana de progreso. Si termina con normalidad, la ventana se cierra y el programa también termina.\nSi falla, se cancela o hay algo que comunicar, la ventana se queda abierta y muestra el motivo. Si se desactiva, la ventana permanece tras terminar con normalidad, con un aviso de finalización y el botón «Cerrar»
+{a0} y {a1} más
+Cancelando…
+Elementos a comprimir: {a0}
+Archivo que se creará: {a0}
+No se pudo estimar el tamaño de antemano
+La estimación no terminó en el tiempo previsto. La compresión no se ve afectada
+📄 Ver registro de la copia
+No se encontró el archivo de la copia en la ubicación de guardado
+📄 Registro de la copia
+Leyendo…
+No se pudo leer el registro de la copia: {a0}
+La lista desaparece al cerrar esta ventana. No se guarda como archivo
+Añadir un archivo de registro de la copia
+Se añade a la copia un archivo de «registro de la copia». Anota los nombres de los archivos sin incluir y el motivo, para que puedas verlo después en la vista previa. El registro solo queda dentro del archivo de la copia y Hamsooni Zip no lo envía fuera. Si compartes la copia o la guardas en una carpeta de la nube o compartida, quien abra ese archivo podrá ver el registro. Puedes desactivarlo en cada programación.
+La ubicación elegida parece una carpeta compartida con otros dispositivos o con la nube. El registro de la copia contiene nombres de archivos, así que otras personas que vean esta carpeta pueden abrirlo. También puedes desactivar el registro solo para esta programación.
+Este archivo no tiene registro de la copia
+Registro de copia de Hamsooni Zip
+Programación: {a0}
+Carpetas de la copia: {a0}
+Esta copia: {a0}
+Comparada con: {a0} (la última copia que incluyó todo)
+No hay copia con la que comparar (es la primera o no se pudo leer ninguna anterior)
+Copia anterior omitida porque no se pudo leer: {a0}
+Este archivo lo añadió la copia programada. Puedes desactivarlo en los ajustes de la programación
+{a0} archivos sin incluir (abiertos o ilegibles, por eso no están en esta copia)
+Este archivo está en la copia del {a0}. Esa copia se conservó
+No se encontró ninguna copia anterior que contenga este archivo
+{a0} archivos nuevos
+{a0} archivos modificados (cambió el tamaño o la hora de modificación)
+Modificado {a0}
+{a0} archivos que ya no están en el origen (borrados o movidos)
+Sigue en la copia del {a0}
+Revisar
+{a0} sin incluir
+Los nombres de los archivos están en el archivo de registro dentro de la copia
+No se pudo añadir la marca al nombre del archivo
+Revisa una copia programada
+Los nombres de los archivos sin incluir quedan en el registro. No se envía a ningún sitio.
+Pone al principio un archivo de índice (AI_INDEX.json) para buscar nombres, tipos y la nota sin descomprimirlo todo. El índice es texto normal, así que otros programas también pueden leerlo.
+Si subes este archivo comprimido o su archivo de índice a una IA o a la nube, los nombres y la nota que contiene pueden llegar a ese servicio. Hamsooni Zip no sube nada por ti.
+Con el índice visible, los nombres de archivo, la estructura de carpetas, los tamaños y la nota se ven sin la contraseña. Solo se bloquea el contenido de los archivos. Para ocultar también la lista de nombres, elige «Índice oculto».
+Con el índice oculto, los nombres y la nota también quedan tras la contraseña. Sin la contraseña no se puede leer el índice. Hecho así, sacar incluso un solo archivo puede tardar más.
+La nota va dentro del índice. Con el índice visible o sin contraseña, quien vea este archivo comprimido también puede leer la nota. No escribas contraseñas ni nada que no quieras que otros vean.
+Contraseña recordada borrada
+No se usó durante 15 minutos, así que se borró la contraseña recordada en esta sesión. Escríbala de nuevo al abrir o extraer
+El registro queda solo en este PC (schedule-log.txt). Las contraseñas de las copias programadas se bloquean para que solo este usuario de Windows en este PC pueda usarlas, y se guardan aparte.
+7Z (oculta también los nombres)
+ZIP solo bloquea el contenido; los nombres de archivo se ven. Para ocultar también los nombres, elige 7Z.
+Si se activa, dentro de la copia se pone un archivo de índice con la lista de nombres de archivo. Sin contraseña, quien abra la copia también puede leer el índice. Si comparte la copia o la guarda en una carpeta en la nube o compartida, la lista va con ella.
+Proteger copias con contraseña
+La contraseña se bloquea con la protección de datos de Windows y se guarda para que solo este usuario de Windows en este PC pueda usarla. No puede detener programas maliciosos que se ejecuten con los permisos del mismo usuario.
+Si desactivas la contraseña, las copias que se hagan desde ahora no se bloquearán. Para desactivarla, escribe la contraseña actual.
+Sin contraseña, cualquiera que abra la copia puede ver los archivos de dentro.
+Hay una contraseña guardada
+Cambiar contraseña
+Olvidé la contraseña
+Empezará de nuevo con una contraseña nueva. Las copias hechas con la contraseña anterior solo se abren con esa contraseña. La contraseña guardada no se muestra.
+Nueva contraseña
+Demasiado corta. Use al menos 8 caracteres.
+Esta contraseña es fácil de adivinar. Le recomendamos 12 caracteres o más y palabras poco comunes.
+Regular. Con 12 caracteres o más es mejor.
+Buena.
+Si olvida la contraseña, no podrá extraer esta copia. Nosotros tampoco podemos recuperarla. Anótela en papel o en un gestor de contraseñas.
+La contraseña actual no coincide
+Con «Olvidé la contraseña» puede poner una contraseña nueva.
+Una contraseña escrita en la línea de comandos puede verse desde otros programas o en registros de tareas. Con --password-stdin o --password sin valor puede escribirla sin que se vea
+Falta el archivo de la contraseña guardada. Se detuvo en lugar de hacer la copia sin contraseña. Abre la programación y escribe la contraseña de nuevo
+La contraseña de esta programación se guardó en otro PC o con otro usuario de Windows, o cambiaron los datos de la cuenta de Windows, así que aquí no se puede usar. Abre la programación y escribe la contraseña de nuevo
+El archivo de la contraseña guardada no corresponde a esta programación. Se detuvo en lugar de hacer la copia sin contraseña. Abre la programación y escribe la contraseña de nuevo
+Parece que el archivo de programación cambió. Se detuvo en lugar de hacer la copia sin contraseña. Abre la programación y revísala
+No se pudo leer el archivo de la contraseña guardada: {a0}
+Desde esta copia se bloquea con la contraseña nueva. Las copias anteriores se abren con la contraseña anterior
+Bloqueada con contraseña
+Usar método de entrada: activa el IME en este campo. El IME puede guardar lo que escribe
+IME
+Lee el aviso de que sin la contraseña no se puede extraer y marca «Entendido»
+Aviso de seguridad
+La protección en tiempo real está desactivada. Para proteger las contraseñas guardadas, conviene mantener activada Seguridad de Windows o su antivirus.
+No volver a mostrar
+Hay un depurador (una herramienta que mira dentro de los programas) conectado a este programa, así que no se desbloqueó la contraseña de la programación y se detuvo. Cierre el depurador y vuelva a ejecutarlo
+Algunos tenían el mismo nombre, así que se añadió un número ({a0})
+Varios elementos apuntan a los mismos datos. Parece un archivo comprimido manipulado
+Buscar dentro de archivos comprimidos
+No se pudo revisar: {a0}
+No se pudo revisar
+Se omitió porque solo está en la nube (no se descargó)
+Ya tiene un índice
+Es menor de 16KB, así que no se añade índice
+No se puede añadir un índice a este formato
+Solo se puede añadir un índice a archivos ZIP, 7Z y RAR
+Añade un índice a un archivo comprimido antiguo que no lo tiene y crea un ZIP nuevo con índice.
+El original se queda como está y el archivo nuevo se crea en la misma carpeta.
+Quitar todo
+Archivo nuevo: {a0}
+{a0} archivos elegidos
+Los archivos 7Z y RAR se descomprimen y se vuelven a crear como ZIP. Tarda más y el ZIP nuevo puede tener un tamaño distinto al original.
+Tamaño estimado: archivo nuevo {a0}
+Tiempo estimado: {a0} (depende del equipo)
+Espacio libre necesario: unos {a0} (incluye archivos temporales)
+No hay suficiente espacio libre. Necesario {a0}, libre {a1}
+Algunos archivos tienen contraseña. Escribe la contraseña para crear el índice.
+Se usa la misma contraseña para todos los archivos que la tienen. Los que no coincidan se omiten y se le avisa.
+En este caso, el índice no incluye SHA-256.
+Añadiendo índice… {a0} archivos
+Añadiendo índice… {a0}
+No se pudo añadir el índice
+Archivo nuevo: {a0} ({a1})
+El archivo original no ha cambiado: {a0}
+Omitido {a0}: {a1}
+Ningún archivo original ha cambiado
+Índice añadido
+Índice añadido ({a0}/{a1})
+Ahora “Buscar dentro de archivos comprimidos” lee directamente el índice de este archivo
+Añadir índice…
+Añade un índice a un archivo comprimido antiguo que no lo tiene y crea al lado un ZIP nuevo con índice (el original se queda como está)
+{a0} archivos comprimidos sin índice
+Añade un índice solo a los archivos que elijas. Al pulsar se abre una ventana para elegirlos
+Añadir un índice a este archivo comprimido…
+Crea al lado un ZIP nuevo con índice. El original se queda como está
+{a0} (índice).zip
+Se omitió porque solo está en la nube (no se descargó)
+Es menor de 16KB, así que no se añadió índice
+Este archivo tiene contraseña. Escribe la contraseña
+No se puede abrir porque otro programa lo está usando
+El original cambió mientras se creaba el archivo nuevo, así que no se guardó. Inténtelo de nuevo
+Cancelado. No se guardó el archivo que se estaba creando
+No se hizo porque se canceló
+Unos {a0}
+⚠ El valor de comprobación del final de este archivo no coincide. Se han conservado la lista y los archivos extraídos. El contenido puede haber cambiado; revísalo.
+Algunos tenían el mismo nombre, así que se añadió un número ({a0})
+⚠ Este archivo se interrumpió a mitad. Solo se muestran las entradas leídas hasta ahora.
+Hay demasiadas entradas, así que la comprobación se detuvo aquí (límite de {a0}). El resto de entradas aún no se ha comprobado.
+La suma de comprobación final de la compresión externa no coincide, así que la comprobación no se superó. Es posible que el contenido del archivo haya cambiado.

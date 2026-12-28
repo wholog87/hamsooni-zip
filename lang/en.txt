@@ -1,0 +1,2341 @@
+Too many files to open safely
+About Hamsooni Zip
+Hamsooni Zip
+Version {a0} · Build {a1}
+Planned and designed by Wholog · Developed with help from Grok Bot
+The story behind the name ‘Hamsooni Zip’
+Hamsooni (햄순이) is the name of a real pet hamster. In Korean, '-sooni' is a cute, affectionate ending for a girl's name, so Hamsooni means something like 'little hammy girl'. And 'zip' sounds like 'jip' (집), the Korean word for 'house' — so Hamsooni Zip is literally 'Hamsooni's house', a cozy home for your files.
+Normally nothing is written to log files.
+A single diagnostic file is saved only when something freezes or crashes.
+(No file names or paths are included, and it is not sent over the network)
+⚠ A task once stalled for over 60 seconds. Saving now also includes information from that moment.
+Save diagnostics
+Open diagnostics folder
+Open-source licenses
+This program uses open-source components such as 7-Zip and unRAR. Viewing these notices does not change features or speed.
+📜 View open-source licenses
+Shows the notices built into the executable. No file is created until you press Save
+Terms of use
+Free to use, no warranty; the LGPL parts can be modified and relinked
+You can get the 7-Zip source and relink tools from the official public release page
+The Store package includes a SOURCE-AVAILABILITY.txt guide
+Compression defaults
+Legacy Korean names (CP949) as default
+Saves names in the old Korean Windows encoding when creating a ZIP. UTF-8 is the default.
+Turns this option on by default in the compression window, so Korean names show in the Windows compressed folder and old programs. Remembered for this session only.
+This text is built into the executable. No file is written to disk until you press Save.
+Save…
+Save the notice text as a text file
+Close
+Text
+License notices saved
+Third-party open-source license notices saved.
+Could not save the license notices
+There was a problem reading this archive (damaged file)
+Could not start the task: {e}
+Could not start the task
+☁ This file was only in the cloud
+Windows (OneDrive etc.) downloaded it to this PC while opening. Hamsooni Zip itself does not connect to the internet.
+☁ Opening while it downloads from the cloud… (may take a while on a slow connection)
+Opening…
+Extracting…
+Save self-extracting file
+Save archive
+Creating self-extracting file…
+Compressing…
+Choose the folder to extract the archives into
+Not an archive, or the format is not supported
+No archives to extract
+Testing… ({idx}/{a0}) {name}
+Extracting… ({idx}/{a0}) {name}
+Extracting… {name}
+Extracted {a1} of {a0} archives
+Skipped because no password was entered
+Not extracted (you chose to stop)
+Cancelled
+Could not extract (no files were left behind)
+All done
+All extracted! 🎉
+Only partly extracted
+Tested {a0} archives: {a1} OK · {a2} with problems
+All OK
+Every tested archive has a problem
+Some archives have problems
+Scanning with the installed antivirus… (nothing is extracted)
+Antivirus scan isn't available
+Test stopped
+Couldn't scan
+This archive is password-protected. Open it with the password first, then scan
+Malware scan results
+Scanned by: {a0}
+⚠ The antivirus flagged {a0} files as dangerous. Don't extract or open them; deleting is recommended
+Scan stopped. These are the results up to that point
+No files were scanned
+The antivirus found no dangerous files
+Dangerous {a0} · Clean {a1} · Skipped {a2}
+The decision is made by the antivirus installed on this PC. If its real-time protection is off, it may find nothing
+All ({a0})
+Dangerous ({a0})
+Skipped ({a0})
+List copied
+Copy list
+Tone
+Cute Hamsooni tone
+Plain tone
+e.g. {a0}
+Follow Windows
+Light
+Dark
+System language (default) · {a0}
+{name} (coming soon)
+Getting started with Hamsooni Zip ({a0}/{a1})
+Language
+Theme color
+Terms summary
+Free to use and share. No ads, no network, no background programs.
+Uses open-source components such as the 7-Zip engine (LGPL).
+Full terms of use
+Open-source notices
+OK
+Next
+Back
+Skip
+Skip all
+How would you like to use it?
+Keep it simple
+Shows only big [Compress] and [Extract] buttons
+Show me everything
+Shows the contents of archives and every feature
+You can change this any time in the View menu or Settings
+Settings
+Mode
+Easy mode
+Normal mode
+Detailed mode
+⚠ Shows more detailed settings. If unsure, use Normal mode
+The compress window also shows engine settings, core count (up to this PC's logical cores), self-extracting exe and a command-line preview
+Every mode runs the same safety checks
+Theme
+Font size
+Small
+Normal
+Large
+Password
+Confirm password twice
+It's on by default. Type the password twice to avoid typos. The password is shown only while you hold the eye button next to the field
+Extracting
+Also extract Mac helper files (__MACOSX, ._name, .DS_Store)
+Show detailed extraction results
+After extracting, shows success, failure or skip for each file, with the reason.
+Ask to move a fully extracted archive to the Recycle Bin
+Asked only when every file was extracted without a failure.\nIt goes to the Recycle Bin instead of being deleted (all split parts too).\nNot offered on drives without a Recycle Bin.
+Open the folder after extracting
+It's on by default.\nAfter extracting, the folder opens in File Explorer.\nIf you extract several archives at once, only one window opens.\nTurn it off if you do not want that (you can still use “Open folder” in the result window)
+Compress
+Test after compressing
+Fully test-extracts the new archive and also computes its SHA-256. Adds a few seconds per GB for ZIP.
+⏰ Scheduled compression
+Scheduled compression…
+{a0} schedules
+Notify even when a schedule succeeds
+It is off by default. Failure notifications appear.
+Hamsooni's cute tone
+When on, waiting and finished screens use Hamsooni's tone. Warnings, confirmations and errors use plain words.
+Name suggestions
+Show “How about this name?” when compressing
+Archive tidy-up
+Block deleting in NAS/server folders
+When on, archives in NAS/server folders can only be found and viewed. When off, every delete goes through a permanent-delete confirmation.
+More detailed settings
+Saved apps by file type
+This does not change Windows default apps. The “Always use this app” option is not used.
+None
+Remove this type
+Remove all saved apps by type
+Help
+Release notes
+Diagnostics preview
+No file names, paths, user names or PC names are included. Diagnostic files are accepted by email only.
+Save
+Cancel
+Diagnostics saved
+Could not save diagnostics
+Unknown
+\n[Display]\nScale: {a0}% / Monitor: {scr}\n
+Recommended
+Store already-compressed files as they are
+Files that won’t get smaller, like photos, videos and archives, go in uncompressed, which is faster.
+Use several cores
+Compresses several files at once when making ZIP or 7Z. Turn off to use one core.
+The {a0} cores set in Detailed mode will change.
+Change
+Keep it
+Auto ({a0})
+Choose
+{a0}
+Check with a fingerprint whether the file has changed.
+What an archive receipt is
+An archive receipt is a little note of the archive's fingerprint (SHA-256).
+If even one character in the file changes, the fingerprint changes completely.
+Archive receipts are saved as read-only.
+If you keep the archive receipt somewhere else from the archive (email or your phone), you can also tell if both were swapped.
+How a check works
+When you check, the file is read from the start, a new fingerprint is calculated, and it is compared with the archive receipt.
+If they match, it is just as it was when it was made.
+How to use
+Drop the archive receipt together with the archive.
+Or open the archive first, then drop the archive receipt.
+If you drop only the archive receipt, it looks for a matching file name in the same folder.
+Example) When you publish
+When you publish a program, upload the archive and the archive receipt together in the original place.
+If someone copies it and adds a virus or changes the contents, the fingerprint changes even if the size stays the same.
+The person who receives it can tell it changed by checking against the archive receipt from the original place.
+Caution
+Get the archive receipt from the original place. An archive receipt attached at a copied location may have been changed to match a tampered file.
+An archive receipt tells you that something changed, but it cannot stop the change itself.
+Matching fingerprints means it is just as it was when it was made. It does not mean the original file is safe.
+Matches the archive receipt
+The archive isn't next to the archive receipt
+This archive receipt can't be read
+Couldn't check against the archive receipt
+Archive receipt
+Creates “name.receipt.txt” next to the archive: time, size, SHA-256, format and counts. No PC name, full paths or passwords. It is a personal record
+Off
+Summary only
+With file list
+With SHA-256 per file (slower)
+Because a password is set, the archive receipt is summary only (the file list and per-file SHA-256 are blocked)
+Password-protected archives get a summary-only receipt
+⚠ The archive receipt lists file names in plain text. Don't send it together with the archive
+Add details to the archive receipt of a password-protected archive?
+The archive receipt is a plain text file anyone can read without the password.
+File names or per-file SHA-256 alone can reveal what is inside the archive.
+Do not send the archive receipt together with the archive.
+Add anyway
+Remove archive info
+When on, choose what to remove: side files, times, comments, photo location.
+Help: Remove archive info
+Leave out side files
+Files made automatically, like Thumbs.db, desktop.ini, ~$ and .~lock#, are not added.
+Reduce time info
+Only the modified time is stored; no opened time, created time or time zone.
+Remove comments and extra info
+When adding files, the archive’s old comment (author, PC name, etc.) is removed.
+Remove photo location (GPS)
+Location is removed only from the JPEG/PNG copies in the archive; your original photos stay as they are.
+Tidy search fine-tuning
+Raising these values can take longer or slow down your computer and network.
+May take a long time
+Folder depth
+Max archives to find
+Network read pace
+Slow
+Time limit per file
+s
+Defaults
+Normal and Easy modes use the defaults (depth 4 · 5,000 · slow · 2 s).
+Normal and Easy modes use the defaults
+7Z memory limit
+Automatic (fits this PC)
+If you set this too low, compression may fail or become very slow
+Extract confirmation: large file
+If a file is this size or larger, you are asked before extracting
+Extract confirmation: many files
+files
+If there are more files than this, you are asked before extracting
+Done notification when the window is in the background
+only for jobs that lasted at least
+If the window is in front, or the job was shorter, nothing is shown. Nothing stays running.
+Maximum preview windows
+windows
+The default is 4. Raising it can use more memory. Memory on this PC: {a0} GB.
+Video scene: ask from size
+Video scene: wait time
+How long to wait for Windows to make a scene. Default 3 seconds, maximum 60 seconds.
+Waiting longer than the default (3 seconds) can make preview slower.
+Document preview helper
+Preview documents in a separate window
+Only a preview program already installed is loaded in a separate process. Macro and program documents are not opened. If no program is found, a message is shown.
+Notification when a scheduled compression succeeds
+Your detailed settings are still saved. The defaults are used for now.
+Detailed settings use the defaults for now.
+To use them again, switch to Detailed mode.
+{a0}: {a1} (default: {a2})
+On
+Off
+Auto
+🔒 Locked (settings lock)
+Testing the new archive…
+Computing SHA-256…
+Moving to USB…
+Saving…
+Continue
+Pause
+Pauses the work and continues later. It stops at the next safe point, for example between files
+{a0} · {a1} · {a2} items · file size {a3}
+{a0} selected
+Ready 🐹
+Restore
+View and copy the SHA-256 of the new file
+Details
+Show in Explorer
+Move the extracted archive (all {a0} parts) to the Recycle Bin?
+Move the extracted archive to the Recycle Bin?
+🗑 To Recycle Bin
+If the recipient gets the same value, the file was not changed on the way.
+Copy
+Copy all
+Moved to the Recycle Bin
+{a0} archives · Restore from the Recycle Bin to undo
+{a0} moved to the Recycle Bin; the files below were left as they are
+Couldn’t move to the Recycle Bin
+Open folder
+Delete
+Archives with encrypted file names can't be compared
+Stopped
+Couldn't compare
+Couldn't check the contents: {a0}
+1/2 Reading left list
+2/2 Reading right list
+Matching the lists
+{a0} elapsed
+Compare two archives
+Left: {a0}
+Right: {a0}
+Open folder in Explorer
+Opens the folder containing this archive in File Explorer and selects the archive
+Location: {a0}
+Reading both file lists… (nothing is extracted)
+Left only {a0} · Right only {a1} · Different {a2} · Not checked {a3} · Same {a4}
+Comparing contents in memory… (nothing is written to disk)
+There are differences
+Some files' contents weren't checked
+Wrong password. Please try again
+Some files are password-protected. Enter the password (used only for this check, not saved)
+Left only
+Right only
+Different contents
+Same size (contents not checked)
+Same
+Check contents ({a0})
+Unpacks only the unchecked files in memory and compares their SHA-256. Nothing is written to disk.
+Stop
+Save result…
+Save comparison result
+Comparison result
+Saved: {a0}
+Couldn't save: {a0}
+Left {a0} · Right {a1}
+Only the date differs
+Go to location
+Show in left
+Show in right
+Opens this archive, goes to the folder with this file and selects it
+Which side do you want to see?
+about {a0} parts
+There are very many files or some are only in the cloud, so this is guessed from file types only (±30%)
+Estimated by test-compressing parts of a few large files. The real size may differ a little
+Probably too big for one email ({a0} MB piece size). Try splitting it with “📮 Ready to send”
+Photos, videos and archives are already compressed, so they barely shrink
+Convert format
+Compression settings
+💡 Hamsooni's tips
+Open the 💡 panel
+🛠 {first} → self-extracting exe
+🔁 {first} → convert to another format
+The original stays as is; a new file is created separately
+📦 Compress {first}
+📦 Compress {first} and {a0} more
+Source location: {a0}
+How about this name?
+Made only from file names, kinds and dates. Click again to go back to the original name.
+…and {a0} more
+🛠 Contains developer folders: {a0}
+Leave these folders out (smaller and faster)
+Folders like node_modules and target can be rebuilt. .git holds the change history, so keep it if you need it.
+There are so many folders that only part was checked
+📮 Ready to send
+Sets a ZIP that opens anywhere (Deflate) + clean archive info + email splitting in one go
+Format
+ZIP (opens anywhere)
+7Z (smaller)
+🔒 7Z password + hidden names
+7Z secure mode: 7Z + AES-256 password + encrypted file names
+TAR (bundle only)
+TAR family
+Zstd (fast and small)
+Deflate (opens anywhere)
+Store only (no compression)
+Method
+Fast
+Maximum
+Level
+ℹ Zstd may not open in the Windows built-in extractor. Choose Deflate to open anywhere
+Set password
+Confirm password
+Once more
+Enter a password or turn off 'Set password'
+The passwords do not match. Please check again
+This password has characters other apps can’t read (emoji etc.). We recommend 7Z.
+Help: passwords and secure mode
+ZIP shows file names even with a password. To hide the names too, use “🔒 7Z password + hidden names”.
+Let Windows File Explorer open it too (old-style password)
+⚠ The old-style password is much weaker than AES-256 and can be cracked easily. Don't use it for important files.
+Split
+No split
+For email ({a0} MB pieces)
+One piece is one email. The piece size follows the mail service
+A USB drive formatted as FAT32 can’t hold files of 4GB or more, so each piece is 4095MB
+Custom
+Mail service
+Mail with 10 MB attachment limit (9 MB pieces)
+For mail services that turn any file over 10 MB into a large-file (link) attachment. Pieces are made 9 MB so they go as regular attachments
+Gmail / Outlook (13 MB pieces)
+Email inflates attachments about 1.37× when sending.\nOutlook is usually 20 MB and Gmail usually 25 MB, so each piece is 13 MB to fit both
+ℹ The TAR family is common on Linux and Mac and does not support passwords (use ZIP/7Z for a password)
+Hide file names too (the list cannot be seen without the password)
+More
+Make a self-extracting exe
+Make a self-extracting exe (the recipient extracts by double-clicking, no program needed · adds about 10 MB)
+If you send a self-extracting file, the recipient’s PC may show a warning. Let them know before you send it.
+Gmail and many other mail services block exe files and archives that contain them.
+Korean name compatibility (for the Windows compressed folder and old programs, CP949)
+UTF-8 is the default. When on, names are saved in the old Korean Windows encoding (CP949) so Korean names show in Explorer's built-in compressed folder. Items with characters that cannot be stored stay UTF-8 and you will be told.
+Add today’s date to the name (e.g. {a0})
+Solid compression (all as one block → smaller, but slower to extract only some files)
+Detailed settings
+🔓 Old-style password · opens in Windows File Explorer too
+🔒 AES-256 · A forgotten password can't be recovered
+✂ Splitting temporarily uses extra disk space about the size of the archive while it is made
+Enter a split size (MB) of 1 or more
+Start converting (choose where to save)
+Start converting
+Start compressing (choose where to save)
+Start compressing
+Engine: {a0}
+Dictionary size: up to {a0} (set automatically from the data size and this PC's memory)
+Same settings as a command line (the password is not included; it is asked when you run it)
+Searching contents…
+The content search was stopped part-way
+Skipped {a0} password-protected documents in the content search
+Skipped {a0} documents that were too large in the content search
+Wrong document password. Please try again
+Found in this document
+The search text is not in this document
+Search inside a password-protected document
+These documents were skipped in the content search. Pick one and enter its password to search inside that document only
+The password is used only for the chosen document and erased from memory afterwards.\nIt is not saved or logged and no temporary files are made.\nArchive-password items and HWP documents (the public specification has no way to unlock them) are not listed here
+Find
+Cores to use for compression
+More cores is faster, but your PC may slow down while compressing. The result file is the same whatever the number of cores
+of {a0}
+Experimental
+The settings say {a0}, but this mode uses at most 32
+This PC: {a0} logical cores
+(Normal mode uses up to 32; more in Detailed mode)
+🔒 Password required
+This archive needs a password to show its list
+A password is needed to extract
+This task needs the archive's password
+Wrong password. Please enter it again
+The password you entered earlier doesn’t open this file
+The password is not saved; it is kept in memory only for this session and then cleared
+Use this password for the remaining {a0} archives too
+The task ended without a result
+The task ended unexpectedly
+Please try again (a diagnostic record was saved)
+OK · {a0} files
+⚠ This file used old, weak encryption (ZipCrypto etc.). It can be extracted, but the method is not safe; use AES-256 when compressing again
+Couldn’t compute SHA-256
+📦 This is a self-extracting file
+Press '📤 Extract' to extract next to this file. It goes through the same safety checks as any archive (dangerous paths, zip bombs). It is larger because the Hamsooni Zip program is included
+You can try “🔧 Repair ZIP…” to copy the recoverable items into a new file (the original stays as it is).
+Cannot open
+⚠ Your antivirus flagged {a0} files as dangerous and blocked them from opening: {a1}
+☁ Extracted into a {a0} sync folder. Many files can take a long time to sync, and they will also go to the cloud and your other devices.
+Marked the extracted files as downloaded from the internet too (Windows will double-check before opening them)
+Couldn't extract
+Could not compress (no files were left behind)
+Couldn't compress
+A temporary file may be left behind. It will be removed when the drive is connected again.
+{a0} files · {a1} → {a2} ({a3}%)
+🔗 Skipped {a0} links without following them
+⚠ Made it without {a0} files that couldn’t be opened
+🛠 Left out {a0} developer folders: {a1}
+📋 Archive receipt created: {a0}
+Couldn't create the archive receipt: {a0}
+🔒 Locked with the old-style password. It opens in Windows File Explorer too, but it is much weaker than AES-256
+🔒 Encrypted with AES-256. A forgotten password can't be recovered
+No need to split: it was made as a single file.
+Actually split into {a0} pieces. That's {a0} emails.
+Actually split into {a0} pieces.
+✂ Split into {a0} parts (.z01, .z02 … and finally .zip). Keep the parts in one folder and open any part to open the whole archive
+✂ Split into {a0} parts (names end in .001, .002 …). Opening just the first part opens the whole archive
+Some names ({a0}) could not be stored in the old Korean encoding (CP949), so they were saved as UTF-8. They may look broken in the Windows built-in compressed folder
+Zstd may not open in the Windows built-in extractor. If it must open anywhere, compress with “Deflate (opens anywhere)”
+{a0} already-compressed files, like photos and videos, were stored without compressing.
+Many small files, so they were packed to make the archive smaller
+Split into several blocks so multiple cores could pack it quickly
+Compressed! 🎉
+✅ Test passed: all {a0} files were fully test-extracted
+Compressed, but the test found a problem
+⚠ Test failed: {a0}
+The file was kept. Don’t rely on it; please compress again. This may be a disk or memory problem.
+The test was stopped. The archive itself was fully created.
+🗑 Remove archive info
+✔ Times: only modified times stored; no opened/created times or time zone.
+✔ Times: added files carry only the modified time (no opened/created time or time zone).
+✔ Left out {a0} side file(s) (Thumbs.db, desktop.ini, ~$ temp files, etc.)
+✔ Removed the archive’s original comment
+✔ Removed location (GPS) from {a0} photos (your originals are unchanged)
+{a0} in formats like HEIC, WebP or RAW
+{a0} larger than 64 MB
+{a0} that could not be changed safely
+⚠ Could not remove location from {a0} photos — added unchanged ({a1})
+⚠ {a0} photos with location were added unchanged (photo location removal not chosen)
+Could not check location info in {a0} photos
+side files
+time info
+comments
+photo location
+Not chosen, left as is: {a0}
+Information inside files (document authors, video locations, etc.) is not removed. {a0} documents, PDFs, videos, etc. were not checked
+Other info inside files, like document authors or video locations, is not removed.
+Checking against the archive receipt…
+Which file should I compare with?
+The archive was not found next to the archive receipt. If it was renamed or moved, please pick it yourself.
+There are {a0} parts. Please pick all {a0} at once (they are matched in name order).
+Pick file…
+The number of picked files does not match the number of parts
+All {a0} parts must be picked to compare ({a1} picked)
+The archive next to it is the same as when the archive receipt was made
+The job finished
+It took {a0} s
+The USB drive seems to have been removed. Plug it back in and try again.
+The source drive (USB) seems to have been removed. Plug it back in and try again.
+The destination drive (USB) seems to have been removed. Plug it back in and try again.
+Couldn't read or write a file. Try again, and if it keeps happening, send the record from ℹ About → Diagnostics folder
+Couldn't read or write a file. A diagnostic record was saved to help find the cause (ℹ About → Open diagnostics folder).
+A diagnostic record was saved to help find the cause (ℹ About → Open diagnostics folder). It contains no file names
+There may not be enough free space at the save location
+Original size: {a0} · Free space: {a1}
+Compressing usually makes it smaller, but if space runs out it stops and deletes the unfinished file.
+Compress anyway
+This drive can only hold files up to 4 GB each
+It is a FAT32 drive, as used on USB sticks. Splitting into 4 GB pieces makes it fit.
+Split into 4 GB pieces
+It will be split into at most {a0} pieces ({a0} emails). The actual number is shown when it is done.
+It will be split into {a0} MB pieces. The actual number is shown when it is done.
+It may not fit in one email ({a0} MB piece size)
+Split it
+What would you like to do?
+📦 Compress
+Pick files and pack them into one archive
+📂 Extract
+Pick an archive and extract it next to the original
+To compress a folder, click here
+You can also drag and drop here
+For archives you will be asked whether to extract or compress; other files and folders are compressed
+Results are saved next to the original. The original stays as it is.
+Switch to normal mode
+Choose files to compress
+Choose a folder to compress
+Choose archives to extract
+All archives
+All files
+What would you like to do?
+{a0} archives
+Extracting puts the files neatly next to the original. The original stays as it is.
+Extract all
+Create a new archive
+Compress
+{name} and {a0} more
+Next to the original
+Desktop (it cannot be saved next to the original)
+Save location: {a0}
+Which format?
+ZIP (opens on any PC)
+7Z (makes it smaller)
+Recent Windows 11 can open unencrypted 7Z in File Explorer. Older Windows or password-protected 7Z needs an archiver. If you are not sure, choose ZIP.
+I will send it by email
+If it does not fit in one email, I will ask whether to split it.
+Please check
+Not compressed
+Extracts neatly next to the archive (no double folders; if the name exists, (2) is added)
+Extract now
+Open and look
+Calculating…
+About {a0} s left
+About {a0} min left
+About {a0} h left
+📮 Send by email
+📦 Save space
+⚡ Quick
+💾 For USB
+A Deflate ZIP split into {a0} MB pieces, with archive info cleaned.\nOne piece is one email.\nThe recipient needs an archive program for the split pieces
+Makes a 7Z with maximum compression. Photos, videos and archives are already compressed, so the size may stay almost the same
+7Z with maximum compression makes it very small. It takes longer
+Making a ZIP quickly finishes soon. A bit larger
+A ZIP that opens anywhere; over 4GB it is split into 4GB parts so it fits on a FAT32 USB stick
+Mostly already-compressed files, so this time it will barely shrink
+Fast and shrinks quite well
+Because it uses Zstd, the built-in Windows extractor may not open it
+A split ZIP cannot be opened with Windows’ built-in extraction. The recipient needs an archive program
+An AES-256 password ZIP cannot be opened with Windows’ built-in extraction. The recipient needs an archive program
+Encrypts the contents with an AES-256 password
+Opens on any PC
+Can be protected with an AES-256 password
+A bit larger than 7Z
+File names stay visible even with a password
+Usually reduces size a lot
+An AES-256 password can hide even the file names
+The recipient's PC needs a program that opens 7Z
+Takes longer to create
+Common on Linux and Mac, and keeps file permissions
+Cannot be password-protected
+May be unfamiliar to people who only use Windows
+Mostly already-compressed files (photos, videos, archives), so it will barely shrink. I suggest “⚡ Quick” to save time
+Small enough for one email. You can send the ZIP as is
+To send it, try “📮 Send by email”; to keep it, try “📦 Save space”
+Estimating the size. The suggestion may change in a moment
+Over 4GB. If it is going on a FAT32 USB stick, press “💾 For USB”
+Hide
+Hamsooni's tips 💡
+Hide the 💡 panel
+Current format: {a0}
+Choose by purpose
+You can change any value on the left at any time. Safety checks stay the same
+{n} extensions now open with Hamsooni Zip
+File associations are on
+{n} formats are already opened by Windows. You can pick Hamsooni Zip in Settings › Default apps
+Language, file associations, the right-click menu and your archives and files stay as they are
+Language, file associations and the right-click menu don't change
+Your archives and files, file associations and the right-click menu stay. Next time it starts like the first run
+Associations · right-click
+Please install first with “Install everything”
+Scheduled compression can be turned on only after installing with “Install everything”
+Scheduled compression can be used after installing with “Install everything” (ℹ About)
+This copy is running without being installed, so new schedules can’t be made. Please install it first with “Install everything”
+Schedules work because Task Scheduler launches this program at the set time.\nIf an exe that is not installed is moved or deleted, schedules stop silently, so they can be created only when an installed copy exists.\nPress “Install everything” (or Program install under Custom install) in the “ℹ About” window.\nExisting schedules can still be viewed and deleted
+Associations & install
+Show the first-run guide again
+Install & association options (About window)
+Open these formats with Hamsooni Zip
+Formats Windows already opens can be picked in Settings › Default apps
+Import associations from another archiver
+No formats are associated with other programs
+{n} groups selected
+⚠ Portable mode: moving the exe will break the associations
+Could not change file associations
+Install options
+File associations are off by default. Anything you turn on can be fully undone with “Remove completely” (no administrator rights needed).
+Full install
+Custom install
+No install (portable)
+Turns on the Explorer right-click menu, a desktop shortcut and program install (copy to a fixed folder + register as an installed app).
+Install everything
+Choose only what you need.
+Explorer right-click menu
+Desktop shortcut
+Program install (copy to a fixed folder + register as an installed app)
+Apply selected
+Use just this executable without installing. If you like, you can add only a shortcut or right-click menu pointing to this exe.
+The portable exe can’t be added to the new Windows 11 menu (first screen). Its right-click menu appears under “Show more options”.
+Create shortcut only
+Turn on right-click menu only
+Program installed
+Program not installed
+No shortcut
+Shortcut present
+Right-click on
+Right-click off
+Now: {inst} · {sc} · {cx}
+Add to the new Windows 11 menu (first screen)
+Overwrite the installed copy
+🗑 Remove completely…
+Removes shortcuts, startup entry, associations, right-click menu and temporary folder, and the installed copy if any
+Other options
+Open the Hamsooni Zip window every time Windows starts
+⚠ When on, the window opens at every sign-in. Keep it off normally (even when on, it does not stay in the background)
+Hamsooni Zip is in the Downloads folder right now. That folder is easy to clean out by accident, so a startup entry may later point to nothing. Please install it with “Install everything” or move it to another folder first, then turn this on
+Hamsooni Zip is in a temporary folder right now. Windows or cleanup tools can empty that folder, so a startup entry may later point to nothing. Please install it with “Install everything” or move it to another folder first, then turn this on
+📎 Open ZIP·7Z·RAR… files with Hamsooni Zip
+Off by default. Only changes settings for this user account (no administrator rights needed).
+📎 {a0} formats associated
+Open Default apps settings
+Remove associations (restore)
+To open .zip with Hamsooni Zip too: pick Hamsooni Zip in Default apps, or right-click a file › Open with › Choose another app › Hamsooni Zip › “Always”
+This running window stays as is. The installed copy can be opened from Start menu search or a shortcut
+Applied! 🎉
+Keeping it portable
+Could not install
+This Hamsooni Zip ({a0}) is newer than the installed one ({a1}). Replace the installed copy with this one? Settings, file associations and menus stay as they are.
+This Hamsooni Zip ({a0}) is older than the installed one ({a1}). The installed copy is left as it is.
+Update
+Later
+Switch to older version…
+Switch to the older version?
+The installed Hamsooni Zip ({a0}) will be replaced with this older version ({a1}). Features only in the newer version will be gone. Settings and file associations stay.
+Switch to older version
+The installed Hamsooni Zip is now {a0}. Settings, file associations and menus are unchanged.
+Updated 🎉
+Couldn’t update
+The installed copy is unchanged.
+🗑 Remove completely
+Cleaned up
+Removes every trace Hamsooni Zip created:
+• Shortcuts on the desktop/Start menu
+• Startup entry
+• File associations (restored to the original default programs)
+• Explorer right-click menu entries
+• Installed apps / default apps registration and the installed copy (if installed)
+• Temporary folder and crash reports (%LOCALAPPDATA%\\HamsooniZip, or the folder next to the exe in portable mode)
+Also delete the program file (exe)
+Also delete settings and saved previous settings
+Settings folder: {a0}
+Files you compressed or extracted are not touched
+Remove completely
+The new Windows 11 menu (first screen) may not be available on this PC. For now the menu is under “Show more options”.
+Also add to the new Windows 11 menu (first screen)
+Shows right away without clicking “Show more options”. Installed copy only; turning it off removes it cleanly.
+Open archive
+Try dragging an archive here
+Opens ZIP · 7Z · RAR · TAR · ISO(UDF) · CAB · LZH · ARJ · WIM · DMG · RPM · DEB … and compresses files or folders you drop
+Up one folder
+Archives
+— {a1} results for '{a0}'
+Search with a document password…
+Type
+File folder
+{a0} file
+Date modified
+Size
+Name
+Can't read this folder: {a0}
+🖥 This PC
+Refresh
+Drives
+Empty
+Drop to extract into '{l}'
+Drop it on a folder
+📦 Compress selected ({a0})
+Put the selected files and folders into a new archive
+🔍 Test ({a0})
+Checks the selected archives one by one for damage (nothing is extracted)
+Too many items; showing only some
+📦 {a0} items
+📎 {a0} items
+Scheduled compression
+Save-location bookmarks
+Settings import/export
+Change mode
+🔒 Blocked by settings lock
+{a0} is locked. You can unlock it with the password in Settings › Settings lock
+The settings lock record was deleted
+The settings lock record can't be read
+Locked settings were changed outside Hamsooni Zip
+Locked settings couldn't be trusted, so they were removed
+Removed scheduled compression ({a0} task(s)) and save-location bookmarks, and turned off the lock. Please set them up again if needed
+🔒 Settings lock
+Stops the chosen settings from being changed without a password. Meant to prevent accidental changes by others
+All
+No lock
+Lock…
+The lock record can't be read. Only resetting settings can remove it
+🔓 Unlocked until you close the app ({a0})
+Lock again
+🔒 Locked ({a0})
+Change password · scope…
+Remove lock…
+🔒 Locked
+Lock settings
+Unlock settings
+Change password · scope
+Remove settings lock
+Current password
+What should be locked?
+Lock everything
+Choose what to lock
+New password (twice)
+Password (twice)
+The two passwords don't match
+⚠ A forgotten password can't be recovered. Only resetting settings or reinstalling removes the lock, and that also deletes scheduled compression and save-location bookmarks
+Without the lock, anyone can change every setting
+Lock
+Unlock
+Remove lock
+Too many wrong tries. You can try again in {a0} s
+Wrong password. Try again in {a0} s
+Wrong password
+Choose at least one thing to lock
+Please enter a password
+The password needs at least 4 characters
+Couldn't create the lock (not enough memory)
+Couldn't save the lock: {a0}
+📂 Open
+Compress files…
+Compress a folder…
+📤 Extract
+Extract to…
+Merge and extract…
+Extract selected
+Extract several archives into one folder…
+Archive information…
+Copy list of names
+🔍 Open
+Open with
+Open in music app
+Exit
+➕ Add files
+📁 Add folder
+➖ Delete selected
+✏ Rename
+🔢 Align numbers…
+Select all
+🔍 Search names
+👁 Preview
+☀ Light
+🌙 Dark
+Reload
+Text mode
+Icon mode
+✔ Test
+🛡 Malware scan
+⇄ Compare…
+🔁 Convert…
+🛠 Self-extracting exe
+🔧 Repair ZIP…
+Find inside archives…
+⚙ Settings
+? Help
+ℹ About
+Auto-folder extract: into a new folder if there are several top-level items, in place if there is only one
+Extracts into an existing folder, merging with what's there. Asks about each file with the same name
+Extract only the selected items into the folder shown on the left (drag and drop works too)
+Shows the number of files, the sizes and the comment of the open archive
+Copies the names of the selected items (all if none are selected), one per line
+Pick several archives and extract them all into one folder. Files with the same name are not overwritten by default; (2) is added
+Show/hide the 'This PC' pane on the left (hidden automatically when the window is narrow)
+Shows the selected picture, text, video, or document on the right (Space).\nPictures, text and document text are unpacked in memory only; a video is unpacked briefly just to make a scene
+Add files to the folder you are viewing (drag and drop works too)
+Add a whole folder
+Remove the selected items from the archive (asks once more)
+Renames the selected item inside the archive. The contents are not recompressed
+Pads the first number in each chosen name to the same width (1, 2, 10 → 01, 02, 10). Shows the result before changing anything
+Extract to a temporary place and open with the default program (deleted when closed). Double-click does the same
+Opens the selected files with the app you choose. This does not change Windows default apps.
+Opens the selected music in this PC’s music app. This does not change Windows default apps.
+Check the whole archive for damage without extracting anything
+Computes and shows this archive’s SHA-256 (per part). Use it to check a received file wasn’t changed.
+Shows each file in the archive to the antivirus installed on this PC. Nothing is extracted; files are read in memory only
+Scans only the selected items with the antivirus installed on this PC. Nothing is extracted; read in memory only
+Compare with another archive and see what differs (nothing is extracted)
+Save as a new file in another format such as ZIP · 7Z · TAR.GZ · TAR.XZ · TAR.ZST (the original stays as is)
+Turn this ZIP into a single exe that extracts without any program
+Convert to ZIP, then make a self-extracting exe
+Creates a new “(repaired).zip” with only the files that can be recovered from a damaged ZIP. The original is left untouched.
+Finds archives piling up and tells you what's inside.
+Choose where to extract
+Choose the folder to merge into
+Choose archives to extract into one folder
+Choose files to add to the archive
+Choose a folder to add to the archive
+Choose another archive to compare
+Choose the ZIP file to repair
+Extract here
+Toolbar
+Name encoding
+If file names look garbled, pick the language of the country where the archive was made
+File
+Edit
+View
+Tools
+Help
+Search in contents
+Also search inside document text, not just names. Password-protected and very large documents are skipped.
+Toolbar style
+Buttons show their names as text
+Small picture buttons only. Hover over one to see its name
+You can change this any time in Settings
+A file with the same name exists
+This folder already has a file with this name. What should I do?
+Do the same for all {a0} remaining
+Keep both
+Adds (2) to the end of the new file's name
+Leaves the existing file as it is and doesn't extract the new one
+Replace
+Moves the existing file to the Recycle Bin and puts the new one in its place
+Stop
+Not extracted (no files were changed)
+The program seems to have moved
+The Hamsooni Zip registered in Windows points to an old location. If you leave it, double-clicking an archive may not open it
+Old location: {a0}
+Current location: {a0}
+File associations
+Startup entry
+The installed copy is gone (scheduled compression may be stopped too)
+“Fix to this location” installs it again (same as “Install everything”)
+Nothing new is turned on. Only what you had on is rewritten to the current location
+Fix to this location
+Location fixed ✅
+Couldn't fix the location
+Some items you turned on are off
+Some items registered with Windows are off. This can happen after an update.
+If you chose another default app, that stays. Turning these back on does not change the default app.
+Right-click menu
+New Windows 11 menu
+{a0} file associations
+Turn back on
+Turned the items back on
+Could not turn them back on
+Opens the official GitHub releases page in your browser. Hamsooni Zip itself does not connect to the internet
+Let's go
+Later
+Don't ask for 6 months
+I'll remind you once more in 6 months. If you get a newer version, the count starts again from that version's date
+There are already {a0} preview windows, the maximum. Please close one.
+Extracting to a temporary place…
+Cannot open this because it is not a file
+No program was found to preview this document. Please use Open with.
+Text preview for this document format will be supported in a later version
+This type can’t be previewed. Only images (jpg, png, gif, bmp, webp) and text (txt, md, log, csv, json, ini, …) are shown. Programs are not opened.
+Preview
+Close preview
+Close preview (Space)
+Unpin
+When unpinned, the preview follows the item you pick again
+Pin
+Keeps this preview as it is even when you pick another item
+Extracting in memory…
+Original size {a0} × {a1}
+Only the text is shown. The layout may look different.
+showing the beginning only
+Encoding: {a0}
+Preview in a separate window
+The file is large ({a0}), so a scene was not made right away (default 500 MB, maximum 4 GB). Only this file is unpacked briefly, a Windows scene is made, then the file is deleted
+The file is large ({a0}), so it was not extracted right away (over 64 MB). It is extracted to memory only.
+Show anyway
+{a0} — too large to preview. Extract it to view.
+This file is password-protected. Enter the password to view it, extracted in memory only (the password is not saved).
+Wrong password
+View
+This document is password-protected. Enter the password to show its text, opened in memory only (not saved)
+This is the password set on the document itself (separate from the archive password).\nIt is used only for this text view and erased from memory afterwards.\nIt is not saved or logged, and the unlocked content stays in memory with no temporary files.\nYou will be asked again after closing the preview or choosing another file
+This type cannot be previewed. Only pictures (jpg, png, gif, bmp, webp), text (txt, md, log, csv, json, ini, …), video scenes and document text (docx, xlsx, pptx, hwpx, HWP 5.0) are shown. Program files are not opened
+This is a folder. Select one file to preview it.
+{a0} items selected. Select just one file to preview it.
+Select one file to show a picture, text, video scene, or document text here
+Document preview is off by default in detailed mode. Turn it on in Settings to show documents in a separate window and process.
+This document is shown in a separate window with an already installed preview program. Closing the window deletes the temporary file and also ends the preview window.
+Can’t preview: {a0}
+Video scenes can be made only on Windows
+Names copied
+{a0} lines. You can paste them anywhere
+Archive information
+Location
+Contents
+{a0} files · {a1} folders
+Size when extracted
+Archive size
+{a0} files locked with a password
+Size leaves out {a0} files whose size is unknown
+No comment
+Nothing to align
+The chosen names already have the same number width, or contain no numbers. Nothing was renamed
+Only the name inside the archive changes. The contents stay the same
+This name can't be used. It is empty or contains \\ / : * ? " < > |
+The same name already exists
+Rename
+🔢 Align numbers
+Aligns the first number in each name ({a0}). It will change like this:
+… and {a0} more
+Test results
+Extraction results
+Show:
+Nothing to show
+Status
+Reason
+Copies the rows shown now (status, name, reason)
+Executable
+Script
+Shortcut
+Double extension
+Long run of spaces
+Invisible character
+Name that looks like a crack or keygen
+{a0} executable files
+{a0} script files
+{a0} shortcut files
+⚠ Contains files that run when opened: {a0}
+⚠ {a0} names with a double extension — may be a program pretending to be a document (e.g. report.pdf.exe)
+⚠ {a0} files with a long run of spaces in the name — the real extension may be hidden
+⚠ {a0} items with invisible or text-direction characters in the name — the shown name differs from the real one
+⚠ The name looks like a crack, keygen, or license activation. Files like this often hide harmful programs — be careful.
+⚠ Another archive is attached in front of this ZIP. The list shows only the ZIP at the end
+This file is two ZIPs joined together. Each program shows only one of them, the front or the back. The front part is not in the list and is not extracted. Check that the file came from a source you trust
+⚠ After the password was unlocked, more files to watch for showed up. Please check again before extracting.
+Don’t open them unless they came from a source you trust. Extracting still works as usual.
+Details…
+Files to be careful with
+Based on names only
+Based on names only; file contents are not read. Invisible characters are shown like [U+202E] and long space runs like [U+0020×6].
+Part of this archive is damaged
+The download may have been cut off, or the storage device may have had a problem.
+The original is left as it is. Press “Try to rescue” to take out only the files that can be saved, without touching the original.
+Try to rescue
+Free space has been checked. If space runs out while extracting, it stops and cleans up.
+Extract anyway
+Only extract files from sources you trust. If space runs out while extracting, it stops and cleans up.
+I only accept as many as this computer's memory can handle. You can cancel at any time
+Some files are damaged
+You can extract everything except the damaged files. The skipped files are listed in the result.
+Extract all but damaged files
+Keeping the original as it is and starting the rescue
+The original was left as it is
+Not extracted (no files were left behind)
+Open an archive first
+This file can't be put back into the archive. Please use 'Save a copy'.
+✏ You edited a file
+A file you opened from the archive was changed. What should happen to it?
+Put back in archive
+Save a copy
+Discard
+Save edited file
+Could not save (the edited file is still there)
+Save location for repaired files
+Saved a copy of the edited files
+Kept {a0} edited files instead of deleting them
+Files you edited after opening them from an archive had to be cleaned up without asking, so they were moved here instead of deleted: {a0}
+This folder may sync to OneDrive. If the files came from a password-protected archive, check them and then delete them.
+Can't find the save location
+Can't write to the save location
+The folder is gone, or a USB or network drive is unplugged.
+The folder was deleted or moved. If it is on a USB or network drive, the drive may be disconnected.
+Files can't be created in this folder.
+The folder exists, but files can't be created in it (no permission or read-only).
+Checked again, but nothing has changed yet
+Check again
+Press this after plugging the drive back in
+Create it again in the same place
+Choose another folder…
+Same folder as the source, just this once
+Choose a save location
+Save location
+Ask every time
+Same folder as the source
+⚠ This folder can't be found or written to right now. Use “Change location…” to fix it
+Move up
+Move down
+Change location…
+Remove from bookmarks (the folder is not deleted)
+This folder is already in your bookmarks
+Scheduled compression “{a0}” uses this folder. Change or delete that schedule first
+📁 Add folder…
+You can change this in Detailed mode.
+With a bookmarked folder, archives are saved there directly with no save dialog.\nIf the name is taken, “name (2)” is used.\nIf the folder is missing or can't be written to, you are asked; nothing is saved elsewhere without asking
+💾 Save location
+This folder can't be found or written to right now
+Elsewhere…
+Pick the place and name in the save dialog
+📅 Schedule calendar
+Previous month
+{a1}/{a0}
+Next month
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+Scheduled
+Scheduled: {a0}
+No records for this day
+Records are only read from schedule-log.txt on this PC. No new files are created
+Click a date to see that day's records
+Up to {a0} schedules
+Couldn't register with Task Scheduler, so it's turned off: {a0}
+Saved. Next: {a0}
+The name was too long, so only the first part was kept
+The time is close to another scheduled job, {a0} ({a1}). Running together may slow things down because they share the disk. Leaving a little more time is better
+Schedule deleted (its Task Scheduler task too; archives it made are kept)
+Couldn't delete from Task Scheduler: {a0}
+All schedules deleted ({a0} tasks)
+Some tasks couldn't be deleted: {a0}
+Want a notification when a scheduled backup finishes?
+You are notified when something fails. You can turn this on or off later in Settings.
+Notify me
+No thanks
+A scheduled compression failed
+{a0} scheduled compression(s) failed
+Ran at: {a0}
+Reason: {a0}
+▶ Retry now
+No earlier archives were deleted.
+Got it
+Show scheduled compression…
+The same schedule is already running, so this run was skipped
+No schedules yet
+Turn on
+Last
+Not run yet
+Next: {a0}
+▶ Run now
+📅 Calendar
+Edit
+🗑 Delete
+Delete this schedule? (Archives it made are not deleted)
+Delete
+The log stays on this PC only (schedule-log.txt). Passwords can't be used in schedules.
+➕ New schedule…
+Really delete all
+Delete all
+🔒 Scheduled compression is blocked by the settings lock. You can unlock it in Settings › Settings lock
+Started. The “Last” line changes when it finishes (reopen this window to refresh)
+Scheduled compression is only an aid
+Got it
+Scheduled compression missed
+Missed time: {a0}
+The PC may have been off or asleep.
+Skip this time
+Couldn't run the scheduled compression
+New schedule
+Schedules missed while the PC was off run as soon as it is on (logged as “Ran late”).\nIf that fails too, you'll be asked next time Hamsooni Zip opens.
+Source folder
+Add a source folder
+Add a save location
+File name prefix
+Leave empty to use the source folder name
+Name that will be made: {a0}
+If you change the prefix, files made with the old name leave retention cleanup. Those files stay; you would have to delete them yourself.
+Every day
+Every week
+Every few hours
+Several times a day
+hours
+Time
+Remove this time
+Add a time
+Keep the latest
+​
+Deletes only archives this schedule made
+Run on battery too
+Wake the PC to run (may not work on some PCs)
+{a0}: {a1} (up to {a2} in this mode)
+Keep count
+Values set in Detailed mode are here. They cannot be changed in this mode.
+Remove this folder
+{a0} schedule(s) do not match Task Scheduler. They may not run on time.
+This can happen if a Windows update or another program removes or changes the scheduled task.\n“Register again” puts it back with the current settings.
+Register again
+Task Scheduler is not available right now. Your schedules stay in the list.
+This can happen if the Windows Task Scheduler service is off or blocked. After the service is on again, open this window to fix it.
+Registered {a0} schedule(s) again
+Couldn't fix because registering with Task Scheduler failed: {a0}
+Please check before sending
+There are things to check before sending
+This check runs only on this PC. It does not connect to the internet and keeps no record. It looks only at file names and sizes and does not block sending.
+It contains executable files or scripts ({a0})
+The recipient's mail service may block them or mistake them for a virus. Only the name extension (.exe .bat .ps1 .js .lnk .docm and so on) is checked; the content is not read.
+The folder is large, so only part of it was checked
+No password is set. Others besides the recipient could open it while it is on its way.
+You can set a password with “Set password” in the settings window. Tell the password by a different route than the mail (phone, messenger, and so on).
+The expected size is about {a0}. That is large for email: it may be split into many messages or exceed the recipient's limit.
+You are told when the expected size is {a0} or more. The number is estimated from a trial compression and may differ from the real size.
+Back to settings
+Send anyway
+Manage settings
+Moves only your choices as a .hzset text file. Folder paths, language, passwords and history are left out
+Export settings…
+Import settings…
+Reset settings…
+Saved previous settings: 1 ({a0})
+Saved previous settings: none
+Delete all settings and records…
+Import settings
+Hamsooni Zip settings
+Couldn’t import settings (nothing was changed)
+The file can't be read
+Your previous settings were saved
+Couldn't restore the previous settings
+There are no saved previous settings
+The new settings are already in effect
+The settings you just had were saved (you can restore them again)
+Previous settings restored
+Reset settings
+Everything is already at the default
+These settings go back to their defaults
+Keep the previous settings (you can restore them later)
+Reset
+Settings reset to defaults
+{a0} reset
+Export settings
+What goes into this file
+Names you typed yourself (bookmarks, scheduled-job names, and the like) are included too. Check them before sharing
+Include save-location bookmarks (folder paths)
+Include {a0} scheduled compression(s) (imported ones start turned off)
+What is left out
+Language, folder paths, recent files, result history, passwords, and this PC's install and file associations
+It's a text file (.hzset) you can open in Notepad
+Save to file…
+Settings exported
+On the other PC, open Hamsooni Zip settings and use “Import settings…”
+Couldn’t export settings
+File: {a0}
+This file was made by a newer version, so only the settings this version has were matched
+Some values are too heavy for this PC or lower safety (red lines)
+No settings would change
+Settings that change (now → imported)
+{a0}: a weak security value. This version doesn't use it
+Fitted to this PC: {a0}
+When fitted safely
+{a0} items skipped
+Not imported for safety ({a0}): {a1}
+Be careful with settings files from people you don't know
+Apply, fitted safely
+Apply as is
+Apply
+{a0} changed
+Added {a0} scheduled compression(s), turned off. Check and turn them on in Settings › Scheduled compression
+Settings lock imported too. Unlock it with the password from the exporting PC
+Settings imported
+Delete all settings and records
+Deletes what Hamsooni Zip left on this PC:
+• Settings (theme, language, compression defaults – all)
+• Saved previous settings
+• Crash reports and leftover temporary folders
+Removed: {a0} scheduled compression task(s)
+Close and reopen Hamsooni Zip to start fresh
+All settings and records deleted
+If you hand it over on USB, splitting with “USB 4GB” makes far fewer pieces
+Switching to 7Z may make fewer pieces
+A bigger piece size means fewer pieces
+Split archive
+It may be split into up to {a0} pieces. Unless it's photos or videos, it's usually fewer.
+Each piece is one email
+Language, compressed and extracted files stay as they are
+The language does not change
+Compressed and extracted files stay as they are. Next time you open the app, it starts like a first run.
+Install, update and uninstall through the Microsoft Store and Windows Settings › Apps.
+Downloads
+Desktop
+Documents
+This folder is used by Windows or installed programs, so it can't be searched
+Not a network folder address (e.g. {a0} or a mapped {a1})
+{a0} photos
+{a0} videos
+{a0} songs
+{a0} documents
+{a0} programs
+{a0} source files
+{a0} other
+{a1}–{a2}/{a0}
+{a0}–{a1}
++{a0} more
+Looks like camera photos
+Looks like screenshots
+Looks like a program installer
+Looks like a developer project
+Password-protected, so the contents can't be seen
+The file seems damaged
+Only in the cloud (not downloaded)
+Parts missing ({a1} of {a0})
+Couldn't make a summary
+Empty archive
+Today
+{a0} days ago
+{a0} months ago
+{a0} years ago
+Where to look
+🌐 Network
++ Add folder
+Network folder (e.g. {a0})
++ Network folder
+Network folders can be slow. Places that disconnect are skipped and counted. You can stop anytime.
+Only names and sizes are read, and only what you pick goes to the Recycle Bin. The list is not saved anywhere.
+You can search after the current task finishes
+Start searching
+Choose a folder to search
+Checked {a0}/{a1} archives
+Checked {a0} archives
+In {a0} archives
+Checked {a0}/{a1}
+{a0} archives found · checking {a1}
+0 archives
+{a0} archives · {a1}
+Too many. Please add more words (showing up to 1,000)
+{a0} archives not checked because of a password
+Archives inside archives were not searched
+Skipped {a0} cloud-only files
+Skipped {a0} files that couldn't be opened
+Too many — showing only the first 5,000
+Sent to Recycle Bin: {a0} ({a1}) / Kept because contents differ: {a2} / Couldn't send: {a3}
+Disk space is freed only when you empty the Recycle Bin. To undo, restore from the Recycle Bin.
+{a0} {a1} · {a2}
+Show only this format
+Sort
+Date
+Extracted folder
+Duplicates
+Photos
+Videos
+Over 1 year old
+Over 1 GB
+Search file names inside archives
+Clear search
+e.g. report 2024 · *.pdf
+There's an extracted folder
+There seems to be an extracted folder
+⚠ Program folder
+Cloud
+{a0} identical · keep
+Name · Contents
+Select: {a0}
+({a0} parts)
+📋 archive receipt
+Checking…
+There seems to be an extracted folder (please check yourself)
+{a0} identical
+Scheduled backup ({a0})
+A file is marked when its name matches the name pattern of a saved schedule. Names are compared only while searching; nothing is recorded or watched in the background. A different file with the same kind of name may be marked too.
+You can send files to the Recycle Bin after the current task finishes
+Send selected to Recycle Bin ({a0})
+Compare the two selected
+Shows what differs between the two archives
+Tidy extracted · {a0} {a1}
+Tidy duplicates · {a0} excluding the one to keep
+Selects all but the oldest copy. You'll be asked again before anything is removed.
+Search again
+Search the whole server?
+Searching the whole server can take a very long time and load the network. Picking only the folders you need is recommended.
+You can stop anytime while searching.
+Pick folders
+Search anyway
+Deleting in NAS/server folders is blocked. You can use it after changing this in Settings.
+Nothing was deleted.
+Open Settings
+Send to Recycle Bin?
+⚠ These may be files a program uses
+Some selected archives are inside a program folder or are read-only/hidden. If a program uses them, removing them can break that program.
+⚠ These were made by a scheduled compression
+Some of the selected files were made by a scheduled compression. Deleting them reduces the backups kept for that schedule. You can restore them from the Recycle Bin.
+I understand. Send them to the Recycle Bin anyway
+Send {a0} archives ({a1}) to the Recycle Bin?
+Right before sending, each file in the extracted folder is compared again. If even one differs, that archive is kept.
+{a0} of these are on a drive without a Recycle Bin (USB or network) or only in the cloud, so they will be left as they are
+{a0} of these are in a network folder. Network folders have no Recycle Bin, so deleting cannot be undone.
+If permanent deletion is fine, type the number of files to delete ({a0})
+Only files identical to the extracted folder are deleted. Network folders have no Recycle Bin, so deleted files cannot be recovered. It turns on only when you type the number yourself
+If left off, files in network folders stay as they are
+Send to Recycle Bin
+They can be added to the open archive (into the folder you are viewing)
+They can be added to the open '{name}' (into the folder you are viewing)
+Repairing… {a0}
+{a0} items that can be checked without a password were fully decompressed and their checksums verified. No new file was made
+{a0} password-protected items can't be checked without the password. They will be checked when extracted
+No problems found
+Nothing to repair ✅
+All {a0} items were fully decompressed and their checksums verified. No new file was created.
+Recovered {a1} of {a0} items into a new file. The original was left as it is.
+Left out {a0} damaged items (reasons are in the results list).
+{a0} password-protected items can’t be checked without the password, so they were included as they are (they are checked when you extract).
+The list at the end of the file was missing or damaged, so the items were found by scanning the file from the start.
+Repaired 🔧
+Repair stopped. No new file was created.
+Couldn’t repair
+This archive cannot be modified
+Adding to the archive…
+Removing from the archive…
+Renaming…
+➕ Added {a0} files · {a1} folders
+Replaced {a0} files with the same name
+🗑 Removed {a0} items
+✏ Renamed items: {a0}
+New size {a0} · The archive is replaced in one step, designed so that a failure along the way leaves the original as it is
+Archive updated ✅
+Cancelled (the original is unchanged)
+Could not modify (the original is unchanged)
+🗑 Delete these?
+Remove {a0} selected items from the archive.
+Choosing a folder also removes everything inside it. This cannot be undone.
+{a0} dropped items
+Add to the open archive
+You dropped {a0} archives and {a1} other items together
+You can extract just the archives, or pack everything into one new archive
+Programs and scripts are not opened directly
+'{name}' could run when opened. Instead of Open, use 'Extract selected', make sure the file is trustworthy, then run it yourself
+Opened '{name}'
+This is a temporary copy. If you edit and save it, you'll be asked whether to put it back in the archive when you close or open another archive.
+Could not open
+Program or script files in the selection were skipped
+No music app was found on this PC
+Please use Open with instead
+Opened with the chosen app
+Could not find the app
+Use this app for this type next time
+Last used app
+Browse for an app…
+Choose in Windows
+Could not open the Open with dialog
+Testing…
+Fully decoded {a0} files · {a1} folders · {a2} to check them (nothing was written to disk)
+🔗 Excluded {a0} links from the test
+⚠ Protected with old, weak encryption (ZipCrypto)
+No problems found ✅
+Problems found
+Converting format…
+Use 'Extract selected' to be asked and extract anyway.
+Could not drag out
+Dragged out 🎉
+Copied to where you dropped it. It passed the same safety checks as a normal extraction, and the temporary files are deleted when this archive is closed
+Could not start dragging out
+Windows drag and drop is unavailable. Please use 'Extract selected'
+Damaged, couldn't be read
+Antivirus scanning (AMSI) isn't available on this PC. The antivirus is off or doesn't support AMSI
+'{a0}' is not the size the archive says it should be (damaged or cut off)
+The part '{a0}' of this split archive is missing. Put all parts (.z01, .z02 … .zip) in the same folder and open the last .zip file
+{a0} is locked with unsupported special encryption ({a1}) and cannot be extracted. Open it with the program that created it
+certificate
+This 7Z has links or names Windows can't use as they are, so editing it would change other items. The original was left as it is (use Tools › “Convert…”)
+Skipped: in use by another program (locked)
+The destination ({a0}) was removed. Plug it back in and press “Retry now”.
+Restored ↩
+The archive is back to how it was before the change
+Could not restore it
+The archive was changed. You can undo it for {a0} more seconds
+The original file is held briefly on the same drive with a hard link, so nothing is copied.\nAfter the time runs out, or when you close the app, it goes to the Recycle Bin.\nOn drives that cannot make hard links (FAT, network, etc.) it cannot be undone
+Undo (Ctrl+Z)
+Writing files {a0}/{a1}
+Checking contents {a0}/{a1}
+Finishing files
+Restoring folder dates
+Moving into place
+Adding the downloaded-from-internet mark
+Restoring file attributes
+Checking antivirus results
+Cleaning up temporary files
+Reading the file list
+Saving to the disk
+Splitting into pieces
+The settings folder cannot be used. Work may fail.
+Drop it here! For an archive I'll ask whether to extract or compress; other files and folders get compressed
+Drop here! (archives are opened, other files and folders are compressed)
+Finishing up…
+About {n} s left
+About {m} min {n} s left
+About {h} h {m} min left
+Clean
+⚠ Flagged as dangerous
+⚠ Blocked by administrator policy
+Skipped: password-protected
+Skipped: too big (over {a0})
+Skipped: link
+Skipped: {a0}
+Antivirus scanning (AMSI) isn't available on this PC. It works only on Windows 10 or later
+The antivirus couldn't scan it (error {a0})
+File
+Unknown value: {a0}
+Password (not shown on screen):
+Not compared: more than 500,000 items
+Left
+Right
+Path
+Left size
+Right size
+Folder too deep: {name}
+Skipped symbolic links/junctions without following them
+Skipped because it is not a regular file
+A path without a name cannot be compressed
+The total size to add exceeds the limit
+No files to compress
+Nothing can be compressed (every file is in use by another program or can’t be read)
+The total size to compress exceeds the limit
+TAR does not support passwords (use ZIP or 7Z)
+Part size must be at least {a0} bytes
+Too many parts. Please use a larger part size
+'{a0}' keeps growing while being read
+Skipped: no permission to read
+Skipped: it disappeared while compressing
+Turned the right-click menu back on
+Turned the new Windows 11 menu back on
+Turned {a0} file association(s) back on
+Can't find the location of the Hamsooni Zip program: {a0}
+Couldn't create the shortcut. Try again; if it keeps happening, send the diagnostic record
+Can't find the Desktop folder
+Shortcut fixed to the current location
+Startup entry fixed to the current location
+File associations fixed to the current location
+Right-click menu fixed to the current location
+Can't find where to install
+Can't create the installation folder: {a0}
+Couldn't copy the program to the installation folder: {a0}
+Couldn't update the installed Hamsooni Zip. Close all installed Hamsooni Zip windows and try again ({a0})
+Copied: {a0}
+Registered: Settings › Apps › Installed apps (Hamsooni Zip)
+Registered: Settings › Default apps (Hamsooni Zip, with supported file types)
+{a0} (build {a1})
+Can’t find the installed Hamsooni Zip
+The installed Hamsooni Zip isn’t in the usual location, so it was left alone: {a0}
+This is already the installed Hamsooni Zip
+The installed Hamsooni Zip ({a0}) is newer than this one ({a1}), so it was not replaced
+Couldn’t move the installed Hamsooni Zip: {a0}
+Any open window of the old Hamsooni Zip keeps working. The old file is cleaned up on a later start after it closes.
+Couldn’t restore the original file: {a0} — {a1}
+Shortcut: {a0}
+Turned on the Explorer right-click menu ({a0})
+Also added to the new Windows 11 right-click menu
+Couldn’t add to the new Windows 11 menu: {a0} (the classic menu under “Show more options” is unchanged)
+Portable: nothing was registered. You can use this exe on its own
+Removed: installed program ({a0})
+Couldn't remove: {a0} ({a1}) — {a2}
+installed program
+Kept: the install folder has other files in it ({a0})
+Removed: {a0} ({a1})
+Removed: shortcut {a0}
+Removed: startup entry
+Couldn't remove: scheduled compression task {a0}
+Restored: {a0} file type associations (original default programs are back)
+Removed: {a0} Explorer right-click menu entries
+Removed: new Windows 11 menu item
+Removed: entries in Installed apps and Default apps
+Removed: temporary folder (portable) ({a0})
+Removed: {a0} crash reports (portable) ({a1})
+Kept: settings file ({a0})
+Removed: settings file (portable)
+Removed: portable marker file
+Deleted: temporary folders and crash reports ({a0})
+app folder (temporary files and crash reports)
+There was nothing to remove (already clean)
+Couldn't remove the exe because its location is unknown
+The program will delete itself shortly after it closes ({a0})
+Scheduled to be deleted the next time Windows restarts
+Please delete the exe yourself: {a0}
+You can schedule only after installing with “Install everything”
+Couldn't change the Windows settings (file associations or menus). Try again; if it keeps happening, send the diagnostic record
+Could not read the start of the encrypted document
+This encryption type is not supported. Only password-protected Office 2007 and later documents can be opened
+Document preview is available only on Windows
+Document preview
+This document is too large to show text only
+No text was found in this document
+Could not read the document package
+This is not an HWP 5.0 document, or its text could not be read
+Password-protected HWP documents cannot be previewed as text (the public specification does not describe how to unlock them)
+Nothing to extract
+Something unexpected went wrong
+The check value doesn't match (damaged file)
+MSI/compound document
+FAT image
+NTFS image
+EXT image
+HFS image
+APFS image
+NSIS installer
+Disk image
+7Z (self-extracting)
+Other
+This archive format is not supported
+The archive is damaged or unreadable
+This compression method is not supported
+'{a0}': the check value doesn't match (damaged file)
+Data of '{a0}' is damaged
+The listing has changed
+An error occurred while extracting (the file may be damaged)
+Extraction stopped because a file inside is too large (zip bomb protection)
+Could not extract a file inside (it may be damaged or need a password)
+This archive can only be read by unpacking it temporarily
+Not enough free space on the drive. Free up space and try again. (The partial file was deleted)
+The file is too large for this drive. Drives like FAT32 allow at most 4 GB per file, so choose an NTFS drive. (The partial file was deleted)
+The archive data is damaged (checksum mismatch). Please download the file again. (Partly written files were removed)
+Cannot read the archive: {s}
+Not supported: {s}
+Stopped because the archive is dangerous: {s}
+Stopped on suspicion of a zip bomb: {s}
+Password required
+This is a very large archive ({a0}). Extract it anyway?
+The compression ratio is extremely high ({a0} → {a1}). It may be a zip bomb. Extract it anyway?
+There are a lot of files ({a0}). It may take a long time and use a lot of memory. Extract anyway?
+{a0} files with the same names already exist
+Not enough drive space: {a0} needed but {a1} left. Free up space or extract somewhere else.
+Another program is using that file. Close that program and try again
+Couldn't read or write the file because access was denied. It may be a protected folder or in use by another program
+Can't find the file or folder (it may have been moved or deleted)
+A file with the same name already exists
+The name or path is too long, or it's a name Windows can't use
+Can't read the drive (a USB drive was removed, or there's a drive or network problem)
+An error occurred while reading from the drive. Please check the disk's health
+This drive doesn't allow writing (read-only)
+this ZIP's compression method
+this ZIP's encryption method
+a feature of this ZIP
+The ZIP structure is damaged, or this is not a ZIP file
+Couldn't find that item in the archive
+7Z compression method {m}
+The 7Z structure is damaged, or a split part is missing
+Too many files to extract safely with this computer's memory ({a0}; this computer's limit is {a1})
+Symbolic links are not extracted for security
+A single file '{a0}' is too large ({a1} > limit {a2})
+Extracting would produce more than {a0} (limit {a1})
+A file and a folder have the same name: {clash}
+The recorded compressed sizes add up to more than the actual file (damaged or tampered file)
+'{a0}' produces more data than its recorded size (tampered file)
+Extracted data exceeded the limit
+A problem occurred while reading {a0}, so this file was skipped (damaged file)
+This archive is empty. There are no files inside
+It only contains symbolic links. Links aren't extracted for safety, so there are no files to extract
+{a0} uses a ZIP compression method this program does not know (method number {a1})
+The encryption information of '{a0}' is damaged
+Extract
+This drive (FAT32, exFAT, etc.) cannot store the downloaded-from-the-internet mark, so it was not added to {a0} files. Make sure they are trustworthy before opening them
+The downloaded-from-the-internet mark could not be added to {a0} files. Make sure they are trustworthy before opening them
+The settings file is too large (64 KB max)
+The settings file is damaged and can't be read (line {a0})
+A line has a name or value that is too long (line {a0})
+This isn’t a Hamsooni Zip settings file
+This settings file was made by a newer version of Hamsooni Zip. Please update Hamsooni Zip
+Brightness
+ZIP method
+Compression level
+Info to remove
+Today's date after the name
+Piece size for sending
+Also extract Mac helper files
+Preview pane
+File filter rules
+ZIP encryption
+Hide 7Z file names
+File name encoding
+Unknown item
+Delete originals
+Overwrite without asking
+Safety checks
+Auto open
+Auto run
+First-run guide
+New version reminder
+Folder paths
+Recent files
+Result history
+Default
+Skipped: this version doesn't know it
+Skipped: value out of range
+This PC's value is kept
+Passwords are not imported
+Skipped: not available in this version yet
+Deleted: settings file
+Deleted: saved previous settings
+Deleted: {a0} crash reports
+Deleted: {a0} leftover temporary folders
+Original
+Original {n}
+A position inside the ISO is beyond the file size (damaged)
+ISO folders are too deep
+An ISO folder points back to itself (loop)
+ISO folder information is abnormally large
+An ISO folder record is damaged
+ISO name length is invalid
+Too many files to open safely (limit {a0})
+The ISO disc information could not be found. If it is a different format, try opening it again
+The ISO listing has changed
+Home folder
+Only ZIP and 7Z contents can be changed. Convert to ZIP with Tools › “Convert…” first
+Archives split into several parts cannot be modified (convert first)
+This archive is inside another format and cannot be modified
+Self-extracting (exe) files cannot be modified
+Not renamed because the name can't be used: {p}
+Not renamed because the same name already exists: {p}
+Not deleted because the path is invalid: {p}
+Couldn't find the items to rename in the archive
+The items to delete were not found in the archive
+Deleting every item would leave an empty archive. Delete the file itself instead
+The number of entries in the new ZIP did not match, so the original was kept
+There's already a file named '{a0}' in the archive, so a folder with the same name can't be made
+There's already a folder named '{a0}' in the archive, so a file with the same name can't be added
+Invalid path
+Nothing to change
+Music
+Programs
+Source code
+Hamsooni has lived in this house for {a0} months. Shall we go see if there's a new house?
+This version was built {a0} months ago. Please check whether a new version is out
+That's a folder. Pick an archive inside it
+Empty file (0 bytes)
+This archive can only be read by joining its parts temporarily
+The compressed data is damaged or cut off
+Split parts of this format can only be opened through the dedicated path
+Another file list is hidden inside the comment at the end of this ZIP. It may have been tampered with so different programs show different contents, so it wasn't opened
+Duplicate file at the same path: {a0}
+No app or file to open
+The path is too long ({a0} characters)
+This name points to a full path outside the archive: {raw}
+This name points to another drive (C: etc.): {raw}
+Path escapes to a parent folder (..): {raw}
+This location has no Recycle Bin, so nothing was deleted
+Couldn’t move to the Recycle Bin (in use or cancelled)
+Couldn't move the existing file to the Recycle Bin, so it wasn't replaced
+Can’t read the image: {a0}
+Can't find the next RAR part. Put all parts (.part1, .part2 …) in the same folder
+Cannot open the RAR file (a part is missing or the file is invalid)
+The RAR data is damaged (the check value doesn't match)
+The RAR file is damaged
+An error occurred while reading the RAR
+Couldn't read the RAR file (it's damaged or uses an unsupported feature)
+{a0} has the same content as another file in the archive, {a1}. Please select that file too and extract them together
+Done
+Failed
+Skipped
+Renamed
+The data is damaged
+Check value does not match (content damaged)
+The file is cut off
+Not enough disk space
+Name or path is too long
+Renamed: not allowed on Windows
+Same name, number added
+Renamed to keep both files
+Old file moved to Recycle Bin
+Blocked: unsafe path or link
+Mac-only side file left out
+Skipped as you chose
+Created {a0} empty folders (no files inside)
+Extracted {a0}
+{a0} renamed
+{a0} failed
+{a0} skipped
+Every day {a0}
+Every week {a0} {a1}
+Every {a1} h from {a0}
+Please choose a source folder and a save location
+The same source folder was added twice
+The same save location is listed twice
+The save location must be outside the source folder (otherwise the archive would be packed into itself again and again)
+Choose at least one day
+Please choose at least one time
+The file name prefix contains characters that can't be used
+The file name prefix can't end with a period (.)
+The beginning of the file name is a name Windows cannot use (CON, NUL, COM1, and the like)
+OK
+Ran late
+Missed
+Started
+Skipped the missed schedule this time
+The save location does not have enough space
+The folder or file doesn't exist
+No permission (read-only or access blocked)
+Another program has the file open
+Could not save to {a0}: {a1}
+The source and the destination were removed. Plug them back in and press “Retry now”.
+The source ({a0}) was removed. Plug it back in and press “Retry now”.
+The save location doesn't exist (it wasn't created): {a0}
+Can't write to the save location (no permission or read-only): {a0}
+The source folder doesn't exist: {a0}
+The check couldn't finish
+The new archive failed its check and was deleted (older archives kept): {a0}
+Made {a0} and checked it ({a1} files)
+Skipped {a0} files that were open or unreadable
+Cleaned up {a0} old ones
+Old backups were removed to keep the number you set
+Scheduled compression finished
+The settings file is too large
+Can’t read the settings file ({a0})
+This version can’t read this settings file
+The value of '{a0}' isn’t valid
+The ZIP file is too small
+Self-extracting files can only be made from ZIP. Convert to ZIP with Tools › “Convert…” first
+The file ended unexpectedly
+a few seconds
+about {a0} s
+about {a0} min
+about {a0} h
+About {a0} · {a1} (original {a2})
+The overall compression ratio is abnormal
+The file information inside the archive is damaged, so it can't be read any further
+Hamsooni sensed a suspicious change in the house.
+Doesn't match the archive receipt (the file has changed)
+Hamsooni is digging for her hidden sunflower seeds…
+Found {a0} sunflower seeds! {a1} in all
+No hidden sunflower seeds. All tidy!
+Hamsooni is rummaging through her cheek pouches…
+Pulled {a0} out of the cheek pouches!
+Not in any archive
+Hamsooni is peeking into both burrows…
+Both archives have the same contents
+Estimating size…
+Hamsooni seems to have been startled last time. There are {a0} diagnostic records
+Hamsooni was asleep at the scheduled time. Compress now?
+Hamsooni couldn't do the scheduled compression “{a0}”
+Looking for archives…
+Found {a0} archives · {a1} in total
+No archives found
+Searching inside archives…
+Found {a0}
+Comparing the two archives…
+Something went wrong last time. There are {a0} diagnostic records
+It didn't run at the scheduled time. Run it now?
+Scheduled compression “{a0}” failed
+{a0} items failed the test
+Making a video scene took too long
+Could not make a scene from this video. Try Open with.
+Hold to show password
+This executable doesn’t include the new Windows 11 menu feature
+Available on Windows 11 only
+Only the installed Hamsooni Zip can turn this on (the portable exe can’t be registered in the new menu)
+This PC can’t add the new Windows 11 menu. The classic menu (under “Show more options”) still works.
+Windows refused to register the new menu: {a0}
+Automatic (Korean)
+This item stores its size after the data, and without the list at the end its size can’t be determined.
+repaired
+Not a ZIP file, or too short
+No recoverable items were found (not a ZIP, or too badly damaged).
+Can’t read the rebuilt list: {a0}
+Nothing could be recovered (all items are damaged).
+Can’t read the repaired file back: {a0}
+The repaired file has the wrong number of items
+A file with the same name already exists: {a0}
+Password-protected — contents are checked when extracting
+The last part of the split ZIP is cut off or damaged
+The last part of the large split ZIP is cut off or damaged
+The list position in the large split ZIP is wrong (damaged file)
+The list in the large split ZIP is damaged
+The number of parts in the split archive doesn't match. Put all parts in the same folder and open it again
+The list position in the split ZIP is wrong (damaged, or parts from another archive got mixed in)
+The list in the split ZIP is damaged
+File information in the split ZIP is cut off (damaged file)
+A part number in the split ZIP is wrong (damaged file)
+A file position inside the split ZIP is wrong (damaged file)
+File information in the split ZIP is too long (damaged file)
+Diagnostic files you send are used only to find and fix the cause of errors, and are deleted as soon as the check is done. They are not used for anything else or given to anyone.
+Pink
+Blue
+Light green
+White
+Burgundy
+Compress…
+ZIP right away
+Extract to new folder
+Extract here
+Open
+Korean
+Japanese
+Chinese (Simplified)
+Chinese (Traditional)
+Western European (old DOS)
+Western European (Windows)
+Cyrillic (old DOS)
+Cyrillic (Windows)
+Hamsooni Zip archive receipt
+Hamsooni Zip receipt
+Created: {a0}
+Archive: {a0} ({a1} parts)
+Archive: {a0}
+Size: {a0} bytes
+no password
+password ({a0}, file names too)
+password ({a0})
+Contents: {a0} files, {a1} folders, {a2} bytes in total
+Remove archive info: on (sizes and SHA-256 below are after removal)
+Files (name · size · SHA-256)
+Files (name · size)
+… {a0} more
+For sha256sum -c (Linux):
+Hamsooni Zip {a0} · This file was made only on this PC and was not sent anywhere. It is a personal record.
+Test
+You can press this after a moment, to avoid pressing it by accident
+There are too many files with the same name
+Hamsooni Zip ZIP archive
+Hamsooni Zip 7Z archive
+Hamsooni Zip RAR archive
+Hamsooni Zip disk image
+Hamsooni Zip TAR archive
+Hamsooni Zip ZIP volume
+Hamsooni Zip 7Z volume
+Hamsooni Zip RAR volume
+Hamsooni Zip volume
+Hamsooni Zip GZ archive
+Hamsooni Zip XZ archive
+Hamsooni Zip ZST archive
+Hamsooni Zip archive
+Hamsooni Zip — archiver
+Archiver — extract ZIP, 7Z, RAR and more; create ZIP and 7Z
+The program stopped unexpectedly.\n\nReason:\n{a0}
+Could not open the window.\n\nReason:\n{a0}
+No files to compress: {a0}
+Hamsooni Zip scheduled compression: {a0}
+The compression symbol table does not follow the rules
+The compression symbol is invalid
+The stored block length does not match
+The number of symbols does not match
+There is no length to repeat
+A symbol length is too long
+The compression block type is unknown
+The length symbol is invalid
+The distance symbol is invalid
+Distance is too far
+This is not the start marker of a .Z file
+This .Z format is not supported
+.Z data is damaged
+This is not the start marker of an lzip file
+The lzip dictionary size does not match
+This is not a block start marker
+The symbol table is empty
+The number of symbol tables does not match
+A symbol selection value is missing
+A symbol selection value is invalid
+A symbol length does not match
+There are not enough symbol selection values
+The symbol code is invalid
+The symbol position is invalid
+The run is too long
+The block is too large
+The symbol-order value is invalid
+The block start position is invalid
+A temporary name could not be created for an unnamed entry
+The temporary name and the real name have different lengths
+The archive list is cut off
+The archive list mark does not match
+A name in the archive list is cut off
+The ZIP file is too short
+Could not find the ZIP end record
+ZIP64 location information is missing
+The ZIP64 locator signature is missing
+The ZIP64 end record is missing
+The mark at the start of the file does not match
+The name at the start of the file is cut off
+The compression task could not be started
+There is more data than the recorded size
+The file size does not match the recorded size
+The check value doesn't match
+Pick from your save-location bookmarks, or choose a folder with “Browse…”
+Browse…
+The bookmark list is empty
+This folder can't be found
+Plug it back in, or choose another folder with “Browse…”
+Time format
+AM/PM
+24-hour
+{a0} AM
+{a0} PM
+AM
+PM
+⚠ Scheduled backup is a secondary copy.
+Also keep important files somewhere else. You will be told if it fails.
+The folder is used right away, and added to bookmarks if there is room.
+Name & on
+Repeat, days & time
+Shows more detailed settings
+⚠ If you forget the password, it cannot be recovered
+Only selected items go to the Recycle Bin
+We'll compare file contents again before sending
+Could not close the file {name}: {msg}
+The author does not speak every language, so some wording was translated with a translation tool. If anything reads oddly or is wrong, please let us know and we will fix it.
+About {a0} · {a1}
+Videos larger than this are confirmed before a scene is made. Default {a0}, maximum {a1}.
+Raising this above the default ({a0}) can use more time and disk when a large video is unpacked briefly.
+Easy
+Normal
+Detailed
+This is not an archive
+Greek (old DOS)
+Greek (Windows)
+Turkish (old DOS)
+Turkish (Windows)
+Arabic (old DOS)
+Arabic (Windows)
+Hebrew (old DOS)
+Hebrew (Windows)
+Thai
+Vietnamese
+Other languages
+Renamed: folders too deep, inner folders joined into one name
+Even at Maximum, photos and videos are not compressed again while “Store already-compressed files as they are” is on. Turn it off to compress them again.
+The initial default is “Same folder as the source”. If the name is taken, “name (2)” is used.
+Couldn't add
+This archive already has a file with this name. What should I do?
+Leaves the existing file as it is and doesn't add the one you picked
+Replaces the existing file in the archive with the new one
+The archive is unchanged
+Files with the same name were not added
+Another job is using this archive. Please wait until it finishes
+Couldn't read the unfinished-edit record
+The unfinished-edit record doesn't match
+The information inside the ZIP file doesn't match
+Indexed ZIP
+Indexed ZIP: puts a table of contents file (AI_INDEX.json) at the front so you can look up names, types, and the memo without extracting everything.\nOther programs extract it as usual.\nSplitting is not available.\nNormal mode does not use a password.\nIn Detailed mode you can choose a public or hidden table of contents.
+Indexed ZIP uses a set method (Deflate max · each file on its own)
+Indexed ZIP can't be split. Normal mode does not use a password.
+There is a file named '{a0}' at the top, so an Indexed ZIP can't be made. Please rename it
+Indexed ZIP can only be made in ZIP format
+Indexed ZIP in Normal mode does not use a password. To use a password, switch to Detailed mode and choose a public or hidden table of contents.
+Indexed ZIP can't be split
+'{a0}' changed while being read
+It includes a table of contents, so you can look up names, types, and the memo without extracting everything
+'{a0}' is too large to compress with this setting
+This archive is small enough that it doesn't need a table of contents, so it was saved as a regular ZIP.
+Include a table of contents
+Turning this on may make compression take longer
+Indexed ZIP passwords can only use AES-256.
+To password-protect an Indexed ZIP, pick a public or hidden table of contents in detailed mode.
+Public or hidden table of contents can be used only with a password.
+Public table of contents
+Hidden table of contents
+If you choose a public table of contents, the contents and the memo are visible even without the password.
+Memo
+The memo can be up to 5,000 characters.
+Has table of contents
+Include a table of contents even in small archives
+By default, a very small archive is saved as a regular ZIP. Turn this on to include a table of contents anyway.
+With a hidden table of contents, taking out even a single file can take more time.
+The built-in Windows extractor can open it only when there is no password. If you set a password, an archive program is needed.
+Please choose a public or hidden table of contents
+If you choose a public table of contents, people who do not know the password can still see the contents and the memo.\nFile contents cannot be opened without the password.\nChoose this when sharing the list is fine, or when you only want later searches to be easier.
+If you choose a hidden table of contents, the contents and the memo are also behind the password. Choose this when you do not want names and the memo to be visible.
+The table of contents is locked
+Table of contents
+Table of contents damaged
+Recoverable
+Damaged
+Password needed
+The table of contents is damaged, so we looked through the files one by one to see what can be recovered. You can select only items whose check value is OK.
+The outer checksum of this archive does not match. We checked the files inside separately, so you can recover the ones that are OK.
+Looking for files that can be recovered…
+Checksum does not match, so this item cannot be recovered
+Only recoverable items in your selection will be extracted
+A password is needed to repair an Indexed ZIP with a hidden table of contents
+This archive’s table of contents is damaged, so its contents cannot be changed. Extract the recoverable items, then compress them again.
+This 7Z compression method can’t be carried over as it is, so the archive can’t be edited
+An Indexed ZIP with a hidden table of contents can't be changed. Extract it, make your changes, and then compress it again.
+This file is read-only, so it can't be changed. Turn off read-only in the file's properties and try again.
+The graphics device restarted (waking from sleep, a driver update, etc.). Please start Hamsooni Zip again
+An error occurred because memory was accessed incorrectly
+The connection to the drive the program was run from (USB or network) was lost
+The program ran out of working space (stack)
+An error occurred that Windows could not handle
+There's a new notice
+Recent important notices
+There are no notices yet
+Leftover temporary files from last time were cleaned up
+You can open the folder to view the records. You can delete them if you don't need them
+Removed {a0} temporary folders. Your original files are unchanged
+({a0} times, last {a1})
+Hamsooni Zip closed unexpectedly last time
+Diagnostic record saved: {a0}
+No task was running at the time.
+It was only reading an archive. No files were changed.
+It was creating the archive ({a0}). It did not finish.
+Your original files were only read, so they are unchanged. No half-made archive was left behind.
+Compress again if you need to.
+It was extracting the archive ({a0}). It did not finish.
+The archive was only read, so it is unchanged. The destination folder may have only some of the files.
+Open the archive and extract it again.
+It was testing the archive ({a0}). It did not finish.
+Testing only reads, so the archive is unchanged. Please test it again.
+It was editing the archive ({a0}). It did not finish.
+Open the archive and check that the files inside are correct.
+The task may not have finished. Please check the result.
+Stopped at the file "{a0}": {a1}
+Hamsooni Zip seems to have ended suddenly in the middle of a task last time. It may have run out of memory, or it may have been force-closed.
+The command line can't password-protect an Indexed ZIP. Make it in the app's detailed mode and pick a public or hidden table of contents
+The file changed while it was being compressed, so it was not added. Compress it again when it is no longer changing
+⚠ {a0} files that could not be opened or changed while being added were left out
+A task is running, so the files you dropped were not accepted. Drop them again when it finishes
+A window is open, so the files you dropped were not accepted. Close it and drop them again
+This archive was changed elsewhere. Reload it to see the latest contents
+Condition
+Status: {a0}
+Type: {a0}
+Condition: {a0}
+This folder has no Recycle Bin. Overwrite isn't available, because it would <<permanently delete>> the original file.
+Find sunflower seeds in this folder
+Windows folders can't be searched, for safety
+Search this location?
+This location is broad and may take a long time. Picking just the folders you need is better.
+Has a password
+Names are locked too, so the inside wasn't read
+Names locked
+Select
+Select duplicates
+Select items extracted in the same folder
+Deselect all
+Compare
+Please select the files you want to delete first
+This folder
+The {a1} files from the archive are all in the “{a0}” folder, at the same place and the same size.
+Why this was shown
+Not checked yet
+So far only the names and sizes were compared. They could be different files that just happen to be the same size.
+Before deleting
+Just before sending to the Recycle Bin, each file is opened and its content checksum is compared. If even one is different, nothing is sent.
+If a file was changed after extracting, it is reported as “Kept because contents differ” and not sent.
+They go to the Recycle Bin, so you can restore them.
+The “{a0}” folder has {a1} files with the same name and the same size.
+What cannot be checked
+This format has no checksum, so there is no way to tell whether the contents are the same. That is why they are left out of “Select items extracted in the same folder.”
+Before deleting
+Please open them yourself and delete them only when you are sure.
+Extracted folders are only recognized when they are in the same folder as the archive.
+Folders that were moved elsewhere or renamed are not recognized.
+Only items extracted in the same folder as the archive are selected.
+The recipient extracts by double-clicking, no program needed · adds about 10 MB
+Puts a table of contents file at the front so you can look up names, types, and the memo without extracting everything.
+The original stays as it is.
+File Explorer may not open it. If you are not sure, choose ZIP.
+I suggest “⚡ Quick” to save time
+This can happen after an update.
+File contents are not read. Invisible characters are shown like [U+202E] and long space runs like [U+0020×6].
+This is where you choose where to put the new archive. “Same folder as the source” puts it next to what you selected, and “Elsewhere…” lets you pick a folder yourself.
+ZIP is easy to open in many places. 7Z can often be made smaller, but the person who receives it needs a program that opens 7Z. The TAR family keeps file permissions as they are.
+This is where you choose how to compress. Deflate also opens well in Windows’ built-in extractor. Other methods may take less or more time or change the size, and may need a program to open.
+This is where you choose how long compression may take. “Fast” is shorter, and “Maximum” can take longer.
+If you set a password, other people can’t easily open the contents. With ZIP, file names may still be visible. With 7Z, you can hide the names too.
+This splits a large file into several pieces. Use it when mail or a FAT32 USB limits the size of one file. Split files may not open with Windows’ built-in extractor alone.
+Click to show this item in the explanation pane on the right
+About the “{a0}” section
+Block deleting on USB drives
+When on, archives on drives without a Recycle Bin, such as USB drives, can only be found and viewed. When off, every delete goes through a permanent-delete confirmation.
+{a0} of these are on a drive without a Recycle Bin, such as a USB drive. Deleting cannot be undone.
+Only files whose content matches the extracted folder are deleted. There is no Recycle Bin there, so deleting cannot be undone. Type the count yourself to turn this on.
+If left off, files on drives without a Recycle Bin stay as they are
+Turn on deleting in NAS/server folders?
+Only SMB share addresses ({a0}) and mapped network drives are recognized as NAS/server. There is no Recycle Bin, so deleting is permanent.
+Disks attached by iSCSI look like disks of this PC, so they are not recognized as NAS (Recycle Bin if they have one, otherwise “Block deleting on USB drives” applies). For cloud, only online-only files in sync folders are recognized, and those are skipped. Each time you type the count yourself, and only files matching the extracted folder are deleted.
+Turn on deleting on USB drives?
+Only drives of this PC without a Recycle Bin, such as USB drives, are affected. There is no Recycle Bin, so deleting is permanent.
+Network drives follow “Block deleting in NAS/server folders”, and files that are only in the cloud are skipped. Each time you type the count yourself, and only files matching the extracted folder are deleted.
+Turn on deleting
+Block deleting on NAS/USB
+⭐ Bookmarks
+More ({a0})
+Add folder
+Adds a folder to your bookmarks. You can rename it later.
+Folder to bookmark
+Remove
+Changes the color of windows and buttons, the brightness, and the font size.
+Pick the colors and size that are easy on your eyes. You can change them again at any time.
+Color is Pink, brightness follows Windows, and font size is Normal.
+Compress and extract with big buttons. The screen is simple.
+Choose this if you are new, or only want to do the everyday tasks.
+A new install starts in Normal mode.
+Use the common features from one screen.
+This mode is enough for most tasks.
+A new install starts in this mode.
+Shows more detailed options, such as the engine and the number of cores.
+Choose this if you want fine control. If you are not sure, use Normal mode.
+A new install starts in Normal mode. Safety checks are the same in every mode.
+Shows windows and buttons in {a0}.
+The default is Pink.
+The window follows whether your computer uses a light or dark look.
+Choose this if you want this program to change along with the Windows brightness.
+This is the default.
+Shows windows with a light background.
+Choose this if it is easier to use during the day.
+The default is “Follow Windows”.
+Shows windows with a dark background.
+Choose this if it is easier on your eyes in the evening.
+Makes text smaller so more fits on one screen.
+Choose this if you want to see many rows. If it is hard to read, choose Normal or Large.
+The default is Normal.
+Shows text larger.
+Choose this if it is easier to read.
+This is the default font size.
+Show
+Point at or click an item to see its description here.
+Hamsooni's tips
+Point at or click an item to see here what the setting does.
+What it does
+When to use it
+Default
+You can add up to {a0} bookmarks
+Pick a color that is easy on your eyes. It works with both light and dark screens.
+A new install uses this size. It suits most screens.
+⚠ Left out {a0} special files (devices, pipes, etc.): {a1}
+⚠ Excluded {a0} special items (devices, pipes, etc.) from the test
+Skipped: special file (device or pipe)
+Not extracted: the file this hard link points to isn't in the archive
+Device files are not extracted for security
+Pipe (FIFO) files are not extracted for security
+Not extracted: unknown type of entry
+It only contains links, devices, or pipes. They aren't extracted for safety, so there are no files to extract
+It only contains hard links. The files they point to aren't in the archive, so there are no files to extract
+It only contains device files. They aren't extracted for safety, so there are no files to extract
+It only contains pipe files. They aren't extracted for safety, so there are no files to extract
+The settings file was damaged, so it opened with the default values.
+You can't save here
+The right-click menu file didn't match, so it wasn't registered
+A file association points to another program
+The file association was repaired
+The changed values were not applied. Scheduled compress jobs ({a0}) and save-location bookmarks need to be created again.
+You can link them to this app again.
+Fix association
+This is a Windows folder or the top of a drive like C:. Please choose another folder.
+Stop adding
+About extracting
+Before extracting, it checks how much space the drive needs. The space needed is the extracted size plus a margin (1 GB on the drive Windows is installed on, 256 MB on other drives). It is kept free so that a full drive does not make Windows and other programs unstable.
+If the program closes suddenly while compressing or extracting, the temporary file it was working on may be left behind. The next time it starts, it deletes only the temporary files that Hamsooni Zip made, and shows the size in ‘Recent important notices’.
+A split archive needs all of its parts in the same folder. If a part is missing, it tells you which one.
+Removed {a0} temporary folders (about {a1}). Your original files are unchanged
+The part '{a0}' of this split archive is missing
+A part is missing
+Couldn't extract '{a0}' because its data wasn't found. The beginning of the archive may be cut off or damaged
+Couldn't extract {a1} of the {a0} files in the list. The archive may be cut off or damaged
+The archive data is damaged (checksum mismatch). Please download the file again
+This ZIP's structure is damaged, so its contents can't be changed. Use "🔧 Repair ZIP…" to save the recoverable files into a new ZIP, then work on that
+Couldn't find this file's information in the archive (the beginning may be cut off)
+The first {a0} bytes of the archive are missing. The download may have been interrupted or the file cut off. "🔧 Repair ZIP…" can save the remaining files into a new ZIP
+Skipped {a0} damaged documents that could not be read in the content search
+Skipped because the security program (antivirus) blocked it. Please check the file
+The security program (antivirus) blocked this file. Please check the file and try again
+Windows doesn't let apps change default apps for you. Press the button and pick Hamsooni Zip for each format. On Windows 10, pick it in Default apps › Set defaults by app › Hamsooni Zip › Manage. Formats set to another app keep that app's icon.
+Icons change when Hamsooni Zip is the default app for that format
+Hamsooni Zip icon
+Opens with Hamsooni Zip but shows the app icon. Pick it again in Default apps to get the format icon
+The exe that holds the icons isn't in its place
+Windows reserves this format, so the Store edition can't open it: {a0}
+Another app still opens: {a0}
+No app opens this
+Pick Hamsooni Zip in Default apps
+Check status again
+Check status by format
+{a0}/{a1} formats show the Hamsooni Zip icon
+All chosen formats open with Hamsooni Zip
+{n} formats already open with Hamsooni Zip
+The Store edition can't open some chosen formats
+Opened Default apps settings. Nothing has changed yet
+Couldn't open Default apps settings
+Windows doesn't let apps change default apps directly. When you finish, we'll show which formats another app still opens and open Settings › Default apps
+Could not find the files to compress
+They may have been moved, renamed, or deleted. Please select them again in File Explorer
+Close the window when ZIP right away finishes
+It's on by default.\nWhen you choose “ZIP right away” in File Explorer, a small progress window opens. After a normal finish, the window closes and the program exits.\nIf it fails, is cancelled, or there is something to tell you, the window stays open and shows why. When this is off, the window stays open after a normal finish with a completion message and a Close button
+{a0} and {a1} more
+Cancelling…
+Items to compress: {a0}
+Archive to create: {a0}
+Couldn't estimate the size beforehand
+The estimate didn't finish in the set time. Compressing is not affected
+📄 View backup record
+Could not find the backup file in the save location
+📄 Backup record
+Reading…
+Could not read the backup record: {a0}
+The list disappears when you close this window. It is not saved as a file
+Add a backup record file
+A “backup record” file is added inside the backup. It lists the names of left-out files and why, so you can check it later in the preview. The record stays only inside the backup file, and Hamsooni Zip does not send it anywhere. If you share the backup or keep it in a cloud or shared folder, anyone who opens that file can see the record. You can turn it off for each schedule.
+The location you chose looks like a folder shared with other devices or the cloud. The backup record contains file names, so other people who can see this folder can open it. You can also turn the record off for this schedule only.
+This archive has no backup record
+Hamsooni Zip backup record
+Schedule: {a0}
+Backed-up folders: {a0}
+This backup: {a0}
+Compared with: {a0} (the last backup that included everything)
+No backup to compare with (this is the first one, or no earlier backup could be read)
+Earlier backup skipped because it could not be read: {a0}
+This file was added by the scheduled backup. You can turn it off in the schedule settings
+{a0} left-out files (open or unreadable, so not in this backup)
+This file is in the backup from {a0}. That backup was kept
+No earlier backup containing this file was found
+{a0} new files
+{a0} changed files (the size or modified time differs)
+Modified {a0}
+{a0} files gone from the source (deleted or moved)
+Still in the backup from {a0}
+Needs check
+{a0} left out
+The file names are listed in the record file inside the backup
+Could not add the left-out mark to the file name
+Please check a scheduled backup
+Names of left-out files are written in the record. It is not sent anywhere.
+Puts a table of contents file (AI_INDEX.json) at the front, so you can look up names, types, and the memo without unpacking everything. The table of contents is plain text, so other programs can read it too.
+If you upload this archive or its table of contents file to an AI or cloud service, the names and memo inside can go to that service. Hamsooni Zip does not upload anything for you.
+With a public table of contents, file names, folder structure, sizes, and the memo can be seen without the password. Only the file contents are locked. To hide the name list too, choose a hidden table of contents.
+With a hidden table of contents, names and the memo are behind the password too. Without the password, the table of contents can't be read. Made this way, taking out even a single file can take more time.
+The memo goes into the table of contents. With a public table of contents or no password, anyone who sees this archive can read the memo too. Don’t write passwords or anything you wouldn’t want others to see.
+Remembered password cleared
+It wasn’t used for 15 minutes, so the password remembered for this session was cleared. Enter the password again when you open or extract
+The log stays only on this PC (schedule-log.txt). Scheduled backup passwords are locked so only this Windows user on this PC can use them, and stored separately.
+7Z (hides file names too)
+ZIP locks only the contents; file names stay visible. To hide names too, choose 7Z.
+When on, a table of contents file with the list of file names is put inside the backup. Without a password, anyone who opens the backup can read the table of contents too. If you share the backup or keep it in a cloud or shared folder, the list goes along with it.
+Password-protect backups
+The password is locked with Windows data protection and stored so only this Windows user on this PC can use it. It can’t stop malware running with the same user’s rights.
+If you turn the password off, backups made from now on won’t be locked. To turn it off, enter the current password.
+Without a password, anyone who opens the backup file can see the files inside.
+A password is saved
+Change password
+I forgot the password
+You’ll start over with a new password. Backups made with the old password open only with the old password. The saved password is not shown.
+New password
+Too short. Use at least 8 characters.
+This password is easy to guess. We suggest 12 or more characters and uncommon words.
+Fair. 12 or more characters is better.
+Good.
+If you forget the password, this backup can’t be extracted. We can’t recover it for you either. Write it down on paper or in a password manager.
+The current password doesn’t match
+You can set a new password with “I forgot the password”.
+A password written on the command line can be visible to other programs or in task logs. With --password-stdin or --password without a value, you can enter it without it showing
+The saved password file is missing. Stopped instead of backing up without a password. Open the schedule and enter the password again
+This schedule’s password was saved on another PC or by another Windows user, or the Windows account details changed, so it can’t be used here. Open the schedule and enter the password again
+The saved password file doesn’t belong to this schedule. Stopped instead of backing up without a password. Open the schedule and enter the password again
+The schedule file seems to have been changed. Stopped instead of backing up without a password. Open the schedule and check it
+Couldn’t read the saved password file: {a0}
+Locked with the new password from this backup on. Older backups open with the old password
+Locked with a password
+Use input method: turns the IME on for this field. The IME may keep what you type
+IME
+Read the note that a forgotten password means the backup can’t be extracted, then tick “Got it”
+Security note
+Real-time protection is off. To help protect saved passwords, it’s a good idea to keep Windows Security or your antivirus turned on.
+Don’t show again
+A debugger (a tool that looks inside programs) is attached to this program, so the schedule password was not unlocked and the run stopped. Close the debugger and run it again
+Some items had the same name, so a number was added ({a0})
+Several items point to the same data. This looks like a tampered archive
+Find inside archives
+Could not check: {a0}
+Could not check
+Skipped because it is only in the cloud (not downloaded)
+It already has a table of contents
+Smaller than 16KB, so no table of contents is added
+A table of contents cannot be added to this format
+Adding a table of contents works only for ZIP, 7Z, and RAR files
+Adds a table of contents to an older archive that has none, and makes a new ZIP with a table of contents.
+The original stays as it is, and the new file is made in the same folder.
+Deselect all
+New file: {a0}
+{a0} files selected
+7Z and RAR files are unpacked and remade as ZIP. This takes more time, and the new ZIP may be a different size from the original.
+Estimated size: new file {a0}
+Estimated time: {a0} (depends on the PC)
+Free space needed: about {a0} (including temporary files)
+Not enough free space. Needed {a0}, free {a1}
+Some files have a password. Enter the password to make the table of contents.
+The same password is used for every file that has one. Files it does not match are skipped, and you will be told.
+In this case, SHA-256 is not put in the table of contents.
+Adding a table of contents… {a0} files
+Adding a table of contents… {a0}
+Could not add the table of contents
+New file: {a0} ({a1})
+The original file is unchanged: {a0}
+Skipped {a0}: {a1}
+All original files are unchanged
+Table of contents added
+Table of contents added ({a0}/{a1})
+Find inside archives can now read this file’s table of contents directly
+Add table of contents…
+Adds a table of contents to an older archive that has none, making a new ZIP with a table of contents beside it (the original stays as it is)
+{a0} archives without a table of contents
+Adds a table of contents only to the files you pick. Click to open a window where you choose the files
+Add a table of contents to this archive…
+Makes a new ZIP with a table of contents beside it. The original stays as it is
+{a0} (index).zip
+Skipped because it was only in the cloud (not downloaded)
+Smaller than 16KB, so no table of contents was added
+This file has a password. Please enter the password
+Cannot open it because another program is using it
+The original changed while the new file was being made, so the new file was not kept. Please try again
+Cancelled. The file being made was not kept
+Not done because it was cancelled
+About {a0}
+⚠ The checksum at the end of this file doesn't match. The listed and extracted files were kept. The contents may have changed, so please check them.
+Some items had the same name, so a number was added ({a0})
+⚠ This file is cut off in the middle. Only the entries read so far are shown.
+There are too many entries, so checking stopped here (limit {a0}). The remaining entries have not been checked yet.
+The outer compression's end checksum does not match, so the check did not pass. The file's contents may have changed.

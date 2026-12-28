@@ -1,0 +1,2341 @@
+Trop de fichiers pour l’ouvrir en toute sécurité
+À propos de Hamsooni Zip
+Hamsooni Zip
+Version {a0} · Build {a1}
+Conception et design : Wholog · Développement avec l’aide de Grok Bot
+L’histoire du nom ‘Hamsooni Zip’
+Hamsooni (햄순이) est le nom d’un vrai hamster de compagnie. En coréen, « -sooni » est une terminaison mignonne et affectueuse pour les prénoms de fille : Hamsooni veut donc dire à peu près « petit hamster ». Et « zip » sonne comme « jip » (집), le mot coréen pour « maison » : Hamsooni Zip, c’est littéralement « la maison de Hamsooni », un nid douillet pour vos fichiers.
+En temps normal, rien n’est écrit dans des fichiers journaux.
+Un seul fichier de diagnostic est enregistré, uniquement en cas de blocage ou de plantage.
+(Sans noms de fichiers ni chemins, et non envoyé sur le réseau)
+⚠ Une tâche s’est déjà bloquée plus de 60 secondes. Enregistrer maintenant inclut les informations de ce moment.
+Enregistrer le diagnostic
+Ouvrir le dossier de diagnostic
+Licences open source
+Ce programme utilise des composants open source comme 7-Zip et unRAR. Afficher ces mentions ne change ni les fonctions ni la vitesse.
+📜 Voir les licences open source
+Affiche les mentions intégrées à l’exécutable. Aucun fichier n’est créé avant Enregistrer
+Conditions d’utilisation
+Gratuit, sans garantie ; les parties LGPL peuvent être modifiées et reliées
+Les sources 7-Zip et les outils de re-liaison sont sur la page officielle de publication
+Le paquet du Store contient le guide SOURCE-AVAILABILITY.txt
+Réglages de compression par défaut
+Compatibilité des noms coréens (CP949) par défaut
+Enregistre les noms dans l’ancien encodage coréen de Windows lors de la création d’un ZIP. UTF-8 par défaut.
+Active cette option par défaut dans la fenêtre de compression pour que les noms coréens s’affichent dans le dossier compressé de Windows et les anciens logiciels. Pour cette session seulement.
+Ce texte est intégré à l’exécutable. Rien n’est écrit sur le disque avant Enregistrer.
+Enregistrer…
+Enregistrer le texte des mentions dans un fichier texte
+Fermer
+Texte
+Mentions de licence enregistrées
+Mentions des licences open source tierces enregistrées.
+Impossible d’enregistrer les mentions de licence
+Un problème est survenu lors de la lecture de cette archive (fichier endommagé)
+Impossible de démarrer la tâche : {e}
+Impossible de lancer la tâche
+☁ Ce fichier n’était que dans le cloud
+Windows (OneDrive, etc.) l’a téléchargé sur ce PC à l’ouverture. Hamsooni Zip lui-même ne se connecte pas à Internet.
+☁ Ouverture pendant le téléchargement depuis le cloud… (peut être long avec une connexion lente)
+Ouverture…
+Extraction…
+Enregistrer le fichier auto-extractible
+Enregistrer l’archive
+Création du fichier auto-extractible…
+Compression…
+Choisir le dossier où extraire les archives
+Ce n’est pas une archive ou le format n’est pas pris en charge
+Aucune archive à extraire
+Vérification… ({idx}/{a0}) {name}
+Extraction… ({idx}/{a0}) {name}
+Extraction… {name}
+{a1} {a1|archive|archives} sur {a0} {a0|extraite|extraites}
+Ignoré car aucun mot de passe n’a été saisi
+Non extrait (vous avez annulé)
+Annulé
+Extraction impossible (aucun fichier laissé)
+Terminé
+Tout est extrait ! 🎉
+Extraction partielle
+{a0} {a0|archive|archives} {a0|vérifiée|vérifiées} : {a1} {a1|correcte|correctes} · {a2} avec problème
+Tout est correct
+Toutes les archives vérifiées ont un problème
+Certaines archives ont un problème
+Analyse avec l’antivirus installé… (rien n’est extrait)
+Analyse antivirus indisponible
+Test arrêté
+Analyse impossible
+Cette archive est protégée par mot de passe. Ouvrez-la d’abord avec le mot de passe, puis analysez
+Résultats de l’analyse antimalware
+Analysé par : {a0}
+⚠ L’antivirus a jugé {a0} {a0|fichier|fichiers} dangereux. Ne les extrayez pas et ne les ouvrez pas ; mieux vaut les supprimer
+Analyse arrêtée. Voici les résultats jusqu’à ce moment
+Aucun fichier analysé
+L’antivirus n’a trouvé aucun fichier dangereux
+Dangereux {a0} · Sains {a1} · Ignorés {a2}
+C’est l’antivirus installé sur ce PC qui décide. Si sa protection en temps réel est désactivée, il peut ne rien trouver
+Tous ({a0})
+Dangereux ({a0})
+Ignorés ({a0})
+Liste copiée
+Copier la liste
+Ton
+Ton mignon de Hamsooni
+Ton neutre
+ex. : {a0}
+Comme Windows
+Clair
+Sombre
+Langue du système (par défaut) · {a0}
+{name} (bientôt)
+Bien démarrer avec Hamsooni Zip ({a0}/{a1})
+Langue
+Couleur du thème
+Conditions en bref
+Libre d’utilisation et de partage. Pas de publicité, pas de réseau, pas de programme en arrière-plan.
+Utilise des composants open source comme le moteur 7-Zip (LGPL).
+Conditions d’utilisation complètes
+Mentions open source
+OK
+Suivant
+Précédent
+Passer
+Tout passer
+Comment voulez-vous l’utiliser ?
+Simple, s’il vous plaît
+Affiche seulement les grands boutons [Compresser] et [Extraire]
+Tout afficher
+Affiche le contenu des archives et toutes les fonctions
+Vous pouvez changer cela à tout moment dans le menu Affichage ou les Paramètres
+Paramètres
+Mode
+Mode simple
+Mode normal
+Mode détaillé
+⚠ Affiche davantage de réglages détaillés. En cas de doute, utilisez le mode normal
+La fenêtre de compression affiche aussi les réglages du moteur, le nombre de cœurs (jusqu’aux cœurs logiques de ce PC), l’exe auto-extractible et un aperçu de la ligne de commande
+Tous les modes effectuent les mêmes contrôles de sécurité
+Thème
+Taille du texte
+Petite
+Normale
+Grande
+Mot de passe
+Confirmer le mot de passe deux fois
+Activé par défaut. Saisissez le mot de passe deux fois pour éviter les fautes de frappe. Il n’apparaît que tant que vous maintenez le bouton en forme d’œil à côté du champ
+Extraction
+Extraire aussi les fichiers annexes Mac (__MACOSX, ._nom, .DS_Store)
+Afficher le détail de l’extraction
+Après l’extraction, indique pour chaque fichier réussite, échec ou ignoré, avec la raison.
+Proposer de mettre à la corbeille une archive entièrement extraite
+Seulement si tous les fichiers ont été extraits sans échec.\nL’archive va à la corbeille au lieu d’être supprimée (toutes les parties aussi).\nPas proposé sur les lecteurs sans corbeille.
+Ouvrir le dossier après l’extraction
+Activé par défaut.\nUne fois l’extraction terminée, le dossier s’ouvre dans l’Explorateur.\nSi vous extrayez plusieurs archives à la fois, une seule fenêtre s’ouvre.\nDésactivez-le si vous ne le souhaitez pas (vous pouvez quand même utiliser « Ouvrir le dossier » dans la fenêtre de résultat)
+Compresser
+Vérifier après la compression
+Extrait entièrement la nouvelle archive pour la tester et calcule son SHA-256. Quelques secondes de plus par Go pour le ZIP.
+⏰ Compression planifiée
+Compression planifiée…
+{a0} planifications
+Prévenir aussi quand la planification réussit
+C’est désactivé par défaut. Les notifications d’échec s’affichent.
+Ton de Hamsooni
+Activé, l’attente et la fin utilisent le ton de Hamsooni. Avertissements, confirmations et erreurs sont neutres.
+Suggestions de nom
+Afficher « Que dites-vous de ce nom ? » lors de la compression
+Ranger les archives
+Bloquer la suppression sur NAS/serveur
+Activé : les archives des dossiers NAS/serveur sont seulement trouvées et affichées. Désactivé : chaque suppression passe par une confirmation de suppression définitive.
+Réglages détaillés supplémentaires
+Programmes par type de fichier
+Cela ne change pas les applications par défaut de Windows. L’option « Toujours utiliser cette application » n’est pas utilisée.
+Aucun
+Retirer ce type
+Retirer tous les programmes par type
+Aide
+Nouveautés
+Aperçu du diagnostic
+Aucun nom de fichier, chemin, nom d’utilisateur ni nom de PC. Les diagnostics sont reçus par e-mail uniquement.
+Enregistrer
+Annuler
+Diagnostic enregistré
+Impossible d’enregistrer le diagnostic
+Inconnu
+\n[Affichage]\nÉchelle : {a0}% / Écran : {scr}\n
+Recommandé
+Stocker tels quels les fichiers déjà compressés
+Les fichiers qui ne rétrécissent pas (photos, vidéos, archives) sont stockés sans compression : plus rapide.
+Utiliser plusieurs cœurs
+Compresse plusieurs fichiers à la fois pour les ZIP et 7Z. Désactivé : un seul cœur.
+Les {a0} cœurs définis en mode détaillé vont changer.
+Changer
+Garder
+Auto ({a0})
+Choisir
+{a0}
+Vérifiez avec l’empreinte si le fichier a changé.
+Qu’est-ce qu’un reçu d’archive
+Le reçu d’archive est un petit mot qui note l’empreinte (SHA-256) de l’archive.
+Si un seul caractère du fichier change, l’empreinte change complètement.
+Les reçus d’archive sont enregistrés en lecture seule.
+Si vous gardez le reçu d’archive ailleurs que l’archive (e-mail ou votre téléphone), vous pouvez aussi voir si les deux ont été échangés.
+Comment se fait la vérification
+Lors de la vérification, le fichier est relu depuis le début, une nouvelle empreinte est calculée, puis comparée au reçu d’archive.
+Si elles correspondent, c’est comme au moment de la création.
+Mode d’emploi
+Déposez le reçu d’archive avec l’archive.
+Ou ouvrez d’abord l’archive, puis déposez le reçu d’archive.
+Si vous déposez uniquement le reçu d’archive, le fichier au nom correspondant est cherché dans le même dossier.
+Ex.) Lors de la publication
+Quand vous publiez un programme, déposez l’archive et le reçu d’archive ensemble à l’endroit d’origine.
+Si quelqu’un le recopie et y met un virus ou change le contenu, l’empreinte change même si la taille reste la même.
+La personne qui le reçoit peut voir le changement en vérifiant avec le reçu d’archive de l’endroit d’origine.
+Attention
+Prenez le reçu d’archive à l’endroit d’origine. Le reçu d’archive joint à une copie peut avoir été modifié pour correspondre à un fichier falsifié.
+Le reçu d’archive vous dit que quelque chose a changé, mais il ne peut pas empêcher le changement lui-même.
+Des empreintes identiques veulent dire que c’est comme à la création. Cela ne veut pas dire que le fichier d’origine est sûr.
+Identique au reçu d’archive
+L’archive n’est pas à côté du reçu d’archive
+Ce reçu d’archive est illisible
+Impossible de vérifier avec le reçu d’archive
+Reçu d’archive
+Crée « nom.receipt.txt » à côté de l’archive : date, taille, SHA-256, format et nombres. Sans nom du PC, chemins complets ni mots de passe. C’est un relevé personnel
+Ne pas créer
+Résumé seul
+Avec la liste des fichiers
+Avec SHA-256 par fichier (plus lent)
+Avec un mot de passe, le reçu d’archive ne contient que le résumé (liste des fichiers et SHA-256 par fichier bloqués)
+Les archives protégées par mot de passe n’ont qu’un reçu résumé
+⚠ Le reçu d’archive indique les noms de fichiers en clair. Ne l’envoyez pas avec l’archive
+Ajouter des détails au reçu d’archive d’une archive protégée ?
+Le reçu d’archive est un fichier texte que tout le monde peut lire sans mot de passe.
+Les noms ou le SHA-256 de chaque fichier suffisent à deviner le contenu de l’archive.
+N’envoyez pas le reçu d’archive avec l’archive.
+Ajouter quand même
+Retirer les infos de l’archive
+Une fois activé, choisissez quoi retirer : fichiers annexes, dates, commentaires, lieu des photos.
+Aide : Retirer les infos de l’archive
+Exclure les fichiers annexes
+Les fichiers créés automatiquement (Thumbs.db, desktop.ini, ~$, .~lock#) ne sont pas ajoutés.
+Réduire les dates
+Seule la date de modification est gardée ; ni accès, ni création, ni fuseau horaire.
+Retirer commentaires et infos ajoutées
+À l’ajout de fichiers, l’ancien commentaire de l’archive (auteur, nom du PC…) est supprimé.
+Retirer le lieu des photos (GPS)
+Le lieu n’est retiré que des copies JPEG/PNG dans l’archive ; vos photos d’origine restent intactes.
+Réglages fins de la recherche
+Augmenter ces valeurs peut allonger la durée ou ralentir l’ordinateur et le réseau.
+Peut être long
+Profondeur des dossiers
+Nombre max. d’archives
+Rythme de lecture réseau
+Lent
+Délai max. par fichier
+s
+Valeurs par défaut
+Les modes Normal et Simple utilisent les valeurs par défaut (profondeur 4 · 5 000 · lent · 2 s).
+Les modes Normal et Simple utilisent les valeurs par défaut
+Limite mémoire 7Z
+Automatique (adapté à ce PC)
+Si vous le réglez trop bas, la compression peut échouer ou devenir très lente
+Confirmation d’extraction : gros fichier
+Si un fichier atteint au moins cette taille, une confirmation est demandée avant l’extraction
+Confirmation d’extraction : beaucoup de fichiers
+fichiers
+S’il y a plus de fichiers que cette valeur, une confirmation est demandée avant l’extraction
+Notification de fin lorsque la fenêtre est en arrière-plan
+uniquement pour les tâches d’au moins
+Si la fenêtre est au premier plan, ou si la tâche a été plus courte, rien n’est affiché. Rien ne reste en cours.
+Nombre maximal de fenêtres d’aperçu
+fenêtres
+La valeur par défaut est 4. L’augmenter peut utiliser plus de mémoire. Mémoire de ce PC : {a0} Go.
+Scène vidéo : demander à partir de la taille
+Scène vidéo : délai d’attente
+Temps d’attente pour que Windows crée une scène. Par défaut 3 secondes, maximum 60 secondes.
+Attendre plus longtemps que la valeur par défaut (3 secondes) peut ralentir l’aperçu.
+Assistant d’aperçu des documents
+Aperçu des documents dans une fenêtre séparée
+Seul un programme d’aperçu déjà installé est chargé dans un processus séparé. Les documents avec macro ou exécutables ne sont pas ouverts. S’il n’y a pas de programme, un message s’affiche.
+Notification en cas de réussite d’une compression planifiée
+Vos réglages détaillés restent enregistrés. Les valeurs par défaut s’appliquent pour le moment.
+Les réglages détaillés utilisent pour le moment les valeurs par défaut.
+Pour les utiliser à nouveau, passez en mode détaillé.
+{a0} : {a1} (par défaut : {a2})
+Activé
+Désactivé
+Automatique
+🔒 Verrouillé (verrouillage)
+Vérification de la nouvelle archive…
+Calcul du SHA-256…
+Transfert vers la clé USB…
+Enregistrement…
+Continuer
+Pause
+Met le travail en pause pour le reprendre plus tard. Il s’arrête au prochain point sûr, par exemple entre deux fichiers
+{a0} · {a1} · {a2} {a2|élément|éléments} · taille {a3}
+{a0} {a0|sélectionné|sélectionnés}
+Prêt 🐹
+Restaurer
+Voir et copier le SHA-256 du nouveau fichier
+Détails
+Afficher dans l’Explorateur
+Mettre l’archive extraite (les {a0} {a0|partie|parties}) à la corbeille ?
+Mettre l’archive extraite à la corbeille ?
+🗑 À la corbeille
+Si le destinataire obtient la même valeur, le fichier n’a pas été modifié en route.
+Copier
+Tout copier
+Mis à la corbeille
+{a0} {a0|fichier|fichiers} d’archive · Pour annuler, restaurez depuis la corbeille
+{a0} mis à la corbeille ; les fichiers ci-dessous sont inchangés
+Impossible de mettre à la corbeille
+Ouvrir le dossier
+Supprimer
+Impossible de comparer des archives aux noms chiffrés
+Arrêté
+Comparaison impossible
+Impossible de vérifier le contenu : {a0}
+1/2 Lecture de la liste gauche
+2/2 Lecture de la liste droite
+Mise en correspondance
+{a0} écoulé
+Comparer deux archives
+Gauche : {a0}
+Droite : {a0}
+Ouvrir le dossier dans l’Explorateur
+Ouvre dans l’Explorateur le dossier contenant cette archive et la sélectionne
+Emplacement : {a0}
+Lecture des deux listes… (rien n’est extrait)
+Gauche seule {a0} · Droite seule {a1} · Différents {a2} · Non vérifiés {a3} · Identiques {a4}
+Comparaison du contenu en mémoire… (rien n’est écrit sur le disque)
+Il y a des différences
+Le contenu de certains fichiers n’a pas été vérifié
+Mot de passe incorrect. Réessayez
+Certains fichiers sont protégés. Saisissez le mot de passe (utilisé pour cette vérification seulement, non enregistré)
+Seulement à gauche
+Seulement à droite
+Contenu différent
+Même taille (contenu non vérifié)
+Identiques
+Vérifier le contenu ({a0})
+Décompresse en mémoire seulement les fichiers non vérifiés et compare leur SHA-256. Rien n’est écrit sur le disque.
+Arrêter
+Enregistrer le résultat…
+Enregistrer le résultat de la comparaison
+Résultat de la comparaison
+Enregistré : {a0}
+Enregistrement impossible : {a0}
+Gauche {a0} · Droite {a1}
+Seule la date diffère
+Aller à l’emplacement
+Voir à gauche
+Voir à droite
+Ouvre cette archive, va dans le dossier de ce fichier et le sélectionne
+Quel côté voulez-vous voir ?
+environ {a0} {a0|partie|parties}
+Il y a énormément de fichiers ou certains ne sont que dans le cloud : estimation d’après les types de fichiers seulement (±30 %)
+Estimé en compressant à l’essai des parties de quelques gros fichiers. La taille réelle peut légèrement différer
+Sans doute trop gros pour un e-mail (parties de {a0} Mo). Essayez de le découper avec « 📮 Prêt à envoyer »
+Les photos, vidéos et archives sont déjà compressées : elles réduisent à peine
+Convertir le format
+Options de compression
+💡 Conseils de Hamsooni
+Ouvrir le panneau 💡
+🛠 {first} → exe auto-extractible
+🔁 {first} → autre format
+L’original reste intact ; un nouveau fichier est créé à part
+📦 Compresser {first}
+📦 Compresser {first} et {a0} {a0|autre|autres}
+Emplacement de l’original : {a0}
+Que dites-vous de ce nom ?
+Créé uniquement à partir des noms, types et dates. Cliquez à nouveau pour revenir au nom d’origine.
+… et {a0} {a0|autre|autres}
+🛠 Contient des dossiers de développement : {a0}
+Exclure ces dossiers (plus petit et plus rapide)
+Les dossiers comme node_modules et target peuvent être recréés. .git contient l’historique des modifications : gardez-le si besoin.
+Il y a tant de dossiers que seule une partie a été vérifiée
+📮 Prêt à envoyer
+Règle en une fois un ZIP lisible partout (Deflate) + nettoyage des infos de l’archive + découpage pour e-mail
+Format
+ZIP (s’ouvre partout)
+7Z (plus petit)
+🔒 7Z mot de passe + noms masqués
+Mode sécurisé 7Z : 7Z + mot de passe AES-256 + noms de fichiers chiffrés
+TAR (regroupement seul)
+Famille TAR
+Zstd (rapide et compact)
+Deflate (s’ouvre partout)
+Stockage seul (sans compression)
+Méthode
+Rapide
+Maximum
+Niveau
+ℹ Zstd peut ne pas s’ouvrir avec l’extracteur de Windows. Pour partout, choisissez Deflate
+Mot de passe
+Confirmation
+Encore une fois
+Saisissez un mot de passe ou désactivez « Mot de passe »
+Les mots de passe ne correspondent pas
+Ce mot de passe contient des caractères illisibles ailleurs (emoji, etc.). Préférez 7Z.
+Aide : mots de passe et mode sécurisé
+Le ZIP montre les noms de fichiers même avec un mot de passe. Pour les masquer aussi, utilisez « 🔒 7Z mot de passe + noms masqués ».
+Ouvrable aussi dans l’Explorateur Windows (ancien type de mot de passe)
+⚠ L’ancien type de mot de passe est bien plus faible qu’AES-256 et se casse facilement. Ne l’utilise pas pour des fichiers importants.
+Découper
+Sans découpe
+Pour e-mail (parties de {a0} Mo)
+Une partie = un e-mail. La taille des parties suit le service de messagerie
+Une clé USB en FAT32 ne peut pas contenir de fichiers de 4 Go ou plus : chaque morceau fait donc 4095 Mo
+Personnalisé
+Messagerie
+Pièce jointe limitée à 10 Mo (parties de 9 Mo)
+Pour les messageries qui transforment tout fichier de plus de 10 Mo en pièce jointe volumineuse (lien). Les parties font 9 Mo pour partir en pièces jointes normales
+Gmail / Outlook (parties de 13 Mo)
+L’e-mail grossit les pièces jointes d’environ 1,37× à l’envoi.\nOutlook est en général à 20 Mo et Gmail à 25 Mo : chaque morceau fait donc 13 Mo pour tenir dans les deux
+ℹ TAR est courant sous Linux et Mac et ne gère pas les mots de passe (sinon ZIP/7Z)
+Masquer aussi les noms (sans mot de passe, pas de liste)
+Plus
+Créer un exe auto-extractible
+Créer un exe auto-extractible (le destinataire extrait d’un double-clic sans logiciel · env. 10 Mo de plus)
+Si vous envoyez un fichier auto-extractible, le PC du destinataire peut afficher un avertissement. Prévenez-le avant de l’envoyer.
+Gmail et beaucoup d’autres messageries bloquent les exe et les archives qui en contiennent.
+Compatibilité des noms coréens (dossier compressé de Windows et anciens logiciels, CP949)
+UTF-8 par défaut. Activé, les noms sont enregistrés dans l’ancien encodage coréen de Windows (CP949) pour que le coréen s’affiche dans le dossier compressé de l’Explorateur. Les éléments non représentables restent en UTF-8, avec un avertissement.
+Ajouter la date du jour au nom (ex. {a0})
+Compression solide (tout en un bloc → plus petit, mais extraction partielle plus lente)
+Réglages détaillés
+🔓 Ancien type de mot de passe · s’ouvre aussi dans l’Explorateur Windows
+🔒 AES-256 · Un mot de passe oublié ne peut pas être récupéré
+✂ Le découpage utilise temporairement un espace disque supplémentaire de la taille de l’archive
+Saisissez une taille de partie (Mo) de 1 ou plus
+Lancer la conversion (choisir l’emplacement)
+Lancer la conversion
+Lancer la compression (choisir l’emplacement)
+Lancer la compression
+Moteur : {a0}
+Taille du dictionnaire : jusqu’à {a0} (choisie automatiquement selon la taille des données et la mémoire de ce PC)
+Mêmes réglages en ligne de commande (sans le mot de passe ; il est demandé à l’exécution)
+Recherche dans le contenu…
+La recherche de contenu a été interrompue en cours de route
+{a0} documents protégés par mot de passe ont été ignorés dans la recherche de contenu
+{a0} documents trop volumineux ont été ignorés dans la recherche de contenu
+Le mot de passe du document est incorrect. Réessayez
+Trouvé dans ce document
+Le texte recherché n’est pas dans ce document
+Chercher dans un document protégé par mot de passe
+Ces documents ont été ignorés par la recherche de contenu. Choisissez-en un et saisissez son mot de passe pour chercher uniquement dedans
+Le mot de passe ne sert que pour le document choisi et est effacé de la mémoire ensuite.\nIl n’est pas enregistré ni journalisé et aucun fichier temporaire n’est créé.\nLes cas de mot de passe d’archive et les documents HWP (la spécification publique n’indique pas comment les déverrouiller) ne figurent pas dans cette liste
+Rechercher
+Cœurs utilisés pour compresser
+Plus de cœurs, c’est plus rapide, mais le PC peut ralentir pendant la compression. Le fichier obtenu est identique quel que soit le nombre de cœurs
+sur {a0}
+Expérimental
+Les paramètres indiquent {a0}, mais ce mode en utilise 32 au maximum
+Ce PC : {a0} {a0|cœur logique|cœurs logiques}
+(le mode normal va jusqu’à 32 ; au-delà, mode détaillé)
+🔒 Mot de passe requis
+Cette archive demande un mot de passe pour afficher la liste
+Un mot de passe est nécessaire pour extraire
+Cette tâche nécessite le mot de passe de l’archive
+Mot de passe incorrect. Ressaisissez-le
+Le mot de passe saisi précédemment n’ouvre pas ce fichier
+Le mot de passe n’est pas enregistré ; il reste en mémoire pendant cette session puis est effacé
+Utiliser ce mot de passe pour les {a0} {a0|archive|archives} restantes
+La tâche s’est terminée sans résultat
+La tâche s’est terminée de façon inattendue
+Réessayez (un diagnostic a été enregistré)
+Correct · {a0} {a0|fichier|fichiers}
+⚠ Ce fichier utilisait un ancien chiffrement faible (ZipCrypto, etc.). L’extraction marche, mais ce n’est pas sûr ; utilisez AES-256 en recompressant
+Impossible de calculer le SHA-256
+📦 C’est un fichier auto-extractible
+« 📤 Extraire » extrait à côté de ce fichier, avec les mêmes contrôles que toute archive (chemins dangereux, bombes zip). Il est plus gros car il contient Hamsooni Zip
+Essayez « 🔧 Réparer le ZIP… » pour copier les éléments récupérables dans un nouveau fichier (l’original reste intact).
+Ouverture impossible
+⚠ Votre antivirus a jugé {a0} {a0|fichier|fichiers} dangereux et en a bloqué l’ouverture : {a1}
+☁ Extrait dans un dossier synchronisé {a0}. Beaucoup de fichiers peuvent être longs à synchroniser et iront aussi dans le cloud et sur vos autres appareils.
+Les fichiers extraits sont aussi marqués comme téléchargés d’Internet (Windows vérifiera avant de les ouvrir)
+Extraction impossible
+Compression impossible (aucun fichier laissé)
+Compression impossible
+Un fichier temporaire est peut-être resté. Il sera supprimé quand le lecteur sera reconnecté.
+{a0} {a0|fichier|fichiers} · {a1} → {a2} ({a3}%)
+🔗 {a0} {a0|lien|liens} ignorés sans les suivre
+⚠ Créée sans {a0} {a0|fichier|fichiers} {a0|impossible|impossibles} à ouvrir
+🛠 {a0} {a0|dossier|dossiers} de développement {a0|exclu|exclus} : {a1}
+📋 Reçu d’archive créé : {a0}
+Impossible de créer le reçu d’archive : {a0}
+🔒 Protégé avec l’ancien type de mot de passe. S’ouvre aussi dans l’Explorateur Windows, mais c’est bien plus faible qu’AES-256
+🔒 Chiffré en AES-256. Un mot de passe oublié ne peut pas être récupéré
+Pas besoin de découper : un seul fichier a été créé.
+Fractionné en {a0} {a0|partie|parties}. Cela fait {a0} {a0|e-mail|e-mails}.
+Fractionné en {a0} {a0|partie|parties}.
+✂ Découpé en {a0} {a0|partie|parties} (.z01, .z02 … puis .zip). Rangez-les dans un même dossier et ouvrez-en une
+✂ Découpé en {a0} {a0|partie|parties} (suffixes .001, .002 …). Ouvrir la première suffit
+Certains noms ({a0}) ne tiennent pas dans l’ancien encodage coréen (CP949) et sont en UTF-8. Ils peuvent s’afficher mal dans le dossier compressé de Windows
+Zstd peut ne pas s’ouvrir avec l’extracteur de Windows. Pour une ouverture partout, compressez en « Deflate (s’ouvre partout) »
+{a0} {a0|fichier|fichiers} déjà {a0|compressé|compressés}, comme photos et vidéos, {a0|stocké|stockés} sans compression.
+Beaucoup de petits fichiers : ils ont été regroupés pour obtenir une archive plus petite
+Découpé en plusieurs blocs pour que plusieurs cœurs compressent rapidement
+Compressé ! 🎉
+✅ Vérification réussie : les {a0} {a0|fichier|fichiers} ont été entièrement extraits pour test
+Compressé, mais la vérification a trouvé un problème
+⚠ Échec de la vérification : {a0}
+Le fichier a été conservé. Ne vous y fiez pas et recompressez. Il peut s’agir d’un problème de disque ou de mémoire.
+La vérification a été arrêtée. L’archive elle-même a été entièrement créée.
+🗑 Retirer les infos de l’archive
+✔ Dates : seule la modification ; ni accès, ni création, ni fuseau.
+✔ Dates : les fichiers ajoutés n’ont que la date de modification.
+✔ {a0} {a0|fichier|fichiers} {a0|annexe|annexes} {a0|exclu|exclus} (Thumbs.db, desktop.ini, temporaires ~$…)
+✔ Commentaire d’origine de l’archive supprimé
+✔ Lieu (GPS) retiré de {a0} {a0|photo|photos} (originaux inchangés)
+{a0} au format HEIC, WebP, RAW…
+{a0} de plus de 64 Mo
+{a0} {a0|impossible|impossibles} à modifier sans risque
+⚠ Lieu non retiré de {a0} {a0|photo|photos} — {a0|ajoutée|ajoutées} {a0|telle|telles} {a0|quelle|quelles} ({a1})
+⚠ {a0} {a0|photo|photos} avec lieu {a0|ajoutée|ajoutées} {a0|telle|telles} {a0|quelle|quelles} (retrait du lieu non choisi)
+Impossible de vérifier la position de {a0} {a0|photo|photos}
+fichiers annexes
+dates
+commentaires
+lieu des photos
+Non choisi, laissé tel quel : {a0}
+Les infos à l’intérieur des fichiers (auteurs de documents, position des vidéos, etc.) ne sont pas retirées. {a0} {a0|document|documents}, PDF, vidéos, etc. n’ont pas été vérifiés
+Les autres infos dans les fichiers (auteurs de documents, lieu des vidéos) ne sont pas retirées.
+Vérification avec le reçu d’archive…
+Avec quel fichier comparer ?
+L’archive est introuvable à côté du reçu d’archive. Si elle a été renommée ou déplacée, choisissez-la vous-même.
+Il y a {a0} {a0|partie|parties}. Choisissez les {a0} en une fois (comparées dans l’ordre des noms).
+Choisir un fichier…
+Le nombre de fichiers choisis ne correspond pas au nombre de parties
+Il faut choisir les {a0} {a0|partie|parties} pour comparer ({a1} {a1|choisi|choisis})
+L’archive voisine est identique à celle du moment du reçu d’archive
+La tâche est terminée
+Durée : {a0} s
+La clé USB semble avoir été retirée. Rebranchez-la et réessayez.
+Le lecteur source (USB) semble avoir été retiré. Rebranchez-le et réessayez.
+Le lecteur de destination (USB) semble avoir été retiré. Rebranchez-le et réessayez.
+Impossible de lire ou d’écrire un fichier. Réessayez ; si cela continue, envoyez le journal depuis ℹ À propos → dossier de diagnostic
+Impossible de lire ou d’écrire un fichier. Un journal de diagnostic a été enregistré (ℹ À propos → Ouvrir le dossier de diagnostic).
+Un diagnostic a été enregistré pour trouver la cause (ℹ À propos → Ouvrir le dossier de diagnostic). Sans noms de fichiers
+Il n’y a peut-être pas assez d’espace libre à l’emplacement d’enregistrement
+Taille d’origine : {a0} · Espace libre : {a1}
+La compression réduit généralement la taille, mais si l’espace manque, elle s’arrête et supprime le fichier inachevé.
+Compresser quand même
+Ce lecteur ne peut contenir que des fichiers de 4 Go maximum
+C’est un lecteur FAT32, comme sur les clés USB. En le découpant en morceaux de 4 Go, il tiendra.
+Découper en morceaux de 4 Go
+Il sera découpé en {a0} {a0|morceau|morceaux} au maximum ({a0} {a0|e-mail|e-mails}). Le nombre réel s’affiche à la fin.
+Il sera découpé en morceaux de {a0} Mo. Le nombre réel s’affiche à la fin.
+Il ne tiendra peut-être pas dans un seul e-mail (parties de {a0} Mo)
+Découper
+Que voulez-vous faire ?
+📦 Compresser
+Choisissez des fichiers et regroupez-les dans une archive
+📂 Extraire
+Choisissez une archive et extrayez-la à côté de l’original
+Pour compresser un dossier, cliquez ici
+Vous pouvez aussi glisser-déposer ici
+Pour les archives, on vous demande s’il faut extraire ou compresser ; les autres fichiers et dossiers sont compressés
+Le résultat est enregistré à côté de l’original. L’original reste intact.
+Passer au mode normal
+Choisir les fichiers à compresser
+Choisir le dossier à compresser
+Choisir les archives à extraire
+Toutes les archives
+Tous les fichiers
+Que voulez-vous faire ?
+{a0} {a0|archive|archives}
+L’extraction place les fichiers proprement à côté de l’original. L’original reste intact.
+Tout extraire
+Créer une nouvelle archive
+Compresser
+{name} et {a0} {a0|autre|autres}
+À côté de l’original
+Bureau (impossible d’enregistrer à côté de l’original)
+Emplacement d’enregistrement : {a0}
+Quel format ?
+ZIP (s’ouvre sur n’importe quel PC)
+7Z (plus petit)
+Windows 11 récent peut ouvrir un 7Z sans mot de passe dans l’Explorateur. Un Windows plus ancien ou un 7Z protégé par mot de passe nécessite un archiveur. En cas de doute, choisissez ZIP.
+Je vais l’envoyer par e-mail
+S’il ne tient pas dans un e-mail, je vous demanderai s’il faut le découper.
+Veuillez vérifier
+Rien n’a été compressé
+Extrait proprement à côté de l’archive (pas de dossier en double ; si le nom existe, (2) est ajouté)
+Extraire maintenant
+Ouvrir pour voir
+Calcul en cours…
+Encore environ {a0} s
+Encore environ {a0} min
+Encore environ {a0} h
+📮 Envoyer par e-mail
+📦 Gagner de la place
+⚡ Rapide
+💾 Pour clé USB
+Un ZIP Deflate en parties de {a0} Mo, infos de l’archive nettoyées.\nUne partie = un e-mail.\nPour les parties, le destinataire a besoin d’un logiciel d’archives
+Crée un 7Z en compression maximale. Les photos, vidéos et archives sont déjà compressées : la taille peut rester presque la même
+7Z en compression maximale le rend tout petit. Plus long
+Faire un ZIP rapidement, c’est bientôt fini. Un peu plus grand
+Un ZIP lisible partout ; au-delà de 4 Go il est découpé en parties de 4 Go pour tenir sur une clé USB FAT32
+Beaucoup de fichiers déjà compressés : cette fois, la taille baissera peu
+Rapide et réduit bien la taille
+Avec Zstd, l’extracteur intégré de Windows risque de ne pas l’ouvrir
+Un ZIP découpé ne s’ouvre pas avec l’extraction intégrée de Windows. Le destinataire a besoin d’un logiciel d’archives
+Un ZIP protégé par AES-256 ne s’ouvre pas avec l’extraction intégrée de Windows. Le destinataire a besoin d’un logiciel d’archives
+Chiffre le contenu par un mot de passe AES-256
+S’ouvre sur n’importe quel PC
+Peut être protégé par un mot de passe AES-256
+Un peu plus grand que 7Z
+Les noms de fichiers restent visibles même avec un mot de passe
+Réduit généralement beaucoup la taille
+Un mot de passe AES-256 peut masquer jusqu’aux noms de fichiers
+Le PC du destinataire doit avoir un programme qui ouvre le 7Z
+Plus long à créer
+Courant sous Linux et Mac, conserve les permissions
+Pas de mot de passe possible
+Peut dérouter ceux qui n’utilisent que Windows
+Beaucoup de fichiers déjà compressés (photos, vidéos, archives) : la taille baissera peu. Je conseille « ⚡ Rapide » pour gagner du temps
+Assez petit pour un seul e-mail. Vous pouvez envoyer le ZIP tel quel
+Pour l’envoyer, « 📮 Envoyer par e-mail » ; pour le garder, « 📦 Gagner de la place »
+Estimation de la taille. La suggestion peut changer dans un instant
+Plus de 4 Go. Pour une clé USB FAT32, appuyez sur « 💾 Pour clé USB »
+Masquer
+Conseils de Hamsooni 💡
+Masquer le panneau 💡
+Format choisi : {a0}
+Choisir selon l’usage
+Vous pouvez modifier les valeurs à gauche à tout moment. Les contrôles de sécurité restent les mêmes
+{n} {n|extension|extensions} s’ouvrent désormais avec Hamsooni Zip
+Associations de fichiers activées
+Windows ouvre déjà {n} {n|format|formats}. Vous pouvez choisir Hamsooni Zip dans Paramètres › Applications par défaut
+La langue, les associations, le menu contextuel et vos fichiers ne changent pas
+La langue, les associations et le menu contextuel ne changent pas
+Vos fichiers, associations et menu contextuel restent. Au prochain lancement, tout recommence comme la première fois
+Associations · clic droit
+Installez d’abord avec « Tout installer »
+La compression planifiée ne peut être activée qu’après l’installation avec « Tout installer »
+La compression planifiée est utilisable après l’installation avec « Tout installer » (ℹ À propos)
+Cette copie s’exécute sans être installée : impossible de créer de nouvelles planifications. Installez-la d’abord avec « Tout installer »
+Les planifications fonctionnent parce que le Planificateur de tâches lance ce programme à l’heure prévue.\nSi un exe non installé est déplacé ou supprimé, elles s’arrêtent sans prévenir ; il faut donc une copie installée pour en créer.\nCliquez sur « Tout installer » (ou sur l’installation du programme dans l’installation personnalisée) dans la fenêtre « ℹ À propos ».\nLes planifications existantes restent consultables et supprimables
+Associations et installation
+Revoir le guide de démarrage
+Options d’installation et d’association (fenêtre À propos)
+Ouvrir ces formats avec Hamsooni Zip
+Les formats que Windows ouvre déjà peuvent être choisis dans Paramètres › Applications par défaut
+Reprendre les associations d’un autre archiveur
+Aucun format n’est associé à d’autres programmes
+{n} {n|groupe|groupes} {n|sélectionné|sélectionnés}
+⚠ Mode portable : déplacer l’exe casse les associations
+Impossible de modifier les associations de fichiers
+Options d’installation
+Les associations sont désactivées par défaut. Tout ce que vous activez s’annule avec la Suppression complète (sans droits administrateur).
+Installation complète
+Installation personnalisée
+Sans installation (portable)
+Active le menu contextuel, un raccourci sur le Bureau et l’installation (copie dans un dossier fixe + inscription comme application).
+Tout installer
+Choisissez seulement le nécessaire.
+Menu contextuel de l’Explorateur
+Raccourci sur le Bureau
+Installation du programme (copie dans un dossier fixe + inscription comme application)
+Appliquer la sélection
+Utiliser seulement cet exécutable sans l’installer. Vous pouvez ajouter juste un raccourci ou un menu contextuel vers cet exe.
+L’exe portable ne peut pas être ajouté au nouveau menu de Windows 11 (premier niveau). Son menu apparaît sous « Afficher plus d’options ».
+Créer seulement un raccourci
+Activer seulement le menu contextuel
+Programme installé
+Programme non installé
+Pas de raccourci
+Raccourci présent
+Menu contextuel activé
+Menu contextuel désactivé
+Actuellement : {inst} · {sc} · {cx}
+Ajouter au nouveau menu de Windows 11 (premier niveau)
+Écraser la copie installée
+🗑 Suppression complète…
+Supprime raccourcis, démarrage, associations, menu contextuel et dossier temporaire, ainsi que la copie installée le cas échéant
+Autres options
+Ouvrir Hamsooni Zip à chaque démarrage de Windows
+⚠ Activé, la fenêtre s’ouvre à chaque connexion. Laissez-le désactivé en temps normal (rien ne reste en arrière-plan)
+Hamsooni Zip se trouve dans le dossier Téléchargements. Ce dossier se vide facilement, et l’entrée de démarrage risquerait de pointer vers rien. Installez-le avec « Tout installer » ou déplacez-le dans un autre dossier, puis activez l’option
+Hamsooni Zip se trouve dans un dossier temporaire. Windows ou un outil de nettoyage peut le vider, et l’entrée de démarrage risquerait de pointer vers rien. Installez-le avec « Tout installer » ou déplacez-le dans un autre dossier, puis activez l’option
+📎 Ouvrir les fichiers ZIP·7Z·RAR… avec Hamsooni Zip
+Désactivé par défaut. Ne modifie que les réglages de ce compte utilisateur (aucun droit administrateur requis).
+📎 {a0} {a0|format|formats} associés
+Ouvrir les applications par défaut
+Retirer les associations (restaurer)
+Pour ouvrir aussi les .zip avec Hamsooni Zip : choisissez Hamsooni Zip dans Applications par défaut, ou clic droit sur un fichier › Ouvrir avec › Choisir une autre application › Hamsooni Zip › « Toujours »
+Cette fenêtre reste ouverte. La copie installée s’ouvre via la recherche du menu Démarrer ou un raccourci
+Appliqué ! 🎉
+Je reste en portable
+Installation impossible
+Ce Hamsooni Zip ({a0}) est plus récent que celui installé ({a1}). Remplacer la copie installée par celle-ci ? Les réglages, associations de fichiers et menus restent inchangés.
+Ce Hamsooni Zip ({a0}) est plus ancien que celui installé ({a1}). La copie installée n’est pas modifiée.
+Mettre à jour
+Plus tard
+Revenir à l’ancienne version…
+Revenir à l’ancienne version ?
+Le Hamsooni Zip installé ({a0}) sera remplacé par cette ancienne version ({a1}). Les fonctions propres à la nouvelle version disparaîtront. Réglages et associations conservés.
+Revenir à l’ancienne version
+Le Hamsooni Zip installé est maintenant {a0}. Réglages, associations et menus inchangés.
+Mis à jour 🎉
+Mise à jour impossible
+La copie installée n’a pas changé.
+🗑 Suppression complète
+Nettoyé
+Supprime toutes les traces laissées par Hamsooni Zip :
+• Raccourcis du Bureau/menu Démarrer
+• Entrée de démarrage
+• Associations de fichiers (retour aux programmes d’origine)
+• Entrées du menu contextuel de l’Explorateur
+• Inscription en application installée/par défaut et copie installée (le cas échéant)
+• Dossier temporaire et rapports de plantage (%LOCALAPPDATA%\\HamsooniZip, ou à côté de l’exe en mode portable)
+Supprimer aussi le programme (exe)
+Effacer aussi les réglages et réglages précédents conservés
+Dossier des réglages : {a0}
+Les fichiers compressés ou extraits ne sont pas touchés
+Tout supprimer
+Le nouveau menu de Windows 11 (premier niveau) peut être indisponible sur ce PC. Pour l’instant, le menu est sous « Afficher plus d’options ».
+Ajouter aussi au nouveau menu de Windows 11 (premier niveau)
+S’affiche tout de suite, sans « Afficher plus d’options ». Version installée seulement ; le désactiver retire tout proprement.
+Ouvrir une archive
+Glissez une archive ici
+Ouvre ZIP · 7Z · RAR · TAR · ISO(UDF) · CAB · LZH · ARJ · WIM · DMG · RPM · DEB … et compresse les fichiers ou dossiers déposés
+Dossier parent
+Archives
+— {a1} {a1|résultat|résultats} pour '{a0}'
+Chercher avec un mot de passe de document…
+Type
+Dossier de fichiers
+Fichier {a0}
+Modifié le
+Taille
+Nom
+Impossible de lire ce dossier : {a0}
+🖥 Ce PC
+Actualiser
+Lecteurs
+Vide
+Relâchez pour extraire dans '{l}'
+Déposez-le sur un dossier
+📦 Compresser la sélection ({a0})
+Mettre les fichiers et dossiers sélectionnés dans une nouvelle archive
+🔍 Vérifier ({a0})
+Vérifie une à une si les archives choisies sont endommagées (rien n’est extrait)
+Trop d’éléments ; seule une partie est affichée
+📦 {a0} {a0|élément|éléments}
+📎 {a0} {a0|élément|éléments}
+Compression planifiée
+Emplacements favoris
+Enregistrer/charger les paramètres
+Changer de mode
+🔒 Bloqué par le verrouillage
+{a0} est verrouillé. Déverrouillez avec le mot de passe dans Paramètres › Verrouillage
+Le verrou des paramètres a été supprimé
+Le verrou des paramètres est illisible
+Des paramètres verrouillés ont été modifiés hors de Hamsooni Zip
+Paramètres verrouillés non fiables : ils ont été supprimés
+Compressions planifiées ({a0} tâches) et emplacements favoris supprimés, verrou retiré. Recréez-les si besoin
+🔒 Verrouillage
+Empêche de modifier les paramètres choisis sans mot de passe. Sert à éviter les changements accidentels par d’autres
+Tout
+Pas de verrou
+Verrouiller…
+Verrou illisible. Seule la réinitialisation des paramètres le retire
+🔓 Déverrouillé jusqu’à la fermeture ({a0})
+Reverrouiller
+🔒 Verrouillé ({a0})
+Changer mot de passe · portée…
+Retirer le verrou…
+🔒 Verrouillé
+Verrouiller les paramètres
+Déverrouiller
+Changer mot de passe · portée
+Retirer le verrou
+Mot de passe actuel
+Que verrouiller ?
+Tout verrouiller
+Choisir
+Nouveau mot de passe (deux fois)
+Mot de passe (deux fois)
+Les mots de passe ne correspondent pas
+⚠ Un mot de passe oublié est irrécupérable. Seule une réinitialisation ou réinstallation retire le verrou, et supprime aussi compressions planifiées et emplacements favoris
+Sans verrou, tout le monde peut changer tous les paramètres
+Verrouiller
+Déverrouiller
+Retirer le verrou
+Trop d’essais. Réessayez dans {a0} s
+Mauvais mot de passe. Réessayez dans {a0} s
+Mauvais mot de passe
+Choisissez au moins un élément
+Saisissez un mot de passe
+Le mot de passe doit comporter au moins 4 caractères
+Impossible de créer le verrou (mémoire insuffisante)
+Impossible d’enregistrer le verrou : {a0}
+📂 Ouvrir
+Compresser des fichiers…
+Compresser un dossier…
+📤 Extraire
+Extraire vers…
+Fusionner et extraire…
+Extraire la sélection
+Extraire plusieurs archives dans un dossier…
+Informations sur l’archive…
+Copier la liste des noms
+🔍 Ouvrir
+Ouvrir avec
+Ouvrir dans l’appli musique
+Quitter
+➕ Ajouter des fichiers
+📁 Ajouter un dossier
+➖ Supprimer la sélection
+✏ Renommer
+🔢 Aligner les numéros…
+Tout sélectionner
+🔍 Rechercher
+👁 Aperçu
+☀ Clair
+🌙 Sombre
+Recharger
+Mode texte
+Mode icônes
+✔ Tester
+🛡 Analyse antimalware
+⇄ Comparer…
+🔁 Convertir…
+🛠 Exe auto-extractible
+🔧 Réparer le ZIP…
+Chercher dans les archives…
+⚙ Paramètres
+ ? Aide
+ℹ À propos
+Extraction automatique dans un dossier : dans un nouveau dossier s’il y a plusieurs éléments en tête, sur place s’il n’y en a qu’un
+Extrait dans un dossier existant en fusionnant. Demande pour chaque fichier du même nom
+Extraire seulement la sélection dans le dossier affiché à gauche (glisser-déposer aussi)
+Affiche le nombre de fichiers, les tailles et le commentaire de l’archive ouverte
+Copie les noms des éléments choisis (tous si aucun), un par ligne
+Choisissez plusieurs archives et extrayez-les toutes dans un dossier. Les fichiers de même nom ne sont pas écrasés par défaut ; (2) est ajouté
+Afficher/masquer le volet « Ce PC » (masqué automatiquement si la fenêtre est étroite)
+Affiche à droite l’image, le texte, la vidéo ou le document sélectionné (Espace).\nLes images, le texte et le texte des documents sont extraits en mémoire uniquement ; une vidéo est extraite un instant juste pour créer une scène
+Ajouter des fichiers au dossier affiché (le glisser-déposer marche aussi)
+Ajouter un dossier entier
+Retirer les éléments sélectionnés de l’archive (avec confirmation)
+Renomme l’élément choisi dans l’archive. Le contenu n’est pas recompressé
+Complète avec des zéros le premier nombre de chaque nom choisi pour qu’ils aient la même largeur (1, 2, 10 → 01, 02, 10). Montre le résultat avant de changer quoi que ce soit
+Extraire dans un emplacement temporaire et ouvrir avec le programme par défaut (supprimé à la fermeture). Le double-clic fait pareil
+Ouvre les fichiers sélectionnés avec le programme choisi. Cela ne change pas les applications par défaut de Windows.
+Ouvre la musique sélectionnée dans l’application musique de ce PC. Cela ne change pas les applications par défaut de Windows.
+Vérifier toute l’archive sans rien extraire
+Calcule et affiche le SHA-256 de cette archive (par partie). Pour vérifier qu’un fichier reçu n’a pas été modifié.
+Montre chaque fichier de l’archive à l’antivirus installé sur ce PC. Rien n’est extrait ; lecture en mémoire uniquement
+Analyse uniquement les éléments choisis avec l’antivirus installé. Rien n’est extrait ; en mémoire uniquement
+Comparer avec une autre archive et voir les différences (rien n’est extrait)
+Enregistrer comme nouveau fichier dans un autre format : ZIP · 7Z · TAR.GZ · TAR.XZ · TAR.ZST (l’original reste intact)
+Transformer ce ZIP en un seul exe qui s’extrait sans logiciel
+Convertir en ZIP puis créer un exe auto-extractible
+Crée un nouveau « (réparé).zip » avec seulement les fichiers récupérables d’un ZIP endommagé. L’original n’est pas modifié.
+Trouve les archives accumulées et vous dit ce qu’elles contiennent.
+Choisir la destination
+Choisir le dossier de fusion
+Choisir les archives à extraire dans un dossier
+Choisir les fichiers à ajouter
+Choisir le dossier à ajouter
+Choisir une autre archive à comparer
+Choisir le ZIP à réparer
+Extraire ici
+Barre d’outils
+Encodage des noms
+Si les noms sont illisibles, choisissez la langue du pays où l’archive a été créée
+Fichier
+Édition
+Affichage
+Outils
+Aide
+Rechercher dans le contenu
+Recherche aussi dans le texte des documents, pas seulement dans les noms. Les documents protégés par mot de passe et les trop volumineux sont ignorés.
+Style de la barre d’outils
+Les boutons affichent leur nom en texte
+Petits boutons illustrés uniquement. Survolez-en un pour voir son nom
+Vous pouvez changer cela à tout moment dans les Paramètres
+Un fichier du même nom existe
+Ce dossier contient déjà un fichier de ce nom. Que faire ?
+Faire de même pour les {a0} {a0|restant|restants}
+Garder les deux
+Ajoute (2) à la fin du nom du nouveau fichier
+Laisse le fichier existant tel quel et n’extrait pas le nouveau
+Remplacer
+Place le fichier existant dans la Corbeille et met le nouveau à sa place
+Annuler
+Rien n’a été extrait (aucun fichier n’a été modifié)
+Le programme semble avoir été déplacé
+Le Hamsooni Zip enregistré dans Windows pointe vers un ancien emplacement. Si vous le laissez, un double-clic sur une archive risque de ne rien ouvrir
+Ancien emplacement : {a0}
+Emplacement actuel : {a0}
+Associations de fichiers
+Entrée de démarrage
+La copie installée a disparu (la compression planifiée peut aussi être à l’arrêt)
+« Corriger vers cet emplacement » le réinstalle (comme « Tout installer »)
+Rien de nouveau n’est activé. Seul ce que vous aviez activé est réécrit avec l’emplacement actuel
+Corriger vers cet emplacement
+Emplacement corrigé ✅
+Impossible de corriger l’emplacement
+Certains éléments que vous aviez activés sont désactivés
+Certains éléments enregistrés dans Windows sont désactivés. Cela peut arriver après une mise à jour.
+Si vous avez choisi une autre application par défaut, cela reste. Les réactiver ne change pas l’application par défaut.
+Menu du clic droit
+Nouveau menu Windows 11
+{a0} associations de fichiers
+Réactiver
+Les éléments ont été réactivés
+Impossible de les réactiver
+Ouvre la page officielle des versions sur GitHub dans votre navigateur. Hamsooni Zip ne se connecte pas à Internet
+Allons-y
+Plus tard
+Ne pas demander pendant 6 mois
+Je vous le rappellerai encore une fois dans 6 mois. Avec une version plus récente, le compte repart de sa date
+Il y a déjà {a0} fenêtres d’aperçu, le maximum. Veuillez en fermer une.
+Extraction temporaire…
+Impossible d’ouvrir : ce n’est pas un fichier
+Aucun programme n’a été trouvé pour prévisualiser ce document. Veuillez utiliser Ouvrir avec.
+L’aperçu texte de ce format de document sera pris en charge dans une version ultérieure
+Ce type n’a pas d’aperçu. Seuls les images (jpg, png, gif, bmp, webp) et les textes (txt, md, log, csv, json, ini…) sont affichés. Les programmes ne sont pas ouverts.
+Aperçu
+Fermer l’aperçu
+Fermer l’aperçu (Espace)
+Détacher
+Une fois détaché, l’aperçu suit de nouveau l’élément choisi
+Épingler
+Garde cet aperçu même si vous choisissez un autre élément
+Extraction en mémoire…
+Taille d’origine {a0} × {a1}
+Seul le texte est affiché. La mise en page peut être différente.
+début seulement
+Encodage : {a0}
+Aperçu dans une fenêtre séparée
+Le fichier est volumineux ({a0}), une scène n’a donc pas été créée tout de suite (par défaut 500 Mo, maximum 4 Go). Seul ce fichier est extrait un instant, une scène Windows est créée, puis le fichier est supprimé
+Le fichier est volumineux ({a0}), il n’a donc pas été extrait tout de suite (plus de 64 Mo). Extraction en mémoire uniquement.
+Afficher quand même
+{a0} — trop volumineux pour l’aperçu. Extrayez-le pour le voir.
+Ce fichier est protégé par mot de passe. Saisissez-le pour l’afficher, extrait en mémoire uniquement (non enregistré).
+Mot de passe incorrect
+Afficher
+Ce document est protégé par un mot de passe. Saisissez-le pour afficher le texte, ouvert en mémoire seulement (rien n’est enregistré)
+C’est le mot de passe du document lui-même (distinct de celui de l’archive).\nIl ne sert que pour cet affichage du texte et est effacé de la mémoire ensuite.\nIl n’est pas enregistré ni journalisé, et le contenu déverrouillé reste en mémoire sans fichier temporaire.\nIl sera redemandé après la fermeture de l’aperçu ou le choix d’un autre fichier
+Ce type ne peut pas être prévisualisé. Seules les images (jpg, png, gif, bmp, webp), le texte (txt, md, log, csv, json, ini, …), les scènes vidéo et le texte des documents (docx, xlsx, pptx, hwpx, HWP 5.0) sont affichés. Les fichiers programmes ne sont pas ouverts
+C’est un dossier. Sélectionnez un fichier pour l’afficher.
+{a0} {a0|élément|éléments} {a0|sélectionné|sélectionnés}. Sélectionnez un seul fichier pour l’aperçu.
+Sélectionnez un fichier pour afficher ici une image, du texte, une scène vidéo ou le texte d’un document
+L’aperçu des documents est désactivé par défaut en mode détaillé. Activez-le dans les Paramètres pour l’afficher dans une fenêtre et un processus séparés.
+Ce document est affiché dans une fenêtre séparée avec un programme d’aperçu déjà installé. Fermer la fenêtre supprime le fichier temporaire et ferme aussi la fenêtre d’aperçu.
+Aperçu impossible : {a0}
+Les scènes vidéo ne peuvent être créées que sous Windows
+Liste des noms copiée
+{a0} lignes. Vous pouvez les coller où vous voulez
+Informations sur l’archive
+Emplacement
+Contenu
+{a0} fichiers · {a1} dossiers
+Taille une fois extrait
+Taille de l’archive
+{a0} fichiers verrouillés par mot de passe
+Hors {a0} fichiers de taille inconnue
+Aucun commentaire
+Aucun numéro à aligner
+Les noms choisis ont déjà la même largeur de numéro ou ne contiennent pas de numéro. Rien n’a été renommé
+Seul le nom dans l’archive change. Le contenu reste identique
+Ce nom ne peut pas être utilisé. Il est vide ou contient \\ / : * ? " < > |
+Ce nom existe déjà
+Renommer
+🔢 Aligner les numéros
+Aligne le premier numéro de chaque nom ({a0}). Voici le résultat :
+… et {a0} de plus
+Résultats de la vérification
+Résultat de l’extraction
+Afficher :
+Rien à afficher
+État
+Raison
+Copie les lignes affichées (état, nom, raison)
+Exécutable
+Script
+Raccourci
+Double extension
+Longue suite d’espaces
+Caractère invisible
+Nom qui ressemble à un crack ou un keygen
+{a0} {a0|exécutable|exécutables}
+{a0} {a0|script|scripts}
+{a0} {a0|raccourci|raccourcis}
+⚠ Contient des fichiers qui s’exécutent à l’ouverture : {a0}
+⚠ {a0} {a0|nom|noms} à double extension — peut-être un programme déguisé en document (ex. rapport.pdf.exe)
+⚠ {a0} {a0|fichier|fichiers} avec une longue suite d’espaces dans le nom — la vraie extension peut être cachée
+⚠ {a0} {a0|élément|éléments} avec des caractères invisibles ou d’inversion du sens dans le nom — le nom affiché diffère du vrai
+⚠ Le nom évoque un crack, un keygen ou une activation de licence. Ce genre de fichier cache souvent un programme nuisible. Soyez prudent.
+⚠ Une autre archive est collée devant ce ZIP. La liste n’affiche que le ZIP de la fin
+Ce fichier est composé de deux ZIP mis bout à bout. Chaque programme n’en affiche qu’un, celui de devant ou celui de derrière. La partie de devant n’est pas dans la liste et n’est pas extraite. Vérifiez que le fichier vient d’une source fiable
+⚠ Après avoir déverrouillé avec le mot de passe, d’autres fichiers à surveiller sont apparus. Vérifiez encore avant d’extraire.
+Ne les ouvrez pas s’ils ne viennent pas d’une source fiable. L’extraction reste possible.
+Détails…
+Fichiers à surveiller
+D’après les noms seulement
+D’après les noms seulement ; le contenu n’est pas lu. Les caractères invisibles apparaissent comme [U+202E] et les longues suites d’espaces comme [U+0020×6].
+Une partie de cette archive est endommagée
+Le téléchargement a peut-être été interrompu, ou le support de stockage a eu un problème.
+L’original reste intact. Appuyez sur « Essayer de récupérer » pour extraire seulement les fichiers récupérables, sans toucher à l’original.
+Essayer de récupérer
+L’espace libre a été vérifié. S’il manque pendant l’extraction, tout s’arrête et est nettoyé.
+Extraire quand même
+N’extrayez que des fichiers de sources fiables. Si l’espace manque, tout s’arrête et est nettoyé.
+J’en accepte seulement autant que la mémoire de cet ordinateur peut gérer. Vous pouvez annuler à tout moment
+Certains fichiers sont endommagés
+Vous pouvez tout extraire sauf les fichiers endommagés. Les fichiers ignorés sont indiqués dans le résultat.
+Extraire sauf les fichiers abîmés
+L’original reste intact, la récupération commence
+L’original est resté intact
+Non extrait (aucun fichier laissé)
+Ouvrez d’abord une archive
+Ce fichier ne peut pas être remis dans l’archive. Utilisez « Enregistrer une copie ».
+✏ Un fichier a été modifié
+Un fichier ouvert depuis l’archive a été modifié. Que faire ?
+Remettre dans l’archive
+Enregistrer une copie
+Abandonner
+Enregistrer le fichier modifié
+Échec de l’enregistrement (le fichier modifié est toujours là)
+Emplacement d’enregistrement des fichiers réparés
+Une copie des fichiers modifiés a été enregistrée
+{a0} {a0|fichier|fichiers} {a0|modifié|modifiés} {a0|conservé|conservés} au lieu d’être {a0|supprimé|supprimés}
+Des fichiers modifiés après ouverture depuis une archive devaient être nettoyés sans confirmation : ils ont été déplacés ici au lieu d’être supprimés : {a0}
+Ce dossier peut être synchronisé avec OneDrive. Si les fichiers viennent d’une archive protégée par mot de passe, vérifiez-les puis supprimez-les.
+Impossible de trouver l’emplacement d’enregistrement
+Impossible d’écrire dans l’emplacement d’enregistrement
+Le dossier a disparu, ou un lecteur USB ou réseau est débranché.
+Le dossier a été supprimé ou déplacé. S’il est sur un lecteur USB ou réseau, celui-ci est peut-être déconnecté.
+Impossible de créer des fichiers dans ce dossier.
+Le dossier existe, mais on ne peut pas y créer de fichiers (pas d’autorisation ou lecture seule).
+Vérifié à nouveau, mais rien n’a changé
+Vérifier à nouveau
+Appuyez après avoir rebranché le lecteur
+Le recréer au même endroit
+Choisir un autre dossier…
+Même dossier que la source, juste cette fois
+Choisir l’emplacement d’enregistrement
+Emplacement d’enregistrement
+Demander à chaque fois
+Même dossier que la source
+⚠ Ce dossier est introuvable ou non accessible en écriture pour le moment. Corrigez avec « Changer d’emplacement… »
+Monter
+Descendre
+Changer d’emplacement…
+Retirer des favoris (le dossier n’est pas supprimé)
+Ce dossier est déjà dans les favoris
+La planification « {a0} » utilise ce dossier. Modifiez ou supprimez-la d’abord
+📁 Ajouter un dossier…
+Vous pouvez les modifier en mode détaillé.
+Avec un dossier favori, l’archive y est enregistrée directement, sans fenêtre d’enregistrement.\nSi le nom existe, « nom (2) » est utilisé.\nSi le dossier manque ou n’est pas accessible en écriture, on vous demande ; rien n’est enregistré ailleurs en cachette
+💾 Emplacement d’enregistrement
+Ce dossier est introuvable ou non accessible en écriture pour le moment
+Ailleurs…
+Choisir l’emplacement et le nom dans la fenêtre d’enregistrement
+📅 Calendrier des tâches
+Mois précédent
+{a1}/{a0}
+Mois suivant
+Lun
+Mar
+Mer
+Jeu
+Ven
+Sam
+Dim
+Prévu
+Prévue : {a0}
+Aucun enregistrement pour ce jour
+Les enregistrements sont seulement lus dans schedule-log.txt sur ce PC. Aucun nouveau fichier n’est créé
+Cliquez sur une date pour voir les enregistrements du jour
+Jusqu’à {a0} planifications
+Impossible de l’inscrire dans le Planificateur de tâches, elle est désactivée : {a0}
+Enregistré. Prochaine : {a0}
+Le nom était trop long, seule la première partie a été conservée
+L’horaire est proche d’une autre tâche planifiée, « {a0} » ({a1}). Si elles tournent ensemble, elles partagent le disque et peuvent ralentir. Mieux vaut laisser un peu plus d’intervalle
+Planification supprimée (tâche du Planificateur aussi ; archives créées conservées)
+Impossible de supprimer du Planificateur de tâches : {a0}
+Toutes les planifications supprimées ({a0} tâches)
+Certaines tâches n’ont pas pu être supprimées : {a0}
+Prévenir lorsque la sauvegarde planifiée est terminée ?
+En cas d’échec, vous êtes prévenu. Vous pourrez activer ou désactiver cela plus tard dans les réglages.
+Prévenez-moi
+Non, merci
+Une compression planifiée a échoué
+{a0} compressions planifiées ont échoué
+Lancée : {a0}
+Raison : {a0}
+▶ Réessayer maintenant
+Aucune archive précédente n’a été supprimée.
+Compris
+Voir les compressions planifiées…
+La même planification est déjà en cours, cette exécution est ignorée
+Aucune planification
+Activer
+Dernière
+Pas encore exécutée
+Prochaine : {a0}
+▶ Exécuter maintenant
+📅 Calendrier
+Modifier
+🗑 Supprimer
+Supprimer cette planification ? (Les archives créées ne sont pas supprimées)
+Supprimer
+Le journal reste sur ce PC (schedule-log.txt). Les mots de passe ne sont pas possibles dans les planifications.
+➕ Nouvelle planification…
+Vraiment tout supprimer
+Tout supprimer
+🔒 La compression planifiée est bloquée par le verrouillage. Déverrouillez dans Paramètres › Verrouillage
+Lancé. La ligne « Dernière » change à la fin (rouvrez la fenêtre pour actualiser)
+Compression planifiée : une simple aide
+Compris
+Compression planifiée manquée
+Heure manquée : {a0}
+Le PC était peut-être éteint ou en veille.
+Ignorer cette fois
+Impossible d’exécuter la compression planifiée
+Nouvelle planification
+Les planifications manquées PC éteint s’exécutent dès l’allumage (journal : « Exécuté en retard »).\nSinon, la question sera posée à la prochaine ouverture de Hamsooni Zip.
+Dossier source
+Ajouter un dossier source
+Ajouter un emplacement d’enregistrement
+Préfixe du nom
+Laissez vide pour utiliser le nom du dossier source
+Nom qui sera créé : {a0}
+Si vous changez le préfixe, les fichiers à l’ancien nom sortent du nettoyage de conservation. Ces fichiers restent ; c’est à vous de les supprimer.
+Chaque jour
+Chaque semaine
+Toutes les quelques heures
+Plusieurs fois par jour
+heures
+Heure
+Retirer cette heure
+Ajouter une heure
+Garder les
+dernières
+Supprime seulement les archives de cette planification
+Exécuter aussi sur batterie
+Réveiller le PC pour exécuter (peut ne pas marcher sur certains PC)
+{a0} : {a1} (jusqu’à {a2} dans ce mode)
+Nombre à garder
+Des valeurs définies en mode détaillé sont présentes. Elles ne peuvent pas être modifiées dans ce mode.
+Retirer ce dossier
+{a0} planification(s) ne correspondent pas au Planificateur de tâches. Elles risquent de ne pas s’exécuter à l’heure.
+Cela peut arriver si une mise à jour Windows ou un autre programme supprime ou modifie la tâche planifiée.\n« Enregistrer à nouveau » la remet avec les réglages actuels.
+Enregistrer à nouveau
+Le Planificateur de tâches n’est pas disponible pour le moment. Vos planifications restent dans la liste.
+Cela peut arriver si le service Windows « Planificateur de tâches » est arrêté ou bloqué. Quand le service est de nouveau actif, ouvrez cette fenêtre pour le corriger.
+{a0} planification(s) ont été enregistrées à nouveau
+Non corrigé : l’enregistrement dans le Planificateur de tâches a échoué : {a0}
+À vérifier avant l’envoi
+Il y a des points à vérifier avant l’envoi
+Cette vérification se fait uniquement sur ce PC. Elle ne se connecte pas à Internet et ne garde aucune trace. Elle ne regarde que les noms et tailles de fichiers et n’empêche pas l’envoi.
+Il contient des fichiers exécutables ou des scripts ({a0})
+Le service de messagerie du destinataire peut les bloquer ou les prendre pour un virus. Seule l’extension du nom est vérifiée (.exe .bat .ps1 .js .lnk .docm, etc.) ; le contenu n’est pas lu.
+Le dossier est volumineux : seule une partie a été vérifiée
+Aucun mot de passe n’est défini. Pendant l’envoi, d’autres personnes que le destinataire pourraient l’ouvrir.
+Vous pouvez définir un mot de passe avec « Mot de passe » dans la fenêtre d’options. Transmettez-le par un autre moyen que le courriel (téléphone, messagerie, etc.).
+La taille prévue est d’environ {a0}. C’est beaucoup pour un courriel : il peut être découpé en de nombreux messages ou dépasser la limite du destinataire.
+Vous êtes prévenu quand la taille prévue atteint {a0} ou plus. Le chiffre est estimé par une compression d’essai et peut différer de la taille réelle.
+Retour aux options
+Envoyer quand même
+Gérer les réglages
+Transfère seulement vos choix dans un fichier texte .hzset. Sans chemins, langue, mots de passe ni historique
+Exporter les réglages…
+Importer les réglages…
+Réinitialiser les réglages…
+Réglages précédents conservés : 1 ({a0})
+Réglages précédents conservés : aucun
+Effacer tous les réglages et données…
+Importer les réglages
+Réglages Hamsooni Zip
+Impossible d’importer les réglages (rien n’a été modifié)
+Impossible de lire le fichier
+Les réglages précédents ont été conservés
+Impossible de restaurer les réglages précédents
+Aucun réglage précédent conservé
+Les nouveaux réglages sont déjà appliqués
+Les réglages que vous aviez ont été conservés (restaurables)
+Réglages précédents restaurés
+Réinitialiser les réglages
+Tout est déjà par défaut
+Ces réglages reviennent à leur valeur par défaut
+Conserver les réglages précédents (restaurables plus tard)
+Réinitialiser
+Réglages réinitialisés
+{a0} {a0|réinitialisé|réinitialisés}
+Exporter les réglages
+Ce que contient ce fichier
+Les noms que vous avez saisis (favoris, noms de tâches planifiées, etc.) sont inclus. Vérifiez-les avant de partager
+Inclure les favoris d’emplacement (chemins de dossiers)
+Inclure {a0} compressions planifiées (désactivées à l’import)
+Ce qui n’est pas inclus
+Langue, chemins, fichiers récents, historique, mots de passe, installation et associations de ce PC
+C’est un fichier texte (.hzset) lisible avec le Bloc-notes
+Enregistrer dans un fichier…
+Réglages exportés
+Sur l’autre PC, ouvrez les réglages de Hamsooni Zip et choisissez « Importer les réglages… »
+Impossible d’exporter les réglages
+Fichier : {a0}
+Ce fichier vient d’une version plus récente ; seuls les réglages existants ici ont été repris
+Certaines valeurs sont trop lourdes pour ce PC ou réduisent la sécurité (lignes rouges)
+Aucun réglage ne change
+Réglages modifiés (actuel → importé)
+{a0} : valeur peu sûre. Cette version ne l’utilise pas
+Adapté à ce PC : {a0}
+Avec l’ajustement sûr
+{a0} {a0|élément|éléments} ignorés
+Non importés par sécurité ({a0}) : {a1}
+Méfiez-vous des fichiers de réglages venant d’inconnus
+Appliquer en ajustant sans risque
+Appliquer tel quel
+Appliquer
+{a0} {a0|modifié|modifiés}
+{a0} compressions planifiées ajoutées, désactivées. Vérifiez et activez-les dans Paramètres › Compression planifiée
+Verrouillage importé aussi. Déverrouillez avec le mot de passe du PC d’origine
+Réglages importés
+Effacer tous les réglages et données
+Efface ce que Hamsooni Zip a laissé sur ce PC :
+• Réglages (thème, langue, compression : tout)
+• Réglages précédents conservés
+• Rapports de plantage et dossiers temporaires restants
+Supprimé : {a0} tâches de compression planifiée
+Fermez puis rouvrez Hamsooni Zip pour repartir de zéro
+Tous les réglages et données ont été effacés
+Si vous le remettez sur clé USB, « USB 4 Go » donne bien moins de parties
+Avec 7Z, il peut y avoir moins de parties
+Des parties plus grandes en réduisent le nombre
+Archive fractionnée
+Cela peut faire jusqu’à {a0} {a0|partie|parties}. Hors photos et vidéos, c’est souvent moins.
+Chaque partie est un e-mail
+La langue et les fichiers compressés ou extraits restent tels quels
+La langue ne change pas
+Les fichiers compressés ou extraits restent tels quels. À la prochaine ouverture, l’application démarre comme la première fois.
+L’installation, les mises à jour et la désinstallation se font via le Microsoft Store et Paramètres Windows › Applications.
+Téléchargements
+Bureau
+Documents
+Ce dossier est utilisé par Windows ou des programmes installés : impossible d’y chercher
+Ce n’est pas une adresse de dossier réseau (ex. {a0} ou lecteur {a1})
+{a0} {a0|photo|photos}
+{a0} {a0|vidéo|vidéos}
+{a0} {a0|morceau|morceaux}
+{a0} {a0|document|documents}
+{a0} {a0|programme|programmes}
+{a0} {a0|fichier|fichiers} source
+{a0} {a0|autre|autres}
+{a1}–{a2}/{a0}
+{a0}–{a1}
++{a0} {a0|autre|autres}
+On dirait des photos d’appareil photo
+On dirait des captures d’écran
+On dirait un programme d’installation
+On dirait un projet de développement
+Protégé par mot de passe : contenu invisible
+Le fichier semble endommagé
+Uniquement dans le cloud (non téléchargé)
+Parties manquantes ({a1} sur {a0})
+Impossible de créer un résumé
+Archive vide
+Aujourd’hui
+il y a {a0} j
+il y a {a0} mois
+il y a {a0} {a0|an|ans}
+Où chercher
+🌐 Réseau
++ Ajouter un dossier
+Dossier réseau (ex. {a0})
++ Dossier réseau
+Les dossiers réseau peuvent être lents. Les emplacements déconnectés sont ignorés et comptés. Arrêt possible à tout moment.
+Seuls les noms et tailles sont lus, et seul ce que vous choisissez va dans la Corbeille. La liste n’est enregistrée nulle part.
+Vous pourrez chercher une fois la tâche en cours terminée
+Lancer la recherche
+Choisir un dossier où chercher
+{a0}/{a1} {a1|archive|archives} examinées
+{a0} {a0|archive|archives} examinées
+Dans {a0} {a0|archive|archives}
+Vérifiés {a0}/{a1}
+{a0} {a0|archive|archives} trouvées · analyse de {a1}
+0 archive
+{a0} {a0|archive|archives} · {a1}
+Trop de résultats. Ajoutez des mots (1 000 au plus affichés)
+{a0} {a0|archive|archives} non examinées à cause d’un mot de passe
+Les archives contenues dans d’autres archives n’ont pas été examinées
+{a0} {a0|fichier|fichiers} uniquement dans le cloud ignorés
+{a0} {a0|fichier|fichiers} illisibles ignorés
+Trop nombreuses : seules les 5 000 premières sont affichées
+Envoyés à la Corbeille : {a0} ({a1}) / Gardés car contenu différent : {a2} / Non envoyés : {a3}
+L’espace n’est libéré qu’en vidant la Corbeille. Pour annuler, restaurez depuis la Corbeille.
+{a0} {a1} · {a2}
+Afficher seulement ce format
+Trier
+Date
+Dossier extrait
+Doublons
+Photos
+Vidéos
+Plus d’un an
+Plus de 1 Go
+Chercher des noms dans les archives
+Effacer la recherche
+ex. : rapport 2024 · *.pdf
+Il y a un dossier extrait
+Il semble y avoir un dossier extrait
+⚠ Dossier de programme
+Cloud
+{a0} {a0|identique|identiques} · à garder
+Nom · Contenu
+Sélectionner : {a0}
+({a0} {a0|partie|parties})
+📋 reçu d’archive
+Analyse…
+Il semble y avoir un dossier extrait (à vérifier vous-même)
+{a0} {a0|identique|identiques}
+Sauvegarde planifiée ({a0})
+Un fichier est marqué si son nom correspond au modèle de nom d’un planning enregistré. Les noms ne sont comparés que pendant la recherche ; rien n’est enregistré ni surveillé en arrière-plan. Un autre fichier au nom semblable peut aussi être marqué.
+Vous pourrez envoyer à la corbeille une fois la tâche en cours terminée
+Sélection à la Corbeille ({a0})
+Comparer les deux choisies
+Montre ce qui diffère entre les deux archives
+Ranger les extraites · {a0} {a1}
+Ranger les doublons · {a0} sauf celui à conserver
+Sélectionne toutes les copies sauf la plus ancienne. Une confirmation sera demandée avant toute suppression.
+Chercher à nouveau
+Rechercher tout le serveur ?
+Rechercher tout le serveur peut être très long et charger le réseau. Mieux vaut choisir seulement les dossiers utiles.
+Vous pouvez arrêter à tout moment.
+Choisir des dossiers
+Rechercher quand même
+La suppression dans les dossiers NAS/serveur est bloquée. Modifiez ce réglage dans Paramètres pour l’utiliser.
+Rien n’a été supprimé.
+Ouvrir les paramètres
+Envoyer à la Corbeille ?
+⚠ Ces fichiers peuvent être utilisés par un programme
+Certaines archives choisies sont dans un dossier de programme ou en lecture seule/masquées. Si un programme les utilise, les supprimer peut le casser.
+⚠ Ces fichiers viennent d’une compression planifiée
+Parmi les fichiers choisis, certains viennent d’une compression planifiée. Les supprimer réduit les sauvegardes conservées pour ce planning. Vous pouvez les restaurer depuis la Corbeille.
+J’ai compris. Les envoyer quand même à la Corbeille
+Envoyer {a0} {a0|archive|archives} ({a1}) à la Corbeille ?
+Juste avant, chaque fichier du dossier extrait est à nouveau comparé. Si un seul diffère, l’archive est conservée.
+{a0} d’entre eux se trouvent sur un emplacement sans corbeille (USB ou réseau) ou uniquement dans le cloud : ils seront laissés tels quels
+{a0} d’entre eux sont dans un dossier réseau. Pas de corbeille là-bas : la suppression est définitive.
+Si la suppression définitive convient, saisissez le nombre de fichiers à supprimer ({a0})
+Seuls les fichiers identiques au dossier extrait sont supprimés. Les dossiers réseau n’ont pas de Corbeille : ce qui est supprimé est irrécupérable. Cela ne s’active que si vous saisissez vous-même le nombre
+Sinon, les fichiers des dossiers réseau restent tels quels
+Envoyer à la Corbeille
+Ils peuvent être ajoutés à l’archive ouverte (dans le dossier affiché)
+Ils peuvent être ajoutés à '{name}' ouvert (dans le dossier affiché)
+Réparation… {a0}
+{a0} {a0|élément|éléments} vérifiables sans mot de passe ont été entièrement décompressés et leurs sommes de contrôle vérifiées. Aucun nouveau fichier créé
+{a0} {a0|élément|éléments} protégés par mot de passe ne peuvent pas être vérifiés sans le mot de passe. Ils seront vérifiés à l’extraction
+Aucun problème trouvé
+Rien à réparer ✅
+Les {a0} {a0|élément|éléments} ont été entièrement décompressés et leurs sommes vérifiées. Aucun nouveau fichier n’a été créé.
+{a1} {a1|élément|éléments} sur {a0} {a0|récupéré|récupérés} dans un nouveau fichier. L’original n’a pas été modifié.
+{a0} {a0|élément|éléments} endommagés écartés (raisons dans la liste des résultats).
+{a0} {a0|élément|éléments} protégés par mot de passe ne peuvent pas être vérifiés sans lui ; ils ont été inclus tels quels (vérifiés à l’extraction).
+La liste en fin de fichier manquait ou était endommagée ; les éléments ont été retrouvés en parcourant le fichier depuis le début.
+Réparé 🔧
+Réparation arrêtée. Aucun nouveau fichier n’a été créé.
+Réparation impossible
+Cette archive ne peut pas être modifiée
+Ajout à l’archive…
+Retrait de l’archive…
+Renommage…
+➕ {a0} {a0|fichier|fichiers} · {a1} {a1|dossier|dossiers} ajoutés
+{a0} {a0|fichier|fichiers} du même nom remplacés
+🗑 {a0} {a0|élément|éléments} retirés
+✏ Éléments renommés : {a0}
+Nouvelle taille {a0} · L’archive est remplacée en une fois, conçue pour qu’en cas d’échec en cours de route l’original reste tel quel
+Archive mise à jour ✅
+Annulé (l’original est intact)
+Modification impossible (l’original est intact)
+🗑 Supprimer ?
+Retirer {a0} {a0|élément|éléments} {a0|sélectionné|sélectionnés} de l’archive.
+Choisir un dossier retire aussi tout son contenu. Impossible d’annuler.
+{a0} {a0|élément|éléments} déposés
+Ajouter à l’archive ouverte
+Vous avez déposé {a0} {a0|archive|archives} et {a1} {a1|autre|autres} {a1|élément|éléments}
+Vous pouvez extraire seulement les archives, ou tout regrouper dans une nouvelle archive
+Les programmes et scripts ne sont pas ouverts directement
+'{name}' pourrait s’exécuter à l’ouverture. Extrayez-le avec « Extraire la sélection », vérifiez qu’il est fiable, puis lancez-le vous-même
+'{name}' ouvert
+C’est une copie temporaire. Si vous la modifiez et l’enregistrez, on vous demandera à la fermeture ou à l’ouverture d’une autre archive s’il faut la remettre dans l’archive.
+Ouverture impossible
+Les programmes ou scripts de la sélection ont été ignorés
+Aucune application musique n’a été trouvée sur ce PC
+Veuillez plutôt utiliser Ouvrir avec
+Ouvert avec le programme choisi
+Programme introuvable
+Utiliser ce programme pour ce type la prochaine fois
+Dernier programme utilisé
+Parcourir les programmes…
+Choisir dans Windows
+Impossible d’ouvrir la boîte de dialogue Ouvrir avec
+Test en cours…
+{a0} {a0|fichier|fichiers} · {a1} {a1|dossier|dossiers} · {a2} entièrement décodés et vérifiés (rien n’a été écrit sur le disque)
+🔗 {a0} {a0|lien|liens} exclus du test
+⚠ Protégé par un ancien chiffrement faible (ZipCrypto)
+Aucun problème ✅
+Problèmes détectés
+Conversion du format…
+Utilisez « Extraire la sélection » pour confirmer et extraire.
+Impossible de faire glisser
+Glissé hors de l’archive 🎉
+Copié à l’endroit du dépôt. Mêmes contrôles de sécurité qu’une extraction normale ; les fichiers temporaires sont supprimés à la fermeture de l’archive
+Impossible de commencer le glisser
+Le glisser-déposer de Windows est indisponible. Utilisez « Extraire la sélection »
+Endommagé, illisible
+L’analyse antivirus (AMSI) n’est pas disponible sur ce PC. L’antivirus est désactivé ou ne prend pas en charge AMSI
+'{a0}' n’a pas la taille indiquée dans l’archive (endommagé ou tronqué)
+La partie '{a0}' de cette archive découpée est manquante. Mettez toutes les parties (.z01, .z02 … .zip) dans le même dossier et ouvre le dernier fichier .zip
+{a0} est protégé par un chiffrement spécial non pris en charge ({a1}) et ne peut pas être extrait. Ouvrez-le avec le programme qui l’a créé
+certificat
+Ce 7Z contient des liens ou des noms que Windows ne peut pas utiliser tels quels : le modifier changerait d’autres éléments. L’original est resté intact (utilisez Outils › « Convertir… »)
+Ignoré : utilisé par un autre programme (verrouillé)
+L’emplacement d’enregistrement ({a0}) a été retiré. Rebranchez-le et appuyez sur « Réessayer maintenant ».
+Restauré ↩
+L’archive est revenue à son état d’avant la modification
+Impossible de restaurer
+L’archive a été modifiée. Annulation possible encore {a0} s
+Le fichier d’origine est conservé brièvement sur le même lecteur par un lien physique, rien n’est copié.\nUne fois le délai écoulé, ou à la fermeture de l’application, il part dans la Corbeille.\nSur les lecteurs sans liens physiques (FAT, réseau, etc.), l’annulation est impossible
+Annuler (Ctrl+Z)
+Écriture des fichiers {a0}/{a1}
+Vérification du contenu {a0}/{a1}
+Finalisation des fichiers
+Restauration des dates des dossiers
+Déplacement à l’emplacement final
+Ajout de la marque « venu d’Internet »
+Restauration des attributs
+Vérification de l’antivirus
+Nettoyage des fichiers temporaires
+Lecture de la liste des fichiers
+Enregistrement sur le disque
+Découpage en morceaux
+Le dossier des réglages ne peut pas être utilisé. Les opérations peuvent échouer.
+Déposez ici ! Pour une archive, je demande s’il faut extraire ou compresser ; les autres fichiers et dossiers sont compressés
+Déposez ici ! (les archives s’ouvrent, le reste est compressé)
+Finalisation…
+Environ {n} s restantes
+Environ {m} min {n} s restantes
+Environ {h} h {m} min restantes
+Sain
+⚠ Jugé dangereux
+⚠ Bloqué par une stratégie de l’administrateur
+Ignoré : protégé par mot de passe
+Ignoré : trop gros (plus de {a0})
+Ignoré : lien
+Ignoré : {a0}
+L’analyse antivirus (AMSI) n’est pas disponible sur ce PC. Uniquement sous Windows 10 ou ultérieur
+L’antivirus n’a pas pu l’analyser (erreur {a0})
+Fichier
+Valeur inconnue : {a0}
+Mot de passe (non affiché) :
+Non comparé : plus de 500 000 éléments
+Gauche
+Droite
+Chemin
+Taille gauche
+Taille droite
+Dossier trop profond : {name}
+Liens symboliques/jonctions ignorés sans les suivre
+Ignoré : ce n’est pas un fichier ordinaire
+Un chemin sans nom ne peut pas être compressé
+La taille totale à ajouter dépasse la limite
+Aucun fichier à compresser
+Rien à compresser (tous les fichiers sont utilisés par un autre programme ou illisibles)
+La taille totale à compresser dépasse la limite
+TAR ne gère pas les mots de passe (utilisez ZIP ou 7Z)
+La taille d’une partie doit être d’au moins {a0} {a0|octet|octets}
+Trop de parties. Augmentez la taille des parties
+'{a0}' grossit sans cesse pendant la lecture
+Ignoré : pas d’autorisation de lecture
+Ignoré : disparu pendant la compression
+Le menu du clic droit a été réactivé
+Le nouveau menu Windows 11 a été réactivé
+{a0} association(s) de fichiers ont été réactivées
+Emplacement du programme Hamsooni Zip introuvable : {a0}
+Impossible de créer le raccourci. Réessayez ; si le problème persiste, envoyez le rapport de diagnostic
+Dossier Bureau introuvable
+Raccourci corrigé vers l’emplacement actuel
+Entrée de démarrage corrigée vers l’emplacement actuel
+Associations de fichiers corrigées vers l’emplacement actuel
+Menu du clic droit corrigé vers l’emplacement actuel
+Emplacement d’installation introuvable
+Impossible de créer le dossier d’installation : {a0}
+Impossible de copier le programme dans le dossier d’installation : {a0}
+Impossible de mettre à jour Hamsooni Zip installé. Fermez toutes ses fenêtres et réessayez ({a0})
+Copié : {a0}
+Enregistré : Paramètres › Applications › Applications installées (Hamsooni Zip)
+Enregistré : Paramètres › Applications par défaut (Hamsooni Zip, avec les types de fichiers pris en charge)
+{a0} (build {a1})
+Hamsooni Zip installé introuvable
+Le Hamsooni Zip installé n’est pas à l’emplacement habituel ; il n’a pas été modifié : {a0}
+C’est déjà le Hamsooni Zip installé
+Le Hamsooni Zip installé ({a0}) est plus récent que celui-ci ({a1}) ; il n’a pas été remplacé
+Impossible de déplacer le Hamsooni Zip installé : {a0}
+Les fenêtres ouvertes de l’ancien Hamsooni Zip continuent de fonctionner. L’ancien fichier sera nettoyé à un prochain démarrage après leur fermeture.
+Impossible de restaurer le fichier d’origine : {a0} — {a1}
+Raccourci : {a0}
+Menu contextuel de l’Explorateur activé ({a0})
+Ajouté aussi au nouveau menu contextuel de Windows 11
+Impossible d’ajouter au nouveau menu de Windows 11 : {a0} (le menu classique sous « Afficher plus d’options » reste)
+Portable : rien n’a été enregistré. Cet exe fonctionne seul
+Supprimé : programme installé ({a0})
+Impossible de supprimer : {a0} ({a1}) — {a2}
+programme installé
+Conservé : le dossier d’installation contient d’autres fichiers ({a0})
+Supprimé : {a0} ({a1})
+Supprimé : raccourci {a0}
+Supprimé : entrée de démarrage
+Non supprimé : tâche de compression planifiée {a0}
+Rétabli : {a0} {a0|association|associations} de types de fichiers (programmes par défaut d’origine rétablis)
+Supprimé : {a0} {a0|entrée|entrées} du menu contextuel de l’Explorateur
+Supprimé : élément du nouveau menu de Windows 11
+Supprimé : inscription dans Applications installées et Applications par défaut
+Supprimé : dossier temporaire (portable) ({a0})
+Supprimé : {a0} {a0|rapport|rapports} de plantage (portable) ({a1})
+Conservé : fichier de réglages ({a0})
+Supprimé : fichier de paramètres (portable)
+Supprimé : fichier indicateur du mode portable
+Supprimé : dossiers temporaires et rapports de plantage ({a0})
+dossier de l’application (fichiers temporaires et rapports de plantage)
+Il n’y avait rien à supprimer (déjà propre)
+Impossible de supprimer l’exe : son emplacement est inconnu
+Le programme se supprimera peu après sa fermeture ({a0})
+Sera supprimé au prochain redémarrage de Windows
+Veuillez supprimer l’exe vous-même : {a0}
+La planification n’est possible qu’après l’installation avec « Tout installer »
+Impossible de modifier les réglages Windows (associations de fichiers ou menus). Réessayez ; si cela continue, envoyez le journal de diagnostic
+Impossible de lire le début du document chiffré
+Ce type de chiffrement n’est pas pris en charge. Seuls les documents Office 2007 et suivants protégés par mot de passe s’ouvrent
+L’aperçu des documents n’est disponible que sous Windows
+Aperçu des documents
+Ce document est trop volumineux pour n’afficher que le texte
+Aucun texte n’a été trouvé dans ce document
+Impossible de lire le paquet du document
+Ce n’est pas un document HWP 5.0, ou son texte n’a pas pu être lu
+Les documents HWP protégés par mot de passe ne peuvent pas être affichés en texte (la spécification publique ne décrit pas leur déverrouillage)
+Rien à extraire
+Un problème inattendu s’est produit
+La valeur de contrôle ne correspond pas (fichier endommagé)
+MSI/document composé
+Image FAT
+Image NTFS
+Image EXT
+Image HFS
+Image APFS
+Installateur NSIS
+Image disque
+7Z (auto-extractible)
+Autres
+Ce format d’archive n’est pas pris en charge
+L’archive est endommagée ou illisible
+Cette méthode de compression n’est pas prise en charge
+'{a0}' : la valeur de contrôle ne correspond pas (fichier endommagé)
+Les données de '{a0}' sont endommagées
+La liste a changé
+Erreur pendant l’extraction (le fichier est peut-être endommagé)
+Extraction arrêtée : un fichier interne est trop gros (protection contre les bombes zip)
+Impossible d’extraire un fichier interne (endommagé ou mot de passe requis)
+Cette archive ne peut être lue qu’en l’extrayant temporairement
+Espace insuffisant sur le lecteur. Libérez de l’espace et réessayez. (Le fichier partiel a été supprimé)
+Fichier trop gros pour ce lecteur. Les lecteurs FAT32 limitent un fichier à 4 Go ; choisissez un lecteur NTFS. (Le fichier partiel a été supprimé)
+Les données de l’archive sont endommagées (somme de contrôle incorrecte). Téléchargez à nouveau le fichier. (Les fichiers partiellement écrits ont été supprimés)
+Impossible de lire l’archive : {s}
+Non pris en charge : {s}
+Arrêté car l’archive est dangereuse : {s}
+Arrêté sur soupçon de bombe zip : {s}
+Mot de passe requis
+C’est un très gros fichier ({a0}). L’extraire quand même ?
+Le taux de compression est très élevé ({a0} → {a1}). Ce pourrait être une bombe zip. Extraire quand même ?
+Il y a énormément de fichiers ({a0}). Cela peut être long et utiliser beaucoup de mémoire. Extraire quand même ?
+{a0} {a0|fichier|fichiers} portant les mêmes noms existent déjà
+Espace insuffisant : {a0} nécessaires, {a1} {a1|restant|restants}. Libérez de l’espace ou extrayez ailleurs.
+Un autre programme utilise ce fichier. Fermez-le et réessayez
+Impossible de lire ou d’écrire le fichier : accès refusé. Dossier protégé ou fichier utilisé par un autre programme
+Fichier ou dossier introuvable (il a peut-être été déplacé ou supprimé)
+Un fichier du même nom existe déjà
+Le nom ou le chemin est trop long, ou Windows ne peut pas utiliser ce nom
+Impossible de lire le lecteur (clé USB retirée, ou problème de lecteur ou de réseau)
+Une erreur s’est produite en lisant le lecteur. Vérifiez l’état du disque
+Ce lecteur n’autorise pas l’écriture (lecture seule)
+la méthode de compression de ce ZIP
+la méthode de chiffrement de ce ZIP
+une fonction de ce ZIP
+La structure ZIP est endommagée ou ce n’est pas un fichier ZIP
+Élément introuvable dans l’archive
+Méthode de compression 7Z {m}
+La structure 7Z est endommagée ou un volume est manquant
+Trop de fichiers pour les extraire en sécurité avec la mémoire de cet ordinateur ({a0} ; limite de cet ordinateur : {a1})
+Les liens symboliques ne sont pas extraits par sécurité
+Le fichier '{a0}' est trop gros ({a1} > limite {a2})
+L’extraction dépasserait {a0} (limite {a1})
+Un fichier et un dossier portent le même nom : {clash}
+Les tailles compressées indiquées dépassent la taille réelle du fichier (fichier endommagé ou trafiqué)
+'{a0}' produit plus de données que sa taille indiquée (fichier trafiqué)
+Les données extraites ont dépassé la limite
+Un problème est survenu en lisant {a0}, ce fichier a donc été ignoré (fichier endommagé)
+L’archive est vide. Elle ne contient aucun fichier
+Elle ne contient que des liens symboliques. Par sécurité, les liens ne sont pas extraits : il n’y a donc rien à extraire
+{a0} utilise une méthode de compression ZIP inconnue de ce programme (numéro de méthode {a1})
+Les informations de chiffrement de '{a0}' sont endommagées
+Extraire
+Ce lecteur (FAT32, exFAT, etc.) ne peut pas stocker la marque « téléchargé d’Internet » : elle n’a pas été ajoutée à {a0} {a0|fichier|fichiers}. Vérifiez qu’ils sont fiables avant de les ouvrir
+Impossible d’ajouter la marque « téléchargé d’Internet » à {a0} {a0|fichier|fichiers}. Vérifiez qu’ils sont fiables avant de les ouvrir
+Le fichier de réglages est trop volumineux (64 Ko max.)
+Le fichier de réglages est endommagé et illisible (ligne {a0})
+Une ligne a un nom ou une valeur trop long (ligne {a0})
+Ce n’est pas un fichier de réglages Hamsooni Zip
+Ce fichier de réglages vient d’une version plus récente de Hamsooni Zip. Mettez à jour Hamsooni Zip
+Luminosité
+Méthode ZIP
+Niveau de compression
+Infos à effacer
+Date du jour après le nom
+Taille des parties pour l’envoi
+Extraire aussi les fichiers annexes Mac
+Volet d’aperçu
+Règles de filtrage des fichiers
+Chiffrement ZIP
+Masquer les noms dans le 7Z
+Encodage des noms
+Élément inconnu
+Supprimer les originaux
+Écraser sans demander
+Contrôles de sécurité
+Ouverture automatique
+Exécution automatique
+Guide du premier lancement
+Rappel de nouvelle version
+Chemins de dossiers
+Fichiers récents
+Historique des résultats
+Par défaut
+Ignoré : inconnu de cette version
+Ignoré : valeur hors limites
+La valeur de ce PC est conservée
+Les mots de passe ne sont pas importés
+Ignoré : pas encore dans cette version
+Supprimé : fichier de réglages
+Supprimé : réglages précédents conservés
+Supprimés : {a0} {a0|rapport|rapports} de plantage
+Supprimés : {a0} {a0|dossier|dossiers} temporaires restants
+Original
+Original {n}
+Une position dans l’ISO dépasse la taille du fichier (endommagé)
+Dossiers ISO trop profonds
+Un dossier ISO pointe vers lui-même (boucle)
+Informations de dossier ISO anormalement grandes
+Un enregistrement de dossier ISO est endommagé
+Longueur de nom ISO invalide
+Trop de fichiers pour l’ouvrir en toute sécurité (limite {a0})
+Les informations du disque ISO sont introuvables. S’il s’agit d’un autre format, essayez de l’ouvrir à nouveau
+La liste ISO a changé
+Dossier personnel
+On ne peut changer le contenu que des ZIP et 7Z. Convertissez d’abord en ZIP avec Outils › « Convertir… »
+Les archives découpées ne peuvent pas être modifiées (convertissez d’abord)
+Cette archive se trouve dans un autre format et ne peut pas être modifiée
+Les fichiers auto-extractibles (exe) ne peuvent pas être modifiés
+Non renommé : ce nom ne peut pas être utilisé : {p}
+Non renommé : ce nom existe déjà : {p}
+Non supprimé, chemin invalide : {p}
+Les éléments à renommer sont introuvables dans l’archive
+Les éléments à supprimer sont introuvables dans l’archive
+Tout supprimer laisserait une archive vide. Supprimez plutôt le fichier
+Le nombre d’entrées du nouveau ZIP ne correspondait pas ; l’original a été conservé
+L’archive contient déjà un fichier nommé « {a0} » : impossible de créer un dossier du même nom
+L’archive contient déjà un dossier nommé « {a0} » : impossible d’ajouter un fichier du même nom
+Chemin invalide
+Rien à modifier
+Musique
+Programmes
+Code source
+Hamsooni habite cette maison depuis {a0} mois. On va voir s’il y a une nouvelle maison ?
+Cette version a été créée il y a {a0} mois. Vérifiez si une nouvelle version est disponible
+C’est un dossier. Choisissez une archive à l’intérieur
+Fichier vide (0 octet)
+Cette archive ne peut être lue qu’en joignant ses parties temporairement
+Les données compressées sont endommagées ou tronquées
+Les parties de ce format ne s’ouvrent que par leur voie dédiée
+Une autre liste de fichiers est cachée dans le commentaire à la fin de ce ZIP. Il a peut-être été trafiqué pour que chaque programme affiche un contenu différent ; il n’a donc pas été ouvert
+Fichier en double au même chemin : {a0}
+Aucun programme ou fichier à ouvrir
+Le chemin est trop long ({a0} {a0|caractère|caractères})
+Ce nom pointe vers un chemin complet en dehors de l’archive : {raw}
+Ce nom désigne un autre lecteur (C :, etc.) : {raw}
+Le chemin sort vers un dossier parent (..) : {raw}
+Cet emplacement n’a pas de corbeille : rien n’a été supprimé
+Impossible de mettre à la corbeille (en cours d’utilisation ou annulé)
+Impossible de placer le fichier existant dans la Corbeille, il n’a donc pas été remplacé
+Impossible de lire l’image : {a0}
+Partie RAR suivante introuvable. Mettez toutes les parties (.part1, .part2 …) dans le même dossier
+Impossible d’ouvrir le RAR (partie manquante ou fichier invalide)
+Les données RAR sont endommagées (la valeur de contrôle ne correspond pas)
+Le fichier RAR est endommagé
+Erreur de lecture du RAR
+Impossible de lire le fichier RAR (endommagé ou fonction non prise en charge)
+{a0} a le même contenu qu’un autre fichier de l’archive, {a1}. Sélectionnez aussi ce fichier et extrayez-les ensemble
+Réussi
+Échec
+Ignoré
+Renommé
+Les données sont endommagées
+Contrôle incorrect (contenu endommagé)
+Le fichier est tronqué
+Espace disque insuffisant
+Nom ou chemin trop long
+Renommé : interdit sous Windows
+Même nom, numéro ajouté
+Renommé pour garder les deux
+Ancien fichier mis à la corbeille
+Bloqué : chemin ou lien dangereux
+Fichier annexe Mac omis
+Ignoré selon votre choix
+{a0} {a0|dossier|dossiers} vides créés (aucun fichier à l’intérieur)
+{a0} {a0|extrait|extraits}
+{a0} {a0|renommé|renommés}
+{a0} en échec
+{a0} {a0|ignoré|ignorés}
+Chaque jour {a0}
+Chaque semaine {a0} {a1}
+Toutes les {a1} h dès {a0}
+Veuillez choisir le dossier d’origine et l’emplacement d’enregistrement
+Le même dossier source a été ajouté deux fois
+Le même emplacement d’enregistrement apparaît deux fois
+L’emplacement d’enregistrement doit être hors du dossier d’origine (sinon l’archive se réinclurait encore et encore)
+Choisissez au moins un jour
+Veuillez choisir au moins une heure
+Le préfixe du nom contient des caractères interdits
+Le préfixe du nom ne peut pas se terminer par un point (.)
+Le début du nom de fichier est un nom que Windows ne peut pas utiliser (CON, NUL, COM1, etc.)
+OK
+Exécuté en retard
+Manqué
+Démarré
+Planification manquée ignorée cette fois
+Pas assez d’espace à l’emplacement d’enregistrement
+Le dossier ou le fichier n’existe pas
+Pas d’autorisation (lecture seule ou accès bloqué)
+Un autre programme a ouvert le fichier
+Enregistrement dans {a0} impossible : {a1}
+Le dossier d’origine et l’emplacement d’enregistrement ont été retirés. Rebranchez-les et appuyez sur « Réessayer maintenant ».
+Le dossier d’origine ({a0}) a été retiré. Rebranchez-le et appuyez sur « Réessayer maintenant ».
+L’emplacement d’enregistrement n’existe pas (non créé) : {a0}
+Impossible d’écrire dans l’emplacement d’enregistrement (pas d’autorisation ou lecture seule) : {a0}
+Le dossier source n’existe pas : {a0}
+La vérification n’a pas pu se terminer
+La nouvelle archive a échoué à la vérification et a été supprimée (anciennes conservées) : {a0}
+{a0} créé et vérifié ({a1} fichiers)
+{a0} fichiers ouverts ou illisibles ignorés
+{a0} anciennes supprimées
+Les anciennes sauvegardes ont été supprimées selon le nombre à conserver
+La compression planifiée est terminée
+Le fichier de réglages est trop gros
+Impossible de lire le fichier de réglages ({a0})
+Cette version ne peut pas lire ce fichier de réglages
+La valeur de '{a0}' n’est pas valide
+Le fichier ZIP est trop petit
+Les auto-extractibles ne se créent qu’à partir d’un ZIP. Convertissez d’abord avec Outils › « Convertir… »
+Le fichier s’est terminé de façon inattendue
+quelques secondes
+environ {a0} s
+environ {a0} min
+environ {a0} h
+Environ {a0} · {a1} (original {a2})
+Le taux de compression global est anormal
+Les informations de fichier dans l’archive sont endommagées, impossible de lire plus loin
+Hamsooni a senti un changement suspect dans la maison.
+Différent du reçu d’archive (le fichier a changé)
+Hamsooni cherche ses graines de tournesol cachées…
+{a0} {a0|graine|graines} de tournesol trouvées ! {a1} au total
+Aucune graine cachée. Tout est rangé !
+Hamsooni fouille dans ses bajoues…
+{a0} {a0|sorti|sortis} des bajoues !
+Dans aucune archive
+Hamsooni inspecte les deux terriers tour à tour…
+Les deux archives ont le même contenu
+Estimation de la taille…
+Hamsooni semble avoir eu peur la dernière fois. Il y a {a0} {a0|rapport|rapports} de diagnostic
+Hamsooni dormait à l’heure prévue. On compresse maintenant ?
+Hamsooni n’a pas pu faire la compression planifiée « {a0} »
+Recherche des archives…
+{a0} {a0|archive|archives} trouvées · {a1} au total
+Aucune archive trouvée
+Recherche dans les archives…
+{a0} {a0|trouvé|trouvés}
+Comparaison des deux archives…
+Un problème est survenu la dernière fois. Il y a {a0} {a0|rapport|rapports} de diagnostic
+Elle ne s’est pas exécutée à l’heure prévue. L’exécuter maintenant ?
+Échec de la compression planifiée « {a0} »
+{a0} {a0|élément|éléments} n’ont pas passé la vérification
+La création d’une scène vidéo a pris trop de temps
+Impossible de créer une scène à partir de cette vidéo. Essayez Ouvrir avec.
+Maintenir appuyé pour voir le mot de passe
+Cet exécutable n’inclut pas la fonction du nouveau menu de Windows 11
+Disponible uniquement sous Windows 11
+Seul Hamsooni Zip installé peut l’activer (l’exe portable ne peut pas s’inscrire dans le nouveau menu)
+Ce PC ne peut pas ajouter le nouveau menu de Windows 11. Le menu classique (sous « Afficher plus d’options ») reste disponible.
+Windows a refusé d’inscrire le nouveau menu : {a0}
+Automatique (coréen)
+Cet élément note sa taille après les données ; sans la liste de fin, elle est impossible à déterminer.
+réparé
+Ce n’est pas un ZIP ou il est trop court
+Aucun élément récupérable trouvé (pas un ZIP, ou trop endommagé).
+Impossible de lire la liste reconstruite : {a0}
+Rien n’a pu être récupéré (tous les éléments sont endommagés).
+Impossible de relire le fichier réparé : {a0}
+Le fichier réparé n’a pas le bon nombre d’éléments
+Un fichier du même nom existe déjà : {a0}
+Protégé par mot de passe : contenu vérifié à l’extraction
+La dernière partie du ZIP découpé est tronquée ou endommagée
+La dernière partie du grand ZIP découpé est tronquée ou endommagée
+La position de la liste du grand ZIP découpé est incorrecte (fichier endommagé)
+La liste du grand ZIP découpé est endommagée
+Le nombre de parties de l’archive découpée ne correspond pas. Mettez toutes les parties dans le même dossier et rouvre-la
+La position de la liste du ZIP découpé est incorrecte (endommagé ou parties d’une autre archive mélangées)
+La liste du ZIP découpé est endommagée
+Les informations de fichier du ZIP découpé sont tronquées (fichier endommagé)
+Un numéro de partie du ZIP découpé est incorrect (fichier endommagé)
+La position d’un fichier dans le ZIP découpé est incorrecte (fichier endommagé)
+Les informations de fichier du ZIP découpé sont trop longues (fichier endommagé)
+Les fichiers de diagnostic envoyés servent uniquement à trouver et corriger la cause des erreurs et sont supprimés dès la vérification terminée. Ils ne sont pas utilisés à d’autres fins ni transmis à quiconque.
+Rose
+Bleu
+Vert clair
+Blanc
+Bordeaux
+Compresser…
+ZIP tout de suite
+Extraire dans un nouveau dossier
+Extraire ici
+Ouvrir
+Coréen
+Japonais
+Chinois (simplifié)
+Chinois (traditionnel)
+Europe occidentale (ancien DOS)
+Europe occidentale (Windows)
+Cyrillique (ancien DOS)
+Cyrillique (Windows)
+Reçu d’archive Hamsooni Zip
+Reçu Hamsooni Zip
+Créé : {a0}
+Archive : {a0} ({a1} parties)
+Archive : {a0}
+Taille : {a0} octets
+sans mot de passe
+mot de passe ({a0}, noms de fichiers compris)
+mot de passe ({a0})
+Contenu : {a0} fichiers, {a1} dossiers, {a2} octets au total
+Supprimer les infos de l’archive : activé (les tailles et SHA-256 ci-dessous sont celles après suppression)
+Fichiers (nom · taille · SHA-256)
+Fichiers (nom · taille)
+… {a0} de plus
+Pour sha256sum -c (Linux) :
+Hamsooni Zip {a0} · Ce fichier a été créé uniquement sur ce PC et n’a été envoyé nulle part. C’est un enregistrement personnel.
+Vérifier
+Utilisable dans un instant, pour éviter un clic accidentel
+Il y a trop de fichiers portant le même nom
+Archive ZIP Hamsooni Zip
+Archive 7Z Hamsooni Zip
+Archive RAR Hamsooni Zip
+Image disque Hamsooni Zip
+Archive TAR Hamsooni Zip
+Volume ZIP Hamsooni Zip
+Volume 7Z Hamsooni Zip
+Volume RAR Hamsooni Zip
+Volume Hamsooni Zip
+Archive GZ Hamsooni Zip
+Archive XZ Hamsooni Zip
+Archive ZST Hamsooni Zip
+Archive Hamsooni Zip
+Hamsooni Zip — outil d’archivage
+Outil d’archivage — extraire ZIP, 7Z, RAR et plus ; créer des ZIP et 7Z
+Le programme s’est arrêté de façon inattendue.\n\nRaison :\n{a0}
+Impossible d’ouvrir la fenêtre.\n\nRaison :\n{a0}
+Aucun fichier à compresser : {a0}
+Compression planifiée Hamsooni Zip : {a0}
+La table de symboles de compression ne suit pas les règles
+Le symbole de compression n’est pas valable
+La longueur du bloc enregistré ne correspond pas
+Le nombre de symboles ne correspond pas
+Il n’y a pas de longueur à répéter
+Une longueur de symbole est trop grande
+Le type de bloc de compression est inconnu
+Le symbole de longueur n’est pas valable
+Le symbole de distance n’est pas valable
+La distance est trop grande
+Ce n’est pas le marqueur de début d’un fichier .Z
+Ce format .Z n’est pas pris en charge
+Les données .Z sont endommagées
+Ce n’est pas le marqueur de début d’un fichier lzip
+La taille du dictionnaire lzip ne correspond pas
+Ce n’est pas un marqueur de début de bloc
+La table de symboles est vide
+Le nombre de tables de symboles ne correspond pas
+Une valeur de sélection de symbole est absente
+Une valeur de sélection de symbole n’est pas valable
+Une longueur de symbole ne correspond pas
+Il n’y a pas assez de valeurs de sélection de symbole
+Le code de symbole n’est pas valable
+La position du symbole n’est pas valable
+La plage est trop longue
+Le bloc est trop grand
+La valeur d’ordre des symboles n’est pas valable
+La position de début du bloc n’est pas valable
+Impossible de créer un nom temporaire pour une entrée sans nom
+Le nom temporaire et le nom réel n’ont pas la même longueur
+La liste de l’archive est coupée
+La marque de la liste de l’archive ne correspond pas
+Un nom de la liste de l’archive est coupé
+Le fichier ZIP est trop court
+Enregistrement de fin ZIP introuvable
+Les informations d’emplacement ZIP64 manquent
+La signature du localisateur ZIP64 manque
+L’enregistrement de fin ZIP64 manque
+La marque au début du fichier ne correspond pas
+Le nom au début du fichier est coupé
+Impossible de démarrer la tâche de compression
+Il y a plus de données que la taille enregistrée
+La taille du fichier ne correspond pas à la taille enregistrée
+La valeur de contrôle ne correspond pas
+Choisissez parmi les favoris d’emplacement, ou utilisez « Parcourir… »
+Parcourir…
+La liste des favoris est vide
+Ce dossier est introuvable
+Rebranchez-le, ou choisissez un autre dossier avec « Parcourir… »
+Format de l’heure
+AM/PM
+24 heures
+{a0} AM
+{a0} PM
+AM
+PM
+⚠ La sauvegarde planifiée est une copie d’appoint.
+Conservez aussi les fichiers importants ailleurs. En cas d’échec, vous serez prévenu.
+Le dossier est utilisé tout de suite et, s’il reste de la place, ajouté aux favoris.
+Nom et activation
+Répétition, jours et heure
+Affiche davantage de réglages détaillés
+⚠ Si vous oubliez le mot de passe, il est irrécupérable
+Seuls les éléments choisis vont dans la corbeille
+Les contenus seront comparés à nouveau avant l’envoi
+Impossible de fermer le fichier {name} : {msg}
+L’auteur ne parle pas toutes les langues : certaines traductions ont été faites avec un outil de traduction. Si quelque chose semble étrange ou incorrect, signalez-le-nous et nous le corrigerons.
+Environ {a0} · {a1}
+Les vidéos plus grandes que cette taille sont confirmées avant de créer une scène. Par défaut {a0}, maximum {a1}.
+Dépasser la valeur par défaut ({a0}) peut prendre plus de temps et d’espace disque lors d’une brève extraction d’une grande vidéo.
+Simple
+Normal
+Détaillé
+Ce n’est pas une archive
+Grec (ancien DOS)
+Grec (Windows)
+Turc (ancien DOS)
+Turc (Windows)
+Arabe (ancien DOS)
+Arabe (Windows)
+Hébreu (ancien DOS)
+Hébreu (Windows)
+Thaï
+Vietnamien
+Autres langues
+Renommé : dossiers trop profonds, dossiers intérieurs réunis en un seul nom
+Même sur « Maximum », les photos et les vidéos ne sont pas recompressées tant que « Stocker tels quels les fichiers déjà compressés » est activé. Désactivez-le pour les compresser à nouveau.
+La valeur de départ est « Même dossier que la source ». Si le nom existe déjà, « nom (2) » est utilisé.
+Ajout impossible
+Cette archive contient déjà un fichier avec ce nom. Que dois-je faire ?
+Laisse le fichier existant tel quel et n’ajoute pas celui que vous avez choisi
+Remplace le fichier existant dans l’archive par le nouveau
+L’archive est inchangée
+Les fichiers portant le même nom n’ont pas été ajoutés
+Une autre tâche utilise cette archive. Veuillez attendre qu’elle se termine
+Impossible de lire l’enregistrement de modification interrompue
+L’enregistrement de modification interrompue ne correspond pas
+Les informations à l’intérieur du fichier ZIP ne correspondent pas
+ZIP avec sommaire
+ZIP avec sommaire : place un fichier de sommaire (AI_INDEX.json) tout au début, pour consulter les noms, les types et la note sans tout extraire.\nLes autres programmes l’extraient normalement.\nLe découpage n’est pas disponible.\nLe mode normal n’utilise pas de mot de passe.\nEn mode détaillé, vous pouvez choisir un sommaire visible ou un sommaire masqué.
+Le ZIP avec sommaire utilise une méthode fixe (Deflate maximal · chaque fichier séparément)
+Le ZIP avec sommaire ne peut pas être découpé. Le mode normal n’utilise pas de mot de passe.
+Un fichier nommé '{a0}' se trouve au premier niveau, le ZIP avec sommaire ne peut donc pas être créé. Renommez-le
+Le ZIP avec sommaire n’est possible qu’au format ZIP
+En mode normal, le ZIP avec sommaire n’utilise pas de mot de passe. Pour en utiliser un, passez en mode détaillé et choisissez un sommaire visible ou un sommaire masqué.
+Le ZIP avec sommaire ne peut pas être découpé
+'{a0}' a changé pendant la lecture
+Il contient un sommaire, pour consulter les noms, les types et la note sans tout extraire
+'{a0}' est trop volumineux pour être compressé avec ce réglage
+Cette archive est assez petite pour ne pas avoir besoin d’un sommaire, elle a donc été enregistrée comme un ZIP ordinaire.
+Inclure un sommaire
+Si vous l’activez, la compression peut prendre plus de temps
+Le mot de passe d’un ZIP avec sommaire ne peut utiliser que l’AES-256.
+Pour protéger par mot de passe un ZIP avec sommaire, choisissez un sommaire visible ou masqué en mode détaillé.
+Le sommaire visible ou masqué s’utilise uniquement avec un mot de passe.
+Sommaire visible
+Sommaire masqué
+Si le sommaire est visible, le sommaire et la note restent lisibles même sans le mot de passe.
+Note
+La note peut compter jusqu’à 5 000 caractères.
+Avec sommaire
+Inclure un sommaire même dans les petites archives
+Par défaut, une toute petite archive est enregistrée comme un ZIP ordinaire. Si vous activez ceci, un sommaire y est tout de même inclus.
+Si le sommaire est masqué, extraire ne serait-ce qu’un fichier peut prendre plus de temps.
+L’extracteur intégré de Windows ne peut l’ouvrir que s’il n’y a pas de mot de passe. Avec un mot de passe, un programme d’archives est nécessaire.
+Veuillez choisir un sommaire visible ou un sommaire masqué
+Si le sommaire est visible, les personnes qui ne connaissent pas le mot de passe peuvent tout de même voir le sommaire et la note.\nLe contenu des fichiers ne s’ouvre pas sans le mot de passe.\nChoisissez ceci si partager la liste convient, ou si vous voulez seulement faciliter les recherches plus tard.
+Si le sommaire est masqué, le sommaire et la note sont aussi derrière le mot de passe. Choisissez ceci si vous ne voulez pas que les noms et la note soient visibles.
+Le sommaire est verrouillé
+Sommaire
+Sommaire endommagé
+Récupérable
+Endommagé
+Mot de passe requis
+Le sommaire est endommagé, nous avons donc examiné les fichiers un par un pour voir ce qui peut être récupéré. Vous ne pouvez choisir que les éléments dont la valeur de contrôle est correcte.
+La somme de contrôle externe de cette archive ne correspond pas. Nous avons vérifié séparément les éléments internes, afin que vous puissiez récupérer ceux qui sont corrects.
+Recherche des fichiers récupérables…
+La somme de contrôle ne correspond pas, cet élément ne peut pas être récupéré
+Seuls les éléments récupérables de votre sélection seront extraits
+Un mot de passe est nécessaire pour réparer un ZIP avec sommaire masqué
+Le sommaire de cette archive est endommagé, son contenu ne peut pas être modifié. Extrayez les éléments récupérables, puis compressez-les à nouveau.
+Cette méthode de compression 7Z ne peut pas être reprise telle quelle ; l’archive ne peut donc pas être modifiée
+Un ZIP avec sommaire masqué ne peut pas être modifié. Extrayez-le, faites vos modifications, puis compressez-le à nouveau.
+Ce fichier est en lecture seule et ne peut pas être modifié. Désactivez la lecture seule dans les propriétés du fichier, puis réessayez.
+Le périphérique graphique a redémarré (sortie de veille, mise à jour du pilote, etc.). Veuillez relancer Hamsooni Zip
+Une erreur d’accès incorrect à la mémoire s’est produite
+La connexion au lecteur depuis lequel le programme a été lancé (USB ou réseau) a été perdue
+Le programme a manqué d’espace de travail (pile)
+Une erreur que Windows n’a pas pu traiter s’est produite
+Il y a une nouvelle notification
+Notifications importantes récentes
+Il n’y a pas encore de notification
+Les fichiers temporaires restants de la dernière fois ont été nettoyés
+Vous pouvez ouvrir le dossier pour voir les enregistrements. Vous pouvez les supprimer s’ils ne vous sont plus utiles
+{a0} {a0|dossier temporaire a été retiré|dossiers temporaires ont été retirés}. Vos fichiers d’origine sont inchangés
+({a0} {a0|fois|fois}, dernière {a1})
+Hamsooni Zip s’est fermé de façon inattendue la dernière fois
+Journal de diagnostic enregistré : {a0}
+Aucune tâche n’était en cours à ce moment-là.
+Il lisait seulement une archive. Aucun fichier n’a été modifié.
+Il créait l’archive ({a0}). L’opération n’est pas terminée.
+Vos fichiers d’origine ont seulement été lus : ils sont intacts. Aucune archive à moitié créée n’a été laissée.
+Recompressez si nécessaire.
+Il extrayait l’archive ({a0}). L’opération n’est pas terminée.
+L’archive a seulement été lue : elle est intacte. Le dossier de destination ne contient peut-être qu’une partie des fichiers.
+Ouvrez l’archive et extrayez-la à nouveau.
+Il vérifiait l’archive ({a0}). L’opération n’est pas terminée.
+La vérification ne fait que lire : l’archive est intacte. Vérifiez-la à nouveau.
+Il modifiait l’archive ({a0}). L’opération n’est pas terminée.
+Ouvrez l’archive et vérifiez que les fichiers qu’elle contient sont corrects.
+La tâche n’est peut-être pas terminée. Vérifiez le résultat.
+Arrêt au fichier « {a0} » : {a1}
+La dernière fois, Hamsooni Zip semble s’être arrêté brutalement en pleine tâche. La mémoire a peut-être manqué, ou le programme a été fermé de force.
+La ligne de commande ne peut pas protéger par mot de passe un ZIP avec sommaire. Créez-le dans le mode détaillé de l’app et choisissez un sommaire visible ou masqué
+Le fichier a changé pendant la compression et n’a pas été ajouté. Compressez-le de nouveau quand il ne change plus
+⚠ {a0} fichiers impossibles à ouvrir ou modifiés pendant l’ajout n’ont pas été ajoutés
+Une tâche est en cours : les fichiers déposés n’ont pas été pris en compte. Déposez-les de nouveau quand elle sera terminée
+Une fenêtre est ouverte : les fichiers déposés n’ont pas été pris en compte. Fermez-la puis déposez-les de nouveau
+Cette archive a été modifiée ailleurs. Rechargez-la pour voir le contenu à jour
+Condition
+État : {a0}
+Type : {a0}
+Condition : {a0}
+Ce dossier n’a pas de Corbeille. L’écrasement n’est pas possible, car le fichier d’origine serait <<définitivement supprimé>>.
+Chercher des graines de tournesol dans ce dossier
+Par sécurité, les dossiers Windows ne sont pas parcourus
+Rechercher à cet emplacement ?
+Cet emplacement est vaste et la recherche peut être longue. Mieux vaut choisir seulement les dossiers utiles.
+Avec mot de passe
+Les noms sont aussi protégés : le contenu n’a pas été lu
+Noms protégés
+Sélectionner
+Sélectionner les doublons
+Sélectionner les extraits dans le même dossier
+Tout désélectionner
+Comparer
+Cochez d’abord les fichiers à supprimer
+Ce dossier
+Les {a1} fichiers de l’archive se trouvent tous dans le dossier « {a0} », au même emplacement et avec la même taille.
+Pourquoi cela s’affichait ainsi
+Pas encore vérifié
+Pour l’instant, seuls le nom et la taille ont été comparés. Ce pourraient être d’autres fichiers qui ont juste la même taille.
+Avant de supprimer
+Juste avant l’envoi vers la Corbeille, chaque fichier est ouvert et son empreinte de contenu est comparée. Si un seul est différent, rien n’est envoyé.
+Si un fichier a été modifié après l’extraction, il est signalé comme « Gardés car contenu différent » et n’est pas envoyé.
+Les fichiers vont dans la Corbeille, vous pouvez donc les restaurer.
+Le dossier « {a0} » contient {a1} fichiers du même nom et de la même taille.
+Ce qui ne peut pas être vérifié
+Ce format n’a pas de somme de contrôle, on ne peut donc pas savoir si le contenu est le même. C’est pourquoi ils sont exclus de « Sélectionner les extraits dans le même dossier ».
+Avant de supprimer
+Ouvrez-les vous-même pour vérifier, puis supprimez-les seulement si vous êtes sûr.
+Les dossiers extraits ne sont reconnus que s’ils se trouvent dans le même dossier que l’archive.
+Les dossiers déplacés ailleurs ou renommés ne sont pas reconnus.
+Seuls les éléments extraits dans le même dossier que l’archive sont sélectionnés.
+Le destinataire extrait d’un double-clic sans logiciel · env. 10 Mo de plus
+Place un fichier d’index au début pour consulter les noms, les types et la note sans tout extraire.
+L’original reste intact.
+L’Explorateur peut ne pas l’ouvrir. En cas de doute, choisissez ZIP.
+Je conseille « ⚡ Rapide » pour gagner du temps
+Cela peut arriver après une mise à jour.
+Le contenu n’est pas lu. Les caractères invisibles apparaissent comme [U+202E] et les longues suites d’espaces comme [U+0020×6].
+C’est ici que vous choisissez où placer la nouvelle archive. « Même dossier que la source » la met à côté de ce que vous avez choisi, et « Ailleurs… » vous laisse choisir le dossier vous-même.
+Le ZIP s’ouvre facilement dans beaucoup d’environnements. Le 7Z peut souvent être plus petit, mais la personne qui le reçoit a besoin d’un programme qui ouvre le 7Z. La famille TAR conserve les droits des fichiers tels quels.
+C’est ici que vous choisissez comment compresser. Deflate s’ouvre aussi bien avec l’extraction intégrée de Windows. D’autres méthodes peuvent prendre moins ou plus de temps, changer la taille, et parfois exiger un programme pour ouvrir le fichier.
+C’est ici que vous choisissez combien de temps la compression peut prendre. « Rapide » est plus court, et « Maximum » peut durer plus longtemps.
+Si vous mettez un mot de passe, les autres ne peuvent pas ouvrir facilement le contenu. Avec le ZIP, les noms de fichiers peuvent rester visibles. Avec le 7Z, vous pouvez aussi cacher les noms.
+Cela découpe un gros fichier en plusieurs morceaux. Utilisez-le quand le courrier ou une clé USB FAT32 limite la taille d’un fichier. Les fichiers découpés peuvent ne pas s’ouvrir avec la seule extraction intégrée de Windows.
+Cliquez pour afficher cet élément dans le volet d’explication à droite
+À propos de la partie « {a0} »
+Bloquer la suppression sur clé USB
+Activé : les archives des lecteurs sans corbeille, comme une clé USB, sont seulement trouvées et affichées. Désactivé : chaque suppression passe par une confirmation de suppression définitive.
+{a0} d’entre eux sont sur un lecteur sans corbeille, comme une clé USB. La suppression est définitive.
+Seuls les fichiers identiques au dossier extrait sont supprimés. Pas de corbeille là-bas : la suppression est définitive. Saisissez le nombre vous-même pour l’activer.
+Sinon, les fichiers des lecteurs sans corbeille restent tels quels
+Activer la suppression sur NAS/serveur ?
+Seuls les partages SMB ({a0}) et les lecteurs réseau connectés sont reconnus comme NAS/serveur. Pas de corbeille : la suppression est définitive.
+Les disques connectés en iSCSI apparaissent comme des disques de ce PC et ne sont pas reconnus comme NAS (corbeille s’ils en ont une, sinon « Bloquer la suppression sur clé USB » s’applique). Pour le cloud, seuls les fichiers en ligne uniquement des dossiers synchronisés sont reconnus, et ils sont ignorés. Vous saisissez le nombre à chaque fois, et seuls les fichiers identiques au dossier extrait sont supprimés.
+Activer la suppression sur clé USB ?
+Concerne seulement les lecteurs de ce PC sans corbeille, comme une clé USB. Pas de corbeille : la suppression est définitive.
+Les lecteurs réseau suivent « Bloquer la suppression sur NAS/serveur », et les fichiers seulement dans le cloud sont ignorés. Vous saisissez le nombre à chaque fois, et seuls les fichiers identiques au dossier extrait sont supprimés.
+Activer la suppression
+Bloquer la suppression sur NAS/USB
+⭐ Favoris
+Plus ({a0})
+Ajouter un dossier
+Ajoute un dossier aux favoris. Vous pourrez le renommer plus tard.
+Dossier à ajouter aux favoris
+Retirer
+Change la couleur des fenêtres et des boutons, la luminosité et la taille du texte.
+Choisissez les couleurs et la taille qui vous conviennent. Vous pourrez les modifier à tout moment.
+Couleur Rose, luminosité comme Windows, taille du texte Normale.
+Compressez et extrayez avec de grands boutons. L’écran est simple.
+Choisissez-le si vous débutez ou si vous ne faites que les tâches courantes.
+À l’installation, le mode normal est sélectionné.
+Les fonctions courantes sur un seul écran.
+Ce mode suffit pour la plupart des tâches.
+À l’installation, ce mode est sélectionné.
+Affiche plus d’options détaillées, comme le moteur et le nombre de cœurs.
+Choisissez-le pour un réglage fin. En cas de doute, utilisez le mode normal.
+À l’installation, le mode normal est sélectionné. Les contrôles de sécurité sont les mêmes dans tous les modes.
+Affiche les fenêtres et les boutons en {a0}.
+Par défaut : Rose.
+La fenêtre suit l’apparence claire ou sombre de l’ordinateur.
+Choisissez-le si vous voulez que ce programme change avec la luminosité de Windows.
+C’est le réglage par défaut.
+Affiche les fenêtres sur fond clair.
+Choisissez-le si c’est plus confortable en journée.
+Par défaut : « Comme Windows ».
+Affiche les fenêtres sur fond sombre.
+Choisissez-le si c’est plus reposant pour les yeux le soir.
+Réduit le texte pour en afficher davantage à l’écran.
+Choisissez-le pour voir plus de lignes. Si la lecture est difficile, choisissez Normale ou Grande.
+Par défaut : Normale.
+Affiche le texte en plus grand.
+Choisissez-le si la lecture est plus confortable.
+C’est la taille de texte par défaut.
+Afficher
+Survolez ou cliquez sur un élément pour voir sa description ici.
+Conseils de Hamsooni
+Survolez ou cliquez sur un élément pour voir ici à quoi sert ce réglage.
+À quoi ça sert
+Quand l’utiliser
+Par défaut
+Vous pouvez ajouter jusqu’à {a0} favoris
+Choisissez une couleur reposante pour les yeux. Elle s’adapte aux écrans clairs et sombres.
+À l’installation, cette taille est utilisée. Elle convient à la plupart des écrans.
+⚠ Fichiers spéciaux (périphériques, tubes) non ajoutés : {a0} ({a1})
+⚠ Éléments spéciaux (périphériques, tubes) exclus du test : {a0}
+Ignoré : fichier spécial (périphérique ou tube)
+Non extrait : le fichier visé par ce lien physique n’est pas dans l’archive
+Les fichiers de périphérique ne sont pas extraits par sécurité
+Les fichiers de tube nommé (FIFO) ne sont pas extraits par sécurité
+Non extrait : élément de type inconnu
+Elle ne contient que des liens, des périphériques ou des tubes. Par sécurité, ils ne sont pas extraits : il n’y a donc rien à extraire
+Elle ne contient que des liens physiques. Les fichiers visés ne sont pas dans l’archive : il n’y a donc rien à extraire
+Elle ne contient que des fichiers de périphérique. Par sécurité, ils ne sont pas extraits : il n’y a donc rien à extraire
+Elle ne contient que des fichiers de tube. Par sécurité, ils ne sont pas extraits : il n’y a donc rien à extraire
+Le fichier de paramètres était endommagé, il a donc été ouvert avec les valeurs par défaut.
+Impossible d’enregistrer ici
+Le fichier du menu contextuel était différent, il n’a donc pas été enregistré
+Une association de fichiers pointe vers un autre programme
+L’association de fichiers a été réparée
+Les valeurs modifiées n’ont pas été appliquées. Les compressions planifiées ({a0}) et les favoris d’emplacement doivent être recréés.
+Vous pouvez les associer de nouveau à cette application.
+Réparer l’association
+C’est un dossier Windows ou le haut d’un lecteur comme C:. Choisissez un autre dossier.
+Annuler
+À savoir sur l’extraction
+Avant l’extraction, l’espace nécessaire sur le lecteur est vérifié. Cet espace correspond à la taille extraite plus une marge (1 Go sur le lecteur où Windows est installé, 256 Mo sur les autres). Cette marge reste libre pour qu’un lecteur plein ne rende pas Windows et les autres programmes instables.
+Si le programme se ferme brusquement pendant une compression ou une extraction, le fichier temporaire en cours peut rester. Au prochain démarrage, il supprime uniquement les fichiers temporaires créés par Hamsooni Zip et indique la taille dans « Notifications importantes récentes ».
+Une archive découpée a besoin de toutes ses parties dans le même dossier. S’il en manque une, l’application indique laquelle.
+{a0} {a0|dossier temporaire a été retiré|dossiers temporaires ont été retirés} (environ {a1}). Vos fichiers d’origine sont inchangés
+La partie '{a0}' de cette archive découpée est manquante
+Une partie est manquante
+Impossible d’extraire « {a0} » : ses données sont introuvables. Le début de l’archive est peut-être coupé ou endommagé
+Impossible d’extraire {a1} des {a0} fichiers de la liste. L’archive est peut-être coupée ou endommagée
+Les données de l’archive sont endommagées (somme de contrôle incorrecte). Téléchargez à nouveau le fichier
+La structure de ce ZIP est endommagée : son contenu ne peut pas être modifié. Utilisez « 🔧 Réparer le ZIP… » pour mettre les fichiers récupérables dans un nouveau ZIP, puis travaillez sur celui-ci
+Les informations de ce fichier sont introuvables dans l’archive (le début est peut-être coupé)
+Les {a0} premiers octets de l’archive manquent. Le téléchargement a peut-être été interrompu ou le fichier coupé. « 🔧 Réparer le ZIP… » peut récupérer les fichiers restants dans un nouveau ZIP
+{a0} documents endommagés illisibles ont été ignorés dans la recherche de contenu
+Ignoré, car le programme de sécurité (antivirus) l’a bloqué. Vérifiez le fichier
+Le programme de sécurité (antivirus) a bloqué ce fichier. Vérifiez le fichier, puis réessayez
+Windows ne laisse pas les applications changer les applications par défaut à votre place. Appuyez sur le bouton et choisissez Hamsooni Zip pour chaque format. Sous Windows 10 : Applications par défaut › Définir les valeurs par défaut par application › Hamsooni Zip › Gérer. Les formats confiés à une autre application gardent son icône.
+Les icônes changent quand Hamsooni Zip est l’application par défaut de ce format
+Icône Hamsooni Zip
+S’ouvre avec Hamsooni Zip mais affiche l’icône de l’application. Choisissez-le de nouveau dans Applications par défaut pour avoir l’icône du format
+L’exe qui contient les icônes n’est plus à sa place
+Windows réserve ce format, la version Store ne peut pas l’ouvrir : {a0}
+Une autre application ouvre encore : {a0}
+Aucune application ne l’ouvre
+Choisir Hamsooni Zip dans Applications par défaut
+Revoir l’état
+Voir l’état par format
+{a0}/{a1} formats affichent l’icône Hamsooni Zip
+Tous les formats choisis s’ouvrent avec Hamsooni Zip
+{n} formats s’ouvrent déjà avec Hamsooni Zip
+La version Store ne peut pas ouvrir certains formats choisis
+Applications par défaut ouvertes. Rien n’a encore changé
+Impossible d’ouvrir les applications par défaut
+Windows ne laisse pas les applications changer directement les applications par défaut. À la fin, nous indiquerons les formats encore ouverts par une autre application et ouvrirons Paramètres › Applications par défaut
+Impossible de trouver les fichiers à compresser
+Ils ont peut-être été déplacés, renommés ou supprimés. Sélectionnez-les de nouveau dans l’Explorateur
+Fermer la fenêtre à la fin de « ZIP tout de suite »
+Activé par défaut.\nQuand vous choisissez « ZIP tout de suite » dans l’Explorateur, une petite fenêtre de progression s’ouvre. Si tout se termine normalement, la fenêtre se ferme et le programme se termine.\nEn cas d’échec, d’annulation ou s’il y a quelque chose à vous signaler, la fenêtre reste ouverte et indique la raison. Si l’option est désactivée, la fenêtre reste ouverte même après une fin normale, avec un message de fin et un bouton « Fermer »
+{a0} et {a1} autres
+Annulation…
+Éléments à compresser : {a0}
+Archive à créer : {a0}
+La taille n’a pas pu être estimée à l’avance
+L’estimation n’a pas abouti dans le temps prévu. La compression n’est pas affectée
+📄 Voir le suivi de la sauvegarde
+Le fichier de sauvegarde est introuvable à l’emplacement d’enregistrement
+📄 Suivi de la sauvegarde
+Lecture en cours…
+Impossible de lire le suivi de la sauvegarde : {a0}
+La liste disparaît quand vous fermez cette fenêtre. Elle n’est pas enregistrée dans un fichier
+Ajouter un fichier de suivi de la sauvegarde
+Un fichier « suivi de la sauvegarde » est ajouté dans la sauvegarde. Il indique les noms des fichiers non inclus et la raison, pour que vous puissiez le consulter ensuite dans l’aperçu. Ce suivi reste uniquement dans le fichier de sauvegarde, et Hamsooni Zip ne l’envoie nulle part. Si vous partagez la sauvegarde ou la placez dans un dossier cloud ou partagé, toute personne qui ouvre ce fichier peut voir le suivi. Vous pouvez le désactiver pour chaque planification.
+L’emplacement choisi semble être un dossier partagé avec d’autres appareils ou le cloud. Le suivi de la sauvegarde contient des noms de fichiers : d’autres personnes qui voient ce dossier peuvent donc l’ouvrir. Vous pouvez aussi désactiver le suivi pour cette planification seulement.
+Cette archive ne contient pas de suivi de sauvegarde
+Suivi de sauvegarde Hamsooni Zip
+Planification : {a0}
+Dossiers sauvegardés : {a0}
+Cette sauvegarde : {a0}
+Comparée à : {a0} (la dernière sauvegarde complète)
+Aucune sauvegarde à comparer (c’est la première, ou aucune précédente n’est lisible)
+Sauvegarde précédente ignorée car illisible : {a0}
+Ce fichier a été ajouté par la sauvegarde planifiée. Vous pouvez le désactiver dans les réglages de la planification
+{a0} fichiers non inclus (ouverts ou illisibles, donc absents de cette sauvegarde)
+Ce fichier se trouve dans la sauvegarde du {a0}. Cette sauvegarde a été conservée
+Aucune sauvegarde précédente contenant ce fichier n’a été trouvée
+{a0} nouveaux fichiers
+{a0} fichiers modifiés (la taille ou l’heure de modification diffère)
+Modifié le {a0}
+{a0} fichiers absents de la source (supprimés ou déplacés)
+Encore dans la sauvegarde du {a0}
+À vérifier
+{a0} non inclus
+Les noms des fichiers figurent dans le fichier de suivi à l’intérieur de la sauvegarde
+Impossible d’ajouter la mention au nom du fichier
+Vérifiez une sauvegarde planifiée
+Les noms des fichiers non inclus figurent dans le suivi. Il n’est envoyé nulle part.
+Place en tête un fichier de sommaire (AI_INDEX.json) pour retrouver noms, types et note sans tout extraire. Le sommaire est du texte ordinaire, d’autres programmes peuvent donc aussi le lire.
+Si vous envoyez cette archive ou son fichier de sommaire à une IA ou dans le cloud, les noms et la note qu’ils contiennent peuvent aller à ce service. Hamsooni Zip n’envoie rien à votre place.
+Avec un sommaire visible, les noms de fichiers, la structure des dossiers, les tailles et la note se voient sans le mot de passe. Seul le contenu des fichiers est verrouillé. Pour masquer aussi la liste des noms, choisissez « Sommaire masqué ».
+Avec un sommaire masqué, les noms et la note sont aussi derrière le mot de passe. Sans le mot de passe, le sommaire ne peut pas être lu. Créé ainsi, extraire même un seul fichier peut prendre plus de temps.
+La note est placée dans le sommaire. Avec un sommaire visible ou sans mot de passe, quiconque voit cette archive peut aussi lire la note. N’y écrivez pas de mot de passe ni rien que vous ne voudriez pas montrer.
+Mot de passe mémorisé effacé
+Inutilisé pendant 15 minutes : le mot de passe mémorisé pour cette session a été effacé. Saisissez-le de nouveau pour ouvrir ou extraire
+Le journal reste uniquement sur ce PC (schedule-log.txt). Les mots de passe des sauvegardes planifiées sont verrouillés pour que seul cet utilisateur Windows de ce PC puisse s’en servir, et stockés à part.
+7Z (masque aussi les noms)
+ZIP ne verrouille que le contenu ; les noms de fichiers restent visibles. Pour masquer aussi les noms, choisissez 7Z.
+Activé, un fichier de sommaire contenant la liste des noms de fichiers est placé dans la sauvegarde. Sans mot de passe, quiconque ouvre la sauvegarde peut aussi lire le sommaire. Si vous partagez la sauvegarde ou la placez dans un dossier cloud ou partagé, la liste l’accompagne.
+Protéger les sauvegardes par mot de passe
+Le mot de passe est verrouillé par la protection des données de Windows et stocké pour que seul cet utilisateur Windows de ce PC puisse s’en servir. Cela n’arrête pas un logiciel malveillant qui tourne avec les droits du même utilisateur.
+Si vous désactivez le mot de passe, les sauvegardes créées à partir de maintenant ne seront pas verrouillées. Pour le désactiver, saisissez le mot de passe actuel.
+Sans mot de passe, quiconque ouvre le fichier de sauvegarde peut voir les fichiers qu’il contient.
+Un mot de passe est enregistré
+Changer le mot de passe
+J’ai oublié le mot de passe
+Vous repartez avec un nouveau mot de passe. Les sauvegardes faites avec l’ancien mot de passe ne s’ouvrent qu’avec l’ancien. Le mot de passe enregistré n’est pas affiché.
+Nouveau mot de passe
+Trop court. Utilisez au moins 8 caractères.
+Ce mot de passe est facile à deviner. Nous conseillons 12 caractères ou plus et des mots peu courants.
+Moyen. 12 caractères ou plus, c’est mieux.
+Bon.
+Si vous oubliez le mot de passe, cette sauvegarde ne pourra pas être extraite. Nous ne pouvons pas non plus le retrouver. Notez-le sur papier ou dans un gestionnaire de mots de passe.
+Le mot de passe actuel ne correspond pas
+Avec « J’ai oublié le mot de passe », vous pouvez en saisir un nouveau.
+Un mot de passe écrit sur la ligne de commande peut être visible par d’autres programmes ou dans des journaux de tâches. Avec --password-stdin ou --password sans valeur, vous pouvez le saisir sans qu’il s’affiche
+Le fichier du mot de passe enregistré est introuvable. Arrêt plutôt qu’une sauvegarde sans mot de passe. Ouvrez la planification et saisissez de nouveau le mot de passe
+Le mot de passe de cette planification a été enregistré sur un autre PC ou par un autre utilisateur Windows, ou les informations du compte Windows ont changé : il ne peut pas servir ici. Ouvrez la planification et saisissez de nouveau le mot de passe
+Le fichier du mot de passe enregistré ne correspond pas à cette planification. Arrêt plutôt qu’une sauvegarde sans mot de passe. Ouvrez la planification et saisissez de nouveau le mot de passe
+Le fichier de planification semble avoir été modifié. Arrêt plutôt qu’une sauvegarde sans mot de passe. Ouvrez la planification pour la vérifier
+Impossible de lire le fichier du mot de passe enregistré : {a0}
+Verrouillé avec le nouveau mot de passe à partir de cette sauvegarde. Les anciennes s’ouvrent avec l’ancien mot de passe
+Verrouillé par mot de passe
+Utiliser la méthode de saisie : active l’IME pour ce champ. L’IME peut garder ce que vous tapez
+IME
+Lisez la note indiquant qu’un mot de passe oublié empêche l’extraction, puis cochez « Compris »
+Note de sécurité
+La protection en temps réel est désactivée. Pour protéger les mots de passe enregistrés, il vaut mieux garder la Sécurité Windows ou votre antivirus activé.
+Ne plus afficher
+Un débogueur (outil qui regarde à l’intérieur des programmes) est attaché à ce programme : le mot de passe de la planification n’a pas été déverrouillé et l’exécution s’est arrêtée. Fermez le débogueur et relancez
+Certains avaient le même nom, un numéro a donc été ajouté ({a0})
+Plusieurs éléments pointent vers les mêmes données. Cette archive semble avoir été modifiée
+Chercher dans les archives
+Impossible de vérifier : {a0}
+Impossible de vérifier
+Ignoré, car le fichier est seulement dans le cloud (non téléchargé)
+Il a déjà un sommaire
+Moins de 16KB, donc pas de sommaire
+Impossible d’ajouter un sommaire à ce format
+L’ajout de sommaire ne fonctionne que pour les fichiers ZIP, 7Z et RAR
+Ajoute un sommaire à une ancienne archive qui n’en a pas et crée un nouveau ZIP avec sommaire.
+L’original reste tel quel, et le nouveau fichier est créé dans le même dossier.
+Tout désélectionner
+Nouveau fichier : {a0}
+{a0} fichiers choisis
+Les fichiers 7Z et RAR sont décompressés puis recréés en ZIP. Cela prend plus de temps, et le nouveau ZIP peut avoir une taille différente de l’original.
+Taille estimée : nouveau fichier {a0}
+Durée estimée : {a0} (selon le PC)
+Espace libre nécessaire : environ {a0} (fichiers temporaires compris)
+Pas assez d’espace libre. Nécessaire {a0}, libre {a1}
+Certains fichiers ont un mot de passe. Saisissez le mot de passe pour créer le sommaire.
+Le même mot de passe sert pour tous les fichiers qui en ont un. Ceux pour lesquels il ne correspond pas sont ignorés, et vous êtes prévenu.
+Dans ce cas, le sommaire ne contient pas de SHA-256.
+Ajout du sommaire… {a0} fichiers
+Ajout du sommaire… {a0}
+Impossible d’ajouter le sommaire
+Nouveau fichier : {a0} ({a1})
+Le fichier original n’a pas changé : {a0}
+Ignoré {a0} : {a1}
+Aucun fichier original n’a changé
+Sommaire ajouté
+Sommaire ajouté ({a0}/{a1})
+« Chercher dans les archives » lit maintenant directement le sommaire de ce fichier
+Ajouter un sommaire…
+Ajoute un sommaire à une ancienne archive qui n’en a pas, en créant à côté un nouveau ZIP avec sommaire (l’original reste tel quel)
+{a0} archives sans sommaire
+Ajoute un sommaire seulement aux fichiers choisis. Un clic ouvre une fenêtre pour les choisir
+Ajouter un sommaire à cette archive…
+Crée à côté un nouveau ZIP avec sommaire. L’original reste tel quel
+{a0} (sommaire).zip
+Ignoré, car le fichier est seulement dans le cloud (non téléchargé)
+Moins de 16KB, donc aucun sommaire n’a été ajouté
+Ce fichier a un mot de passe. Saisissez le mot de passe
+Impossible de l’ouvrir, car un autre programme l’utilise
+L’original a changé pendant la création, donc le nouveau fichier n’a pas été gardé. Réessayez
+Annulé. Le fichier en cours n’a pas été gardé
+Non fait, car l’opération a été annulée
+Environ {a0}
+⚠ La somme de contrôle à la fin de ce fichier ne correspond pas. La liste et les fichiers extraits ont été conservés. Le contenu a pu changer, veuillez le vérifier.
+Certains avaient le même nom, un numéro a donc été ajouté ({a0})
+⚠ Ce fichier s’est interrompu en cours de route. Seules les entrées lues jusqu’ici s’affichent.
+Il y a trop d’entrées, donc la vérification s’est arrêtée ici (limite : {a0}). Les autres entrées n’ont pas encore été vérifiées.
+La somme de contrôle finale de la compression externe ne correspond pas, donc la vérification n’a pas réussi. Le contenu du fichier a peut-être changé.

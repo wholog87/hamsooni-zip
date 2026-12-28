@@ -1,0 +1,82 @@
+햄순이zip 이용 조건 / Terms of use
+=================================
+
+한국어
+------
+햄순이zip은 무료로 사용할 수 있습니다.
+햄순이zip 자체 코드는 MIT 라이선스입니다 (저작권 Wholog,
+전문은 LICENSE 파일). 함께 들어 있는 7-Zip·UnRAR·Rust 크레이트는 각자의
+라이선스를 따릅니다 (아래와 THIRD-PARTY-NOTICES.txt).
+
+이 프로그램은 “있는 그대로” 제공되며, 상품성·특정 목적 적합성·권리 비침해를
+포함한 어떠한 명시적 또는 묵시적 보증도 하지 않습니다. 사용으로 인한
+손해에 대해 저작권자·기여자는 법이 허용하는 한 책임을 지지 않습니다.
+
+전원 꺼짐, 디스크나 USB 고장, 연결 끊김, 다른 프로그램 같은 컴퓨터
+상황에 따라 파일이 손상되거나 사라질 수 있습니다. 중요한 파일은 미리
+따로 백업해 두시기 바랍니다.
+
+프로그램에 포함된 7-Zip 엔진은 GNU LGPL 2.1(또는 그 이후 버전)을 따릅니다.
+이 부분은 해당 라이선스에 따라 수정한 뒤, 배포본의 다시 링크 키트
+(relink-kit)로 실행 파일에 다시 링크할 수 있습니다. 자세한 내용은
+THIRD-PARTY-NOTICES.txt와, 릴리스의 relink-kit.zip 안에 있는 relink-kit/README.md를 보십시오.
+
+RAR 풀기에 쓰는 UnRAR 소스는 RAR 압축 알고리즘을 다시 만들거나 RAR 호환
+압축 프로그램을 만드는 데 쓸 수 없습니다 (햄순이zip은 RAR를 풀기만 합니다).
+공식 제한 문단 전문:
+
+UnRAR source code may be used in any software to handle
+RAR archives without limitations free of charge, but cannot be
+used to develop RAR (WinRAR) compatible archiver and to
+re-create RAR compression algorithm, which is proprietary.
+Distribution of modified UnRAR source code in separate form
+or as a part of other software is permitted, provided that
+full text of this paragraph, starting from "UnRAR source code"
+words, is included in license, or in documentation if license
+is not available, and in source code comments of resulting package.
+
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+
+이 조건은 리버스 엔지니어링을 금지하지 않습니다.
+
+English
+-------
+Hamsooni Zip is free to use.
+Hamsooni Zip's own code is under the MIT License (Copyright Wholog;
+full text in the LICENSE file). The bundled 7-Zip, UnRAR and
+Rust crates keep their own licenses (below and THIRD-PARTY-NOTICES.txt).
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, THE COPYRIGHT HOLDERS AND CONTRIBUTORS SHALL NOT BE LIABLE
+FOR ANY DAMAGES ARISING FROM THE USE OF THE SOFTWARE.
+
+Files may be damaged or lost depending on the state of the PC (for
+example a power cut, a disk or USB failure, a dropped connection, or
+another program). Please keep a separate backup of important files
+beforehand.
+
+The bundled 7-Zip engine is licensed under the GNU LGPL 2.1 (or later).
+You may modify that part under the LGPL and relink it into the executable
+using the relink-kit included with the distribution. See
+THIRD-PARTY-NOTICES.txt and relink-kit/README.md inside relink-kit.zip on the release.
+
+The UnRAR source used for RAR extraction may not be used to re-create the
+RAR compression algorithm or to develop a RAR-compatible archiver (Hamsooni
+Zip only extracts RAR). The official restriction (paragraph 2) in full:
+
+UnRAR source code may be used in any software to handle
+RAR archives without limitations free of charge, but cannot be
+used to develop RAR (WinRAR) compatible archiver and to
+re-create RAR compression algorithm, which is proprietary.
+Distribution of modified UnRAR source code in separate form
+or as a part of other software is permitted, provided that
+full text of this paragraph, starting from "UnRAR source code"
+words, is included in license, or in documentation if license
+is not available, and in source code comments of resulting package.
+
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+This product was developed with reference to Hancom's publicly available HWP document file (.hwp) specification.
+
+These terms do not prohibit reverse engineering.

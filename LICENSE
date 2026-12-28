@@ -1,0 +1,69 @@
+MIT License
+
+Copyright (c) 2026 Wholog
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Scope: this MIT license covers Hamsooni Zip's own source code (src/, build.rs,
+tools/, help/, lang/, assets/ made for this project, and the vendor patches
+written for this project, e.g. vendor/7zip/CPP/7zip/Hz/ and
+vendor/sevenz-rust2/src/hz_lzma2_par.rs, unless a file says otherwise).
+
+It does NOT change the licenses of bundled third-party code:
+  - 7-Zip (vendor/7zip): GNU LGPL 2.1 or later (+ BSD / public domain parts),
+    and its RAR decoder files are also under the unRAR license restriction.
+  - UnRAR (unrar_sys): UnRAR license. The official restriction (paragraph 2)
+    is included here in full:
+
+    UnRAR source code may be used in any software to handle
+    RAR archives without limitations free of charge, but cannot be
+    used to develop RAR (WinRAR) compatible archiver and to
+    re-create RAR compression algorithm, which is proprietary.
+    Distribution of modified UnRAR source code in separate form
+    or as a part of other software is permitted, provided that
+    full text of this paragraph, starting from "UnRAR source code"
+    words, is included in license, or in documentation if license
+    is not available, and in source code comments of resulting package.
+
+    The 7-Zip copy of the unRAR restriction also states:
+
+    The unRAR sources cannot be used to re-create the RAR compression algorithm,
+    which is proprietary. Distribution of modified unRAR sources in separate form
+    or as a part of other software is permitted, provided that it is clearly
+    stated in the documentation and source comments that the code may
+    not be used to develop a RAR (WinRAR) compatible archiver.
+
+  - Rust crates: their own licenses (mostly MIT / Apache-2.0).
+See THIRD-PARTY-NOTICES.txt for the full texts.
+
+HWP preview notice
+------------------
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+This product was developed with reference to Hancom's publicly available HWP document file (.hwp) specification.
+
+-------------------------------------------------------------------------------
+Name and marks (this note is not part of the MIT license)
+
+The names "Hamsooni Zip" and "햄순이zip", and the logo, icons, hamster
+character, and photos of the hamster (such as assets/easter/hamsooni.webp), are
+not licensed under the MIT License. Forks and modified versions must use a
+different name and logo, must not use the photos, and must not imply that they
+are official.
+Official distribution is GitHub. Do not trust copies from other sites.

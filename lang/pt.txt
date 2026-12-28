@@ -1,0 +1,2341 @@
+Há arquivos demais para abrir com segurança
+Sobre o Hamsooni Zip
+Hamsooni Zip
+Versão {a0} · Build {a1}
+Planejamento e design: Wholog · Desenvolvimento com ajuda do Grok Bot
+A história do nome ‘Hamsooni Zip’
+Hamsooni (햄순이) é o nome de uma hamster de verdade. Em coreano, '-sooni' é uma terminação fofa e carinhosa para nomes de menina, então Hamsooni quer dizer algo como 'hamsterzinha'. E 'zip' soa como 'jip' (집), a palavra coreana para 'casa' — então Hamsooni Zip é literalmente 'a casa da Hamsooni', um lar aconchegante para os seus arquivos.
+Normalmente nenhum registro é gravado em arquivos.
+Só um arquivo de diagnóstico é salvo quando algo trava ou fecha sozinho.
+(Sem nomes de arquivo ou caminhos, e não enviado pela rede)
+⚠ Uma tarefa já ficou parada por mais de 60 segundos. Salvar agora inclui as informações daquele momento.
+Salvar diagnóstico
+Abrir pasta de diagnóstico
+Licenças de código aberto
+Este programa usa componentes de código aberto como 7-Zip e unRAR. Ver estes avisos não muda funções nem velocidade.
+📜 Ver licenças de código aberto
+Mostra os avisos embutidos no executável. Nenhum arquivo é criado até você clicar em Salvar
+Termos de uso
+Uso grátis, sem garantia; as partes LGPL podem ser modificadas e religadas
+O código do 7-Zip e as ferramentas de religação estão na página oficial de lançamentos
+O pacote da Loja inclui o guia SOURCE-AVAILABILITY.txt
+Padrões de compactação
+Compatibilidade de nomes em coreano (CP949) como padrão
+Salva os nomes na codificação coreana antiga do Windows ao criar um ZIP. O padrão é UTF-8.
+Liga esta opção por padrão na janela de compactação, para os nomes coreanos aparecerem na pasta compactada do Windows e em programas antigos. Só nesta sessão.
+Este texto está embutido no executável. Nada é gravado no disco até você clicar em Salvar.
+Salvar…
+Salvar o texto dos avisos como arquivo de texto
+Fechar
+Texto
+Avisos de licença salvos
+Avisos de licenças de código aberto de terceiros salvos.
+Não foi possível salvar os avisos de licença
+Houve um problema ao ler este arquivo compactado (arquivo danificado)
+Não foi possível iniciar a tarefa: {e}
+Não foi possível iniciar a tarefa
+☁ Este arquivo estava só na nuvem
+O Windows (OneDrive etc.) baixou-o para este PC ao abrir. O Hamsooni Zip não se conecta à internet por conta própria.
+☁ Abrindo enquanto baixa da nuvem… (pode demorar com conexão lenta)
+Abrindo…
+Extraindo…
+Salvar arquivo autoextraível
+Salvar arquivo compactado
+Criando arquivo autoextraível…
+Compactando…
+Escolha a pasta para extrair os arquivos
+Não é um arquivo compactado ou o formato não é suportado
+Nenhum arquivo compactado para extrair
+Testando… ({idx}/{a0}) {name}
+Extraindo… ({idx}/{a0}) {name}
+Extraindo… {name}
+{a1} de {a0} {a0|arquivo|arquivos} compactados extraídos
+Ignorado porque nenhuma senha foi digitada
+Não extraído (você cancelou)
+Cancelado
+Não foi possível extrair (nenhum arquivo ficou para trás)
+Pronto
+Tudo extraído! 🎉
+Extraído só em parte
+{a0} {a0|arquivo|arquivos} testados: {a1} OK · {a2} com problemas
+Tudo OK
+Todos os arquivos testados têm problemas
+Alguns arquivos têm problemas
+Verificando com o antivírus instalado… (nada é extraído)
+A verificação antivírus não está disponível
+Teste interrompido
+Não foi possível verificar
+Este arquivo tem senha. Abra-o primeiro com a senha e depois verifique
+Resultado da verificação de malware
+Verificado por: {a0}
+⚠ O antivírus marcou {a0} {a0|arquivo|arquivos} como {a0|perigoso|perigosos}. Não extraia nem abra; recomenda-se excluir
+Verificação parada. Estes são os resultados até aquele momento
+Nenhum arquivo foi verificado
+O antivírus não encontrou arquivos perigosos
+Perigosos {a0} · Limpos {a1} · Ignorados {a2}
+Quem decide é o antivírus instalado neste PC. Se a proteção em tempo real estiver desligada, ele pode não encontrar nada
+Todos ({a0})
+Perigosos ({a0})
+Ignorados ({a0})
+Lista copiada
+Copiar lista
+Tom
+Tom fofo do Hamsooni
+Tom simples
+ex.: {a0}
+Igual ao Windows
+Claro
+Escuro
+Idioma do sistema (padrão) · {a0}
+{name} (em breve)
+Primeiros passos com o Hamsooni Zip ({a0}/{a1})
+Idioma
+Cor do tema
+Resumo dos termos
+Grátis para usar e compartilhar. Sem anúncios, sem rede, sem programas em segundo plano.
+Usa componentes de código aberto como o motor 7-Zip (LGPL).
+Termos de uso completos
+Avisos de código aberto
+OK
+Avançar
+Voltar
+Pular
+Pular tudo
+Como você quer usar?
+Quero simples
+Mostra só os botões grandes [Compactar] e [Extrair]
+Quero ver tudo
+Mostra o conteúdo dos arquivos compactados e todos os recursos
+Você pode mudar isso a qualquer momento no menu Exibir ou nas Configurações
+Configurações
+Modo
+Modo fácil
+Modo normal
+Modo detalhado
+⚠ Mostra mais configurações detalhadas. Se não tiver certeza, use o modo normal
+A janela de compactação mostra também as configurações do motor, o número de núcleos (até os núcleos lógicos deste PC), o exe autoextraível e uma prévia da linha de comando
+Todos os modos fazem as mesmas verificações de segurança
+Tema
+Tamanho da fonte
+Pequeno
+Normal
+Grande
+Senha
+Confirmar a senha duas vezes
+Ligado por predefinição. Digite a senha duas vezes para evitar erros. Ela só aparece enquanto você mantém pressionado o botão do olho ao lado do campo
+Extração
+Extrair também os arquivos auxiliares do Mac (__MACOSX, ._nome, .DS_Store)
+Mostrar resultados detalhados
+Depois de extrair, mostra sucesso, falha ou pulado para cada arquivo, com o motivo.
+Perguntar se quer mandar para a Lixeira um arquivo compactado já todo extraído
+Só pergunta quando todos os arquivos foram extraídos sem falha.\nVai para a Lixeira, não é apagado (todas as partes também).\nNão aparece em unidades sem Lixeira.
+Abrir a pasta após extrair
+Ligado por predefinição.\nDepois de extrair, a pasta abre no Explorador.\nSe extrair vários arquivos de uma vez, só abre uma janela.\nDesligue se não quiser isso (na janela de resultado ainda pode usar «Abrir pasta»)
+Compactar
+Verificar depois de compactar
+Extrai em teste todo o arquivo novo e calcula o SHA-256. No ZIP leva alguns segundos a mais por GB.
+⏰ Compactação agendada
+Compactação agendada…
+{a0} agendamentos
+Avisar também quando o agendamento for bem-sucedido
+Por padrão está desligado. Os avisos de falha aparecem.
+Tom da Hamsooni
+Ativado, as telas de espera e de conclusão usam o tom da Hamsooni. Avisos, confirmações e erros são simples.
+Sugestões de nome
+Mostrar “Que tal este nome?” ao compactar
+Arrumar arquivos compactados
+Bloquear exclusão em pastas NAS/servidor
+Ligado: arquivos em pastas NAS/servidor só são encontrados e vistos. Desligado: toda exclusão passa por uma confirmação de exclusão permanente.
+Ajustes detalhados adicionais
+Programas salvos por tipo de arquivo
+Isso não altera os aplicativos padrão do Windows. A opção “Sempre usar este aplicativo” não é usada.
+Nenhum
+Remover este tipo
+Remover todos os programas salvos por tipo
+Ajuda
+Novidades
+Prévia do diagnóstico
+Não inclui nomes de arquivo, caminhos, nome de usuário nem nome do PC. Diagnósticos são recebidos só por e-mail.
+Salvar
+Cancelar
+Diagnóstico salvo
+Não foi possível salvar o diagnóstico
+Desconhecido
+\n[Tela]\nEscala: {a0}% / Monitor: {scr}\n
+Recomendado
+Guardar como estão os arquivos já compactados
+Arquivos que não diminuem, como fotos, vídeos e compactados, entram sem compressão, o que é mais rápido.
+Usar vários núcleos
+Compacta vários arquivos ao mesmo tempo ao criar ZIP ou 7Z. Desligado: usa um só núcleo.
+Os {a0} núcleos definidos no modo detalhado vão mudar.
+Mudar
+Manter
+Automático ({a0})
+Escolher
+{a0}
+Verifique com a impressão digital se o arquivo mudou.
+O que é um recibo de arquivo
+O recibo de arquivo é um bilhetinho com a impressão digital (SHA-256) do arquivo compactado.
+Se nem que seja um caractere do arquivo mudar, a impressão muda por completo.
+Os recibo de arquivos são salvos como somente leitura.
+Se guardar o recibo de arquivo noutro lugar que não o arquivo (e-mail ou o telefone), também dá para perceber se os dois foram trocados.
+Como a verificação funciona
+Na verificação, o arquivo é lido desde o início, uma impressão nova é calculada e comparada com o recibo de arquivo.
+Se forem iguais, está como quando foi criado.
+Como usar
+Solte o recibo de arquivo junto com o arquivo.
+Ou abra primeiro o arquivo e depois solte o recibo de arquivo.
+Se soltar só o recibo de arquivo, um arquivo com o nome correspondente é procurado na mesma pasta.
+Ex.) Ao publicar
+Ao publicar um programa, coloque o arquivo compactado e o recibo de arquivo juntos no lugar original.
+Se alguém copiar e colocar um vírus ou mudar o conteúdo, a impressão muda mesmo que o tamanho seja o mesmo.
+Quem receber percebe a mudança conferindo com o recibo de arquivo do lugar original.
+Atenção
+Pegue o recibo de arquivo no lugar original. O recibo de arquivo que acompanha uma cópia pode ter sido alterado para combinar com um arquivo adulterado.
+O recibo de arquivo avisa que algo mudou, mas não consegue impedir a própria mudança.
+Impressões iguais significam que está como quando foi criado. Não significam que o arquivo original seja seguro.
+Confere com o recibo de arquivo
+O arquivo não está ao lado do recibo de arquivo
+Este recibo de arquivo não pode ser lido
+Não foi possível conferir com o recibo de arquivo
+Recibo de arquivo
+Cria “nome.receipt.txt” ao lado do arquivo: data, tamanho, SHA-256, formato e contagens. Sem nome do PC, caminhos completos ou senhas. É um registro pessoal
+Não criar
+Só resumo
+Com lista de arquivos
+Com SHA-256 por arquivo (mais lento)
+Como há senha, o recibo de arquivo só traz o resumo (lista de arquivos e SHA-256 por arquivo bloqueados)
+Arquivos com senha recebem só o recibo de resumo
+⚠ O recibo de arquivo mostra os nomes dos arquivos como estão. Não o envie junto com o arquivo
+Incluir detalhes no recibo de arquivo de um arquivo com senha?
+O recibo de arquivo é um arquivo de texto que qualquer pessoa pode ler sem senha.
+Só com os nomes ou o SHA-256 de cada arquivo já dá para deduzir o conteúdo.
+Não envie o recibo de arquivo junto com o arquivo compactado.
+Incluir mesmo assim
+Remover informações do arquivo
+Ao ligar, escolha o que remover: arquivos auxiliares, horários, comentários, local das fotos.
+Ajuda: Remover informações do arquivo
+Deixar de fora arquivos auxiliares
+Arquivos criados sozinhos, como Thumbs.db, desktop.ini, ~$ e .~lock#, não entram.
+Reduzir dados de horário
+Só a hora de modificação; sem hora de acesso, de criação nem fuso horário.
+Remover comentários e informações extras
+Ao adicionar arquivos, o comentário antigo do arquivo compactado (autor, nome do PC…) é apagado.
+Remover local das fotos (GPS)
+O local é removido só das cópias JPEG/PNG no arquivo; suas fotos originais não mudam.
+Ajuste fino da busca
+Aumentar estes valores pode demorar mais ou deixar o computador e a rede lentos.
+Pode demorar
+Profundidade de pastas
+Máx. de arquivos a buscar
+Ritmo de leitura na rede
+Devagar
+Limite de tempo por arquivo
+s
+Padrões
+Os modos Normal e Fácil usam os padrões (profundidade 4 · 5.000 · devagar · 2 s).
+Os modos Normal e Fácil usam os padrões
+Limite de memória 7Z
+Automático (adequado a este PC)
+Se definir um valor baixo demais, a compactação pode falhar ou ficar muito lenta
+Confirmação ao extrair: arquivo grande
+Se um arquivo tiver este tamanho ou mais, pergunta-se antes de extrair
+Confirmação ao extrair: muitos arquivos
+arquivos
+Se houver mais arquivos do que este número, pergunta-se antes de extrair
+Aviso de término quando a janela está em segundo plano
+somente para trabalhos de pelo menos
+Se a janela estiver na frente, ou o trabalho tiver sido mais curto, nada é mostrado. Nada permanece em execução.
+Máximo de janelas de visualização
+janelas
+O padrão é 4. Aumentar pode usar mais memória. Memória deste PC: {a0} GB.
+Cena de vídeo: perguntar a partir do tamanho
+Cena de vídeo: tempo de espera
+Tempo de espera para o Windows criar uma cena. Padrão 3 segundos, máximo 60 segundos.
+Esperar mais que o padrão (3 segundos) pode deixar a pré-visualização mais lenta.
+Auxiliar de pré-visualização de documentos
+Pré-visualizar documentos em uma janela separada
+Só um programa de pré-visualização já instalado é carregado em um processo separado. Documentos com macro ou executáveis não são abertos. Se não houver programa, uma mensagem é exibida.
+Aviso quando uma compactação agendada termina bem
+As configurações detalhadas que você alterou continuam guardadas. Por agora, usam-se os valores padrão.
+As configurações detalhadas usam por agora os valores padrão.
+Para usá-los de novo, mude para o modo detalhado.
+{a0}: {a1} (padrão: {a2})
+Ligado
+Desligado
+Automático
+🔒 Bloqueado (bloqueio de configurações)
+Verificando o arquivo novo…
+Calculando SHA-256…
+Movendo para o USB…
+Salvando…
+Continuar
+Pausar
+Pausa o trabalho e continua depois. Para no próximo ponto seguro, por exemplo entre arquivos
+{a0} · {a1} · {a2} {a2|item|itens} · tamanho {a3}
+{a0} {a0|selecionado|selecionados}
+Pronto 🐹
+Restaurar
+Ver e copiar o SHA-256 do arquivo novo
+Detalhes
+Mostrar no Explorador
+Mandar o arquivo extraído (as {a0} {a0|parte|partes}) para a Lixeira?
+Mandar o arquivo extraído para a Lixeira?
+🗑 Para a Lixeira
+Se quem recebe obtiver o mesmo valor, o arquivo não mudou no caminho.
+Copiar
+Copiar tudo
+Enviado para a Lixeira
+{a0} {a0|arquivo|arquivos} · Para desfazer, restaure da Lixeira
+{a0} {a0|enviado|enviados} para a Lixeira; os arquivos abaixo continuam iguais
+Não foi possível enviar para a Lixeira
+Abrir pasta
+Excluir
+Não é possível comparar arquivos com nomes criptografados
+Parado
+Não foi possível comparar
+Não foi possível verificar o conteúdo: {a0}
+1/2 Lendo lista esquerda
+2/2 Lendo lista direita
+Comparando as listas
+{a0} decorrido
+Comparar dois arquivos
+Esquerda: {a0}
+Direita: {a0}
+Abrir pasta no Explorador
+Abre no Explorador a pasta que contém este arquivo compactado e o seleciona
+Local: {a0}
+Lendo as duas listas… (nada é extraído)
+Só esq. {a0} · Só dir. {a1} · Diferentes {a2} · Não verificados {a3} · Iguais {a4}
+Comparando o conteúdo na memória… (nada é gravado no disco)
+Há diferenças
+Alguns arquivos não tiveram o conteúdo verificado
+Senha incorreta. Tente novamente
+Há arquivos com senha. Digite a senha (usada só nesta verificação, não salva)
+Só à esquerda
+Só à direita
+Conteúdo diferente
+Mesmo tamanho (conteúdo não verificado)
+Iguais
+Verificar conteúdo ({a0})
+Descompacta na memória só os arquivos não verificados e compara o SHA-256. Nada é gravado no disco.
+Parar
+Salvar resultado…
+Salvar resultado da comparação
+Resultado da comparação
+Salvo: {a0}
+Não foi possível salvar: {a0}
+Esq. {a0} · Dir. {a1}
+Só a data é diferente
+Ir para o local
+Ver no esquerdo
+Ver no direito
+Abre este arquivo compactado, vai para a pasta deste arquivo e o seleciona
+Qual lado você quer ver?
+cerca de {a0} {a0|parte|partes}
+Há muitíssimos arquivos ou alguns só estão na nuvem, então a estimativa usa só os tipos de arquivo (±30%)
+Estimado compactando em teste partes de alguns arquivos grandes. O tamanho real pode variar um pouco
+Provavelmente não cabe em um e-mail (partes de {a0} MB). Tente dividir com “📮 Pronto para enviar”
+Fotos, vídeos e arquivos compactados já estão compactados, então quase não diminuem
+Converter formato
+Opções de compactação
+💡 Dicas da Hamsooni
+Abrir o painel 💡
+🛠 {first} → exe autoextraível
+🔁 {first} → converter para outro formato
+O original fica igual; um novo arquivo é criado à parte
+📦 Compactar {first}
+📦 Compactar {first} e mais {a0}
+Local do original: {a0}
+Que tal este nome?
+Criado apenas com nomes, tipos e datas dos arquivos. Clique de novo para voltar ao nome original.
+…e mais {a0}
+🛠 Contém pastas de desenvolvimento: {a0}
+Deixar estas pastas de fora (menor e mais rápido)
+Pastas como node_modules e target podem ser recriadas. .git guarda o histórico de alterações; mantenha-o se precisar.
+Há tantas pastas que só parte foi verificada
+📮 Pronto para enviar
+Define de uma vez um ZIP que abre em qualquer lugar (Deflate) + limpar informações do arquivo + divisão para e-mail
+Formato
+ZIP (abre em qualquer lugar)
+7Z (menor)
+🔒 7Z senha + nomes ocultos
+Modo seguro 7Z: 7Z + senha AES-256 + nomes de arquivo criptografados
+TAR (só agrupar)
+Família TAR
+Zstd (rápido e pequeno)
+Deflate (abre em qualquer lugar)
+Só armazenar (sem compressão)
+Método
+Rápido
+Máximo
+Nível
+ℹ Zstd pode não abrir no extrator do Windows. Para abrir em qualquer lugar escolha Deflate
+Definir senha
+Confirmar senha
+Mais uma vez
+Digite uma senha ou desligue 'Definir senha'
+As senhas não coincidem. Confira de novo
+Esta senha tem caracteres que outros programas não leem (emoji etc.). Recomendamos 7Z.
+Ajuda: senhas e modo seguro
+O ZIP mostra os nomes dos arquivos mesmo com senha. Para esconder os nomes também, use “🔒 7Z senha + nomes ocultos”.
+Deixar abrir também no Explorador do Windows (senha de tipo antigo)
+⚠ A senha de tipo antigo é muito mais fraca que AES-256 e pode ser quebrada facilmente. Não use em arquivos importantes.
+Dividir
+Não dividir
+Para e-mail (partes de {a0} MB)
+Cada parte é um e-mail. O tamanho da parte segue o serviço de e-mail
+Um pendrive em FAT32 não aceita arquivos de 4 GB ou mais, por isso cada pedaço tem 4095 MB
+Personalizado
+Serviço de e-mail
+E-mail com limite de 10 MB por anexo (partes de 9 MB)
+Para serviços que transformam qualquer arquivo acima de 10 MB em anexo grande (link). As partes ficam com 9 MB para ir como anexos normais
+Gmail / Outlook (partes de 13 MB)
+O e-mail aumenta os anexos cerca de 1,37× ao enviar.\nO Outlook costuma ser 20 MB e o Gmail 25 MB, por isso cada pedaço tem 13 MB para caber nos dois
+ℹ TAR é comum no Linux e no Mac e não suporta senha (para senha, ZIP/7Z)
+Esconder também os nomes (sem senha, nem a lista aparece)
+Mais
+Criar exe autoextraível
+Criar exe autoextraível (quem receber extrai com clique duplo, sem programas · cerca de 10 MB a mais)
+Se você enviar um arquivo autoextraível, o PC de quem recebe pode mostrar um aviso. Avise a pessoa antes de enviar.
+O Gmail e muitos outros serviços de e-mail bloqueiam exe e arquivos compactados que contêm exe.
+Compatibilidade de nomes coreanos (pasta compactada do Windows e programas antigos, CP949)
+O padrão é UTF-8. Ligado, os nomes são salvos na codificação coreana antiga do Windows (CP949) para o coreano aparecer na pasta compactada do Explorador. Itens com caracteres não suportados ficam em UTF-8 e você é avisado.
+Acrescentar a data de hoje ao nome (ex.: {a0})
+Compressão sólida (tudo num bloco → menor, mas mais lento para extrair só uma parte)
+Opções detalhadas
+🔓 Senha de tipo antigo · abre também no Explorador do Windows
+🔒 AES-256 · Se esquecer a senha, não há como recuperá-la
+✂ Dividir usa temporariamente espaço extra do tamanho do arquivo compactado durante a criação
+Digite um tamanho de parte (MB) de 1 ou mais
+Começar a converter (escolher onde salvar)
+Iniciar conversão
+Começar a compactar (escolher onde salvar)
+Iniciar compactação
+Motor: {a0}
+Tamanho do dicionário: até {a0} (definido automaticamente pelo tamanho dos dados e pela memória deste PC)
+As mesmas configurações como linha de comando (sem a senha; ela é pedida ao executar)
+A pesquisar no conteúdo…
+A pesquisa de conteúdo foi interrompida a meio
+Foram ignorados {a0} documentos com senha na pesquisa de conteúdo
+Foram ignorados {a0} documentos demasiado grandes na pesquisa de conteúdo
+A senha do documento está incorreta. Tente de novo
+Encontrado neste documento
+O texto procurado não está neste documento
+Procurar dentro de um documento com senha
+Estes documentos foram ignorados na busca de conteúdo. Escolha um e digite a senha dele para procurar só nele
+A senha é usada só para o documento escolhido e apagada da memória depois.\nNão é salva nem registrada e nenhum arquivo temporário é criado.\nItens bloqueados pela senha do arquivo e documentos HWP (a especificação pública não descreve como desbloqueá-los) não aparecem nesta lista
+Buscar
+Núcleos para compactar
+Mais núcleos é mais rápido, mas o PC pode ficar lento durante a compactação. O arquivo resultante é o mesmo com qualquer número de núcleos
+de {a0}
+Experimental
+As configurações dizem {a0}, mas este modo usa no máximo 32
+Este PC: {a0} {a0|núcleo lógico|núcleos lógicos}
+(o modo normal usa até 32; mais, no modo detalhado)
+🔒 Senha necessária
+Este arquivo compactado precisa de senha para mostrar a lista
+É preciso senha para extrair
+Esta tarefa precisa da senha do arquivo compactado
+Senha incorreta. Digite de novo
+A senha digitada antes não abre este arquivo
+A senha não é salva; fica só na memória durante esta sessão e depois é apagada
+Usar esta senha também nos {a0} {a0|arquivo|arquivos} {a0|restante|restantes}
+A tarefa terminou sem um resultado
+A tarefa terminou inesperadamente
+Tente de novo (um diagnóstico foi salvo)
+OK · {a0} {a0|arquivo|arquivos}
+⚠ Este arquivo usava criptografia antiga e fraca (ZipCrypto etc.). Dá para extrair, mas não é seguro; ao compactar de novo use AES-256
+Não foi possível calcular o SHA-256
+📦 Este é um arquivo autoextraível
+'📤 Extrair' extrai ao lado deste arquivo. Passa pelas mesmas verificações de qualquer arquivo compactado (caminhos perigosos, bombas zip). É maior porque inclui o Hamsooni Zip
+Experimente “🔧 Reparar ZIP…” para copiar os itens recuperáveis para um arquivo novo (o original fica como está).
+Não é possível abrir
+⚠ Seu antivírus considerou {a0} {a0|arquivo|arquivos} perigosos e bloqueou a abertura: {a1}
+☁ Extraído em uma pasta sincronizada do {a0}. Muitos arquivos podem demorar para sincronizar e também irão para a nuvem e seus outros dispositivos.
+Marquei também os arquivos extraídos como baixados da internet (o Windows confere antes de abri-los)
+Não foi possível extrair
+Não foi possível compactar (nenhum arquivo ficou para trás)
+Não foi possível compactar
+Pode ter ficado um arquivo temporário. Ele será apagado quando a unidade for conectada de novo.
+{a0} {a0|arquivo|arquivos} · {a1} → {a2} ({a3}%)
+🔗 {a0} {a0|link|links} ignorados sem segui-los
+⚠ Criado sem {a0} {a0|arquivo|arquivos} que não puderam ser abertos
+🛠 {a0} {a0|pasta|pastas} de desenvolvimento {a0|deixada|deixadas} de fora: {a1}
+📋 Recibo de arquivo criado: {a0}
+Não foi possível criar o recibo de arquivo: {a0}
+🔒 Protegido com a senha de tipo antigo. Abre também no Explorador do Windows, mas é muito mais fraca que AES-256
+🔒 Criptografado com AES-256. Se esquecer a senha, não há como recuperá-la
+Não foi preciso dividir: foi criado um único arquivo.
+Dividido de fato em {a0} {a0|parte|partes}. São {a0} {a0|e-mail|e-mails}.
+Dividido de fato em {a0} {a0|parte|partes}.
+✂ Dividido em {a0} {a0|parte|partes} (.z01, .z02 … e por fim .zip). Deixe as partes numa pasta e abra qualquer uma
+✂ Dividido em {a0} {a0|parte|partes} (terminam em .001, .002 …). Basta abrir a primeira
+Alguns nomes ({a0}) não cabem na codificação coreana antiga (CP949) e foram salvos em UTF-8. Podem aparecer errados na pasta compactada do Windows
+Zstd pode não abrir no extrator do Windows. Se precisar abrir em qualquer lugar, compacte com “Deflate (abre em qualquer lugar)”
+{a0} {a0|arquivo|arquivos} já {a0|compactado|compactados}, como fotos e vídeos, foram guardados sem compressão.
+Muitos arquivos pequenos, então foram empacotados para deixar o arquivo menor
+Dividido em vários blocos para que vários núcleos compactassem rapidamente
+Compactado! 🎉
+✅ Verificação aprovada: os {a0} {a0|arquivo|arquivos} foram extraídos em teste por completo
+Compactado, mas a verificação encontrou um problema
+⚠ Falha na verificação: {a0}
+O arquivo foi mantido. Não confie nele; compacte de novo. Pode ser problema de disco ou memória.
+A verificação foi interrompida. O arquivo foi criado por completo.
+🗑 Remover informações do arquivo
+✔ Horários: só a modificação; sem acesso, criação nem fuso.
+✔ Horários: os arquivos adicionados só têm a hora de modificação.
+✔ {a0} {a0|arquivo|arquivos} {a0|auxiliar|auxiliares} {a0|deixado|deixados} de fora (Thumbs.db, desktop.ini, temporários ~$…)
+✔ Comentário original do arquivo removido
+✔ Local (GPS) removido de {a0} {a0|foto|fotos} (originais inalterados)
+{a0} em formatos como HEIC, WebP ou RAW
+{a0} com mais de 64 MB
+{a0} que não puderam ser alteradas com segurança
+⚠ Não foi possível remover o local de {a0} {a0|foto|fotos} — adicionadas sem mudança ({a1})
+⚠ {a0} {a0|foto|fotos} com local adicionadas sem mudança (remoção do local não escolhida)
+Não foi possível verificar a localização de {a0} {a0|foto|fotos}
+arquivos auxiliares
+dados de horário
+comentários
+local das fotos
+Não escolhido, mantido: {a0}
+As informações dentro dos arquivos (autores de documentos, localização de vídeos etc.) não são removidas. {a0} {a0|documento|documentos}, PDFs, vídeos etc. não foram verificados
+Outras informações dentro dos arquivos, como autores de documentos ou local de vídeos, não são removidas.
+Conferindo com o recibo de arquivo…
+Com qual arquivo devo comparar?
+O arquivo compactado não foi encontrado ao lado do recibo de arquivo. Se foi renomeado ou movido, escolha-o você mesmo.
+São {a0} {a0|parte|partes}. Escolha as {a0} de uma vez (comparadas pela ordem dos nomes).
+Escolher arquivo…
+O número de arquivos escolhidos não bate com o número de partes
+É preciso escolher as {a0} {a0|parte|partes} para comparar ({a1} {a1|escolhido|escolhidos})
+O arquivo ao lado é igual a quando o recibo de arquivo foi criado
+O trabalho terminou
+Demorou {a0} s
+Parece que o USB foi removido. Conecte de novo e tente outra vez.
+Parece que a unidade de origem (USB) foi removida. Conecte de novo e tente outra vez.
+Parece que a unidade de destino (USB) foi removida. Conecte de novo e tente outra vez.
+Não foi possível ler ou gravar um arquivo. Tente de novo e, se continuar, envie o registro de ℹ Sobre → pasta de diagnóstico
+Não foi possível ler ou gravar um arquivo. Um registro de diagnóstico foi salvo para achar a causa (ℹ Sobre → Abrir pasta de diagnóstico).
+Um diagnóstico foi salvo para achar a causa (ℹ Sobre → Abrir pasta de diagnóstico). Sem nomes de arquivo
+Pode faltar espaço livre no local de salvamento
+Tamanho original: {a0} · Espaço livre: {a1}
+Compactar costuma deixar menor, mas se faltar espaço, para e apaga o arquivo incompleto.
+Compactar mesmo assim
+Esta unidade só aceita arquivos de até 4 GB cada
+É uma unidade FAT32, como em pen drives. Dividindo em partes de 4 GB, cabe.
+Dividir em partes de 4 GB
+Será dividido em no máximo {a0} {a0|parte|partes} ({a0} {a0|e-mail|e-mails}). O número real aparece ao terminar.
+Será dividido em partes de {a0} MB. O número real aparece ao terminar.
+Pode não caber em um único e-mail (partes de {a0} MB)
+Dividir
+O que você quer fazer?
+📦 Compactar
+Escolha arquivos e junte-os em um arquivo compactado
+📂 Extrair
+Escolha um arquivo compactado e extraia ao lado do original
+Para compactar uma pasta, clique aqui
+Você também pode arrastar e soltar aqui
+Para arquivos compactados, perguntamos se é para extrair ou compactar; outros arquivos e pastas são compactados
+O resultado é salvo ao lado do original. O original fica como está.
+Mudar para o modo normal
+Escolha arquivos para compactar
+Escolha uma pasta para compactar
+Escolher arquivos compactados para extrair
+Todos os arquivos compactados
+Todos os arquivos
+O que você quer fazer?
+{a0} {a0|arquivo|arquivos} compactados
+Ao extrair, os arquivos ficam organizados ao lado do original. O original fica como está.
+Extrair tudo
+Criar novo arquivo compactado
+Compactar
+{name} e mais {a0}
+Ao lado do original
+Área de trabalho (não é possível salvar ao lado do original)
+Local de salvamento: {a0}
+Em qual formato?
+ZIP (abre em qualquer PC)
+7Z (fica menor)
+O Windows 11 recente consegue abrir 7Z sem senha no Explorador. Um Windows mais antigo ou um 7Z com senha precisa de um compactador. Se não tiver certeza, escolha ZIP.
+Vou enviar por e-mail
+Se não couber em um e-mail, vou perguntar se deve dividir.
+Confira, por favor
+Não foi compactado
+Extrai de forma organizada ao lado do arquivo (sem pastas duplicadas; se o nome já existir, acrescenta (2))
+Extrair agora
+Abrir e ver
+Calculando…
+Faltam cerca de {a0} s
+Faltam cerca de {a0} min
+Faltam cerca de {a0} h
+📮 Enviar por e-mail
+📦 Liberar espaço
+⚡ Rápido
+💾 Para USB
+Um ZIP Deflate em partes de {a0} MB, sem informações do arquivo.\nCada parte é um e-mail.\nQuem receber precisa de um programa de compactação para as partes
+Cria um 7Z com compressão máxima. Fotos, vídeos e arquivos compactados já estão compactados, então o tamanho pode ficar quase igual
+7Z com compressão máxima deixa bem pequeno. Demora mais
+Fazer um ZIP depressa termina logo. Um pouco maior
+Um ZIP que abre em qualquer lugar; acima de 4 GB é dividido em partes de 4 GB para caber num USB FAT32
+Muitos arquivos já compactados, então desta vez quase não diminui
+Rápido e reduz bastante
+Por usar Zstd, o extrator embutido do Windows pode não abrir
+Um ZIP dividido não abre com a extração nativa do Windows. Quem receber precisa de um programa de compactação
+Um ZIP com senha AES-256 não abre com a extração nativa do Windows. Quem receber precisa de um programa de compactação
+Criptografa o conteúdo com senha AES-256
+Abre em qualquer PC
+Pode ser protegido com senha AES-256
+Um pouco maior que 7Z
+Os nomes dos arquivos aparecem mesmo com senha
+Geralmente reduz bastante o tamanho
+Uma senha AES-256 pode esconder até os nomes dos arquivos
+O PC de quem recebe precisa de um programa que abra 7Z
+Leva mais tempo para criar
+Comum em Linux e Mac, e mantém as permissões dos arquivos
+Não aceita senha
+Pode ser estranho para quem só usa Windows
+Muitos arquivos já compactados (fotos, vídeos, arquivos compactados), então quase não diminui. Recomendo “⚡ Rápido” para poupar tempo
+Pequeno o bastante para um e-mail. Pode enviar o ZIP assim mesmo
+Para enviar, “📮 Enviar por e-mail”; para guardar, “📦 Liberar espaço”
+Estimando o tamanho. A recomendação pode mudar em instantes
+Passa de 4 GB. Se for para um USB FAT32, toque em “💾 Para USB”
+Ocultar
+Dicas da Hamsooni 💡
+Ocultar o painel 💡
+Formato escolhido: {a0}
+Escolher pelo objetivo
+Você pode mudar os valores à esquerda a qualquer momento. As verificações de segurança continuam iguais
+Agora {n} {n|extensão|extensões} abrem com o Hamsooni Zip
+Associações de arquivos ativadas
+O Windows já abre {n} {n|formato|formatos}. Você pode escolher o Hamsooni Zip em Configurações › Aplicativos padrão
+Idioma, associações, menu de contexto e seus arquivos não mudam
+Idioma, associações e menu de contexto não mudam
+Seus arquivos, associações e menu de contexto ficam. Na próxima vez começa como na primeira
+Associações · clique direito
+Instale primeiro com «Instalar tudo»
+A compactação agendada só pode ser ativada depois de instalar com «Instalar tudo»
+A compactação agendada pode ser usada depois de instalar com «Instalar tudo» (ℹ Sobre)
+Esta cópia está rodando sem instalação, então não dá para criar agendamentos. Instale primeiro com «Instalar tudo»
+Os agendamentos funcionam porque o Agendador de Tarefas inicia este programa na hora marcada.\nSe um exe não instalado for movido ou apagado, os agendamentos param em silêncio; por isso só podem ser criados com uma cópia instalada.\nClique em «Instalar tudo» (ou na instalação do programa na instalação personalizada) na janela «ℹ Sobre».\nOs agendamentos existentes continuam visíveis e podem ser apagados
+Associações e instalação
+Ver o guia inicial de novo
+Opções de instalação e associação (janela Sobre)
+Abrir estes formatos com o Hamsooni Zip
+Formatos que o Windows já abre podem ser escolhidos em Configurações › Aplicativos padrão
+Importar associações de outro compactador
+Nenhum formato associado a outros programas
+{n} {n|grupo|grupos} {n|selecionado|selecionados}
+⚠ Modo portátil: mover o exe desfaz as associações
+Não foi possível alterar as associações de arquivos
+Opções de instalação
+As associações vêm desligadas. Tudo o que ligar pode ser desfeito com a Remoção completa (sem precisar de administrador).
+Instalação completa
+Instalação personalizada
+Sem instalar (portátil)
+Liga o menu de contexto do Explorador, um atalho na área de trabalho e a instalação (cópia numa pasta fixa + registro como app).
+Instalar tudo
+Escolha só o que precisa.
+Menu de contexto do Explorador
+Atalho na área de trabalho
+Instalação do programa (cópia numa pasta fixa + registro como app)
+Aplicar seleção
+Usar só este executável sem instalar. Se quiser, adicione apenas um atalho ou um menu de contexto para este exe.
+O exe portátil não pode entrar no novo menu do Windows 11 (primeira tela). O menu dele aparece em “Mostrar mais opções”.
+Criar só o atalho
+Ligar só o menu de contexto
+Programa instalado
+Programa não instalado
+Sem atalho
+Com atalho
+Menu de contexto ligado
+Menu de contexto desligado
+Agora: {inst} · {sc} · {cx}
+Adicionar ao novo menu do Windows 11 (primeira tela)
+Sobrescrever a cópia instalada
+🗑 Remoção completa…
+Remove atalhos, inicialização, associações, menu de contexto e pasta temporária, e a cópia instalada se houver
+Outras opções
+Abrir o Hamsooni Zip sempre que o Windows iniciar
+⚠ Ligado, a janela abre a cada login. Normalmente deixe desligado (não fica em segundo plano)
+O Hamsooni Zip está na pasta Downloads. Essa pasta é fácil de limpar sem querer, e a entrada de inicialização pode ficar sem destino. Instale com «Instalar tudo» ou mova para outra pasta antes de ligar
+O Hamsooni Zip está em uma pasta temporária. O Windows ou programas de limpeza podem esvaziá-la, e a entrada de inicialização pode ficar sem destino. Instale com «Instalar tudo» ou mova para outra pasta antes de ligar
+📎 Abrir arquivos ZIP·7Z·RAR… com o Hamsooni Zip
+Desligado por padrão. Só altera as configurações desta conta de usuário (não precisa de permissão de administrador).
+📎 {a0} {a0|formato|formatos} associados
+Abrir configurações de aplicativos padrão
+Remover associações (restaurar)
+Para abrir também .zip com o Hamsooni Zip: escolha Hamsooni Zip em Aplicativos padrão, ou clique com o botão direito em um arquivo › Abrir com › Escolher outro aplicativo › Hamsooni Zip › “Sempre”
+Esta janela continua aberta. A cópia instalada abre pela busca do menu Iniciar ou por um atalho
+Aplicado! 🎉
+Continua portátil
+Não foi possível instalar
+Este Hamsooni Zip ({a0}) é mais novo que o instalado ({a1}). Substituir a cópia instalada por esta? Configurações, associações de arquivos e menus continuam iguais.
+Este Hamsooni Zip ({a0}) é mais antigo que o instalado ({a1}). A cópia instalada fica como está.
+Atualizar
+Depois
+Trocar para a versão antiga…
+Trocar para a versão antiga?
+O Hamsooni Zip instalado ({a0}) será substituído por esta versão antiga ({a1}). Os recursos que só existem na versão nova deixam de existir. Configurações e associações continuam.
+Trocar para a versão antiga
+O Hamsooni Zip instalado agora é {a0}. Configurações, associações e menus não mudaram.
+Atualizado 🎉
+Não foi possível atualizar
+A cópia instalada não mudou.
+🗑 Remoção completa
+Limpo
+Remove todos os rastros criados pelo Hamsooni Zip:
+• Atalhos na área de trabalho/menu Iniciar
+• Entrada de inicialização
+• Associações de arquivos (voltam aos programas anteriores)
+• Itens do menu de contexto do Explorador
+• Registro como app instalado/padrão e a cópia instalada (se houver)
+• Pasta temporária e relatórios de falha (%LOCALAPPDATA%\\HamsooniZip, ou ao lado do exe no modo portátil)
+Excluir também o programa (exe)
+Apagar também as configurações e as anteriores guardadas
+Pasta de configurações: {a0}
+Os arquivos que você compactou ou extraiu não são tocados
+Remover por completo
+O novo menu do Windows 11 (primeira tela) pode não estar disponível neste PC. Por enquanto o menu fica em “Mostrar mais opções”.
+Adicionar também ao novo menu do Windows 11 (primeira tela)
+Aparece na hora, sem clicar em “Mostrar mais opções”. Só na versão instalada; desligar remove tudo.
+Abrir arquivo compactado
+Arraste um arquivo compactado para cá
+Abre ZIP · 7Z · RAR · TAR · ISO(UDF) · CAB · LZH · ARJ · WIM · DMG · RPM · DEB … e compacta arquivos ou pastas que você soltar
+Pasta acima
+Arquivos
+— {a1} {a1|resultado|resultados} para '{a0}'
+Procurar com senha de documento…
+Tipo
+Pasta de arquivos
+Arquivo {a0}
+Data de modificação
+Tamanho
+Nome
+Não foi possível ler esta pasta: {a0}
+🖥 Este computador
+Atualizar
+Unidades
+Vazio
+Solte para extrair em '{l}'
+Solte sobre uma pasta
+📦 Compactar seleção ({a0})
+Colocar os arquivos e pastas selecionados em um novo arquivo compactado
+🔍 Testar ({a0})
+Verifica um a um se os arquivos escolhidos estão danificados (nada é extraído)
+Itens demais; mostrando só alguns
+📦 {a0} {a0|item|itens}
+📎 {a0} {a0|item|itens}
+Compactação agendada
+Locais favoritos
+Salvar/carregar configurações
+Mudar modo
+🔒 Bloqueado pelo bloqueio de configurações
+{a0} está bloqueado. Desbloqueie com a senha em Configurações › Bloqueio
+O registro do bloqueio foi apagado
+Não é possível ler o registro do bloqueio
+Configurações bloqueadas foram alteradas fora do Hamsooni Zip
+Configurações bloqueadas não eram confiáveis e foram removidas
+Compactações agendadas ({a0} tarefas) e locais favoritos foram removidos e o bloqueio retirado. Crie-os de novo se precisar
+🔒 Bloqueio de configurações
+Impede mudar as configurações escolhidas sem senha. Serve para evitar mudanças acidentais por outras pessoas
+Tudo
+Sem bloqueio
+Bloquear…
+Registro ilegível. Só redefinir as configurações o remove
+🔓 Desbloqueado até fechar ({a0})
+Bloquear de novo
+🔒 Bloqueado ({a0})
+Mudar senha · alcance…
+Remover bloqueio…
+🔒 Bloqueado
+Bloquear configurações
+Desbloquear configurações
+Mudar senha · alcance
+Remover bloqueio
+Senha atual
+O que bloquear?
+Bloquear tudo
+Escolher
+Nova senha (duas vezes)
+Senha (duas vezes)
+As senhas não coincidem
+⚠ Uma senha esquecida não pode ser recuperada. Só redefinir ou reinstalar remove o bloqueio, e isso também apaga compactações agendadas e locais favoritos
+Sem bloqueio, qualquer pessoa pode mudar todas as configurações
+Bloquear
+Desbloquear
+Remover bloqueio
+Tentativas demais. Tente de novo em {a0} s
+Senha errada. Tente de novo em {a0} s
+Senha errada
+Escolha pelo menos um item
+Digite uma senha
+A senha precisa de pelo menos 4 caracteres
+Não foi possível criar o bloqueio (memória insuficiente)
+Não foi possível salvar o bloqueio: {a0}
+📂 Abrir
+Comprimir arquivos…
+Comprimir uma pasta…
+📤 Extrair
+Extrair para…
+Mesclar e extrair…
+Extrair seleção
+Extrair vários arquivos para uma pasta…
+Informações do arquivo…
+Copiar lista de nomes
+🔍 Abrir
+Abrir com
+Abrir no app de música
+Sair
+➕ Adicionar arquivos
+📁 Adicionar pasta
+➖ Excluir seleção
+✏ Renomear
+🔢 Igualar números…
+Selecionar tudo
+🔍 Buscar nomes
+👁 Pré-visualizar
+☀ Claro
+🌙 Escuro
+Recarregar
+Modo texto
+Modo ícones
+✔ Testar
+🛡 Verificar malware
+⇄ Comparar…
+🔁 Converter…
+🛠 Exe autoextraível
+🔧 Reparar ZIP…
+Procurar dentro de arquivos compactados…
+⚙ Configurações
+? Ajuda
+ℹ Sobre
+Extração automática para pasta: numa pasta nova se houver vários itens no topo; se houver um, no mesmo lugar
+Extrai dentro de uma pasta existente, mesclando. Pergunta sobre cada arquivo de mesmo nome
+Extrair só o selecionado na pasta mostrada à esquerda (arrastar também funciona)
+Mostra o número de arquivos, os tamanhos e o comentário do arquivo aberto
+Copia os nomes dos itens escolhidos (todos se não houver), um por linha
+Escolha vários arquivos e extraia todos para uma pasta. Arquivos com o mesmo nome não são sobrescritos por padrão; (2) é adicionado
+Mostrar/ocultar o painel 'Este computador' (some sozinho se a janela for estreita)
+Mostra à direita a imagem, o texto, o vídeo ou o documento selecionado (Espaço).\nImagens, texto e texto de documentos são descompactados só na memória; um vídeo é descompactado por um momento só para criar uma cena
+Adicionar arquivos à pasta que você está vendo (arrastar também funciona)
+Adicionar uma pasta inteira
+Remover os itens selecionados do arquivo compactado (pede confirmação)
+Renomeia o item escolhido dentro do arquivo. O conteúdo não é compactado de novo
+Completa com zeros o primeiro número de cada nome escolhido para ter a mesma largura (1, 2, 10 → 01, 02, 10). Mostra o resultado antes de alterar
+Extrair para um local temporário e abrir com o programa padrão (apagado ao fechar). Clique duplo faz o mesmo
+Abre os arquivos selecionados com o programa escolhido. Isso não altera os aplicativos padrão do Windows.
+Abre a música selecionada no aplicativo de música deste PC. Isso não altera os aplicativos padrão do Windows.
+Verificar todo o arquivo compactado sem extrair nada
+Calcula e mostra o SHA-256 deste arquivo (por parte). Serve para conferir se um arquivo recebido não mudou.
+Mostra cada arquivo ao antivírus instalado neste PC. Nada é extraído; lido só na memória
+Verifica só os itens escolhidos com o antivírus instalado. Nada é extraído; só na memória
+Compara com outro arquivo e mostra as diferenças (nada é extraído)
+Salvar como novo arquivo em outro formato como ZIP · 7Z · TAR.GZ · TAR.XZ · TAR.ZST (o original fica igual)
+Transformar este ZIP em um único exe que extrai sem nenhum programa
+Converter para ZIP e depois criar um exe autoextraível
+Cria um novo “(reparado).zip” só com os arquivos recuperáveis de um ZIP danificado. O original não é alterado.
+Encontra arquivos compactados acumulados e mostra o que há dentro.
+Escolher destino
+Escolha a pasta para mesclar
+Escolha os arquivos para extrair em uma pasta
+Escolha arquivos para adicionar
+Escolha uma pasta para adicionar
+Escolher outro arquivo para comparar
+Escolha o ZIP a reparar
+Extrair aqui
+Barra de ferramentas
+Codificação dos nomes
+Se os nomes aparecerem embaralhados, escolha o idioma do país onde o arquivo foi criado
+Arquivo
+Editar
+Exibir
+Ferramentas
+Ajuda
+Pesquisar no conteúdo
+Também pesquisa no texto dos documentos, não só nos nomes. Documentos com senha e os muito grandes são ignorados.
+Estilo da barra
+Os botões mostram o nome em texto
+Só botões pequenos com desenho. Passe o mouse para ver o nome
+Você pode mudar isso a qualquer momento nas Configurações
+Arquivo com o mesmo nome
+Esta pasta já tem um arquivo com este nome. O que devo fazer?
+Fazer o mesmo com os {a0} {a0|restante|restantes}
+Manter os dois
+Acrescenta (2) ao fim do nome do arquivo novo
+Deixa o arquivo existente como está e não extrai o novo
+Substituir
+Envia o arquivo existente para a Lixeira e coloca o novo no lugar
+Não extrair
+Não extraído (nenhum arquivo foi alterado)
+O programa parece ter sido movido
+O Hamsooni Zip registrado no Windows aponta para um local antigo. Se deixar assim, clicar duas vezes em um arquivo pode não abri-lo
+Local antigo: {a0}
+Local atual: {a0}
+Associações de arquivos
+Item de inicialização
+A cópia instalada sumiu (a compactação agendada também pode estar parada)
+«Corrigir para este local» instala de novo (igual a «Instalar tudo»)
+Nada novo é ativado. Só o que você já tinha ligado é reescrito para o local atual
+Corrigir para este local
+Local corrigido ✅
+Não foi possível corrigir o local
+Alguns itens que você tinha ligado estão desligados
+Alguns itens registrados no Windows estão desligados. Isso pode acontecer depois de uma atualização.
+Se você escolheu outro aplicativo padrão, isso permanece. Ligar de novo não muda o aplicativo padrão.
+Menu do botão direito
+Novo menu do Windows 11
+{a0} associações de arquivo
+Ligar de novo
+Os itens foram ligados de novo
+Não foi possível ligar de novo
+Abre a página oficial de versões do GitHub no navegador. O Hamsooni Zip não se conecta à internet
+Vamos ver
+Depois
+Não perguntar por 6 meses
+Vou lembrar mais uma vez daqui a 6 meses. Se você pegar uma versão mais nova, a contagem recomeça a partir da data dela
+Já há {a0} janelas de pré-visualização, o máximo. Feche uma.
+Extraindo para local temporário…
+Não é possível abrir porque não é um arquivo
+Nenhum programa foi encontrado para pré-visualizar este documento. Use Abrir com.
+A pré-visualização de texto deste formato de documento virá numa versão posterior
+Este tipo não tem pré-visualização. Só imagens (jpg, png, gif, bmp, webp) e texto (txt, md, log, csv, json, ini…). Programas não são abertos.
+Pré-visualização
+Fechar pré-visualização
+Fechar pré-visualização (Espaço)
+Soltar
+Ao soltar, a pré-visualização volta a acompanhar o item escolhido
+Fixar
+Mantém esta pré-visualização mesmo se você escolher outro item
+Extraindo na memória…
+Tamanho original {a0} × {a1}
+Só o texto é mostrado. O layout pode parecer diferente.
+só o início
+Codificação: {a0}
+Pré-visualizar em uma janela separada
+O arquivo é grande ({a0}), então uma cena não foi criada imediatamente (padrão 500 MB, máximo 4 GB). Só este arquivo é descompactado por um momento, uma cena do Windows é criada e depois o arquivo é excluído
+O arquivo é grande ({a0}), então não foi extraído imediatamente (mais de 64 MB). Só é extraído na memória.
+Mostrar mesmo assim
+{a0} — grande demais para pré-visualizar. Extraia para ver.
+Este arquivo tem senha. Digite a senha para ver; é extraído só na memória (a senha não é salva).
+Senha incorreta
+Ver
+Este documento tem senha. Digite a senha para mostrar o texto, aberto só na memória (nada é salvo)
+É a senha do próprio documento (separada da senha do arquivo compactado).\nServe só para esta visualização de texto e é apagada da memória depois.\nNão é salva nem registrada, e o conteúdo aberto fica só na memória, sem arquivos temporários.\nSerá pedida de novo ao fechar a visualização ou escolher outro arquivo
+Este tipo não pode ser pré-visualizado. Só são mostrados imagens (jpg, png, gif, bmp, webp), texto (txt, md, log, csv, json, ini, …), cenas de vídeo e texto de documentos (docx, xlsx, pptx, hwpx, HWP 5.0). Arquivos de programa não são abertos
+É uma pasta. Selecione um arquivo para ver.
+{a0} {a0|item|itens} {a0|selecionado|selecionados}. Selecione só um arquivo para ver.
+Selecione um arquivo para mostrar aqui uma imagem, texto, cena de vídeo ou texto de documento
+A pré-visualização de documentos vem desativada por padrão no modo detalhado. Ative-a em Configurações para mostrar em uma janela e um processo separados.
+Este documento é mostrado em uma janela separada com um programa de pré-visualização já instalado. Fechar a janela exclui o arquivo temporário e também encerra a janela de pré-visualização.
+Não é possível pré-visualizar: {a0}
+Cenas de vídeo só podem ser criadas no Windows
+Lista de nomes copiada
+{a0} linhas. Pode colar onde quiser
+Informações do arquivo
+Local
+Conteúdo
+{a0} arquivos · {a1} pastas
+Tamanho ao extrair
+Tamanho do arquivo
+{a0} arquivos protegidos por senha
+Não inclui {a0} arquivos de tamanho desconhecido
+Sem comentário
+Nenhum número a igualar
+Os nomes escolhidos já têm a mesma largura de número ou não têm números. Nada foi renomeado
+Só muda o nome dentro do arquivo. O conteúdo continua igual
+Este nome não pode ser usado. Está vazio ou contém \\ / : * ? " < > |
+Já existe o mesmo nome
+Renomear
+🔢 Igualar números
+Iguala o primeiro número de cada nome ({a0}). Vai ficar assim:
+… e mais {a0}
+Resultado do teste
+Resultados da extração
+Mostrar:
+Nada para mostrar
+Status
+Motivo
+Copia as linhas exibidas (status, nome, motivo)
+Executável
+Script
+Atalho
+Extensão dupla
+Muitos espaços seguidos
+Caractere invisível
+Nome que parece um crack ou um keygen
+{a0} {a0|executável|executáveis}
+{a0} {a0|script|scripts}
+{a0} {a0|atalho|atalhos}
+⚠ Contém arquivos que são executados ao abrir: {a0}
+⚠ {a0} {a0|nome|nomes} com extensão dupla — pode ser um programa disfarçado de documento (ex.: relatorio.pdf.exe)
+⚠ {a0} {a0|arquivo|arquivos} com muitos espaços seguidos no nome — a extensão real pode ficar oculta
+⚠ {a0} {a0|item|itens} com caracteres invisíveis ou de direção do texto no nome — o nome exibido difere do real
+⚠ O nome parece um crack, um keygen ou uma ativação de licença. Arquivos assim costumam esconder programas nocivos. Tenha cuidado.
+⚠ Há outro arquivo compactado colado antes deste ZIP. A lista mostra só o ZIP do final
+Este arquivo é formado por dois ZIP unidos. Cada programa mostra só um deles, o da frente ou o de trás. A parte da frente não está na lista e não é extraída. Verifique se o arquivo veio de uma fonte confiável
+⚠ Depois de desbloquear com a senha, apareceram mais arquivos que merecem atenção. Confira de novo antes de extrair.
+Não abra se não vierem de uma fonte confiável. A extração continua funcionando.
+Detalhes…
+Arquivos que exigem cuidado
+Apenas pelos nomes
+Somente pelos nomes; o conteúdo não é lido. Caracteres invisíveis aparecem como [U+202E] e espaços longos como [U+0020×6].
+Parte deste arquivo compactado está danificada
+O download pode ter sido interrompido ou o dispositivo de armazenamento pode ter tido um problema.
+O original fica como está. Toque em “Tentar recuperar” para retirar só os arquivos que podem ser salvos, sem mexer no original.
+Tentar recuperar
+O espaço livre foi verificado. Se acabar durante a extração, ela para e limpa tudo.
+Extrair mesmo assim
+Extraia apenas arquivos de fontes confiáveis. Se o espaço acabar, a extração para e limpa tudo.
+Só aceito a quantidade que a memória deste computador aguenta. Você pode cancelar a qualquer momento
+Há arquivos danificados
+Você pode extrair tudo, exceto os arquivos danificados. Os ignorados aparecem no resultado.
+Extrair sem os danificados
+O original fica como está e a recuperação começa
+O original ficou como estava
+Não extraído (nenhum arquivo ficou para trás)
+Abra um arquivo compactado primeiro
+Este arquivo não pode voltar para o arquivo compactado. Use “Salvar cópia”.
+✏ Você editou um arquivo
+Um arquivo aberto a partir do arquivo compactado foi alterado. O que fazer?
+Colocar de volta
+Salvar cópia
+Descartar
+Salvar arquivo editado
+Não foi possível salvar (o arquivo editado continua lá)
+Local de salvamento dos arquivos reparados
+Uma cópia dos arquivos editados foi salva
+{a0} {a0|arquivo|arquivos} {a0|editado|editados} {a0|mantido|mantidos} em vez de apagados
+Arquivos editados após abri-los de um arquivo compactado tiveram de ser limpos sem perguntar, então foram movidos para cá em vez de apagados: {a0}
+Esta pasta pode ser sincronizada com o OneDrive. Se os arquivos vieram de um compactado com senha, confira e depois apague-os.
+Não foi possível encontrar o local de salvamento
+Não é possível gravar no local de salvamento
+A pasta sumiu, ou uma unidade USB ou de rede foi desconectada.
+A pasta foi apagada ou movida. Se estiver numa unidade USB ou de rede, ela pode estar desconectada.
+Não é possível criar arquivos nesta pasta.
+A pasta existe, mas não é possível criar arquivos nela (sem permissão ou somente leitura).
+Verificado de novo, mas nada mudou
+Verificar de novo
+Pressione depois de reconectar a unidade
+Criar de novo no mesmo lugar
+Escolher outra pasta…
+A mesma pasta da origem, só desta vez
+Escolher local de salvamento
+Local de salvamento
+Perguntar sempre
+A mesma pasta da origem
+⚠ Esta pasta não foi encontrada ou não aceita gravação agora. Corrija com “Mudar local…”
+Mover para cima
+Mover para baixo
+Mudar local…
+Remover dos favoritos (a pasta não é apagada)
+Esta pasta já está nos favoritos
+O agendamento “{a0}” usa esta pasta. Altere ou exclua o agendamento primeiro
+📁 Adicionar pasta…
+Você pode alterar isso no modo detalhado.
+Com uma pasta favorita, o arquivo é salvo ali direto, sem janela de salvar.\nSe o nome já existir, usa “nome (2)”.\nSe a pasta faltar ou não aceitar gravação, perguntamos a você; nada é salvo em outro lugar escondido
+💾 Local de salvamento
+Esta pasta não foi encontrada ou não aceita gravação agora
+Outro lugar…
+Escolha o local e o nome na janela de salvar
+📅 Calendário de agendamentos
+Mês anterior
+{a1}/{a0}
+Próximo mês
+Seg
+Ter
+Qua
+Qui
+Sex
+Sáb
+Dom
+Previsto
+Agendada: {a0}
+Não há registros neste dia
+Os registros só são lidos de schedule-log.txt neste PC. Nenhum arquivo novo é criado
+Clique em uma data para ver os registros do dia
+Até {a0} agendamentos
+Não foi possível registrar no Agendador de Tarefas, então foi desativado: {a0}
+Salvo. Próximo: {a0}
+O nome era longo demais, então só a parte inicial foi mantida
+O horário está perto de outra compactação agendada, «{a0}» ({a1}). Se rodarem juntas, compartilham o disco e podem ficar mais lentas. É melhor deixar um pouco mais de intervalo
+Agendamento excluído (a tarefa também; arquivos criados mantidos)
+Não foi possível excluir do Agendador de Tarefas: {a0}
+Todos os agendamentos excluídos ({a0} tarefas)
+Algumas tarefas não puderam ser excluídas: {a0}
+Avisar quando o backup agendado terminar?
+Quando algo falha, você é avisado. Depois pode ligar ou desligar isso em Configurações.
+Avise-me
+Não, obrigado
+Uma compactação agendada falhou
+{a0} compactações agendadas falharam
+Executada: {a0}
+Motivo: {a0}
+▶ Tentar de novo agora
+Nenhum arquivo compactado anterior foi apagado.
+Entendi
+Ver compactações agendadas…
+O mesmo agendamento já está em execução; esta vez foi pulada
+Nenhum agendamento ainda
+Ativar
+Último
+Ainda não executado
+Próximo: {a0}
+▶ Executar agora
+📅 Calendário
+Editar
+🗑 Excluir
+Excluir este agendamento? (Os arquivos criados não são excluídos)
+Excluir
+O registro fica só neste PC (schedule-log.txt). Agendamentos não aceitam senhas.
+➕ Novo agendamento…
+Excluir tudo mesmo
+Excluir tudo
+🔒 A compactação agendada está bloqueada. Desbloqueie em Configurações › Bloqueio
+Iniciado. A linha “Último” muda ao terminar (reabra a janela para atualizar)
+Compactação agendada: só um apoio
+Entendi
+Compactação agendada perdida
+Horário perdido: {a0}
+O PC pode ter estado desligado ou em suspensão.
+Pular desta vez
+Não foi possível executar a compactação agendada
+Novo agendamento
+Agendamentos perdidos com o PC desligado rodam logo ao ligar (registro: “Executado com atraso”).\nSe nem assim, perguntaremos a você ao abrir o Hamsooni Zip.
+Pasta de origem
+Adicionar pasta de origem
+Adicionar local de salvamento
+Prefixo do nome
+Deixe vazio para usar o nome da pasta de origem
+Nome que será criado: {a0}
+Se o prefixo mudar, os arquivos com o nome antigo saem da limpeza de retenção. Esses arquivos ficam; você precisaria apagá-los.
+Todo dia
+Toda semana
+A cada algumas horas
+Várias vezes ao dia
+horas
+Horário
+Remover este horário
+Adicionar horário
+Manter os
+mais recentes
+Exclui só arquivos deste agendamento
+Executar também na bateria
+Acordar o PC para executar (pode não funcionar em alguns PCs)
+{a0}: {a1} (até {a2} neste modo)
+Quantidade a manter
+Há valores definidos no modo detalhado. Neste modo não é possível alterá-los.
+Remover esta pasta
+{a0} agendamento(s) não coincidem com o Agendador de Tarefas. Podem não rodar na hora certa.
+Isso pode acontecer se uma atualização do Windows ou outro programa remover ou alterar a tarefa agendada.\n“Registrar de novo” recoloca com as configurações atuais.
+Registrar de novo
+O Agendador de Tarefas não está disponível agora. Seus agendamentos permanecem na lista.
+Isso pode acontecer se o serviço “Agendador de Tarefas” do Windows estiver desligado ou bloqueado. Quando o serviço estiver ligado de novo, abra esta janela para ajustar.
+{a0} agendamento(s) foram registrados de novo
+Não corrigido porque o registro no Agendador de Tarefas falhou: {a0}
+Confira antes de enviar
+Há itens para conferir antes de enviar
+Esta verificação é feita só neste PC. Não se conecta à internet nem guarda registros. Olha apenas nomes e tamanhos de arquivos e não impede o envio.
+Contém arquivos executáveis ou scripts ({a0})
+O serviço de e-mail do destinatário pode bloqueá-los ou confundi-los com vírus. Só a extensão do nome (.exe .bat .ps1 .js .lnk .docm etc.) é verificada; o conteúdo não é lido.
+A pasta é grande, então só uma parte foi verificada
+Nenhuma senha foi definida. Durante o envio, outras pessoas além do destinatário poderiam abri-lo.
+Você pode definir uma senha em “Definir senha” na janela de opções. Informe a senha por outro meio que não o e-mail (telefone, mensageiro etc.).
+O tamanho previsto é de cerca de {a0}. É grande para e-mail: pode ser dividido em muitas mensagens ou passar do limite do destinatário.
+Você é avisado quando o tamanho previsto é de {a0} ou mais. O valor é estimado por uma compressão de teste e pode diferir do real.
+Voltar às opções
+Enviar mesmo assim
+Gerenciar configurações
+Transfere só suas escolhas num arquivo de texto .hzset. Sem caminhos, idioma, senhas nem histórico
+Exportar configurações…
+Importar configurações…
+Redefinir configurações…
+Configurações anteriores guardadas: 1 ({a0})
+Configurações anteriores guardadas: nenhuma
+Apagar todas as configurações e registros…
+Importar configurações
+Configurações do Hamsooni Zip
+Não foi possível importar (nada foi alterado)
+Não foi possível ler o arquivo
+As configurações anteriores foram guardadas
+Não foi possível restaurar as configurações anteriores
+Não há configurações anteriores guardadas
+As novas configurações já foram aplicadas
+As configurações que você tinha foram guardadas (pode restaurar)
+Configurações anteriores restauradas
+Redefinir configurações
+Tudo já está no padrão
+Estas configurações voltam ao padrão
+Guardar as configurações anteriores (restaurar depois)
+Redefinir
+Configurações redefinidas para o padrão
+{a0} {a0|redefinido|redefinidos}
+Exportar configurações
+O que vai neste arquivo
+Os nomes que você digitou (favoritos, nomes de compactação agendada etc.) também vão junto. Confira antes de compartilhar
+Incluir favoritos de local (caminhos de pastas)
+Incluir {a0} compactações agendadas (importadas desativadas)
+O que fica de fora
+Idioma, caminhos, arquivos recentes, histórico, senhas, instalação e associações deste PC
+É um arquivo de texto (.hzset) que abre no Bloco de Notas
+Salvar em arquivo…
+Configurações exportadas
+No outro PC, abra as configurações do Hamsooni Zip e use “Importar configurações…”
+Não foi possível exportar as configurações
+Arquivo: {a0}
+O arquivo é de uma versão mais nova; só as configurações existentes aqui foram aplicadas
+Alguns valores são pesados para este PC ou reduzem a segurança (linhas vermelhas)
+Nenhuma configuração muda
+Configurações que mudam (agora → importado)
+{a0}: valor de segurança fraco. Esta versão não o usa
+Ajustado a este PC: {a0}
+Ajustando com segurança
+{a0} {a0|item|itens} ignorados
+Não importados por segurança ({a0}): {a1}
+Cuidado com arquivos de configurações de desconhecidos
+Aplicar com ajuste seguro
+Aplicar como está
+Aplicar
+{a0} {a0|alterado|alterados}
+{a0} compactações agendadas adicionadas desativadas. Confira e ative em Configurações › Compactação agendada
+O bloqueio de configurações também foi importado. Desbloqueie com a senha do PC de origem
+Configurações importadas
+Apagar todas as configurações e registros
+Apaga o que o Hamsooni Zip deixou neste PC:
+• Configurações (tema, idioma, padrões de compactação – tudo)
+• Configurações anteriores guardadas
+• Relatórios de falha e pastas temporárias restantes
+Removido: {a0} tarefas de compactação agendada
+Feche e abra o Hamsooni Zip para começar do zero
+Todas as configurações e registros foram apagados
+Se for entregar por USB, dividir com “USB 4 GB” gera bem menos partes
+Com 7Z pode gerar menos partes
+Partes maiores significam menos partes
+Compactação dividida
+Pode ser dividido em até {a0} {a0|parte|partes}. Se não forem fotos ou vídeos, geralmente são menos.
+Cada parte é um e-mail
+O idioma e os arquivos compactados ou extraídos continuam como estão
+O idioma não muda
+Os arquivos compactados ou extraídos continuam como estão. Na próxima vez que abrir o app, ele começa como na primeira execução.
+A instalação, as atualizações e a desinstalação são feitas pela Microsoft Store e pelas Configurações do Windows › Aplicativos.
+Downloads
+Área de trabalho
+Documentos
+Esta pasta é usada pelo Windows ou por programas instalados, então não pode ser pesquisada
+Não é endereço de pasta de rede (ex.: {a0} ou unidade {a1})
+{a0} {a0|foto|fotos}
+{a0} {a0|vídeo|vídeos}
+{a0} {a0|música|músicas}
+{a0} {a0|documento|documentos}
+{a0} {a0|programa|programas}
+{a0} {a0|arquivo|arquivos} de código
+{a0} {a0|outro|outros}
+{a1}–{a2}/{a0}
+{a0}–{a1}
++{a0} {a0|outro|outros}
+Parecem fotos de câmera
+Parecem capturas de tela
+Parece um instalador de programa
+Parece um projeto de desenvolvimento
+Protegido por senha: não é possível ver o conteúdo
+O arquivo parece danificado
+Só na nuvem (não baixado)
+Faltam partes ({a1} de {a0})
+Não foi possível criar um resumo
+Arquivo compactado vazio
+Hoje
+há {a0} {a0|dia|dias}
+há {a0} {a0|mês|meses}
+há {a0} {a0|ano|anos}
+Onde procurar
+🌐 Rede
++ Adicionar pasta
+Pasta de rede (ex.: {a0})
++ Pasta de rede
+Pastas de rede podem ser lentas. Locais desconectados são pulados e contados. Pode parar quando quiser.
+Só nomes e tamanhos são lidos, e só o que você escolher vai para a Lixeira. A lista não é salva em lugar nenhum.
+Você poderá procurar quando a tarefa atual terminar
+Começar a procurar
+Escolher pasta para procurar
+{a0}/{a1} {a1|arquivo|arquivos} verificados
+{a0} {a0|arquivo|arquivos} verificados
+Em {a0} {a0|arquivo|arquivos} compactados
+Verificados {a0}/{a1}
+{a0} {a0|arquivo|arquivos} {a0|encontrado|encontrados} · verificando {a1}
+0 arquivos compactados
+{a0} {a0|arquivo|arquivos} compactados · {a1}
+Muitos resultados. Acrescente palavras (mostrando até 1.000)
+{a0} {a0|arquivo|arquivos} não verificados por causa de senha
+Arquivos dentro de arquivos não foram pesquisados
+{a0} {a0|arquivo|arquivos} só na nuvem foram ignorados
+{a0} {a0|arquivo|arquivos} que não puderam ser abertos foram ignorados
+Muitos — mostrando só os primeiros 5.000
+Enviados à Lixeira: {a0} ({a1}) / Mantidos porque o conteúdo difere: {a2} / Não enviados: {a3}
+O espaço só é liberado ao esvaziar a Lixeira. Para desfazer, restaure da Lixeira.
+{a0} {a1} · {a2}
+Mostrar só este formato
+Ordenar
+Data
+Pasta extraída
+Duplicados
+Fotos
+Vídeos
+Mais de 1 ano
+Mais de 1 GB
+Pesquisar nomes dentro dos arquivos
+Limpar pesquisa
+ex.: relatório 2024 · *.pdf
+Há uma pasta extraída
+Parece que há uma pasta extraída
+⚠ Pasta de programa
+Nuvem
+{a0} {a0|igual|iguais} · manter
+Nome · Conteúdo
+Selecionar: {a0}
+({a0} {a0|parte|partes})
+📋 recibo de arquivo
+Verificando…
+Parece que há uma pasta extraída (confira você mesmo)
+{a0} {a0|igual|iguais}
+Backup agendado ({a0})
+Um arquivo é marcado quando o nome segue o padrão de um agendamento salvo. Os nomes são comparados só durante a busca; nada é gravado nem vigiado em segundo plano. Outro arquivo com nome parecido também pode ser marcado.
+Você poderá enviar para a lixeira quando a tarefa atual terminar
+Selecionados para a Lixeira ({a0})
+Comparar os dois escolhidos
+Mostra o que difere entre os dois arquivos
+Arrumar extraídos · {a0} {a1}
+Arrumar duplicados · {a0} exceto o que será mantido
+Seleciona todas, exceto a cópia mais antiga. Perguntaremos a você de novo antes de remover algo.
+Procurar de novo
+Buscar no servidor inteiro?
+Buscar no servidor inteiro pode demorar muito e sobrecarregar a rede. Recomendamos escolher só as pastas necessárias.
+Dá para parar a qualquer momento.
+Escolher pastas
+Buscar mesmo assim
+A exclusão em pastas NAS/servidor está bloqueada. Dá para usar depois de mudar nas Configurações.
+Nada foi apagado.
+Abrir Configurações
+Enviar para a Lixeira?
+⚠ Podem ser arquivos usados por um programa
+Alguns arquivos selecionados estão numa pasta de programa ou são somente leitura/ocultos. Se um programa os usa, removê-los pode quebrá-lo.
+⚠ Estes arquivos foram criados por uma compressão agendada
+Entre os arquivos escolhidos há cópias criadas por uma compressão agendada. Ao excluí-las, esse agendamento terá menos cópias guardadas. Você pode restaurá-las da Lixeira.
+Entendo. Enviar à Lixeira mesmo assim
+Enviar {a0} {a0|arquivo|arquivos} compactados ({a1}) para a Lixeira?
+Logo antes de enviar, cada arquivo da pasta extraída é comparado de novo. Se um só for diferente, o arquivo compactado é mantido.
+{a0} deles estão em um local sem lixeira (USB ou rede) ou só na nuvem, então serão mantidos como estão
+{a0} deles estão numa pasta de rede. Lá não há lixeira: apagar não pode ser desfeito.
+Se a exclusão permanente for aceitável, digite o número de arquivos a excluir ({a0})
+Só são excluídos os arquivos idênticos à pasta extraída. Pastas de rede não têm Lixeira, então o que for excluído não pode ser recuperado. Só ativa quando você digita o número
+Se não marcar, arquivos em pastas de rede ficam como estão
+Enviar para a Lixeira
+Podem ser adicionados ao arquivo aberto (na pasta que você está vendo)
+Podem ser adicionados ao '{name}' aberto (na pasta que você está vendo)
+Reparando… {a0}
+{a0} {a0|item|itens} que podem ser verificados sem senha foram totalmente descompactados e as somas de verificação confirmadas. Nenhum arquivo novo foi criado
+{a0} {a0|item|itens} protegidos por senha não podem ser verificados sem a senha. Serão verificados ao extrair
+Nenhum problema encontrado
+Nada a reparar ✅
+Os {a0} {a0|item|itens} foram totalmente descompactados e as somas conferidas. Nenhum arquivo novo foi criado.
+{a1} de {a0} {a0|item|itens} recuperados num arquivo novo. O original ficou como estava.
+{a0} {a0|item|itens} danificados foram deixados de fora (motivos na lista de resultados).
+{a0} {a0|item|itens} com senha não podem ser verificados sem ela e foram incluídos como estão (são verificados ao extrair).
+A lista no fim do arquivo faltava ou estava danificada, então os itens foram encontrados percorrendo o arquivo desde o início.
+Reparado 🔧
+Reparo interrompido. Nenhum arquivo novo foi criado.
+Não foi possível reparar
+Este arquivo compactado não pode ser modificado
+Adicionando ao arquivo compactado…
+Removendo do arquivo compactado…
+Renomeando…
+➕ {a0} {a0|arquivo|arquivos} · {a1} {a1|pasta|pastas} adicionados
+{a0} {a0|arquivo|arquivos} com o mesmo nome substituídos
+🗑 {a0} {a0|item|itens} removidos
+✏ Itens renomeados: {a0}
+Novo tamanho {a0} · A troca é feita de uma vez, pensada para que, se algo falhar no caminho, o original permaneça como está
+Arquivo compactado atualizado ✅
+Cancelado (o original não mudou)
+Não foi possível modificar (o original não mudou)
+🗑 Excluir?
+Remover {a0} {a0|item|itens} {a0|selecionado|selecionados} do arquivo compactado.
+Escolher uma pasta também remove tudo dentro dela. Não dá para desfazer.
+{a0} {a0|item|itens} soltos
+Adicionar ao arquivo compactado aberto
+Você soltou {a0} {a0|arquivo|arquivos} {a0|compactado|compactados} e {a1} {a1|outro|outros} {a1|item|itens}
+Você pode extrair só os arquivos compactados ou juntar tudo em um novo
+Programas e scripts não são abertos diretamente
+'{name}' pode ser executado ao abrir. Extraia com 'Extrair seleção', confirme que é confiável e execute você mesmo
+'{name}' aberto
+É uma cópia temporária. Se você a editar e salvar, ao fechar ou abrir outro arquivo compactado perguntaremos se deve voltar para o arquivo.
+Não foi possível abrir
+Programas ou scripts da seleção foram ignorados
+Nenhum aplicativo de música foi encontrado neste PC
+Use Abrir com em vez disso
+Aberto com o programa escolhido
+Programa não encontrado
+Usar este programa para este tipo da próxima vez
+Último programa usado
+Procurar um programa…
+Escolher no Windows
+Não foi possível abrir a caixa de diálogo Abrir com
+Testando…
+{a0} {a0|arquivo|arquivos} · {a1} {a1|pasta|pastas} · {a2} {a2|decodificado|decodificados} por completo e verificados (nada foi gravado no disco)
+🔗 {a0} {a0|link|links} excluídos do teste
+⚠ Protegido com criptografia antiga e fraca (ZipCrypto)
+Nenhum problema ✅
+Problemas encontrados
+Convertendo formato…
+Use “Extrair seleção” para confirmar e extrair.
+Não foi possível arrastar para fora
+Arrastado para fora 🎉
+Copiado para onde você soltou. Passou pelas mesmas verificações de uma extração normal; os temporários são apagados ao fechar este arquivo compactado
+Não foi possível começar a arrastar
+O arrastar e soltar do Windows não está disponível. Use 'Extrair seleção'
+Danificado, não pôde ser lido
+A verificação antivírus (AMSI) não está disponível neste PC. O antivírus está desligado ou não suporta AMSI
+'{a0}' não tem o tamanho que o arquivo compactado indica (danificado ou cortado)
+Falta a parte '{a0}' deste arquivo dividido. Coloque todas as partes (.z01, .z02 … .zip) na mesma pasta e abra o último arquivo .zip
+{a0} está protegido com uma criptografia especial não compatível ({a1}) e não pode ser extraído. Abra-o com o programa que o criou
+certificado
+Este 7Z tem links ou nomes que o Windows não pode usar como estão, então editá-lo mudaria outros itens. O original foi mantido (use Ferramentas › “Converter…”)
+Ignorado: em uso por outro programa (bloqueado)
+O destino ({a0}) foi desconectado. Conecte de novo e toque em “Tentar de novo agora”.
+Restaurado ↩
+O arquivo voltou ao estado anterior à alteração
+Não foi possível restaurar
+O arquivo foi alterado. Dá para desfazer por mais {a0} s
+O arquivo original é mantido por pouco tempo no mesmo drive com um hard link, então nada é copiado.\nPassado o tempo, ou ao fechar o app, ele vai para a Lixeira.\nEm drives sem hard links (FAT, rede etc.) não dá para desfazer
+Desfazer (Ctrl+Z)
+Gravando arquivos {a0}/{a1}
+Verificando o conteúdo {a0}/{a1}
+Finalizando os arquivos
+Restaurando datas das pastas
+Movendo para o lugar
+Adicionando a marca de baixado da Internet
+Restaurando atributos
+Verificando o antivírus
+Limpando arquivos temporários
+Lendo a lista de arquivos
+Salvando no disco
+Dividindo em partes
+A pasta de configurações não pode ser usada. O trabalho pode falhar.
+Solte aqui! Se for um arquivo compactado, pergunto se é para extrair ou compactar; outros arquivos e pastas são compactados
+Solte aqui! (arquivos compactados são abertos; o resto é compactado)
+Finalizando…
+Faltam cerca de {n} s
+Faltam cerca de {m} min {n} s
+Faltam cerca de {h} h {m} min
+Limpo
+⚠ Marcado como perigoso
+⚠ Bloqueado por política do administrador
+Ignorado: com senha
+Ignorado: grande demais (mais de {a0})
+Ignorado: link
+Ignorado: {a0}
+A verificação antivírus (AMSI) não está disponível neste PC. Só funciona no Windows 10 ou posterior
+O antivírus não conseguiu verificar (erro {a0})
+Arquivo
+Valor desconhecido: {a0}
+Senha (não aparece na tela):
+Não comparado: mais de 500.000 itens
+Esquerda
+Direita
+Caminho
+Tamanho esq.
+Tamanho dir.
+Pasta profunda demais: {name}
+Links simbólicos/junções ignorados sem segui-los
+Ignorado porque não é um arquivo comum
+Um caminho sem nome não pode ser compactado
+O tamanho total a adicionar passa do limite
+Nenhum arquivo para compactar
+Nada pode ser compactado (todos os arquivos estão em uso por outro programa ou não podem ser lidos)
+O tamanho total a compactar passa do limite
+TAR não suporta senha (use ZIP ou 7Z)
+O tamanho da parte deve ser de pelo menos {a0} {a0|byte|bytes}
+Partes demais. Use um tamanho de parte maior
+'{a0}' continua crescendo durante a leitura
+Ignorado: sem permissão de leitura
+Ignorado: desapareceu durante a compactação
+O menu do botão direito foi ligado de novo
+O novo menu do Windows 11 foi ligado de novo
+{a0} associação(ões) de arquivo foram ligadas de novo
+Não encontrei o local do programa Hamsooni Zip: {a0}
+Não foi possível criar o atalho. Tente de novo; se continuar, envie o registro de diagnóstico
+Não foi possível encontrar a pasta Área de Trabalho
+Atalho corrigido para o local atual
+Item de inicialização corrigido para o local atual
+Associações de arquivos corrigidas para o local atual
+Menu do clique direito corrigido para o local atual
+Não foi possível encontrar onde instalar
+Não foi possível criar a pasta de instalação: {a0}
+Não foi possível copiar o programa para a pasta de instalação: {a0}
+Não foi possível atualizar o Hamsooni Zip instalado. Feche todas as janelas dele e tente de novo ({a0})
+Copiado: {a0}
+Registrado: Configurações › Aplicativos › Aplicativos instalados (Hamsooni Zip)
+Registrado: Configurações › Aplicativos padrão (Hamsooni Zip, com os tipos de arquivo compatíveis)
+{a0} (build {a1})
+Não foi encontrado o Hamsooni Zip instalado
+O Hamsooni Zip instalado não está no local padrão, então não foi alterado: {a0}
+Este já é o Hamsooni Zip instalado
+O Hamsooni Zip instalado ({a0}) é mais novo que este ({a1}), então não foi substituído
+Não foi possível mover o Hamsooni Zip instalado: {a0}
+Janelas abertas do Hamsooni Zip antigo continuam funcionando. O arquivo antigo é limpo num próximo início, depois de fechadas.
+Não foi possível restaurar o arquivo original: {a0} — {a1}
+Atalho: {a0}
+Menu de contexto do Explorador ativado ({a0})
+Adicionado também ao novo menu de clique direito do Windows 11
+Não foi possível adicionar ao novo menu do Windows 11: {a0} (o menu clássico em “Mostrar mais opções” continua)
+Portátil: nada foi registrado. Você pode usar este exe sozinho
+Removido: programa instalado ({a0})
+Não foi possível remover: {a0} ({a1}) — {a2}
+programa instalado
+Mantido: a pasta de instalação tem outros arquivos ({a0})
+Removido: {a0} ({a1})
+Removido: atalho {a0}
+Removido: item de inicialização
+Não removido: tarefa de compactação agendada {a0}
+Restaurado: {a0} {a0|associação|associações} de tipo de arquivo (programas padrão originais de volta)
+Removido: {a0} {a0|item|itens} do menu de contexto do Explorador
+Removido: item do novo menu do Windows 11
+Removido: registro em Aplicativos instalados e Aplicativos padrão
+Removido: pasta temporária (portátil) ({a0})
+Removido: {a0} {a0|relatório|relatórios} de falha (portátil) ({a1})
+Mantido: arquivo de configurações ({a0})
+Removido: arquivo de configurações (portátil)
+Removido: arquivo que marca o modo portátil
+Excluído: pastas temporárias e relatórios de falha ({a0})
+pasta do aplicativo (temporários e relatórios de falha)
+Não havia nada para remover (já está limpo)
+Não foi possível remover o exe porque o local é desconhecido
+O programa vai se apagar logo depois de fechar ({a0})
+Será apagado na próxima vez que o Windows reiniciar
+Apague o exe você mesmo: {a0}
+Só é possível agendar depois de instalar com «Instalar tudo»
+Não foi possível alterar as configurações do Windows (associações de arquivo ou menus). Tente de novo; se continuar, envie o registro de diagnóstico
+Não foi possível ler o início do documento cifrado
+Este tipo de criptografia não é compatível. Só abrem documentos do Office 2007 ou mais novos protegidos por senha
+A pré-visualização de documentos só está disponível no Windows
+Pré-visualização de documentos
+Este documento é grande demais para mostrar só o texto
+Não foi encontrado texto neste documento
+Não foi possível ler o pacote do documento
+Isto não é um documento HWP 5.0, ou o texto não pôde ser lido
+Documentos HWP com senha não podem ser vistos como texto (a especificação pública não descreve como desbloqueá-los)
+Nada para extrair
+Ocorreu um problema inesperado
+O valor de verificação não confere (arquivo danificado)
+MSI/documento composto
+Imagem FAT
+Imagem NTFS
+Imagem EXT
+Imagem HFS
+Imagem APFS
+Instalador NSIS
+Imagem de disco
+7Z (autoextraível)
+Outros
+Este formato de arquivo compactado não é suportado
+O arquivo compactado está danificado ou ilegível
+Este método de compressão não é suportado
+'{a0}': o valor de verificação não confere (arquivo danificado)
+Os dados de '{a0}' estão danificados
+A lista mudou
+Erro ao extrair (o arquivo pode estar danificado)
+Extração interrompida: um arquivo interno é grande demais (proteção contra bomba zip)
+Não foi possível extrair um arquivo interno (pode estar danificado ou precisar de senha)
+Este arquivo só pode ser lido extraindo-o temporariamente
+Espaço livre insuficiente na unidade. Libere espaço e tente de novo. (O arquivo incompleto foi apagado)
+O arquivo é grande demais para esta unidade. Unidades como FAT32 aceitam no máximo 4 GB por arquivo; escolha uma unidade NTFS. (O arquivo incompleto foi apagado)
+Os dados do arquivo estão danificados (checksum não confere). Baixe o arquivo novamente. (Os arquivos parcialmente gravados foram removidos)
+Não é possível ler o arquivo compactado: {s}
+Não suportado: {s}
+Interrompido porque o arquivo compactado é perigoso: {s}
+Interrompido por suspeita de bomba zip: {s}
+Senha necessária
+É um arquivo muito grande ({a0}). Extrair mesmo assim?
+A taxa de compressão é altíssima ({a0} → {a1}). Pode ser uma bomba zip. Extrair mesmo assim?
+Há muitos arquivos ({a0}). Pode demorar e usar muita memória. Extrair mesmo assim?
+Já existem {a0} {a0|arquivo|arquivos} com os mesmos nomes
+Espaço insuficiente: são necessários {a0} e restam {a1}. Libere espaço ou extraia em outro lugar.
+Outro programa está usando esse arquivo. Feche-o e tente de novo
+Não foi possível ler ou gravar o arquivo por falta de permissão. Pode ser uma pasta protegida ou estar em uso por outro programa
+Não encontrei o arquivo ou a pasta (pode ter sido movido ou apagado)
+Já existe um arquivo com o mesmo nome
+O nome ou o caminho é longo demais, ou o Windows não aceita esse nome
+Não foi possível ler a unidade (o USB foi removido ou há um problema na unidade ou na rede)
+Ocorreu um erro ao ler a unidade. Verifique o estado do disco
+Esta unidade não permite gravação (somente leitura)
+o método de compressão deste ZIP
+o método de criptografia deste ZIP
+um recurso deste ZIP
+A estrutura ZIP está danificada ou não é um arquivo ZIP
+Não encontrei esse item no arquivo compactado
+Método de compressão 7Z {m}
+A estrutura 7Z está danificada ou falta uma parte dividida
+Há arquivos demais para extrair com segurança com a memória deste computador ({a0}; o limite deste computador é {a1})
+Links simbólicos não são extraídos por segurança
+O arquivo '{a0}' é grande demais ({a1} > limite {a2})
+Extraído passaria de {a0} (limite {a1})
+Um arquivo e uma pasta têm o mesmo nome: {clash}
+Os tamanhos compactados registrados somam mais que o arquivo real (arquivo danificado ou adulterado)
+'{a0}' gera mais dados do que o tamanho registrado (arquivo adulterado)
+Os dados extraídos passaram do limite
+Houve um problema ao ler {a0}, então este arquivo foi ignorado (arquivo danificado)
+O arquivo compactado está vazio. Não há arquivos dentro
+Contém apenas links simbólicos. Por segurança os links não são extraídos, então não há arquivos para extrair
+{a0} usa um método de compactação ZIP que este programa não conhece (número do método {a1})
+As informações de criptografia de '{a0}' estão danificadas
+Extrair
+Esta unidade (FAT32, exFAT etc.) não consegue guardar a marca de baixado da internet, então ela não foi adicionada a {a0} {a0|arquivo|arquivos}. Confirme que são confiáveis antes de abrir
+Não foi possível adicionar a marca de baixado da internet a {a0} {a0|arquivo|arquivos}. Confirme que são confiáveis antes de abrir
+O arquivo de configurações é grande demais (máx. 64 KB)
+O arquivo de configurações está danificado e não pode ser lido (linha {a0})
+Uma linha tem nome ou valor longo demais (linha {a0})
+Não é um arquivo de configurações do Hamsooni Zip
+Este arquivo foi criado por uma versão mais nova do Hamsooni Zip. Atualize o Hamsooni Zip
+Brilho
+Método ZIP
+Nível de compactação
+Informações a remover
+Data de hoje após o nome
+Tamanho das partes para envio
+Extrair também arquivos auxiliares do Mac
+Painel de visualização
+Regras de filtro de arquivos
+Criptografia ZIP
+Ocultar nomes no 7Z
+Codificação de nomes
+Item desconhecido
+Apagar originais
+Sobrescrever sem perguntar
+Verificações de segurança
+Abrir automaticamente
+Executar automaticamente
+Guia da primeira execução
+Aviso de nova versão
+Caminhos de pastas
+Arquivos recentes
+Histórico de resultados
+Padrão
+Ignorado: esta versão não o conhece
+Ignorado: valor fora do intervalo
+O valor deste PC é mantido
+Senhas não são importadas
+Ignorado: ainda não existe nesta versão
+Excluído: arquivo de configurações
+Excluído: configurações anteriores guardadas
+Excluídos: {a0} {a0|relatório|relatórios} de falha
+Excluídas: {a0} {a0|pasta|pastas} temporárias restantes
+Original
+Original {n}
+Uma posição dentro do ISO passa do tamanho do arquivo (danificado)
+Pastas ISO profundas demais
+Uma pasta ISO aponta para si mesma (laço)
+Informação de pasta ISO anormalmente grande
+Registro de pasta ISO danificado
+Comprimento de nome ISO inválido
+Há arquivos demais para abrir com segurança (limite {a0})
+Não foi possível encontrar as informações do disco ISO. Se for outro formato, tente abri-lo de novo
+A lista ISO mudou
+Pasta pessoal
+Só se pode alterar o conteúdo de ZIP e 7Z. Converta para ZIP com Ferramentas › “Converter…” primeiro
+Arquivos compactados divididos não podem ser modificados (converta primeiro)
+Este arquivo compactado está dentro de outro formato e não pode ser modificado
+Arquivos autoextraíveis (exe) não podem ser modificados
+Não renomeado porque o nome não pode ser usado: {p}
+Não renomeado porque já existe o mesmo nome: {p}
+Não excluído porque o caminho é inválido: {p}
+Não foram encontrados no arquivo os itens a renomear
+Os itens a excluir não foram encontrados no arquivo compactado
+Excluir tudo deixaria um arquivo compactado vazio. Exclua o próprio arquivo
+O número de entradas do novo ZIP não conferiu, então o original foi mantido
+Já existe um arquivo chamado '{a0}' no arquivo compactado, então não dá para criar uma pasta com o mesmo nome
+Já existe uma pasta chamada '{a0}' no arquivo compactado, então não dá para adicionar um arquivo com o mesmo nome
+Caminho inválido
+Nada para mudar
+Música
+Programas
+Código-fonte
+Hamsooni mora nesta casa há {a0} {a0|mês|meses}. Vamos ver se saiu uma casa nova?
+Esta versão foi criada há {a0} {a0|mês|meses}. Verifique se há uma versão nova
+Isso é uma pasta. Escolha um arquivo compactado dentro dela
+Arquivo vazio (0 bytes)
+Este arquivo só pode ser lido juntando as partes temporariamente
+Os dados compactados estão danificados ou cortados
+Partes deste formato só abrem pelo caminho próprio
+Há outra lista de arquivos escondida no comentário no fim deste ZIP. Ele pode ter sido adulterado para que cada programa mostre um conteúdo diferente, então não foi aberto
+Arquivo duplicado no mesmo caminho: {a0}
+Nenhum programa ou arquivo para abrir
+O caminho é longo demais ({a0} {a0|caractere|caracteres})
+Este nome aponta para um caminho completo fora do arquivo compactado: {raw}
+Este nome aponta para outra unidade (C: etc.): {raw}
+O caminho sai para a pasta acima (..): {raw}
+Este local não tem lixeira, então nada foi excluído
+Não foi possível enviar para a Lixeira (em uso ou cancelado)
+Não foi possível enviar o arquivo existente para a Lixeira, por isso ele não foi substituído
+Não foi possível ler a imagem: {a0}
+Não encontrei a próxima parte do RAR. Coloque todas as partes (.part1, .part2 …) na mesma pasta
+Não é possível abrir o RAR (falta uma parte ou o arquivo é inválido)
+Os dados RAR estão danificados (o valor de verificação não confere)
+O arquivo RAR está danificado
+Erro ao ler o RAR
+Não foi possível ler o arquivo RAR (danificado ou usa um recurso não suportado)
+{a0} tem o mesmo conteúdo que outro arquivo no compactado, {a1}. Selecione também esse arquivo e extraia os dois juntos
+Sucesso
+Falha
+Pulado
+Renomeado
+Os dados estão danificados
+Valor de verificação não confere (danificado)
+O arquivo está cortado
+Espaço em disco insuficiente
+Nome ou caminho longo demais
+Renomeado: não permitido no Windows
+Mesmo nome, número adicionado
+Renomeado para manter os dois
+Arquivo antigo foi para a Lixeira
+Bloqueado: caminho ou link inseguro
+Arquivo auxiliar do Mac omitido
+Pulado conforme escolhido
+Foram criadas {a0} {a0|pasta|pastas} vazias (sem arquivos dentro)
+{a0} {a0|extraído|extraídos}
+{a0} {a0|renomeado|renomeados}
+{a0} com falha
+{a0} {a0|pulado|pulados}
+Todo dia {a0}
+Toda semana {a0} {a1}
+A cada {a1} h desde {a0}
+Escolha a pasta de origem e o local de salvamento
+A mesma pasta de origem foi adicionada duas vezes
+O mesmo local de salvamento aparece duas vezes
+O local de salvamento deve ficar fora da pasta de origem (senão o arquivo seria incluído de novo e de novo)
+Escolha pelo menos um dia
+Escolha pelo menos um horário
+O prefixo do nome tem caracteres que não podem ser usados
+O prefixo do nome não pode terminar com ponto (.)
+O começo do nome do arquivo é um nome que o Windows não pode usar (CON, NUL, COM1 etc.)
+OK
+Executado com atraso
+Perdido
+Início
+O agendamento perdido foi pulado desta vez
+Não há espaço suficiente no local de salvamento
+A pasta ou o arquivo não existe
+Sem permissão (somente leitura ou acesso bloqueado)
+Outro programa está com o arquivo aberto
+Não foi possível salvar em {a0}: {a1}
+A origem e o destino foram desconectados. Conecte de novo e toque em “Tentar de novo agora”.
+A origem ({a0}) foi desconectada. Conecte de novo e toque em “Tentar de novo agora”.
+O local de salvamento não existe (não foi criado): {a0}
+Não é possível gravar no local de salvamento (sem permissão ou somente leitura): {a0}
+A pasta de origem não existe: {a0}
+A verificação não pôde terminar
+O novo arquivo falhou na verificação e foi apagado (os anteriores foram mantidos): {a0}
+{a0} criado e verificado ({a1} arquivos)
+{a0} arquivos abertos ou ilegíveis foram pulados
+{a0} antigos limpos
+As cópias antigas foram apagadas conforme o número a guardar
+A compactação agendada terminou
+O arquivo de configurações é grande demais
+Não é possível ler o arquivo de configurações ({a0})
+Esta versão não consegue ler este arquivo
+O valor de '{a0}' não é válido
+O arquivo ZIP é pequeno demais
+Autoextraíveis só podem ser criados a partir de ZIP. Converta primeiro com Ferramentas › “Converter…”
+O arquivo terminou inesperadamente
+alguns segundos
+cerca de {a0} s
+cerca de {a0} min
+cerca de {a0} h
+Cerca de {a0} · {a1} (original {a2})
+A taxa de compressão total é anormal
+As informações dos arquivos dentro do compactado estão danificadas e não dá para continuar lendo
+A Hamsooni percebeu uma mudança suspeita na casa.
+Não confere com o recibo de arquivo (o arquivo mudou)
+Hamsooni está procurando as sementes de girassol que escondeu…
+Encontrei {a0} {a0|semente|sementes} de girassol! {a1} no total
+Nenhuma semente escondida. Tudo arrumado!
+Hamsooni está vasculhando as bochechas…
+Tirei {a0} das bochechas!
+Não está em nenhum arquivo
+Hamsooni está espiando as duas tocas…
+Os dois arquivos têm o mesmo conteúdo
+Estimando o tamanho…
+Parece que a Hamsooni levou um susto da última vez. Há {a0} {a0|registro|registros} de diagnóstico
+No horário previsto a Hamsooni estava dormindo. Comprimir agora?
+O Hamsooni não conseguiu fazer a compactação agendada “{a0}”
+Procurando arquivos compactados…
+{a0} {a0|arquivo|arquivos} {a0|encontrado|encontrados} · {a1} no total
+Nenhum arquivo compactado
+Pesquisando dentro dos arquivos…
+{a0} {a0|encontrado|encontrados}
+Comparando os dois arquivos…
+Houve um problema da última vez. Há {a0} {a0|registro|registros} de diagnóstico
+Não foi executado no horário previsto. Executar agora?
+Compactação agendada “{a0}” falhou
+{a0} {a0|item|itens} não passaram na verificação
+Criar uma cena de vídeo demorou demais
+Não foi possível criar uma cena deste vídeo. Tente Abrir com.
+Mantenha pressionado para ver a senha
+Este executável não inclui o recurso do novo menu do Windows 11
+Disponível só no Windows 11
+Só o Hamsooni Zip instalado pode ligar isso (o exe portátil não pode ser registrado no novo menu)
+Este PC não pode adicionar o novo menu do Windows 11. O menu clássico (em “Mostrar mais opções”) continua.
+O Windows recusou registrar o novo menu: {a0}
+Automático (coreano)
+Este item grava o tamanho depois dos dados e, sem a lista do fim, não dá para saber o tamanho.
+reparado
+Não é um ZIP ou é curto demais
+Nenhum item recuperável encontrado (não é ZIP ou está danificado demais).
+Não é possível ler a lista refeita: {a0}
+Nada pôde ser recuperado (todos os itens estão danificados).
+Não é possível reler o arquivo reparado: {a0}
+O arquivo reparado não tem o número certo de itens
+Já existe um arquivo com o mesmo nome: {a0}
+Com senha — o conteúdo é verificado ao extrair
+A última parte do ZIP dividido está cortada ou danificada
+A última parte do ZIP dividido grande está cortada ou danificada
+A posição da lista do ZIP dividido grande está errada (arquivo danificado)
+A lista do ZIP dividido grande está danificada
+O número de partes do arquivo dividido não confere. Coloque todas as partes na mesma pasta e abra de novo
+A posição da lista do ZIP dividido está errada (danificado ou partes de outro arquivo misturadas)
+A lista do ZIP dividido está danificada
+As informações de arquivo do ZIP dividido estão cortadas (arquivo danificado)
+Um número de parte do ZIP dividido está errado (arquivo danificado)
+A posição de um arquivo dentro do ZIP dividido está errada (arquivo danificado)
+As informações de arquivo do ZIP dividido são longas demais (arquivo danificado)
+Os arquivos de diagnóstico que você enviar são usados só para achar e corrigir a causa dos erros e apagados assim que a análise termina. Não são usados para outra coisa nem repassados a ninguém.
+Rosa
+Azul
+Verde-claro
+Branco
+Bordô
+Compactar…
+ZIP imediato
+Extrair em nova pasta
+Extrair aqui
+Abrir
+Coreano
+Japonês
+Chinês (simplificado)
+Chinês (tradicional)
+Europeu ocidental (DOS antigo)
+Europeu ocidental (Windows)
+Cirílico (DOS antigo)
+Cirílico (Windows)
+Recibo de arquivo do Hamsooni Zip
+Recibo do Hamsooni Zip
+Criado: {a0}
+Arquivo: {a0} ({a1} partes)
+Arquivo: {a0}
+Tamanho: {a0} bytes
+sem senha
+senha ({a0}, inclusive nomes de arquivo)
+senha ({a0})
+Conteúdo: {a0} arquivos, {a1} pastas, {a2} bytes no total
+Remover informações do arquivo: ligado (tamanhos e SHA-256 abaixo são após a remoção)
+Arquivos (nome · tamanho · SHA-256)
+Arquivos (nome · tamanho)
+… mais {a0}
+Para sha256sum -c (Linux):
+Hamsooni Zip {a0} · Este arquivo foi criado apenas neste PC e não foi enviado a lugar nenhum. É um registro pessoal.
+Verificar
+Dá para clicar em instantes, para evitar cliques acidentais
+Há arquivos demais com o mesmo nome
+Arquivo ZIP do Hamsooni Zip
+Arquivo 7Z do Hamsooni Zip
+Arquivo RAR do Hamsooni Zip
+Imagem de disco do Hamsooni Zip
+Arquivo TAR do Hamsooni Zip
+Parte ZIP do Hamsooni Zip
+Parte 7Z do Hamsooni Zip
+Parte RAR do Hamsooni Zip
+Parte do Hamsooni Zip
+Arquivo GZ do Hamsooni Zip
+Arquivo XZ do Hamsooni Zip
+Arquivo ZST do Hamsooni Zip
+Arquivo do Hamsooni Zip
+Hamsooni Zip — compactador
+Compactador — extrai ZIP, 7Z, RAR e mais; cria ZIP e 7Z
+O programa parou de forma inesperada.\n\nMotivo:\n{a0}
+Não foi possível abrir a janela.\n\nMotivo:\n{a0}
+Nenhum arquivo para compactar: {a0}
+Compactação agendada do Hamsooni Zip: {a0}
+A tabela de símbolos de compactação não segue as regras
+O símbolo de compactação é inválido
+O comprimento do bloco armazenado não confere
+O número de símbolos não confere
+Não há um comprimento para repetir
+Um comprimento de símbolo é longo demais
+O tipo de bloco de compactação é desconhecido
+O símbolo de comprimento é inválido
+O símbolo de distância é inválido
+A distância é grande demais
+Isto não é o marcador de início de um arquivo .Z
+Este formato .Z não é compatível
+Os dados .Z estão danificados
+Isto não é o marcador de início de um arquivo lzip
+O tamanho do dicionário lzip não confere
+Isto não é um marcador de início de bloco
+A tabela de símbolos está vazia
+O número de tabelas de símbolos não confere
+Falta um valor de seleção de símbolo
+Um valor de seleção de símbolo é inválido
+Um comprimento de símbolo não confere
+Não há valores de seleção de símbolo suficientes
+O código de símbolo é inválido
+A posição do símbolo é inválida
+A sequência é longa demais
+O bloco é grande demais
+O valor de ordem dos símbolos é inválido
+A posição de início do bloco é inválida
+Não foi possível criar um nome temporário para um item sem nome
+O nome temporário e o nome real têm comprimentos diferentes
+A lista do arquivo está cortada
+A marca da lista do arquivo não confere
+Um nome da lista do arquivo está cortado
+O arquivo ZIP é curto demais
+Não foi possível encontrar o registro final do ZIP
+Faltam informações de posição ZIP64
+Falta a assinatura do localizador ZIP64
+Falta o registro final ZIP64
+A marca no início do arquivo não confere
+O nome no início do arquivo está cortado
+Não foi possível iniciar a tarefa de compactação
+Há mais dados do que o tamanho registrado
+O tamanho do arquivo não confere com o registrado
+O valor de verificação não confere
+Escolha nos favoritos de local, ou use “Procurar…” para escolher uma pasta
+Procurar…
+A lista de favoritos está vazia
+Esta pasta não foi encontrada
+Conecte-a de novo, ou escolha outra pasta com “Procurar…”
+Formato de hora
+AM/PM
+24 horas
+{a0} AM
+{a0} PM
+AM
+PM
+⚠ A cópia agendada é uma cópia extra.
+Guarde também o que for importante em outro lugar. Se falhar, avisamos.
+A pasta é usada na hora e, se houver espaço, entra nos favoritos.
+Nome e ativação
+Repetição, dias e horário
+Mostra mais configurações detalhadas
+⚠ Se esquecer a senha, ela não pode ser recuperada
+Só o que foi escolhido vai para a lixeira
+Antes de enviar, o conteúdo dos arquivos será comparado de novo
+Não foi possível fechar o arquivo {name}: {msg}
+O autor não fala todos os idiomas, por isso algumas traduções foram feitas com uma ferramenta de tradução. Se algo parecer estranho ou errado, avise-nos e corrigiremos.
+Cerca de {a0} · {a1}
+Vídeos maiores que este tamanho são confirmados antes de criar uma cena. Padrão {a0}, máximo {a1}.
+Aumentar acima do padrão ({a0}) pode usar mais tempo e disco ao descompactar um vídeo grande por um momento.
+Fácil
+Normal
+Detalhado
+Isto não é um arquivo compactado
+Grego (DOS antigo)
+Grego (Windows)
+Turco (DOS antigo)
+Turco (Windows)
+Árabe (DOS antigo)
+Árabe (Windows)
+Hebraico (DOS antigo)
+Hebraico (Windows)
+Tailandês
+Vietnamita
+Outros idiomas
+Renomeado: pastas muito profundas, as internas viraram um só nome
+Mesmo em “Máximo”, fotos e vídeos não são compactados de novo enquanto “Guardar como estão os arquivos já compactados” estiver ligado. Desligue para compactá-los de novo.
+O valor inicial é “A mesma pasta da origem”. Se o nome já existir, usa-se “nome (2)”.
+Não foi possível adicionar
+Este arquivo compactado já tem um arquivo com este nome. O que devo fazer?
+Deixa o arquivo existente como está e não adiciona o que você escolheu
+Substitui o arquivo existente no arquivo compactado pelo novo
+O arquivo compactado não mudou
+Os arquivos com o mesmo nome não foram adicionados
+Outra tarefa está usando este arquivo compactado. Espere ela terminar
+Não foi possível ler o registro da edição interrompida
+O registro da edição interrompida não confere
+As informações dentro do arquivo ZIP não conferem
+ZIP com índice
+ZIP com índice: coloca um arquivo de índice (AI_INDEX.json) no início para consultar nomes, tipos e o recado sem extrair tudo.\nOutros programas extraem normalmente.\nNão é possível dividir.\nO modo normal não usa senha.\nNo modo detalhado, você pode escolher um índice visível ou um índice oculto.
+O ZIP com índice usa um método fixo (Deflate máximo · cada arquivo separadamente)
+O ZIP com índice não pode ser dividido. O modo normal não usa senha.
+Há um arquivo chamado '{a0}' no nível superior, por isso não é possível criar o ZIP com índice. Renomeie-o
+O ZIP com índice só pode ser criado no formato ZIP
+O ZIP com índice no modo normal não usa senha. Para usar uma, vá ao modo detalhado e escolha um índice visível ou um índice oculto.
+O ZIP com índice não pode ser dividido
+'{a0}' mudou durante a leitura
+Inclui um índice, para consultar nomes, tipos e o recado sem extrair tudo
+'{a0}' é grande demais para compactar com esta configuração
+Este arquivo é tão pequeno que não precisa de um índice, por isso foi salvo como um ZIP comum.
+Incluir um índice
+Se ligar isto, a compactação pode demorar mais
+A senha de um ZIP com índice só pode usar AES-256.
+Para proteger com senha um ZIP com índice, escolha índice visível ou índice oculto no modo detalhado.
+O índice visível ou oculto só pode ser usado com uma senha.
+Índice visível
+Índice oculto
+Se o índice for visível, o índice e o recado aparecem mesmo sem a senha.
+Recado
+O recado pode ter até 5.000 caracteres.
+Com índice
+Incluir um índice mesmo em arquivos pequenos
+Por padrão, um arquivo compactado muito pequeno é salvo como ZIP comum. Se ligar isto, o índice entra mesmo assim.
+Com o índice oculto, tirar mesmo um só arquivo pode levar mais tempo.
+O extrator incluído no Windows só abre se não houver senha. Com senha, é preciso um programa de arquivos.
+Escolha um índice visível ou um índice oculto
+Se o índice for visível, quem não souber a senha ainda pode ver o índice e o recado.\nO conteúdo dos arquivos não abre sem a senha.\nEscolha isto quando puder compartilhar a lista, ou quando quiser só facilitar buscas depois.
+Se o índice for oculto, o índice e o recado também ficam atrás da senha. Escolha isto quando não quiser que nomes e o recado fiquem visíveis.
+O índice está bloqueado
+Índice
+Índice danificado
+Recuperável
+Danificado
+É necessária uma senha
+O índice está danificado, por isso analisamos os arquivos um a um para ver o que se pode recuperar. Só pode escolher os itens cuja soma de verificação está correta.
+A soma de verificação exterior deste arquivo não corresponde. Verificámos os itens interiores em separado, para que possa recuperar os que estão corretos.
+Procurando arquivos que possam ser recuperados…
+A soma de verificação não corresponde, por isso este item não pode ser recuperado
+Só serão extraídos os itens recuperáveis da sua seleção
+É necessária uma senha para reparar um ZIP com índice oculto
+O índice deste arquivo está danificado, por isso o conteúdo não pode ser alterado. Extraia os itens recuperáveis e volte a compactá-los.
+Este método de compressão 7Z não pode ser mantido como está, então o arquivo não pode ser modificado
+Não é possível alterar um ZIP com índice oculto. Extraia-o, faça as alterações e volte a compactá-lo.
+Este arquivo é somente leitura e não pode ser alterado. Desative a opção somente leitura nas propriedades do arquivo e tente novamente.
+O dispositivo gráfico foi reiniciado (ao sair da suspensão, atualização de driver etc.). Abra o Hamsooni Zip novamente
+Ocorreu um erro de acesso incorreto à memória
+A conexão com a unidade de onde o programa foi executado (USB ou rede) foi perdida
+O programa ficou sem espaço de trabalho (pilha)
+Ocorreu um erro que o Windows não conseguiu tratar
+Há um aviso novo
+Avisos importantes recentes
+Ainda não há avisos
+Os arquivos temporários que tinham ficado da última vez foram limpos
+Você pode abrir a pasta para ver os registros. Se não precisar deles, pode excluí-los
+{a0} {a0|pasta temporária foi removida|pastas temporárias foram removidas}. Seus arquivos originais não foram alterados
+({a0} {a0|vez|vezes}, última {a1})
+O Hamsooni Zip fechou inesperadamente da última vez
+Registro de diagnóstico salvo: {a0}
+Nenhuma tarefa estava em andamento naquele momento.
+Ele só estava lendo um arquivo compactado. Nenhum arquivo foi alterado.
+Ele estava criando o arquivo compactado ({a0}). Não terminou.
+Seus arquivos originais só foram lidos, então continuam iguais. Nenhum arquivo compactado pela metade ficou para trás.
+Compacte de novo se precisar.
+Ele estava extraindo o arquivo compactado ({a0}). Não terminou.
+O arquivo compactado só foi lido, então continua igual. A pasta de destino pode ter só parte dos arquivos.
+Abra o arquivo compactado e extraia de novo.
+Ele estava testando o arquivo compactado ({a0}). Não terminou.
+O teste só lê, então o arquivo compactado continua igual. Teste de novo.
+Ele estava alterando o arquivo compactado ({a0}). Não terminou.
+Abra o arquivo compactado e confira se os arquivos dentro estão corretos.
+A tarefa pode não ter terminado. Confira o resultado.
+Parou no arquivo «{a0}»: {a1}
+Da última vez, o Hamsooni Zip parece ter sido encerrado de repente no meio de uma tarefa. Pode ter faltado memória ou o programa pode ter sido fechado à força.
+Pela linha de comando não é possível proteger com senha um ZIP com índice. Crie-o no modo detalhado do app e escolha índice visível ou índice oculto
+O arquivo mudou durante a compactação e não foi adicionado. Compacte-o de novo quando ele não estiver mais mudando
+⚠ {a0} arquivos que não puderam ser abertos ou mudaram durante a adição ficaram de fora
+Há uma tarefa em andamento, então os arquivos soltos não foram aceitos. Solte-os de novo quando ela terminar
+Há uma janela aberta, então os arquivos soltos não foram aceitos. Feche-a e solte-os de novo
+Este arquivo compactado foi alterado em outro lugar. Recarregue-o para ver o conteúdo atual
+Condição
+Status: {a0}
+Tipo: {a0}
+Condição: {a0}
+Esta pasta não tem Lixeira. Não é possível substituir, porque o arquivo original seria <<excluído permanentemente>>.
+Procurar sementes de girassol nesta pasta
+Por segurança, as pastas do Windows não são pesquisadas
+Buscar neste local?
+Este local é amplo e pode demorar. É melhor escolher só as pastas necessárias.
+Com senha
+Os nomes também estão protegidos, então o conteúdo não foi lido
+Nomes protegidos
+Selecionar
+Selecionar duplicados
+Selecionar extraídos na mesma pasta
+Limpar seleção
+Comparar
+Marque primeiro os arquivos que deseja apagar
+Esta pasta
+Os {a1} arquivos do arquivo compactado estão todos na pasta “{a0}”, no mesmo lugar e com o mesmo tamanho.
+Porque apareceu assim
+Ainda não verificado
+Por agora só se compararam o nome e o tamanho. Podem ser outros arquivos que por acaso têm o mesmo tamanho.
+Antes de apagar
+Mesmo antes de enviar para a Lixeira, cada arquivo é aberto e o valor de verificação do conteúdo é comparado. Se algum for diferente, nada é enviado.
+Se um arquivo foi alterado após a extração, é informado como “Mantidos porque o conteúdo difere” e não é enviado.
+Vão para a Lixeira, por isso pode restaurá-los.
+A pasta “{a0}” tem {a1} arquivos com o mesmo nome e o mesmo tamanho.
+O que não se pode verificar
+Este formato não tem checksum, então não dá para saber se o conteúdo é o mesmo. Por isso ficam de fora de “Selecionar extraídos na mesma pasta”.
+Antes de apagar
+Abra você mesmo e só apague quando tiver certeza.
+As pastas extraídas só são reconhecidas se estiverem na mesma pasta que o arquivo compactado.
+Pastas movidas para outro lugar ou renomeadas não são reconhecidas.
+Só são selecionados os que foram extraídos na mesma pasta que o arquivo compactado.
+Quem receber extrai com clique duplo, sem programas · cerca de 10 MB a mais
+Coloca um arquivo de índice no início para consultar nomes, tipos e a nota sem extrair tudo.
+O original fica como está.
+O Explorador pode não abrir. Se não tiver certeza, escolha ZIP.
+Recomendo “⚡ Rápido” para poupar tempo
+Isso pode acontecer depois de uma atualização.
+O conteúdo não é lido. Caracteres invisíveis aparecem como [U+202E] e espaços longos como [U+0020×6].
+Aqui você escolhe onde colocar o arquivo compactado novo. “A mesma pasta da origem” o coloca ao lado do que você selecionou, e “Outro lugar…” deixa você escolher a pasta.
+O ZIP é fácil de abrir em muitos ambientes. O 7Z muitas vezes pode ficar menor, mas quem recebe precisa de um programa que abra 7Z. A família TAR guarda as permissões do arquivo como estão.
+Aqui você escolhe como compactar. O Deflate também abre bem no descompactador incluído do Windows. Outros métodos podem levar menos ou mais tempo, mudar o tamanho e podem precisar de um programa para abrir.
+Aqui você escolhe quanto tempo a compactação pode levar. “Rápido” é mais curto, e “Máximo” pode demorar mais.
+Se você colocar uma senha, outras pessoas não conseguem abrir o conteúdo com facilidade. No ZIP, os nomes dos arquivos ainda podem aparecer. No 7Z, você também pode esconder os nomes.
+Isso divide um arquivo grande em várias partes. Use quando o e-mail ou um USB FAT32 limita o tamanho de um arquivo. Arquivos divididos podem não abrir só com o descompactador incluído do Windows.
+Clique para ver este item no painel de explicação à direita
+Sobre a seção “{a0}”
+Bloquear exclusão em unidades USB
+Ligado: arquivos em unidades sem lixeira, como USB, só são encontrados e vistos. Desligado: toda exclusão passa por uma confirmação de exclusão permanente.
+{a0} deles estão numa unidade sem lixeira, como um USB. Apagar não pode ser desfeito.
+Só são apagados os que têm o mesmo conteúdo da pasta extraída. Lá não há lixeira: apagar não pode ser desfeito. Digite o número para ativar.
+Se não marcar, arquivos em unidades sem lixeira ficam como estão
+Ativar a exclusão em pastas NAS/servidor?
+Só endereços de compartilhamento SMB ({a0}) e unidades de rede mapeadas são reconhecidos como NAS/servidor. Não há lixeira: apagar é permanente.
+Discos ligados por iSCSI parecem discos deste PC e não são reconhecidos como NAS (vão para a lixeira se houver; senão vale “Bloquear exclusão em unidades USB”). Na nuvem, só arquivos somente online de pastas sincronizadas são reconhecidos, e esses são ignorados. A cada vez você digita o número, e só são apagados os que coincidem com a pasta extraída.
+Ativar a exclusão em unidades USB?
+Afeta só unidades deste PC sem lixeira, como USB. Não há lixeira: apagar é permanente.
+Unidades de rede seguem “Bloquear exclusão em pastas NAS/servidor”, e arquivos que estão só na nuvem são ignorados. A cada vez você digita o número, e só são apagados os que coincidem com a pasta extraída.
+Ativar exclusão
+Bloquear exclusão em NAS/USB
+⭐ Favoritos
+Mais ({a0})
+Adicionar pasta
+Adiciona uma pasta aos favoritos. Você pode renomeá-la depois.
+Pasta para adicionar aos favoritos
+Remover
+Muda a cor das janelas e dos botões, o brilho e o tamanho da fonte.
+Escolha as cores e o tamanho que forem confortáveis. Você pode mudá-los de novo quando quiser.
+Cor Rosa, brilho igual ao Windows e tamanho da fonte Normal.
+Compacte e extraia com botões grandes. A tela é simples.
+Escolha se você está começando ou só quer fazer as tarefas mais comuns.
+Ao instalar, o modo normal é usado.
+Use os recursos mais comuns em uma só tela.
+Este modo basta para a maioria das tarefas.
+Ao instalar, este modo é usado.
+Mostra mais opções detalhadas, como o mecanismo e o número de núcleos.
+Escolha se quiser ajustar os detalhes. Se não tiver certeza, use o modo normal.
+Ao instalar, o modo normal é usado. As verificações de segurança são iguais em todos os modos.
+Mostra as janelas e os botões em {a0}.
+O padrão é Rosa.
+A janela acompanha a aparência clara ou escura do computador.
+Escolha se quiser que este programa mude junto com o brilho do Windows.
+É o padrão.
+Mostra as janelas com fundo claro.
+Escolha se for mais confortável durante o dia.
+O padrão é “Igual ao Windows”.
+Mostra as janelas com fundo escuro.
+Escolha se for mais confortável para os olhos à noite.
+Diminui o texto para caber mais em uma tela.
+Escolha se quiser ver muitas linhas. Se for difícil de ler, escolha Normal ou Grande.
+O padrão é Normal.
+Mostra o texto maior.
+Escolha se for mais fácil de ler.
+É o tamanho de fonte padrão.
+Mostrar
+Aponte ou clique em um item para ver a descrição aqui.
+Dicas da Hamsooni
+Aponte ou clique em um item para ver aqui o que a configuração faz.
+O que faz
+Quando usar
+Padrão
+Você pode adicionar até {a0} favoritos
+Escolha uma cor confortável para os olhos. Ela funciona em telas claras e escuras.
+Ao instalar, este tamanho é usado. Ele serve para a maioria das telas.
+⚠ Arquivos especiais (dispositivos, pipes) não incluídos: {a0} ({a1})
+⚠ Itens especiais (dispositivos, pipes) excluídos do teste: {a0}
+Ignorado: arquivo especial (dispositivo ou pipe)
+Não extraído: o arquivo para o qual este link físico aponta não está no arquivo compactado
+Arquivos de dispositivo não são extraídos por segurança
+Arquivos de pipe (FIFO) não são extraídos por segurança
+Não extraído: item de tipo desconhecido
+Contém apenas links, dispositivos ou pipes. Por segurança não são extraídos, então não há arquivos para extrair
+Contém apenas links físicos. Os arquivos para os quais apontam não estão no arquivo compactado, então não há arquivos para extrair
+Contém apenas arquivos de dispositivo. Por segurança não são extraídos, então não há arquivos para extrair
+Contém apenas arquivos de pipe. Por segurança não são extraídos, então não há arquivos para extrair
+O arquivo de configurações estava danificado, então foi aberto com os valores padrão.
+Não é possível salvar aqui
+O arquivo do menu de contexto era diferente, então não foi registrado
+Uma associação de arquivos aponta para outro programa
+A associação de arquivos foi corrigida
+Os valores alterados não foram aplicados. As compactações agendadas ({a0}) e as pastas favoritas precisam ser criadas de novo.
+Você pode associá-las de novo a este aplicativo.
+Corrigir associação
+Esta é uma pasta do Windows ou o topo de uma unidade como C:. Escolha outra pasta.
+Cancelar
+Sobre a extração
+Antes de extrair, é verificado o espaço de que a unidade precisa. O espaço necessário é o tamanho extraído mais uma margem (1 GB na unidade em que o Windows está instalado e 256 MB nas demais). Ele fica livre para que uma unidade cheia não deixe o Windows e outros programas instáveis.
+Se o programa fechar de repente durante a compactação ou a extração, o arquivo temporário em uso pode ficar para trás. Na próxima vez que iniciar, ele apaga só os arquivos temporários criados pelo Hamsooni Zip e mostra o tamanho em «Avisos importantes recentes».
+Um arquivo dividido precisa de todas as partes na mesma pasta. Se faltar alguma, o programa diz qual.
+{a0} {a0|pasta temporária foi removida|pastas temporárias foram removidas} (cerca de {a1}). Seus arquivos originais não foram alterados
+Falta a parte '{a0}' deste arquivo dividido
+Falta uma parte
+Não foi possível extrair '{a0}' porque os dados não foram encontrados. O início do arquivo compactado pode estar cortado ou danificado
+Não foi possível extrair {a1} dos {a0} arquivos da lista. O arquivo compactado pode estar cortado ou danificado
+Os dados do arquivo estão danificados (checksum não confere). Baixe o arquivo novamente
+A estrutura deste ZIP está danificada, então o conteúdo não pode ser alterado. Use "🔧 Reparar ZIP…" para salvar os arquivos recuperáveis em um novo ZIP e trabalhe nele
+As informações deste arquivo não foram encontradas no arquivo compactado (o início pode estar cortado)
+Faltam os primeiros {a0} bytes do arquivo compactado. O download pode ter sido interrompido ou o arquivo cortado. "🔧 Reparar ZIP…" pode salvar os arquivos restantes em um novo ZIP
+Foram ignorados {a0} documentos danificados que não foi possível ler na pesquisa de conteúdo
+Ignorado porque o programa de segurança (antivírus) o bloqueou. Confira o arquivo
+O programa de segurança (antivírus) bloqueou este arquivo. Confira o arquivo e tente de novo
+O Windows não deixa os aplicativos mudarem os aplicativos padrão por você. Pressione o botão e escolha o Hamsooni Zip para cada formato. No Windows 10, escolha em Aplicativos padrão › Definir padrões por aplicativo › Hamsooni Zip › Gerenciar. Formatos definidos para outro aplicativo mantêm o ícone dele.
+Os ícones mudam quando o Hamsooni Zip é o aplicativo padrão desse formato
+Ícone do Hamsooni Zip
+Abre com o Hamsooni Zip, mas mostra o ícone do aplicativo. Escolha de novo em Aplicativos padrão para ter o ícone do formato
+O exe que contém os ícones não está mais no lugar
+O Windows reserva este formato, então a versão da Store não pode abri-lo: {a0}
+Outro aplicativo ainda abre: {a0}
+Nenhum aplicativo abre isto
+Escolher o Hamsooni Zip em Aplicativos padrão
+Ver o status de novo
+Ver o status por formato
+{a0}/{a1} formatos mostram o ícone do Hamsooni Zip
+Todos os formatos escolhidos abrem com o Hamsooni Zip
+{n} formatos já abrem com o Hamsooni Zip
+A versão da Store não pode abrir alguns formatos escolhidos
+Configurações de aplicativos padrão abertas. Nada mudou ainda
+Não foi possível abrir as configurações de aplicativos padrão
+O Windows não deixa os aplicativos mudarem os aplicativos padrão diretamente. Ao terminar, mostramos quais formatos outro aplicativo ainda abre e abrimos Configurações › Aplicativos padrão
+Não foi possível encontrar os arquivos a compactar
+Podem ter sido movidos, renomeados ou apagados. Selecione-os novamente no Explorador
+Fechar a janela ao terminar «ZIP imediato»
+Ligado por predefinição.\nAo escolher «ZIP imediato» no Explorador, abre-se uma pequena janela de progresso. Se terminar normalmente, a janela fecha e o programa também termina.\nSe falhar, for cancelado ou houver algo a informar, a janela continua aberta e mostra o motivo. Se for desligado, a janela continua aberta após um término normal, com um aviso de conclusão e o botão «Fechar»
+{a0} e mais {a1}
+Cancelando…
+Itens a compactar: {a0}
+Arquivo a criar: {a0}
+Não foi possível estimar o tamanho antes
+A estimativa não terminou no tempo previsto. A compactação não é afetada
+📄 Ver registro da cópia
+O arquivo da cópia não foi encontrado no local de salvamento
+📄 Registro da cópia
+Lendo…
+Não foi possível ler o registro da cópia: {a0}
+A lista some ao fechar esta janela. Ela não é salva como arquivo
+Incluir um arquivo de registro da cópia
+Um arquivo de «registro da cópia» é adicionado dentro da cópia. Ele lista os nomes dos arquivos fora do backup e o motivo, para você conferir depois na visualização. O registro fica apenas dentro do arquivo da cópia, e o Hamsooni Zip não o envia para fora. Se você compartilhar a cópia ou guardá-la em uma pasta na nuvem ou compartilhada, quem abrir esse arquivo poderá ver o registro. Você pode desativá-lo em cada agendamento.
+O local escolhido parece ser uma pasta compartilhada com outros dispositivos ou com a nuvem. O registro da cópia contém nomes de arquivos, então outras pessoas que vejam esta pasta podem abri-lo. Você também pode desativar o registro só neste agendamento.
+Este arquivo não tem registro da cópia
+Registro de cópia do Hamsooni Zip
+Agendamento: {a0}
+Pastas da cópia: {a0}
+Esta cópia: {a0}
+Comparada com: {a0} (a última cópia que incluiu tudo)
+Não há cópia para comparar (é a primeira ou nenhuma anterior pôde ser lida)
+Cópia anterior ignorada por não poder ser lida: {a0}
+Este arquivo foi adicionado pelo backup agendado. Você pode desativá-lo nas configurações do agendamento
+{a0} arquivos fora do backup (abertos ou ilegíveis, por isso não estão nesta cópia)
+Este arquivo está na cópia de {a0}. Essa cópia foi mantida
+Nenhuma cópia anterior com este arquivo foi encontrada
+{a0} arquivos novos
+{a0} arquivos alterados (o tamanho ou a hora de modificação mudou)
+Modificado em {a0}
+{a0} arquivos que sumiram da origem (apagados ou movidos)
+Continua na cópia de {a0}
+Verificar
+{a0} fora da cópia
+Os nomes dos arquivos estão no arquivo de registro dentro da cópia
+Não foi possível adicionar a marca ao nome do arquivo
+Confira um backup agendado
+Os nomes dos arquivos fora do backup ficam no registro. Ele não é enviado para fora.
+Coloca um arquivo de índice (AI_INDEX.json) no início para você procurar nomes, tipos e o recado sem descompactar tudo. O índice é texto comum, então outros programas também podem lê-lo.
+Se você enviar este arquivo compactado ou o arquivo de índice para uma IA ou nuvem, os nomes e o recado dentro dele podem ir para esse serviço. O Hamsooni Zip não envia nada por você.
+Com o índice visível, nomes de arquivos, estrutura de pastas, tamanhos e o recado aparecem sem a senha. Só o conteúdo dos arquivos fica trancado. Para ocultar também a lista de nomes, escolha “Índice oculto”.
+Com o índice oculto, os nomes e o recado também ficam atrás da senha. Sem a senha, não é possível ler o índice. Feito assim, tirar até um único arquivo pode levar mais tempo.
+O recado vai junto no índice. Com o índice visível ou sem senha, quem vir este arquivo compactado também pode ler o recado. Não escreva senhas nem nada que você não queira que outros vejam.
+Senha lembrada apagada
+Ficou 15 minutos sem uso, então a senha lembrada nesta sessão foi apagada. Digite a senha de novo ao abrir ou extrair
+O registro fica só neste PC (schedule-log.txt). As senhas dos backups agendados são trancadas para que só este usuário do Windows neste PC possa usá-las, e guardadas à parte.
+7Z (oculta também os nomes)
+O ZIP tranca só o conteúdo; os nomes dos arquivos ficam visíveis. Para ocultar também os nomes, escolha 7Z.
+Ligado, um arquivo de índice com a lista de nomes de arquivos é colocado dentro do backup. Sem senha, quem abrir o backup também pode ler o índice. Se você compartilhar o backup ou deixá-lo em uma pasta na nuvem ou compartilhada, a lista vai junto.
+Proteger backups com senha
+A senha é trancada com a proteção de dados do Windows e guardada para que só este usuário do Windows neste PC possa usá-la. Ela não impede programas maliciosos que rodam com as permissões do mesmo usuário.
+Se desligar a senha, os backups feitos daqui em diante não serão trancados. Para desligar, digite a senha atual.
+Sem senha, qualquer pessoa que abrir o arquivo de backup pode ver os arquivos dentro dele.
+Há uma senha salva
+Trocar senha
+Esqueci a senha
+Você recomeça com uma senha nova. Backups feitos com a senha antiga só abrem com a senha antiga. A senha salva não é mostrada.
+Nova senha
+Curta demais. Use pelo menos 8 caracteres.
+Esta senha é fácil de adivinhar. Recomendamos 12 ou mais caracteres e palavras pouco comuns.
+Razoável. Com 12 caracteres ou mais é melhor.
+Boa.
+Se esquecer a senha, não será possível extrair este backup. Nós também não conseguimos recuperá-la. Anote em papel ou em um gerenciador de senhas.
+A senha atual não confere
+Com “Esqueci a senha” você pode definir uma senha nova.
+Uma senha escrita na linha de comando pode ficar visível para outros programas ou em registros de tarefas. Com --password-stdin ou --password sem valor, você pode digitá-la sem que apareça
+O arquivo da senha salva não foi encontrado. Parou em vez de fazer backup sem senha. Abra o agendamento e digite a senha de novo
+A senha deste agendamento foi salva em outro PC ou por outro usuário do Windows, ou os dados da conta do Windows mudaram, então não pode ser usada aqui. Abra o agendamento e digite a senha de novo
+O arquivo da senha salva não corresponde a este agendamento. Parou em vez de fazer backup sem senha. Abra o agendamento e digite a senha de novo
+Parece que o arquivo de agendamento foi alterado. Parou em vez de fazer backup sem senha. Abra o agendamento e confira
+Não foi possível ler o arquivo da senha salva: {a0}
+A partir deste backup, trancado com a senha nova. Backups antigos abrem com a senha antiga
+Trancado com senha
+Usar método de entrada: liga o IME neste campo. O IME pode guardar o que você digita
+IME
+Leia o aviso de que, sem a senha, não é possível extrair, e marque “Entendi”
+Aviso de segurança
+A proteção em tempo real está desligada. Para proteger as senhas salvas, é bom manter a Segurança do Windows ou o seu antivírus ligado.
+Não mostrar de novo
+Há um depurador (ferramenta que olha dentro de programas) conectado a este programa, então a senha do agendamento não foi destrancada e a execução parou. Feche o depurador e execute de novo
+Alguns tinham o mesmo nome, por isso foi acrescentado um número ({a0})
+Vários itens apontam para os mesmos dados. Parece um arquivo compactado manipulado
+Procurar dentro de arquivos compactados
+Não foi possível verificar: {a0}
+Não foi possível verificar
+Ignorado porque está só na nuvem (não foi baixado)
+Já tem um índice
+Menor que 16KB, por isso não recebe índice
+Não é possível adicionar um índice a este formato
+Só é possível adicionar índice a arquivos ZIP, 7Z e RAR
+Adiciona um índice a um arquivo compactado antigo que não tem e cria um ZIP novo com índice.
+O original fica como está, e o arquivo novo é criado na mesma pasta.
+Desmarcar tudo
+Arquivo novo: {a0}
+{a0} arquivos escolhidos
+Arquivos 7Z e RAR são extraídos e recriados como ZIP. Isso leva mais tempo, e o ZIP novo pode ter um tamanho diferente do original.
+Tamanho estimado: arquivo novo {a0}
+Tempo estimado: {a0} (depende do PC)
+Espaço livre necessário: cerca de {a0} (incluindo arquivos temporários)
+Espaço livre insuficiente. Necessário {a0}, livre {a1}
+Alguns arquivos têm senha. Digite a senha para criar o índice.
+A mesma senha é usada em todos os arquivos com senha. Os que não combinarem são ignorados, e você será avisado.
+Neste caso, o índice não inclui SHA-256.
+Adicionando índice… {a0} arquivos
+Adicionando índice… {a0}
+Não foi possível adicionar o índice
+Arquivo novo: {a0} ({a1})
+O arquivo original não mudou: {a0}
+Ignorado {a0}: {a1}
+Nenhum arquivo original mudou
+Índice adicionado
+Índice adicionado ({a0}/{a1})
+Agora “Procurar dentro de arquivos compactados” lê diretamente o índice deste arquivo
+Adicionar índice…
+Adiciona um índice a um arquivo compactado antigo que não tem, criando ao lado um ZIP novo com índice (o original fica como está)
+{a0} arquivos compactados sem índice
+Adiciona índice só aos arquivos que você escolher. Clique para abrir uma janela e escolher os arquivos
+Adicionar um índice a este arquivo compactado…
+Cria ao lado um ZIP novo com índice. O original fica como está
+{a0} (índice).zip
+Ignorado porque estava só na nuvem (não foi baixado)
+Menor que 16KB, por isso não recebeu índice
+Este arquivo tem senha. Digite a senha
+Não é possível abrir porque outro programa está usando o arquivo
+O original mudou enquanto o arquivo novo era criado, por isso ele não foi mantido. Tente de novo
+Cancelado. O arquivo em criação não foi mantido
+Não foi feito porque foi cancelado
+Cerca de {a0}
+⚠ A verificação no final deste arquivo não confere. A lista e os arquivos extraídos foram mantidos. O conteúdo pode ter mudado; confira, por favor.
+Alguns tinham o mesmo nome, por isso foi acrescentado um número ({a0})
+⚠ Este arquivo foi interrompido no meio. Só aparecem os itens lidos até agora.
+Há itens demais, então a verificação parou aqui (limite {a0}). Os demais itens ainda não foram verificados.
+A soma de verificação final da compressão externa não confere, então a verificação não passou. O conteúdo do arquivo pode ter mudado.
