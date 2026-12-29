@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wholog87.github.io/hamsooni-zip/sitemap.xml
