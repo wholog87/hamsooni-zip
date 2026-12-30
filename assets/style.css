@@ -242,3 +242,34 @@ html[lang="ja"] body{word-break:auto-phrase}
 .fmt ul.tags{padding-left:0;margin-top:10px}
 .fmt .tags li{margin:0}
 .tiles.quiet{padding-top:40px}
+
+/* updates and notices */
+section[id]{scroll-margin-top:80px}
+.news-list{display:grid;gap:12px;margin-top:22px}
+.news-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);min-width:0}
+.alt .news-item{background:var(--bg)}
+.news-item > summary{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;padding:16px 52px 16px 22px;position:relative;list-style:none;cursor:pointer;border-radius:var(--radius);min-height:56px}
+.news-item > summary::-webkit-details-marker{display:none}
+.news-item > summary::after{content:"";position:absolute;right:25px;top:50%;width:9px;height:9px;border-right:2px solid var(--pink-deep);border-bottom:2px solid var(--pink-deep);transform:translateY(-70%) rotate(45deg)}
+.news-item[open] > summary::after{transform:translateY(-25%) rotate(225deg)}
+.news-item > summary:hover{background:var(--pink-soft)}
+.news-title{font-weight:700;min-width:0}
+.news-item time{color:var(--muted);font-size:.92rem;margin-left:auto}
+.news-body{padding:16px 22px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:.97rem}
+.news-body ul{margin:0;padding-left:1.25em}
+.news-body li{margin:6px 0}
+.news-body li:first-child{margin-top:0}
+.news-body li:last-child{margin-bottom:0}
+.news-body p{margin:0;white-space:normal}
+.news-body .news-fallback{font-size:.85rem;margin-bottom:10px}
+@media (max-width:1000px){section[id]{scroll-margin-top:125px}}
+@media (max-width:600px){
+  section[id]{scroll-margin-top:110px}
+  .news-item > summary{padding:14px 46px 14px 16px;gap:2px 10px}
+  .news-item > summary::after{right:21px}
+  .news-item time{margin-left:0;flex-basis:100%}
+  .news-body{padding:14px 16px 16px}
+}
+
+#faq code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}
+#faq .cmd-part{display:inline-block;max-width:100%;vertical-align:bottom}

@@ -45,7 +45,7 @@
  "image": "https://wholog87.github.io/hamsooni-zip/assets/img/en/main.png",
  "applicationCategory": "UtilitiesApplication",
  "operatingSystem": "Windows 10 (2004+), Windows 11",
- "softwareVersion": "1.0.0",
+ "softwareVersion": "1.0.1",
  "inLanguage": "ru",
  "availableLanguage": [
   "ko",
@@ -71,6 +71,10 @@
  "downloadUrl": [
   "https://apps.microsoft.com/detail/9N8W5XM9VLV2",
   "https://github.com/wholog87/hamsooni-zip/releases"
+ ],
+ "sameAs": [
+  "https://github.com/wholog87/hamsooni-zip",
+  "https://apps.microsoft.com/detail/9N8W5XM9VLV2"
  ],
  "installUrl": "https://apps.microsoft.com/detail/9N8W5XM9VLV2",
  "author": {
@@ -108,6 +112,7 @@
     <a href="#screens">Снимки экрана</a>
     <a href="#formats">Форматы</a>
     <a href="#info">Сведения</a>
+    <a href="#notices">Объявления</a><a href="#updates">История обновлений</a>
     <a href="#download">Скачать</a>
   </nav>
   <details class="lang"><summary aria-label="Язык">Русский</summary><ul><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../ru/" lang="ru" hreflang="ru" aria-current="page">Русский</a></li><li><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li></ul></details>
@@ -115,7 +120,7 @@
 <main id="main">
 <section class="hero"><div class="wrap">
   <div class="hero-text">
-    <p class="eyebrow">Бесплатно · Windows 10/11 · Версия 1.0.0</p>
+    <p class="eyebrow">Бесплатно · Windows 10/11 · Версия 1.0.1</p>
     <h1>Hamsooni Zip</h1>
     <p class="lead">Приложение для Windows, которое создаёт, открывает и распаковывает архивы. Без рекламы, не остаётся в фоне после закрытия окна, и сама программа не подключается к интернету.</p>
     <div class="cta">
@@ -128,7 +133,10 @@
   <figure class="shot"><a href="../assets/img/en/main.png" aria-label="Главное окно с открытым архивом (Открыть в исходном размере)"><img src="../assets/img/en/main.png" width="1600" height="932" alt="Главное окно с открытым архивом" fetchpriority="high"></a><figcaption>Главное окно с открытым архивом</figcaption></figure>
 </div></section>
 
-<section id="features" class="alt"><div class="wrap">
+<section id="notices" class="alt"><div class="wrap">
+  <h2>Объявления</h2>
+  <div class="news-list"><details class="news-item" id="notice-2026-12-30-notice-1.0.1"><summary><span class="news-title" lang="ru">Версия 1.0.1</span><time datetime="2026-12-30">2026-12-30</time></summary><div class="news-body"><p lang="ru">Версия 1.0.1 опубликована на GitHub. Версия для Microsoft Store станет доступна после проверки Microsoft.</p></div></details></div>
+</div></section><section id="features"><div class="wrap">
   <h2>Основные возможности</h2>
   <div class="kf-grid">
     <article class="kf">
@@ -177,7 +185,7 @@
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section class="alt"><div class="wrap">
   <h2>Другие возможности</h2>
   <div class="cards">
 <article class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Пароли AES-256</h3><p>Для ZIP и 7Z можно задать пароль AES-256. В 7Z также можно скрыть имена файлов.</p></article>
@@ -192,7 +200,7 @@
   </div>
 </div></section>
 
-<section id="screens" class="alt"><div class="wrap">
+<section id="screens"><div class="wrap">
   <h2>Снимки экрана</h2>
   <div class="gallery">
     <figure class="shot crop"><a href="../assets/img/en/compress.png" aria-label="Параметры сжатия (Открыть в исходном размере)"><img src="../assets/img/en/compress-crop.png" width="1135" height="984" alt="Параметры сжатия" loading="lazy"></a><figcaption>Параметры сжатия</figcaption></figure>
@@ -200,7 +208,7 @@
   </div>
 </div></section>
 
-<section id="formats"><div class="wrap">
+<section id="formats" class="alt"><div class="wrap">
   <h2>Поддерживаемые форматы</h2>
   <div class="two">
     <div class="fmt"><h3>Форматы, которые можно создавать</h3><ul class="tags"><li>ZIP</li><li>7Z</li><li>TAR</li><li>TAR.GZ</li><li>TAR.XZ</li><li>TAR.ZST</li></ul><p>Для ZIP по умолчанию используется Deflate; можно также выбрать Zstd или только хранение. Для 7Z используется LZMA2. Можно также создавать разделённые архивы.</p></div>
@@ -208,14 +216,24 @@
   </div>
 </div></section>
 
-<section id="info" class="alt"><div class="wrap">
+<section id="info"><div class="wrap">
   <h2>Сведения</h2>
   <table class="specs"><tbody>
-    <tr><th scope="row">Операционная система</th><td>Windows 10 (версия 2004 или новее) и Windows 11. Для 64-разрядных компьютеров x64.</td></tr><tr><th scope="row">Цена</th><td>Бесплатно. Встроенных покупок и рекламы нет.</td></tr><tr><th scope="row">Лицензия</th><td>Собственный код Hamsooni Zip распространяется по лицензии MIT. Включённый сторонний код сохраняет свои лицензии. Название и логотип не входят в лицензию MIT. (<a href="https://github.com/wholog87/hamsooni-zip/blob/main/LICENSE">LICENSE</a>)</td></tr><tr><th scope="row">Языки интерфейса</th><td>12 языков (корейский, английский, японский, упрощённый китайский, традиционный китайский, испанский, немецкий, французский, русский, португальский, вьетнамский и индонезийский). Можно также следовать языку системы.</td></tr><tr><th scope="row">Версия</th><td>1.0.0</td></tr><tr><th scope="row">Где скачать</th><td><a href="https://apps.microsoft.com/detail/9N8W5XM9VLV2">Microsoft Store</a>, <a href="https://github.com/wholog87/hamsooni-zip/releases">GitHub Releases</a></td></tr>
+    <tr><th scope="row">Операционная система</th><td>Windows 10 (версия 2004 или новее) и Windows 11. Для 64-разрядных компьютеров x64.</td></tr><tr><th scope="row">Цена</th><td>Бесплатно. Встроенных покупок и рекламы нет.</td></tr><tr><th scope="row">Лицензия</th><td>Собственный код Hamsooni Zip распространяется по лицензии MIT. Включённый сторонний код сохраняет свои лицензии. Название и логотип не входят в лицензию MIT. (<a href="https://github.com/wholog87/hamsooni-zip/blob/main/LICENSE">LICENSE</a>)</td></tr><tr><th scope="row">Языки интерфейса</th><td>12 языков (корейский, английский, японский, упрощённый китайский, традиционный китайский, испанский, немецкий, французский, русский, португальский, вьетнамский и индонезийский). Можно также следовать языку системы.</td></tr><tr><th scope="row">Версия</th><td>1.0.1</td></tr><tr><th scope="row">Где скачать</th><td><a href="https://apps.microsoft.com/detail/9N8W5XM9VLV2">Microsoft Store</a>, <a href="https://github.com/wholog87/hamsooni-zip/releases">GitHub Releases</a></td></tr>
   </tbody></table>
 </div></section>
 
-<section id="download"><div class="wrap">
+<section id="updates" class="alt"><div class="wrap">
+  <h2>История обновлений</h2>
+  <div class="news-list"><details class="news-item" id="v1.0.1"><summary><span class="news-title">Версия 1.0.1</span><time datetime="2026-12-30">2026-12-30</time></summary><div class="news-body"><ul><li lang="ru">В версии из Microsoft Store исправлены ошибки, из-за которых не регистрировалось сжатие по расписанию и неправильно открывались файлы внутри архива или папка диагностики.</li><li lang="ru">Исправлено отображение нечитаемых символов в сообщениях об ошибках сжатия по расписанию.</li><li lang="ru">Исправлена ошибка, из-за которой нельзя было вводить текст в полях переименования, пароля, заметки оглавления и поиска по имени файла.</li><li lang="ru">Исправлена ошибка, из-за которой кнопка добавления оглавления оставалась неактивной, а также исправлено отображение неактивных кнопок.</li><li lang="ru">Исправлена ошибка, из-за которой при первом запуске и в настройках отображалась только часть списка языков.</li><li lang="ru">Устранены мерцание и смещение элементов интерфейса при переключении между разделами настроек.</li><li lang="ru">Исправлена ошибка, из-за которой в меню «Показать» не открывались подменю «Кодировка имён» и «Другие языки».</li><li lang="ru">Исправлено обрезание столбца размера в небольших окнах и скорректирована высота некоторых диалоговых окон.</li><li lang="ru">Исправлена ошибка, из-за которой после перехода в простой режим в строке состояния оставалась информация о предыдущем архиве.</li><li lang="ru">Исправлены сообщения о сопоставлении файлов в версии из Microsoft Store.</li></ul></div></details><details class="news-item" id="v1.0.0"><summary><span class="news-title">Версия 1.0.0</span><time datetime="2026-12-29">2026-12-29</time></summary><div class="news-body"><ul><li lang="ru">Первая публичная версия.</li></ul></div></details></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Часто задаваемые вопросы</h2>
+  <div class="news-list"><details class="news-item"><summary><span class="news-title">Программа бесплатная?</span></summary><div class="news-body"><p>Да. Программа бесплатная, без встроенных покупок и рекламы.</p></div></details><details class="news-item"><summary><span class="news-title">Как проверить безопасность загруженного файла?</span></summary><div class="news-body"><p>Загружайте программу с <a href="https://github.com/wholog87/hamsooni-zip/releases">GitHub Releases</a> или из Microsoft Store. Для exe-файла с GitHub выполните в PowerShell команду <code><span class="cmd-part">Get-FileHash</span> <span class="cmd-part">.\hamsooni-zip.exe</span> <span class="cmd-part">-Algorithm</span> <span class="cmd-part">SHA256</span></code> и сравните результат со значением в <a href="https://github.com/wholog87/hamsooni-zip/releases/download/v1.0.1/SHA256SUMS.txt">SHA256SUMS.txt</a>. Если значения отличаются, не запускайте файл. Вы также можете изучить <a href="https://github.com/wholog87/hamsooni-zip">открытый исходный код на GitHub</a>.</p></div></details><details class="news-item"><summary><span class="news-title">Почему Windows показывает предупреждение?</span></summary><div class="news-body"><p>У exe-файла с GitHub нет цифровой подписи кода, поэтому Windows может показать предупреждение SmartScreen.</p></div></details><details class="news-item"><summary><span class="news-title">Можно ли создавать файлы RAR?</span></summary><div class="news-body"><p>Программа может распаковывать файлы RAR, но не может их создавать.</p></div></details><details class="news-item"><summary><span class="news-title">Поддерживаются ли файлы ALZ и EGG?</span></summary><div class="news-body"><p>Нет. Форматы ALZ и EGG не поддерживаются.</p></div></details><details class="news-item"><summary><span class="news-title">Как удалить программу?</span></summary><div class="news-body"><p>Версия из Microsoft Store: в Параметрах Windows › Приложения выберите Hamsooni Zip и удалите программу.<br>Версия с GitHub: в окне «О программе» выберите «Полное удаление…» и укажите, нужно ли удалить файл программы (exe) и настройки. Если после удаления загруженный exe-файл остался, удалите его вручную.</p></div></details></div>
+</div></section>
+
+<section id="download" class="alt"><div class="wrap">
   <h2>Скачать</h2>
   <div class="dl">
     <a class="btn primary" href="https://apps.microsoft.com/detail/9N8W5XM9VLV2">Получить в Microsoft Store</a>
@@ -231,7 +249,7 @@
 </main>
 <footer><div class="wrap">
   <span>© 2026 Wholog</span>
-  <ul aria-label="Ссылки"><li><a href="https://github.com/wholog87/hamsooni-zip">GitHub</a></li><li><a href="https://github.com/wholog87/hamsooni-zip/releases">GitHub Releases</a></li><li><a href="https://apps.microsoft.com/detail/9N8W5XM9VLV2">Microsoft Store</a></li></ul>
+  <ul aria-label="Ссылки"><li><a href="#notices">Объявления</a></li><li><a href="#updates">История обновлений</a></li><li><a href="#faq">Часто задаваемые вопросы</a></li><li><a href="https://github.com/wholog87/hamsooni-zip">GitHub</a></li><li><a href="https://github.com/wholog87/hamsooni-zip/releases">GitHub Releases</a></li><li><a href="https://apps.microsoft.com/detail/9N8W5XM9VLV2">Microsoft Store</a></li></ul>
 </div></footer>
 </body>
 </html>
