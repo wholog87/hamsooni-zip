@@ -17,7 +17,12 @@ Version **1.0.1** · Windows 10/11 x64 · Rust + egui · MIT (own code). See [Li
 
 ## Key features
 
-- **Indexed ZIP (`--ai-zip`):** a normal ZIP with an index file (`AI_INDEX.json`) at the front. File names, types and notes can be searched without extracting, and other archivers can extract it. Choose "Indexed ZIP" under Method in the compression settings, or use `--ai-zip` on the command line. For existing ZIP, 7Z and RAR files, "Add table of contents…" writes a new ZIP with an index next to the original (the original is kept). "Find inside archives" reads this index directly.
+- **Indexed ZIP (`--ai-zip`):** a ZIP with an index file (`AI_INDEX.json`) at the front. File names, types and notes can be searched without extracting. Choose "Indexed ZIP" under Method in the compression settings, or use `--ai-zip` on the command line. For existing ZIP, 7Z and RAR files, "Add table of contents…" writes a new ZIP with an index next to the original (the original is kept). "Find inside archives" reads this index directly.
+
+  **Known issue (2026-12-30):** A bug has been found in which some Indexed ZIP files cannot be opened by other programs, such as 7-Zip. A fix is in progress. In version 1.0.1, this occurred with Indexed ZIP files containing 300, 500, and 1,000 files; whether it occurs depends on the number of files and their names. Hamsooni Zip can extract these files. The fix is planned for version 1.1. Until then, use a regular ZIP for files you send to others.
+
+  Regular archives created without an index are not affected by this bug and open normally.
+
 - **Compression receipt (`--receipt`):** optionally writes `name.receipt.txt` (Korean UI: `.압축영수증.txt`) next to the archive, with the creation time, size, SHA-256 and other details (off by default). Drop the receipt onto the window to compare it with the archive next to it. On the command line, `--receipt` creates it and `receipt` checks it.
 - **Preview:** press Space to view images, text and document contents inside an archive without extracting.
 - **Command line:** list, extract, create, test and more also work from the command line (see [Command line](#command-line)).
