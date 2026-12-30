@@ -1781,10 +1781,12 @@ fn tidy_drop(
     let was_open = egui::Popup::is_id_open(ui.ctx(), id);
     if force_open {
         egui::Popup::open_id(ui.ctx(), id);
-    } else if resp.has_focus()
+    }
+    let key_opened = !force_open
+        && resp.has_focus()
         && !was_open
-        && ui.input(|i| i.key_pressed(egui::Key::Space) || i.key_pressed(egui::Key::Enter))
-    {
+        && ui.input(|i| i.key_pressed(egui::Key::Space) || i.key_pressed(egui::Key::Enter));
+    if key_opened {
         // 이미 열린 목록에서는 Space·Enter 가 항목을 고르도록 두고, 닫기만 하지 않음
         egui::Popup::open_id(ui.ctx(), id);
     }
@@ -1796,6 +1798,11 @@ fn tidy_drop(
         }
     });
     let _ = egui::Popup::menu(&resp).id(id).show(add);
+    // 단추가 포커스를 가진 채 Space·Enter 를 누르면 위에서 목록을 연 뒤, Popup::menu 가 같은 키를 누름으로 보고 다시 닫는다.
+    // 키보드로 연 목록이 그 때문에 닫혔으면 다시 연다.
+    if key_opened && !egui::Popup::is_id_open(ui.ctx(), id) {
+        egui::Popup::open_id(ui.ctx(), id);
+    }
 }
 
 
@@ -1993,8 +2000,9 @@ impl App {
 
     fn tidy_results(ui: &mut egui::Ui, w: &mut TidyWin, p: &Palette, busy: bool, open_arch: &mut Option<(PathBuf, Option<String>)>, close: &mut bool) {
         apply_tidy_ui_preview(w);
-        // 찾기 칸이 없는 화면에서 예전 포커스·글자 커서가 본문 왼쪽 위에 남지 않게
-        if w.stage != Stage::Done || !w.want_find {
+        // 찾기 칸이 없는 화면(검색 중·작은 창)에서만 예전 포커스·글자 커서를 놓는다
+        let compact = ui.ctx().content_rect().height() <= TIDY_COMPACT_H;
+        if w.stage != Stage::Done || compact {
             let find_id = egui::Id::new(FIND_TEXT_ID);
             ui.ctx().memory_mut(|m| {
                 if m.focused() == Some(find_id) {
@@ -2022,7 +2030,6 @@ impl App {
         let reserve = (foot_h + ui.spacing().item_spacing.y * 2.0 + 2.0).max(32.0);
         widgets::dialog_body_reserve_ex(ui, reserve, false, |ui| {
         // 상태 줄
-        let compact = ui.ctx().content_rect().height() <= TIDY_COMPACT_H;
         let tight = ui.ctx().content_rect().height() <= TIDY_MIN_WIN_H;
         let face = if tight { 22.0 } else if compact { 28.0 } else { 40.0 };
         ui.horizontal(|ui| {
@@ -2253,7 +2260,7 @@ impl App {
                 let gap = ui.spacing().item_spacing.x;
                 let field_w = (ui.available_width() - clear - gap).clamp(80.0, 380.0);
                 let r = ui.add(egui::TextEdit::singleline(&mut w.find.text).id(egui::Id::new(FIND_TEXT_ID)).hint_text(t!("압축 파일 속 파일 이름으로 찾기")).desired_width(field_w));
-                let r = widgets::named(r, t!("압축 파일 속 파일 이름으로 찾기"));
+                let r = widgets::named_input(r, t!("압축 파일 속 파일 이름으로 찾기"));
                 if std::mem::take(&mut w.want_find) {
                     r.request_focus();
                 }

@@ -1978,9 +1978,9 @@ fn schtasks(args: &[&std::ffi::OsStr]) -> Result<String, String> {
     use std::os::windows::process::CommandExt;
     let o = std::process::Command::new("schtasks.exe").args(args).creation_flags(0x0800_0000).output().map_err(|e| e.to_string())?;
     if o.status.success() {
-        Ok(String::from_utf8_lossy(&o.stdout).into_owned())
+        Ok(crate::platform::decode_cmd_output(&o.stdout))
     } else {
-        Err(String::from_utf8_lossy(&o.stderr).trim().to_string())
+        Err(crate::platform::decode_cmd_output(&o.stderr).trim().to_string())
     }
 }
 
@@ -2004,7 +2004,8 @@ pub fn register(_s: &Schedule) -> Result<(), String> {
             bytes.extend_from_slice(&u.to_le_bytes());
         }
         std::fs::write(&p, bytes).map_err(|e| e.to_string())?;
-        let r = schtasks(&["/Create".as_ref(), "/TN".as_ref(), _s.task_name().as_ref(), "/XML".as_ref(), p.as_os_str(), "/F".as_ref()]);
+        let real_p = crate::platform::external_path(&p);
+        let r = schtasks(&["/Create".as_ref(), "/TN".as_ref(), _s.task_name().as_ref(), "/XML".as_ref(), real_p.as_os_str(), "/F".as_ref()]);
         let _ = std::fs::remove_file(&p);
         r.map(|_| ())
     }

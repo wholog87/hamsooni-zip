@@ -1,6 +1,6 @@
 [package]
 name = "hamsooni-zip"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "햄순이zip - 윈도우 압축 도구"
 license = "MIT"

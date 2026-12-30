@@ -265,5 +265,5 @@ RAR-Dateien können nur entpackt, nicht erstellt werden (Bedingung der unRAR-Liz
 Dieses Produkt wurde unter Bezugnahme auf die öffentliche Spezifikation der HWP-Dokumentdatei (.hwp) von Hancom entwickelt.
 Die vollständigen Nutzungsbedingungen stehen unter „Nutzungsbedingungen“ im Info-Fenster.
 @updates Versionshinweise
+1.0.1 — Fehlerbehebungen
 1.00 — Erste öffentliche Version
-Ab der nächsten Version werden die Änderungen hier aufgeführt.

@@ -300,24 +300,92 @@ pub(super) enum Icon {
 
 /// 아이콘 단추 크기 (점 단위)
 const ICON_BTN: f32 = 30.0;
-/// 메뉴가 창 아래끝까지 다 안 들어가면 메뉴 안에서 위아래로 굴릴 수 있게 한다 (최소 창 560×400 에서 보기·도구·파일 메뉴 아래 항목이 잘리던 것).
-/// 팝업은 지난 화면 크기를 최대 칸으로 쓰므로, 지난 화면의 내용 높이만큼 칸을 잡아 줘야 메뉴가 내용만큼 늘어난다.
+fn submenu_shift(screen: Rect, frame_top: f32, frame_bottom: f32) -> f32 {
+    (frame_bottom - (screen.bottom() - 4.0))
+        .max(0.0)
+        .min((frame_top - (screen.top() + 4.0)).max(0.0))
+}
+
+fn fix_submenu_background(ctx: &egui::Context) {
+    let pass = ctx.cumulative_pass_nr();
+    for salt in ["hz-names-scroll", "hz-names-more-scroll"] {
+        let key = Id::new(("hz-submenu-background", salt));
+        let data = ctx.data(|d| d.get_temp::<(u64, egui::LayerId, f32)>(key));
+        if let Some((shown, layer, shift)) = data {
+            if shown == pass && shift > 0.0 {
+                let clip = ctx.content_rect().translate(vec2(0.0, shift));
+                ctx.graphics_mut(|g| {
+                    if let Some(list) = g.get_mut(layer) {
+                        // 메뉴 틀의 배경은 첫 항목에 먼저 자리를 잡아 둔 뒤 마지막에 그려진다.
+                        list.mutate_shape(egui::layers::ShapeIdx(0), |shape| shape.clip_rect = clip);
+                    }
+                });
+            }
+        }
+    }
+}
+
+/// 메뉴가 창 아래끝까지 다 안 들어가면 메뉴 안에서 위아래로 굴릴 수 있게 한다.
+/// 하위 메뉴는 아래에 자리가 모자라면 위로 올리고, 창 전체 높이보다 길면 안에서 스크롤한다.
 fn menu_scroll<R>(ui: &mut egui::Ui, salt: &str, body: impl FnOnce(&mut egui::Ui) -> R) -> R {
-    let margin = ui.spacing().menu_margin;
-    let max_h = (ui.ctx().content_rect().bottom() - ui.cursor().top() - margin.bottom as f32 - 4.0).max(48.0);
+    let ctx = ui.ctx().clone();
+    let screen = ctx.content_rect();
+    let frame = egui::Frame::menu(ui.style()).total_margin();
+    let submenu = matches!(salt, "hz-names-scroll" | "hz-names-more-scroll");
+    let local_top = ui.cursor().top();
+    let max_h = if submenu {
+        (screen.height() - frame.top - frame.bottom - 8.0).max(48.0)
+    } else {
+        (screen.bottom() - local_top - frame.bottom - 4.0).max(48.0)
+    };
     let id = ui.id().with(("hz-menu-content-h", salt));
-    let last_h = ui.ctx().data(|d| d.get_temp::<f32>(id)).unwrap_or(max_h);
+    let stored = ctx.data(|d| d.get_temp::<f32>(id));
+    let last_h = stored.unwrap_or(max_h);
     let view_h = last_h.min(max_h).max(1.0);
     let top = ui.cursor().min;
-    let room = egui::Rect::from_min_size(top, egui::vec2(ui.available_width(), view_h));
+    let room = Rect::from_min_size(top, vec2(ui.available_width(), view_h));
     let mut child = ui.new_child(egui::UiBuilder::new().max_rect(room).layout(*ui.layout()));
-    let out = egui::ScrollArea::vertical().id_salt((salt, id)).max_height(view_h).auto_shrink([true, true]).show(&mut child, body);
+    let initial_shift = if submenu {
+        submenu_shift(screen, local_top - frame.top, local_top + view_h + frame.bottom)
+    } else {
+        0.0
+    };
+    if submenu {
+        child.set_clip_rect(screen.translate(vec2(0.0, initial_shift)));
+    }
+    let mut scroll = egui::ScrollArea::vertical()
+        .id_salt((salt, id))
+        .max_height(view_h)
+        .min_scrolled_height(view_h.min(64.0))
+        .auto_shrink([true, true]);
+    if submenu && last_h > max_h + 0.5 {
+        scroll = scroll.scroll_bar_visibility(egui::containers::scroll_area::ScrollBarVisibility::AlwaysVisible);
+    }
+    let out = scroll.show(&mut child, body);
     let used = child.min_rect();
     ui.advance_cursor_after_rect(used);
     let content_h = out.content_size.y;
-    if (content_h - last_h).abs() > 0.5 {
-        ui.ctx().data_mut(|d| d.insert_temp(id, content_h));
-        ui.ctx().request_repaint();
+    if submenu {
+        let shift = submenu_shift(screen, local_top - frame.top, used.bottom() + frame.bottom);
+        let layer = ui.layer_id();
+        let previous = ctx.layer_transform_to_global(layer).map_or(0.0, |t| t.translation.y);
+        ctx.set_transform_layer(layer, egui::emath::TSTransform::from_translation(vec2(0.0, -shift)));
+        if (shift - initial_shift).abs() > 0.5 {
+            ctx.request_discard("submenu position");
+        }
+        if (shift + previous).abs() > 0.5 {
+            ctx.request_repaint();
+        }
+        let pass = ctx.cumulative_pass_nr();
+        ctx.data_mut(|d| d.insert_temp(Id::new(("hz-submenu-background", salt)), (pass, layer, shift)));
+    }
+    if stored.is_none() || (content_h - last_h).abs() > 0.5 {
+        ctx.data_mut(|d| d.insert_temp(id, content_h));
+        if submenu {
+            ctx.request_discard("submenu content height");
+        } else {
+            ctx.request_repaint();
+        }
     }
     let max_off = (content_h - out.inner_rect.height()).max(0.0);
     if max_off > 0.5 {
@@ -862,20 +930,24 @@ impl App {
         let used = self.listing.as_ref().map_or(hamsooni_zip::zipname::system_default(), |l| l.names_used);
         let show = move |n: hamsooni_zip::zipname::NameEncoding| if n == hamsooni_zip::zipname::NameEncoding::Auto { hamsooni_zip::zipname::NameEncoding::auto_label(used) } else { hamsooni_zip::i18n::tr(n.label()).to_string() };
         let old = self.zip_names;
-        ui.add_enabled_ui(en, |ui| {
-            ui.menu_button(t!("이름 글자"), |ui| menu_scroll(ui, "hz-names-scroll", |ui| {
-                for n in hamsooni_zip::zipname::NameEncoding::ALL {
+        // 하위 메뉴 단추는 늘 열 수 있게 둔다. 압축 파일을 열지 않았거나 작업 중이면 안의 고르기만 막는다.
+        ui.menu_button(t!("이름 글자"), |ui| menu_scroll(ui, "hz-names-scroll", |ui| {
+            for n in hamsooni_zip::zipname::NameEncoding::ALL {
+                ui.add_enabled_ui(en, |ui| {
                     ui.selectable_value(&mut self.zip_names, n, show(n));
-                }
-                ui.menu_button(t!("다른 나라 글자"), |ui| menu_scroll(ui, "hz-names-more-scroll", |ui| {
+                });
+            }
+            ui.menu_button(t!("다른 나라 글자"), |ui| menu_scroll(ui, "hz-names-more-scroll", |ui| {
+                ui.add_enabled_ui(en, |ui| {
                     for n in hamsooni_zip::zipname::NameEncoding::MORE {
                         ui.selectable_value(&mut self.zip_names, n, show(n));
                     }
-                }));
-            }))
+                });
+            }));
+        }))
             .response
             .on_hover_text(t!("파일 이름이 깨져 보이면 그 압축 파일을 만든 나라의 글자를 골라 보세요"));
-        });
+        fix_submenu_background(ctx);
         if old != self.zip_names {
             if let Some(l) = &self.listing {
                 self.open_path_with(ctx, l.path.clone(), self.session_pw.clone().or(l.password.clone()));
@@ -1036,7 +1108,7 @@ impl App {
                     let id = Id::new("hz-search");
                     // 찾기 칸: 입력기(IME) 글자는 egui TextEdit 가 그대로 받음. 너비는 안내 글이 들어가게
                     let r = ui.add(egui::TextEdit::singleline(&mut self.query).id(id).hint_text(hint).desired_width(w));
-                    let r = widgets::named(r, &plain_name(t!("🔍 이름 검색")));
+                    let r = widgets::named_input(r, &plain_name(t!("🔍 이름 검색")));
                     if std::mem::take(&mut self.focus_search) {
                         r.request_focus();
                     }

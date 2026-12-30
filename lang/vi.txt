@@ -2189,7 +2189,7 @@ Biểu tượng đổi khi Hamsooni Zip là ứng dụng mặc định của đ�
 Biểu tượng Hamsooni Zip
 Mở bằng Hamsooni Zip nhưng hiện biểu tượng ứng dụng. Chọn lại trong Ứng dụng mặc định để có biểu tượng định dạng
 Tệp exe chứa biểu tượng không còn ở chỗ cũ
-Windows giữ riêng định dạng này nên bản Store không mở được: {a0}
+Windows giữ riêng định dạng này nên không thể đặt bản Store làm ứng dụng mặc định cho định dạng này: {a0}
 Ứng dụng khác vẫn mở: {a0}
 Không có ứng dụng nào mở
 Chọn Hamsooni Zip trong Ứng dụng mặc định
@@ -2198,7 +2198,7 @@ Xem trạng thái theo định dạng
 {a0}/{a1} định dạng hiện biểu tượng Hamsooni Zip
 Mọi định dạng đã chọn đều mở bằng Hamsooni Zip
 {n} định dạng đã mở bằng Hamsooni Zip
-Bản Store không mở được một số định dạng đã chọn
+Không thể đặt bản Store làm ứng dụng mặc định cho một số định dạng đã chọn
 Đã mở cài đặt Ứng dụng mặc định. Chưa có gì thay đổi
 Không mở được cài đặt Ứng dụng mặc định
 Windows không cho ứng dụng đổi trực tiếp ứng dụng mặc định. Khi xong, chúng tôi cho biết định dạng nào ứng dụng khác vẫn mở và mở Cài đặt › Ứng dụng mặc định

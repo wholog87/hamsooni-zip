@@ -2189,7 +2189,7 @@ Icons change when Hamsooni Zip is the default app for that format
 Hamsooni Zip icon
 Opens with Hamsooni Zip but shows the app icon. Pick it again in Default apps to get the format icon
 The exe that holds the icons isn't in its place
-Windows reserves this format, so the Store edition can't open it: {a0}
+Windows reserves this format, so the Store edition can't be set as the default app for it: {a0}
 Another app still opens: {a0}
 No app opens this
 Pick Hamsooni Zip in Default apps
@@ -2198,7 +2198,7 @@ Check status by format
 {a0}/{a1} formats show the Hamsooni Zip icon
 All chosen formats open with Hamsooni Zip
 {n} formats already open with Hamsooni Zip
-The Store edition can't open some chosen formats
+The Store edition can't be set as the default app for some chosen formats
 Opened Default apps settings. Nothing has changed yet
 Couldn't open Default apps settings
 Windows doesn't let apps change default apps directly. When you finish, we'll show which formats another app still opens and open Settings › Default apps

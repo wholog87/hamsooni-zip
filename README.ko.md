@@ -1,16 +1,21 @@
 # 햄순이zip 🐹
 
+[웹사이트](https://wholog87.github.io/hamsooni-zip/ko/) · [Microsoft Store](https://apps.microsoft.com/detail/9N8W5XM9VLV2)
+
+햄순이zip은 ZIP과 7Z 압축 파일을 만들고 ZIP, 7Z, RAR, TAR 등의 압축 파일을 푸는 윈도우용 프로그램입니다.
+
+exe 파일 하나로 실행되며, 광고와 상주 프로그램이 없고 외부 인터넷에 연결하지 않습니다.
+
 ## 다운로드
 
 | 버전 | 내려받기 |
 |---|---|
-| v1.0.0 (최신) | [hamsooni-zip.exe](https://github.com/wholog87/hamsooni-zip/releases/download/v1.0.0/hamsooni-zip.exe) · [릴리스 페이지](https://github.com/wholog87/hamsooni-zip/releases/tag/v1.0.0) · [전체 릴리스](https://github.com/wholog87/hamsooni-zip/releases) |
+| v1.0.1 (최신) | [hamsooni-zip.exe](https://github.com/wholog87/hamsooni-zip/releases/download/v1.0.1/hamsooni-zip.exe) · [릴리스 페이지](https://github.com/wholog87/hamsooni-zip/releases/tag/v1.0.1) · [전체 릴리스](https://github.com/wholog87/hamsooni-zip/releases) |
 
 
-윈도우용 압축 프로그램입니다. exe 파일 하나로 실행되며, 광고와 상주 프로그램이 없고 외부 인터넷에 연결하지 않습니다.
 (English: [README.md](README.md))
 
-버전 **1.00** · 윈도우 10/11 64비트 · Rust + egui · 자체 코드 MIT ([라이선스](#라이선스))
+버전 **1.0.1** · 윈도우 10/11 64비트 · Rust + egui · 자체 코드 MIT ([라이선스](#라이선스))
 
 ## 핵심 기능
 

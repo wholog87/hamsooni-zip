@@ -117,7 +117,9 @@ pub fn command(app: &Path, files: &[PathBuf]) -> Option<std::process::Command> {
         return None;
     }
     let mut c = std::process::Command::new(app);
-    c.args(files);
+    for f in files {
+        c.arg(crate::platform::external_path(f));
+    }
     Some(c)
 }
 
@@ -149,7 +151,8 @@ fn dialog_inner(file: &Path) -> Result<(), String> {
     extern "system" {
         fn SHOpenWithDialog(hwnd: *mut core::ffi::c_void, info: *const OpenAsInfo) -> i32;
     }
-    let wide: Vec<u16> = file.as_os_str().encode_wide().chain(std::iter::once(0)).collect();
+    let real = crate::platform::external_path(file);
+    let wide: Vec<u16> = real.as_os_str().encode_wide().chain(std::iter::once(0)).collect();
     let info = OpenAsInfo { file: wide.as_ptr(), class: std::ptr::null(), flags: OAIF_EXEC | OAIF_HIDE_REGISTRATION };
     let hr = unsafe { SHOpenWithDialog(std::ptr::null_mut(), &info) };
     if hr >= 0 {

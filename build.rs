@@ -45,12 +45,17 @@ fn main() {
     println!("cargo:rerun-if-changed=build.rs");
 }
 
-/// Cargo SemVer 는 1.0.0, 공개 버전은 1.00 → 1.01 (major.minor 를 두 자리로).
+/// Cargo SemVer 는 1.0.0→1.00, 1.0.1→1.0.1 (패치가 0이면 major.minor 두 자리, 0보다 크면 세 자리 그대로).
 fn release_display_version(semver: &str) -> String {
     let mut p = semver.split('.');
     let major = p.next().unwrap_or("1");
     let minor: u32 = p.next().and_then(|v| v.parse().ok()).unwrap_or(0);
-    format!("{major}.{minor:02}")
+    let patch: u32 = p.next().and_then(|v| v.parse().ok()).unwrap_or(0);
+    if patch > 0 {
+        format!("{major}.{minor}.{patch}")
+    } else {
+        format!("{major}.{minor:02}")
+    }
 }
 
 /// 윈도우 대상일 때 아이콘(햄순이)과 버전 정보를 exe 에 넣는다. llvm-mingw 의 windres 를 PATH 에서 찾음 (없으면 건너뜀).

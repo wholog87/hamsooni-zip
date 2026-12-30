@@ -1267,13 +1267,157 @@ pub fn shell_browse_ok() -> bool {
     true
 }
 
+#[cfg_attr(not(windows), allow(dead_code))]
+pub(crate) fn strip_verbatim_wide(wide: &[u16]) -> Vec<u16> {
+    const PFX_UNC: [u16; 8] = [b'\\' as u16, b'\\' as u16, b'?' as u16, b'\\' as u16, b'U' as u16, b'N' as u16, b'C' as u16, b'\\' as u16];
+    const PFX_DOS: [u16; 4] = [b'\\' as u16, b'\\' as u16, b'?' as u16, b'\\' as u16];
+    if let Some(rest) = wide.strip_prefix(&PFX_UNC) {
+        let mut out = Vec::with_capacity(2 + rest.len());
+        out.extend_from_slice(&[b'\\' as u16, b'\\' as u16]);
+        out.extend_from_slice(rest);
+        return out;
+    }
+    if let Some(rest) = wide.strip_prefix(&PFX_DOS) {
+        if rest.len() <= 248 {
+            return rest.to_vec();
+        }
+    }
+    wide.to_vec()
+}
+
+#[cfg_attr(not(windows), allow(dead_code))]
+pub(crate) fn path_under_root_ci(path: &str, root: &str) -> bool {
+    let norm = |s: &str| s.replace('/', "\\").trim_end_matches('\\').to_ascii_lowercase();
+    let p = norm(path);
+    let r = norm(root);
+    if r.is_empty() {
+        return false;
+    }
+    p == r || p.strip_prefix(&r).is_some_and(|rest| rest.starts_with('\\'))
+}
+
+#[cfg(windows)]
+fn is_msix_virtualized_path(path: &Path) -> bool {
+    let s = path.to_string_lossy();
+    let mut roots = vec![std::env::temp_dir().to_string_lossy().into_owned()];
+    for k in ["LOCALAPPDATA", "APPDATA"] {
+        if let Ok(v) = std::env::var(k) {
+            roots.push(v);
+        }
+    }
+    roots.iter().any(|r| path_under_root_ci(&s, r))
+}
+
+#[cfg(windows)]
+fn final_dos_path(path: &Path) -> Option<std::path::PathBuf> {
+    use std::os::windows::ffi::{OsStrExt, OsStringExt};
+    use windows_sys::Win32::Foundation::{CloseHandle, INVALID_HANDLE_VALUE};
+    use windows_sys::Win32::Storage::FileSystem::{
+        CreateFileW, GetFinalPathNameByHandleW, FILE_FLAG_BACKUP_SEMANTICS,
+        FILE_SHARE_DELETE, FILE_SHARE_READ, FILE_SHARE_WRITE, OPEN_EXISTING, VOLUME_NAME_DOS,
+    };
+    let wide: Vec<u16> = path.as_os_str().encode_wide().chain(Some(0)).collect();
+    // SAFETY: NUL 끝 UTF-16 경로, 메타데이터 전용 핸들, 사용 뒤 닫음
+    let h = unsafe {
+        CreateFileW(
+            wide.as_ptr(),
+            0,
+            FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE,
+            std::ptr::null(),
+            OPEN_EXISTING,
+            FILE_FLAG_BACKUP_SEMANTICS,
+            std::ptr::null_mut(),
+        )
+    };
+    if h == INVALID_HANDLE_VALUE {
+        return None;
+    }
+    let mut buf = vec![0u16; 512];
+    let mut n = unsafe { GetFinalPathNameByHandleW(h, buf.as_mut_ptr(), buf.len() as u32, VOLUME_NAME_DOS) };
+    if n as usize > buf.len() {
+        buf.resize(n as usize + 1, 0);
+        n = unsafe { GetFinalPathNameByHandleW(h, buf.as_mut_ptr(), buf.len() as u32, VOLUME_NAME_DOS) };
+    }
+    unsafe { CloseHandle(h) };
+    if n == 0 || (n as usize) >= buf.len() {
+        return None;
+    }
+    let cleaned = strip_verbatim_wide(&buf[..n as usize]);
+    Some(std::path::PathBuf::from(std::ffi::OsString::from_wide(&cleaned)))
+}
+
+/// MSIX 패키지 안에서 앱 데이터·임시 폴더 가상화 경로를 외부 프로세스가 읽을 수 있는 실제 경로로 푼다.
+pub fn external_path(path: &Path) -> std::path::PathBuf {
+    #[cfg(windows)]
+    if is_packaged() && is_msix_virtualized_path(path) {
+        if let Some(real) = final_dos_path(path) {
+            return real;
+        }
+        if let (Some(parent), Some(name)) = (path.parent(), path.file_name()) {
+            if let Some(real_parent) = final_dos_path(parent) {
+                return real_parent.join(name);
+            }
+        }
+    }
+    path.to_path_buf()
+}
+
+#[cfg(windows)]
+fn decode_windows_cp(bytes: &[u8], cp: u32, strict: bool) -> Option<String> {
+    use windows_sys::Win32::Globalization::{MultiByteToWideChar, MB_ERR_INVALID_CHARS};
+    if bytes.is_empty() {
+        return Some(String::new());
+    }
+    let len = i32::try_from(bytes.len()).ok()?;
+    let flags = if strict { MB_ERR_INVALID_CHARS } else { 0 };
+    // SAFETY: bytes 포인터와 길이가 일치하고, 필요한 길이만큼 할당한 뒤 변환
+    let need = unsafe { MultiByteToWideChar(cp, flags, bytes.as_ptr(), len, std::ptr::null_mut(), 0) };
+    if need <= 0 {
+        return None;
+    }
+    let mut out = vec![0u16; need as usize];
+    let got = unsafe { MultiByteToWideChar(cp, flags, bytes.as_ptr(), len, out.as_mut_ptr(), need) };
+    if got <= 0 {
+        return None;
+    }
+    Some(String::from_utf16_lossy(&out[..got as usize]))
+}
+
+/// 외부 윈도우 명령(schtasks 등) 출력 바이트를 UTF-8 문자열로 바꾼다.
+/// UTF-8 이면 그대로 쓰고, 아니면 윈도우 콘솔(OEM) → 시스템(ANSI) 코드페이지로 풀어 한글 깨짐을 막는다.
+pub fn decode_cmd_output(bytes: &[u8]) -> String {
+    if let Ok(s) = std::str::from_utf8(bytes) {
+        return s.to_string();
+    }
+    #[cfg(windows)]
+    {
+        use windows_sys::Win32::Globalization::{GetACP, GetOEMCP};
+        let oem = unsafe { GetOEMCP() };
+        let acp = unsafe { GetACP() };
+        if let Some(s) = decode_windows_cp(bytes, oem, true) {
+            return s;
+        }
+        if acp != oem {
+            if let Some(s) = decode_windows_cp(bytes, acp, true) {
+                return s;
+            }
+        }
+        if let Some(s) = decode_windows_cp(bytes, oem, false) {
+            return s;
+        }
+    }
+    String::from_utf8_lossy(bytes).into_owned()
+}
+
 /// 탐색기에서 해당 항목을 선택해서 보여준다 (Windows 전용; 상주 프로세스 아님)
 pub fn reveal_in_file_manager(_path: &Path) {
     #[cfg(windows)]
     if shell_browse_ok() {
         use std::os::windows::process::CommandExt;
-        let mut arg = std::ffi::OsString::from("/select,");
-        arg.push(_path.as_os_str());
+        let real = external_path(_path);
+        let mut arg = std::ffi::OsString::from("/select,\"");
+        arg.push(real.as_os_str());
+        arg.push("\"");
         let _ = std::process::Command::new("explorer")
             .raw_arg(arg)
             .spawn();
@@ -1331,7 +1475,8 @@ pub fn package_family_name() -> Option<String> {
 pub fn open_folder(_dir: &Path) {
     #[cfg(windows)]
     if shell_browse_ok() {
-        let _ = std::process::Command::new("explorer").arg(_dir).spawn();
+        let real = external_path(_dir);
+        let _ = std::process::Command::new("explorer").arg(real).spawn();
     }
 }
 
@@ -1610,13 +1755,41 @@ mod tests {
     fn tests_do_not_open_the_file_manager() {
         assert!(!shell_browse_ok(), "cargo test 에서는 탐색기를 열면 안 됨");
     }
+
+    #[test]
+    fn strip_verbatim_wide_handles_dos_unc_and_utf16_len() {
+        let w = |s: &str| s.encode_utf16().collect::<Vec<u16>>();
+        let s = |v: Vec<u16>| String::from_utf16(&v).unwrap();
+        assert_eq!(s(strip_verbatim_wide(&w(r"\\?\C:\Users\a\LocalCache\한글.txt"))), r"C:\Users\a\LocalCache\한글.txt");
+        assert_eq!(s(strip_verbatim_wide(&w(r"\\?\UNC\nas\share\a.zip"))), r"\\nas\share\a.zip");
+        assert_eq!(s(strip_verbatim_wide(&w(r"C:\normal\path.txt"))), r"C:\normal\path.txt");
+        // 한글 100자 = UTF-8 300바이트지만 UTF-16 100단위이므로 접두사를 벗긴다
+        let ko100 = format!(r"\\?\C:\{}", "가".repeat(100));
+        assert_eq!(s(strip_verbatim_wide(&w(&ko100))), format!(r"C:\{}", "가".repeat(100)));
+        let long = format!(r"\\?\C:\{}", "a".repeat(260));
+        assert_eq!(s(strip_verbatim_wide(&w(&long))), long);
+    }
+
+    #[test]
+    fn path_under_root_ci_matches_only_subpaths() {
+        assert!(path_under_root_ci(r"C:\Users\A\AppData\Local\HamsooniZip\x.xml", r"c:\users\a\appdata\local"));
+        assert!(!path_under_root_ci(r"C:\Users\A\AppData\Local2\x.xml", r"C:\Users\A\AppData\Local"));
+        assert!(!path_under_root_ci(r"D:\MyLink\a.zip", r"C:\Users\A\AppData\Local"));
+    }
+
+    #[test]
+    fn decode_cmd_output_preserves_utf8() {
+        assert_eq!(decode_cmd_output("오류: 지정된 경로를 찾을 수 없습니다.".as_bytes()), "오류: 지정된 경로를 찾을 수 없습니다.");
+        assert_eq!(decode_cmd_output(b""), "");
+    }
 }
 
 /// 파일을 기본 프로그램으로 연다 (미리 보기용; 상주 프로세스 아님)
 pub fn open_file(path: &Path) {
     #[cfg(windows)]
     {
-        let _ = std::process::Command::new("explorer").arg(path).spawn();
+        let real = external_path(path);
+        let _ = std::process::Command::new("explorer").arg(real).spawn();
     }
     #[cfg(not(windows))]
     {

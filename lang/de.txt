@@ -2189,7 +2189,7 @@ Symbole ändern sich, wenn Hamsooni Zip die Standard-App für das Format ist
 Hamsooni-Zip-Symbol
 Öffnet mit Hamsooni Zip, zeigt aber das App-Symbol. Erneut unter Standard-Apps wählen, um das Formatsymbol zu bekommen
 Die exe mit den Symbolen ist nicht mehr an ihrem Ort
-Windows reserviert dieses Format, die Store-Version kann es nicht öffnen: {a0}
+Windows reserviert dieses Format, daher kann die Store-Version dafür nicht als Standard-App festgelegt werden: {a0}
 Noch von einer anderen App geöffnet: {a0}
 Keine App öffnet dies
 Hamsooni Zip unter Standard-Apps wählen
@@ -2198,7 +2198,7 @@ Status je Format prüfen
 {a0}/{a1} Formate zeigen das Hamsooni-Zip-Symbol
 Alle gewählten Formate öffnen mit Hamsooni Zip
 {n} Formate öffnen bereits mit Hamsooni Zip
-Einige gewählte Formate kann die Store-Version nicht öffnen
+Die Store-Version kann für einige gewählte Formate nicht als Standard-App festgelegt werden
 Standard-Apps-Einstellungen geöffnet. Noch nichts geändert
 Standard-Apps-Einstellungen konnten nicht geöffnet werden
 Windows lässt Apps die Standard-Apps nicht direkt ändern. Am Ende zeigen wir, welche Formate noch eine andere App öffnet, und öffnen Einstellungen › Standard-Apps

@@ -265,5 +265,5 @@ Arquivos RAR só podem ser extraídos, não criados (condição da licença unRA
 Este produto foi desenvolvido com base no documento público de arquivos HWP (.hwp) da Hancom.
 Os termos de uso completos estão em "Termos de uso" na janela Sobre.
 @updates Novidades
+1.0.1 — Correções de bugs
 1.00 — Primeira versão pública
-A partir da próxima versão, as mudanças serão listadas aqui.

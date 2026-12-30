@@ -270,25 +270,28 @@ impl App {
             egui::Popup::open_id(ui.ctx(), popup_id);
         }
         let screen = ui.ctx().content_rect();
-        // 목록은 화면뿐 아니라 지금 창(첫 실행·설정) 안에도 들어가게. 창 아래를 넘기면 마지막 줄이 잘림
+        // 자리는 대화상자가 아니라 앱 창을 기준으로 잰다
         let win = ui.ctx().memory(|m| m.area_rect(ui.layer_id().id)).unwrap_or(screen);
         let limit = win.intersect(screen);
         let margin = 12.0;
         let chrome = 32.0;
-        // 실제 남은 자리만 씀 (최솟값으로 부풀리면 목록이 안 들어가 위로 뒤집힘)
-        let below = (limit.bottom() - button.rect.bottom() - margin).max(0.0);
-        let above = (button.rect.top() - limit.top() - margin).max(0.0);
-        // 아래 자리가 있으면 아래를 먼저. 위·왼쪽 정렬은 쓰지 않음. 아래가 너무 짧으면 위
-        let mut open_above = below < 120.0 && above > below + 8.0;
-        if !open_above && below < chrome + 80.0 && above > below + 8.0 {
-            open_above = true;
-        }
+        let below = (screen.bottom() - button.rect.bottom() - margin).max(0.0);
+        let above = (button.rect.top() - screen.top() - margin).max(0.0);
+        // 아래를 먼저. 아래에 서너 줄도 안 들어가고 위가 더 넓을 때만 위로 연다.
+        let open_above = below < 110.0 && above > below + 8.0;
         let avail = if open_above { above } else { below };
         // 테두리·그림자를 빼 둬야 마지막 크기가 자리를 넘기지 않음 (넘기면 위로 밀림·마지막 줄이 잘림)
         // 자리가 부족하면 80점으로 부풀리지 않음
         let max_h = {
             let fit = (avail - chrome).min(screen.height() * 0.72);
             if fit >= 80.0 { fit.min(360.0) } else { fit.max(24.0) }
+        };
+        // 보이는 높이를 줄 높이에 맞춰 마지막 줄이 반만 보이지 않게 한다
+        let row_h = ui.spacing().interact_size.y + ui.spacing().item_spacing.y;
+        let max_h = if row_h > 1.0 && max_h >= row_h * 2.0 {
+            (max_h / row_h).floor() * row_h
+        } else {
+            max_h
         };
         let align = if open_above { egui::RectAlign::TOP_START } else { egui::RectAlign::BOTTOM_START };
         // 목록 너비는 단추 너비가 아니라 가장 긴 줄에 맞춤 (화면·창 안으로 제한)
@@ -326,22 +329,74 @@ impl App {
                 });
                 let bar = ui.spacing().scroll.allocated_width();
                 let inner_w = (popup_w - bar - 8.0).max(160.0);
-                egui::ScrollArea::vertical()
-                    .max_height(max_h)
+                // 「시스템 언어」와 구분선은 스크롤 밖에 고정하고, 스크롤 칸에는 언어 줄만 둔다.
+                // 칸 높이는 줄 높이 배수로 어림하지 않고, 실제로 그려진 줄 사각형이 칸 안에
+                // 완전히 들거나 완전히 빠지도록 맞춘다.
+                ui.selectable_value(&mut self.settings.lang, LANG_SYSTEM.to_string(), sys_text);
+                ui.separator();
+                let head_h = ui.min_rect().height();
+                let scroll_cap = (max_h - head_h).max(ui.spacing().interact_size.y);
+                let view_id = popup_id.with("lang-scroll-view");
+                let sig = (ui.ctx().pixels_per_point(), scroll_cap, ui.ctx().content_rect().size());
+                let stored: Option<(f32, f32, egui::Vec2, f32)> = ui.ctx().data(|d| d.get_temp(view_id));
+                let view_h = match stored {
+                    Some((ppp, cap, size, vh)) if (ppp - sig.0).abs() < 0.01 && (cap - sig.1).abs() < 0.5 && (size - sig.2).abs().max_elem() < 0.5 => vh.min(scroll_cap),
+                    _ => scroll_cap,
+                };
+                let outer_clip = ui.clip_rect();
+                let mut rows: Vec<egui::Rect> = Vec::new();
+                let out = egui::ScrollArea::vertical()
+                    .id_salt("hz-lang-rows")
+                    .max_height(view_h)
                     .auto_shrink([false, false])
                     .scroll_bar_visibility(egui::containers::scroll_area::ScrollBarVisibility::AlwaysVisible)
                     .show(ui, |ui| {
                         ui.set_min_width(inner_w);
                         ui.set_width(inner_w);
-                        ui.selectable_value(&mut self.settings.lang, LANG_SYSTEM.to_string(), sys_text);
-                        ui.separator();
                         for (code, name, ready) in LANGS {
                             let label = if *ready { name.to_string() } else { t!("{name} (준비 중)", name = name) };
-                            ui.add_enabled_ui(*ready, |ui| {
-                                ui.selectable_value(&mut self.settings.lang, code.to_string(), label);
+                            let resp = ui.add_enabled_ui(*ready, |ui| {
+                                ui.selectable_value(&mut self.settings.lang, code.to_string(), label)
                             });
+                            rows.push(resp.inner.rect);
                         }
                     });
+                let ppp = ui.ctx().pixels_per_point().max(0.5);
+                let eps = 0.6 / ppp;
+                let vp = out.inner_rect.intersect(outer_clip).intersect(ui.ctx().content_rect());
+                let mut next_h = view_h;
+                let mut cut_bottom = None;
+                for r in &rows {
+                    if r.top() < vp.bottom() - eps && r.bottom() > vp.bottom() + eps {
+                        cut_bottom = Some(cut_bottom.map_or(r.top(), |t: f32| t.min(r.top())));
+                    }
+                }
+                if let Some(t) = cut_bottom {
+                    let shrink = (vp.bottom() - t).max(0.0);
+                    next_h = (view_h - shrink).max(rows.first().map(|r| r.height()).unwrap_or(24.0));
+                }
+                let mut st = out.state;
+                let mut snapped = false;
+                if st.offset.y > eps {
+                    let mut cut_top = None;
+                    for r in &rows {
+                        if r.top() < vp.top() - eps && r.bottom() > vp.top() + eps {
+                            cut_top = Some(r.bottom());
+                        }
+                    }
+                    if let Some(b) = cut_top {
+                        st.offset.y += (b - vp.top()).max(0.0);
+                        snapped = true;
+                    }
+                }
+                if snapped {
+                    st.store(ui.ctx(), out.id);
+                }
+                let changed = (next_h - view_h).abs() > eps || snapped;
+                ui.ctx().data_mut(|d| d.insert_temp(view_id, (sig.0, sig.1, sig.2, next_h)));
+                if changed {
+                    ui.ctx().request_discard("language rows partial");
+                }
             });
         if self.settings.lang != before {
             // 바로 바꾼다 (다시 시작할 필요 없음)
@@ -649,6 +704,12 @@ impl App {
         let mut help_clean = false;
         let mut help_clean_receipt = false;
         self.apply_settings_jumps();
+        // 본문과 「햄순이 생각」이 같은 쪽을 그리도록 바꾼 쪽은 다음 프레임 시작에 적용한다
+        let pending_page = egui::Id::new("hz-settings-pending-page");
+        if let Some(next) = ctx.data(|d| d.get_temp::<SettingsPage>(pending_page)) {
+            self.settings_page = next;
+            ctx.data_mut(|d| d.remove::<SettingsPage>(pending_page));
+        }
         // 옆 목록 폭: 가장 긴 이름이 들어가게 (168 고정이면 긴 언어가 「…」로 줄었음).
         // 본문 칸 폭은 그대로 두고 창을 그만큼 넓힌다. 화면이 좁아 넓힐 수 없으면 넓힌 만큼만 (본문 칸은 줄이지 않음)
         let nav_w = {
@@ -671,7 +732,8 @@ impl App {
             let narrow = ui.available_width() < 500.0 || ui.ctx().content_rect().width() <= 560.0;
             ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new("hz-settings-narrow"), narrow));
             let idea_id = ui.id().with("hz-settings-idea-h");
-            let idea_h: f32 = ui.ctx().data(|d| d.get_temp(idea_id)).unwrap_or(if self.settings_idea_open(ui.ctx()) { 108.0 } else { 20.0 });
+            let idea_now: f32 = ui.ctx().data(|d| d.get_temp(idea_id)).unwrap_or(if self.settings_idea_open(ui.ctx()) { 108.0 } else { 20.0 });
+            let idea_h = idea_now;
             if narrow {
                 // 좁은 설정 화면(560)에서는 「햄순이 생각」 칸을 숨긴다: 칸을 붙이면 본문 칸이 47점까지 줄어
                 // 테마 카드가 반만 보였음. 본문은 배치와 같은 반 잘림 숨기기 구조(dialog_capped·dialog_body)
@@ -693,7 +755,8 @@ impl App {
                             ui.horizontal_wrapped(|ui| {
                                 for (page, label) in &pages {
                                     if ui.selectable_label(self.settings_page == *page, label).clicked() {
-                                        self.settings_page = *page;
+                                        ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new("hz-settings-pending-page"), *page));
+                                        ui.ctx().request_repaint();
                                     }
                                 }
                             });
@@ -702,10 +765,14 @@ impl App {
                     ui.separator();
                     ui.add_space(4.0);
                     if self.settings_page == SettingsPage::Save {
-                        self.settings_page_body(ui, ctx, p, &mut help_clean, &mut help_clean_receipt);
+                        ui.push_id(self.settings_page, |ui| {
+                            self.settings_page_body(ui, ctx, p, &mut help_clean, &mut help_clean_receipt);
+                        });
                     } else {
                         widgets::dialog_body(ui, |ui| {
-                            self.settings_page_body(ui, ctx, p, &mut help_clean, &mut help_clean_receipt);
+                            ui.push_id(self.settings_page, |ui| {
+                                self.settings_page_body(ui, ctx, p, &mut help_clean, &mut help_clean_receipt);
+                            });
                         });
                     }
                 });
@@ -741,19 +808,24 @@ impl App {
                                 nav_focus = true;
                             }
                             if r.clicked() {
-                                self.settings_page = *page;
+                                ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new("hz-settings-pending-page"), *page));
+                                ui.ctx().request_repaint();
                             }
                         }
                         if nav_focus {
                             if ui.input(|i| i.key_pressed(egui::Key::ArrowDown)) {
-                                self.settings_page = self.settings_page.next();
+                                ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new("hz-settings-pending-page"), self.settings_page.next()));
+                                ui.ctx().request_repaint();
                             }
                             if ui.input(|i| i.key_pressed(egui::Key::ArrowUp)) {
-                                self.settings_page = self.settings_page.prev();
+                                ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new("hz-settings-pending-page"), self.settings_page.prev()));
+                                ui.ctx().request_repaint();
                             }
                         }
                     } else {
-                        self.settings_page_body(ui, ctx, p, &mut help_clean, &mut help_clean_receipt);
+                        ui.push_id(self.settings_page, |ui| {
+                            self.settings_page_body(ui, ctx, p, &mut help_clean, &mut help_clean_receipt);
+                        });
                     }
                 });
                 // 나눔 칸 아래 줄 간격은 dialog_split_scroll_reserve 의 창 아래 여백(chrome 28 = 여백 16 + 간격 8 + 4)에 이미 들어 있어
@@ -763,6 +835,9 @@ impl App {
                 // 접힌 칸은 실제 제목 줄 높이만큼만 남긴다 (36 최소값이 853 에서 왼쪽 목록 한 칸을 밀어냈음)
                 let used = (ui.min_rect().bottom() - y0).max(0.0);
                 ui.ctx().data_mut(|d| d.insert_temp(idea_id, used));
+                if (idea_h - used).abs() > 0.5 {
+                    ui.ctx().request_discard("settings footer height");
+                }
             }
         });
         if help_clean {

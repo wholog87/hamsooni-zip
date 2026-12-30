@@ -96,7 +96,7 @@ mod win {
                 Some(f) => match f() {
                     Ok((paths, run)) => {
                         *self.run.borrow_mut() = Some(run);
-                        Ok(paths)
+                        Ok(paths.into_iter().map(|p| crate::platform::external_path(&p)).collect())
                     }
                     Err(e) => Err(e),
                 },

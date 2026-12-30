@@ -10,7 +10,7 @@ pub(super) struct AboutPending;
 /// 다른 앱이 여는 형식이 있으면 설정을 열었는지도
 pub(super) fn store_assoc_notice(ours: &[&str], others: &[&str], reserved: &[&str], opened: bool) -> Notice {
     let list = |v: &[&str]| v.iter().map(|e| format!(".{e}")).collect::<Vec<_>>().join(" · ");
-    let reserved_line = (!reserved.is_empty()).then(|| t!("윈도우가 지키는 형식이라 스토어판이 열 수 없어요: {a0}", a0 = list(reserved)));
+    let reserved_line = (!reserved.is_empty()).then(|| t!("윈도우가 지키는 형식이라 스토어판이 기본 앱으로 연결할 수 없어요: {a0}", a0 = list(reserved)));
     if others.is_empty() && reserved_line.is_none() {
         return Notice { details: None, kind: NoticeKind::Ok, title: t!("고른 형식은 모두 햄순이zip으로 열려요").into(), lines: vec![list(ours)], reveal: None };
     }
@@ -20,7 +20,7 @@ pub(super) fn store_assoc_notice(ours: &[&str], others: &[&str], reserved: &[&st
             lines.push(t!("{n}개 형식은 이미 햄순이zip으로 열려요", n = ours.len()));
         }
         lines.extend(reserved_line);
-        return Notice { details: None, kind: NoticeKind::Info, title: t!("고른 형식 중 일부는 스토어판이 열 수 없어요").into(), lines, reveal: None };
+        return Notice { details: None, kind: NoticeKind::Info, title: t!("고른 형식 중 일부는 스토어판이 기본 앱으로 연결할 수 없어요").into(), lines, reveal: None };
     }
     let (kind, title) = if opened { (NoticeKind::Info, t!("기본 앱 설정을 열었어요. 아직 바뀌지 않았어요")) } else { (NoticeKind::Error, t!("기본 앱 설정을 열지 못했어요")) };
     let mut lines = vec![t!("아직 다른 앱이 열어요: {a0}", a0 = list(others))];
@@ -162,8 +162,12 @@ impl App {
         ui.label(RichText::new(t!("파일 연결")).strong());
         ui.add(egui::Label::new(RichText::new(t!("설치·업데이트·제거는 Microsoft Store 와 윈도우 설정 › 앱에서 해요")).color(p.subtext)).wrap());
         self.assoc_icons_ui(ui, p);
-        let reserved = desktop::STORE_RESERVED_EXTS.iter().map(|e| format!(".{e}")).collect::<Vec<_>>().join(" · ");
-        ui.add(egui::Label::new(RichText::new(t!("윈도우가 지키는 형식이라 스토어판이 열 수 없어요: {a0}", a0 = reserved)).color(p.subtext)).wrap());
+        let status = self.icon_status.clone().unwrap_or_else(desktop::icon_status);
+        let reserved = desktop::store_reserved_now(&status);
+        if !reserved.is_empty() {
+            let reserved = reserved.iter().map(|e| format!(".{e}")).collect::<Vec<_>>().join(" · ");
+            ui.add(egui::Label::new(RichText::new(t!("윈도우가 지키는 형식이라 스토어판이 기본 앱으로 연결할 수 없어요: {a0}", a0 = reserved)).color(p.subtext)).wrap());
+        }
         AboutPending
     }
 

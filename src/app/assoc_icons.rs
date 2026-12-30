@@ -21,7 +21,7 @@ pub(super) fn icon_chip(i: &desktop::ExtIcon, p: &Palette) -> (String, egui::Col
         O::Ours => ("✓", p.ok, t!("햄순이zip 아이콘").to_string()),
         O::OursAppIcon => ("⚠", p.danger, t!("햄순이zip으로 열리지만 앱 아이콘이에요. 기본 앱에서 다시 고르면 형식 아이콘이 돼요").to_string()),
         O::OursMissingExe => ("⚠", p.danger, t!("아이콘을 가진 exe 가 그 자리에 없어요").to_string()),
-        O::Reserved => ("🔒", p.subtext, t!("윈도우가 지키는 형식이라 스토어판이 열 수 없어요: {a0}", a0 = format!(".{}", i.ext))),
+        O::Reserved => ("🔒", p.subtext, t!("윈도우가 지키는 형식이라 스토어판이 기본 앱으로 연결할 수 없어요: {a0}", a0 = format!(".{}", i.ext))),
         O::Other(n) => ("·", p.subtext, t!("아직 다른 앱이 열어요: {a0}", a0 = n)),
         O::Nobody => ("–", p.subtext, t!("여는 앱이 없어요").to_string()),
     };

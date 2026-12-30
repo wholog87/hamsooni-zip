@@ -265,5 +265,5 @@ Les fichiers RAR peuvent seulement être extraits, pas créés (condition de la 
 Ce produit a été développé en s’appuyant sur le document public des fichiers HWP (.hwp) de Hancom.
 Les conditions d’utilisation complètes sont dans « Conditions d’utilisation » de la fenêtre À propos.
 @updates Nouveautés
+1.0.1 — Corrections de bugs
 1.00 — Première version publique
-Les changements seront listés ici à partir de la prochaine version.

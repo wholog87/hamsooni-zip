@@ -136,9 +136,6 @@ MANIFEST = """<?xml version="1.0" encoding="utf-8"?>
             <desktop5:ItemType Type="Directory">
               <desktop5:Verb Id="HamsooniZip" Clsid="{clsid}" />
             </desktop5:ItemType>
-            <desktop5:ItemType Type="Directory\\Background">
-              <desktop5:Verb Id="HamsooniZip" Clsid="{clsid}" />
-            </desktop5:ItemType>
           </desktop4:FileExplorerContextMenus>
         </desktop4:Extension>
         <com:Extension Category="windows.comServer">
@@ -504,9 +501,9 @@ def verify_payload(payload, arch=None):
         raise SystemExit(f"형식 목록이 앱 목록과 다름: {got}")
     need = ["windows.appExecutionAlias", f'Alias="{ALIAS}"', "windows.fileTypeAssociation",
             "windows.fileExplorerContextMenus", "windows.comServer", "<com:SurrogateServer", f'Path="{DLL}"',
-            'desktop5:ItemType Type="*"', 'desktop5:ItemType Type="Directory"', 'desktop5:ItemType Type="Directory\\Background"', 'ThreadingModel="STA"']
+            'desktop5:ItemType Type="*"', 'desktop5:ItemType Type="Directory"', 'ThreadingModel="STA"']
     miss = [x for x in need if x not in manifest]
-    if manifest.count(f'Clsid="{CLSID}"') != 3 or manifest.count(f'Class Id="{CLSID}"') != 1:
+    if manifest.count(f'Clsid="{CLSID}"') != 2 or manifest.count(f'Class Id="{CLSID}"') != 1:
         miss.append("CLSID 가 메뉴 두 곳과 com 클래스에 같게 들어 있어야 함")
     banned = [x for x in ("AllowUnsigned", "AllowExternalContent", "unvirtualizedResources", "uap10:", "Add-AppxPackage", "windows.appExtension") if x in manifest]
     if miss or banned:

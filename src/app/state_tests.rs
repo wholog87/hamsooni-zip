@@ -5374,11 +5374,13 @@ fn language_popup_stays_on_screen_and_does_not_open_to_the_left() {
             popup,
             screen
         );
+        // 목록은 대화상자 밖이라도 앱 창 안이면 된다. 대화상자 높이로 가두면 짧은 첫 실행 창에서 한두 줄만 보였음.
+        // 앱 창 안에 드는지는 바로 위의 화면 검사가 본다.
         assert!(
-            popup.max.y <= swin.max.y - 4.0 && popup.min.y >= swin.min.y + 4.0,
-            "{code} {where_}: 언어 목록이 창 아래·위에 잘리면 안 돼요 (popup {:?}, swin {:?})",
+            popup.max.y <= screen.max.y - 4.0 && popup.min.y >= screen.min.y + 4.0,
+            "{code} {where_}: 언어 목록이 앱 창 아래·위에 잘리면 안 돼요 (popup {:?}, screen {:?})",
             popup,
-            swin
+            screen
         );
         assert!(
             popup.min.x >= swin.min.x - 8.0,
@@ -5473,18 +5475,21 @@ fn first_run_language_picker_stays_visible_on_a_small_screen() {
             collect_text_pos(&cs.shape, &mut texts);
         }
         out.textures_delta.clear();
-        let hits: Vec<_> = texts
+        let mut hits: Vec<_> = texts
             .iter()
             .filter(|(s, r)| *s == lang_name && dlg.intersects(*r))
             .cloned()
             .collect();
+        hits.sort_by(|a, b| a.1.min.y.total_cmp(&b.1.min.y));
         assert!(
             !hits.is_empty(),
             "{where_}: 언어 고르기(「{lang_name}」)가 창 안에 보여야 해요 (dlg {:?}, texts {:?})",
             dlg,
             texts.iter().map(|(s, _)| s.as_str()).collect::<Vec<_>>()
         );
-        for (_, r) in &hits {
+        // 목록이 열려 있으면 맨 위 항목이 단추다. 목록 줄은 대화상자 밖에 있어도 된다
+        let shown = if open_list { &hits[..1] } else { &hits[..] };
+        for (_, r) in shown {
             assert!(
                 r.max.y <= dlg.max.y - 2.0 && r.min.y >= dlg.min.y + 2.0 && r.max.y <= h - 2.0,
                 "{where_}: 언어 고르기가 창·화면 아래로 밀리면 안 돼요 (btn {:?}, dlg {:?})",
@@ -5506,9 +5511,9 @@ fn first_run_language_picker_stays_visible_on_a_small_screen() {
             let popup = popups.iter().copied().max_by(|a, b| a.area().total_cmp(&b.area())).unwrap();
             assert!(
                 popup.max.y <= screen.max.y - 8.0
-                    && popup.max.y <= dlg.max.y - 4.0
-                    && popup.min.y >= screen.min.y + 4.0,
-                "{where_}: 언어 목록이 화면·창 아래에 잘리면 안 돼요 (popup {:?}, dlg {:?}, screen {:?})",
+                    && popup.min.y >= screen.min.y + 4.0
+                    && popup.height() >= 100.0,
+                "{where_}: 언어 목록은 앱 창 안에 여러 줄이 보이게 열려야 해요 (popup {:?}, dlg {:?}, screen {:?})",
                 popup,
                 dlg,
                 screen
@@ -14550,7 +14555,7 @@ fn store_first_run_finish_reports_per_type_and_does_not_claim_change() {
     assert_eq!(n.kind, NoticeKind::Error);
     assert_eq!(n.title, "기본 앱 설정을 열지 못했어요");
     assert_eq!(n.lines.first().map(String::as_str), Some("아직 다른 앱이 열어요: .7z"), "고른 묶음의 확장자만, 스토어판이 열 수 없는 .zip 은 빼고");
-    assert_eq!(n.lines.last().map(String::as_str), Some("윈도우가 지키는 형식이라 스토어판이 열 수 없어요: .zip"), ".zip 은 따로 알려요");
+    assert_eq!(n.lines.last().map(String::as_str), Some("윈도우가 지키는 형식이라 스토어판이 기본 앱으로 연결할 수 없어요: .zip"), ".zip 은 따로 알려요");
     assert!(n.lines.iter().all(|l| !l.contains("다른 앱 선택")), "스토어판이 못 하는 길을 안내하면 안 돼요: {:?}", n.lines);
 
     let opened = super::seam::store_assoc_notice(&["7z"], &["rar"], &[], true);
@@ -14561,7 +14566,7 @@ fn store_first_run_finish_reports_per_type_and_does_not_claim_change() {
     assert_eq!((done.kind, done.title.as_str()), (NoticeKind::Ok, "고른 형식은 모두 햄순이zip으로 열려요"), "모두 이 앱이 열 때만 완료로");
     let only_zip = super::seam::store_assoc_notice(&["7z"], &[], &["zip"], false);
     assert_eq!(only_zip.kind, NoticeKind::Info, ".zip 이 남으면 모두 된 것이 아니에요");
-    assert_eq!(only_zip.lines, ["1개 형식은 이미 햄순이zip으로 열려요".to_string(), "윈도우가 지키는 형식이라 스토어판이 열 수 없어요: .zip".to_string()]);
+    assert_eq!(only_zip.lines, ["1개 형식은 이미 햄순이zip으로 열려요".to_string(), "윈도우가 지키는 형식이라 스토어판이 기본 앱으로 연결할 수 없어요: .zip".to_string()]);
     let _ = std::fs::remove_dir_all(&b);
 }
 
@@ -15082,4 +15087,991 @@ fn fix7_comparediff_225_mid_has_no_previous_section_vline_tail() {
     hamsooni_zip::i18n::set_lang("ko");
     let _ = std::fs::remove_dir_all(&b);
     assert!(problems.is_empty(), "비교 결과 세로선 꼬리 {}개:\n{}", problems.len(), problems.join("\n"));
+}
+
+fn v101_run(app: &mut App, ctx: &egui::Context, fr: &mut eframe::Frame, w: f32, h: f32, events: Vec<egui::Event>) -> egui::FullOutput {
+    use eframe::App as _;
+    let mut out = ctx.run_ui(raw_at(w, h, events), |ui| app.ui(ui, fr));
+    out.textures_delta.clear();
+    out
+}
+
+fn v101_mid_dialog_height(ctx: &egui::Context) -> f32 {
+    ctx.memory(|m| {
+        m.areas()
+            .visible_layer_ids()
+            .into_iter()
+            .filter(|l| l.order == egui::Order::Middle)
+            .filter_map(|l| m.area_rect(l.id))
+            .map(|r| r.height())
+            .fold(0.0f32, f32::max)
+    })
+}
+
+/// 정리 창 찾기 칸이 다음 프레임에서 포커스를 잃지 않고 입력되며, 작은(compact) 창에서는 포커스를 놓는다.
+#[test]
+fn v101_tidy_find_input_keeps_focus_and_accepts_typing() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-tidy-find");
+    let (mut app, ctx, mut fr) = zip119_open(&b, "ko", 1024.0, 720.0, 0, "tidydone");
+    app.tidy.as_mut().expect("tidy open").want_find = true;
+    for _ in 0..5 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 1024.0, 720.0, vec![]);
+    }
+    let focused_id = ctx.memory(|m| m.focused());
+    assert!(focused_id.is_some(), "일반 크기 창에서 찾기 칸 포커스가 유지되어야 해요");
+    let _ = v101_run(&mut app, &ctx, &mut fr, 1024.0, 720.0, vec![egui::Event::Text("report".into())]);
+    assert_eq!(app.tidy.as_ref().map(|w| w.find.text.as_str()), Some("report"));
+    let _ = v101_run(&mut app, &ctx, &mut fr, 640.0, 380.0, vec![]);
+    assert_ne!(ctx.memory(|m| m.focused()), focused_id, "작은 창에서는 포커스를 놓아야 해요");
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 목차 넣기 실제 진입(listing·rows)과 살펴보기 완료 흐름에서 항목이 다시 켜지고, 사용자가 끈 선택은 유지된다.
+#[test]
+fn v101_indexold_probe_transition_and_user_uncheck() {
+    use hamsooni_zip::indexold::{OldKind, Probe};
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-indexold");
+    let (mut app, ctx) = new_app(&b);
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.pending = None;
+    app.first_run = None;
+    let p_big = Probe { kind: OldKind::Zip, size: 90_000, unpacked: 120_000, files: 12, locked: false, indexed: false, cloud: false, est_low: 92_000, est_high: 96_000, secs: 1 };
+    let p_small = Probe { kind: OldKind::Zip, size: 1024, unpacked: 1024, files: 1, locked: false, indexed: false, cloud: false, est_low: 2048, est_high: 4096, secs: 1 };
+    let mut fr = eframe::Frame::_new_kittest();
+
+    // 실제 진입 1: open_indexold_from_listing
+    let arc = b.join("big.zip");
+    std::fs::copy(fixture("plain.zip"), &arc).unwrap();
+    app.open_path(&ctx, arc.clone());
+    for _ in 0..50 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![]);
+        if app.listing.is_some() { break; }
+        std::thread::sleep(std::time::Duration::from_millis(10));
+    }
+    assert!(app.listing.is_some(), "listing should load");
+    app.open_indexold_from_listing();
+    assert!(app.indexold.as_ref().is_some_and(|st| st.items.len() == 1 && st.items[0].on && st.items[0].want_on));
+
+    // 실제 진입 2: open_indexold_from_rows (pre_on=false로 파일 1개 열기)
+    let row = hamsooni_zip::tidy::Row {
+        path: arc.clone(),
+        parts: vec![arc.clone()],
+        size: 90_000,
+        modified: None,
+        root: b.clone(),
+        cloud: false,
+        program_dir: false,
+        guarded: false,
+        summary: None,
+        note: None,
+        judge: hamsooni_zip::tidy::Judge::None,
+        judge_base: None,
+        judge_rels: vec![],
+        dup: None,
+        keep: false,
+        receipt: false,
+        sched: None,
+    };
+    app.indexold = None;
+    app.open_indexold_from_rows(&[row], &[0], false);
+    assert!(app.indexold.as_ref().is_some_and(|st| st.items.len() == 1 && st.items[0].on && st.items[0].want_on), "단일 파일 진입은 want_on도 켜야 해요");
+
+    // 살펴보는 중(None) -> 완료(Some(Ok)) 전환
+    app.indexold = Some(indexold_ui::IndexOld::with_probes(vec![
+        indexold_ui::OldItem { path: arc.clone(), kind: OldKind::Zip, probe: None, on: true, want_on: true },
+    ]));
+    let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![]);
+    assert!(!app.indexold.as_ref().unwrap().items[0].on);
+    app.indexold.as_mut().unwrap().items[0].probe = Some(Ok(p_big.clone()));
+    let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![]);
+    assert!(app.indexold.as_ref().unwrap().items[0].on);
+
+    // 작은 파일 허용 전환
+    app.indexold = Some(indexold_ui::IndexOld::with_probes(vec![
+        indexold_ui::OldItem { path: b.join("tiny.zip"), kind: OldKind::Zip, probe: Some(Ok(p_small)), on: true, want_on: true },
+    ]));
+    let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![]);
+    assert!(!app.indexold.as_ref().unwrap().items[0].on);
+    app.indexold.as_mut().unwrap().small_too = true;
+    let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![]);
+    assert!(app.indexold.as_ref().unwrap().items[0].on);
+
+    // 여러 파일에서 사용자가 끈 선택 유지
+    app.indexold = Some(indexold_ui::IndexOld::with_probes(vec![
+        indexold_ui::OldItem { path: b.join("a.zip"), kind: OldKind::Zip, probe: Some(Ok(p_big.clone())), on: true, want_on: true },
+        indexold_ui::OldItem { path: b.join("b.zip"), kind: OldKind::Zip, probe: Some(Ok(p_big)), on: false, want_on: false },
+    ]));
+    let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![]);
+    let items = &app.indexold.as_ref().unwrap().items;
+    assert!(items[0].on && !items[1].on);
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 취소 단추가 있는 대화상자에서 취소 단추가 포커스를 뺏지 않아 입력이 된다.
+#[test]
+fn v101_dialog_text_inputs_not_stolen_by_cancel() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-cancel-focus");
+    let (mut app, ctx) = new_app(&b);
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.pending = None;
+    app.first_run = None;
+    let mut fr = eframe::Frame::_new_kittest();
+    app.rename_ui = Some(rename_ui::RenameUi::One { path: "a/old.txt".into(), text: "old.txt".into(), focus: true });
+    for _ in 0..3 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![]);
+    }
+    let _ = v101_run(&mut app, &ctx, &mut fr, 960.0, 720.0, vec![egui::Event::Text("_new".into())]);
+    match app.rename_ui.as_ref() {
+        Some(rename_ui::RenameUi::One { text, .. }) => assert!(text.contains("_new"), "{text:?}"),
+        _ => panic!("이름 바꾸기 창이 열려 있어야 해요"),
+    }
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 짧은 대화상자(이름 바꾸기·예약 안내·SHA-256·목차 넣기)가 높이 잠금 뒤에도 본문 크기에 맞고, 내용 확장·긴 창 스크롤도 유지된다.
+#[test]
+fn v101_short_dialogs_stay_compact_on_tall_window() {
+    use hamsooni_zip::indexold::{OldKind, Probe};
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-short-dlg");
+    let (mut app, ctx) = new_app(&b);
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.pending = None;
+    app.first_run = None;
+    let mut fr = eframe::Frame::_new_kittest();
+
+    // 이름 바꾸기 (12프레임: 높이 잠금 뒤까지 확인)
+    app.rename_ui = Some(rename_ui::RenameUi::One { path: "hello.txt".into(), text: "hello.txt".into(), focus: false });
+    for _ in 0..12 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 1280.0, 800.0, vec![]);
+    }
+    let rename_h = v101_mid_dialog_height(&ctx);
+    assert!(rename_h > 40.0 && rename_h < 320.0, "이름 바꾸기 높이={rename_h:.1}");
+    app.rename_ui = None;
+
+    // 예약 보조 수단 안내
+    app.sched.ack_ask = true;
+    for _ in 0..12 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 1280.0, 800.0, vec![]);
+    }
+    let sched_h = v101_mid_dialog_height(&ctx);
+    assert!(sched_h > 40.0 && sched_h < 280.0, "예약 안내 높이={sched_h:.1}");
+    app.sched.ack_ask = false;
+
+    // SHA-256
+    app.show_scenario(&ctx, "hashes");
+    for _ in 0..12 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 1280.0, 800.0, vec![]);
+    }
+    let hash_h = v101_mid_dialog_height(&ctx);
+    assert!(hash_h > 40.0 && hash_h < 420.0, "SHA-256 높이={hash_h:.1}");
+    app.hash_view = None;
+
+    // 목차 넣기: 기본 접힘 상태 높이 + 자세히 펼침 시 높이 증가
+    app.settings.mode = hamsooni_zip::settings::UiMode::Expert;
+    let p_big = Probe { kind: OldKind::Zip, size: 90_000, unpacked: 120_000, files: 12, locked: false, indexed: false, cloud: false, est_low: 92_000, est_high: 96_000, secs: 1 };
+    app.indexold = Some(indexold_ui::IndexOld::with_probes(vec![
+        indexold_ui::OldItem { path: b.join("big.zip"), kind: OldKind::Zip, probe: Some(Ok(p_big.clone())), on: true, want_on: true },
+    ]));
+    for _ in 0..12 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 1280.0, 800.0, vec![]);
+    }
+    let idx_closed = v101_mid_dialog_height(&ctx);
+    assert!(idx_closed > 40.0 && idx_closed < 540.0, "목차 넣기 접힘 높이={idx_closed:.1}");
+    // 같은 창에서 내용이 나중에 늘어날 때(이름 바꾸기에 오류 줄 추가) 높이 잠금이 풀려 늘어남
+    app.indexold = None;
+    let (mut app2, ctx2) = new_app(&b);
+    app2.settings.lang = "ko".into();
+    app2.pending = None;
+    app2.first_run = None;
+    let mut fr2 = eframe::Frame::_new_kittest();
+    app2.rename_ui = Some(rename_ui::RenameUi::One { path: "hello.txt".into(), text: "hello.txt".into(), focus: false });
+    for _ in 0..12 {
+        let _ = v101_run(&mut app2, &ctx2, &mut fr2, 1280.0, 800.0, vec![]);
+    }
+    let h_before = v101_mid_dialog_height(&ctx2);
+    if let Some(rename_ui::RenameUi::One { text, .. }) = app2.rename_ui.as_mut() {
+        text.clear(); // 빈 이름 -> 빨간 오류 줄 추가
+    }
+    for _ in 0..6 {
+        let _ = v101_run(&mut app2, &ctx2, &mut fr2, 1280.0, 800.0, vec![]);
+    }
+    let h_after = v101_mid_dialog_height(&ctx2);
+    assert!(h_after > h_before + 10.0, "오류 줄이 추가되면 높이가 늘어야 해요 ({h_before:.1} -> {h_after:.1})");
+    app.indexold = None;
+
+    // 나누기 안내·설정 가져오기 창도 큰 창에서 내용 높이로 짧게.
+    // 설정 가져오기는 내용이 길어 1.0에서도 높이 약 810점이므로, 창 높이에 맞춰 늘어나지 않는지 1200점 창에서 본다.
+    for (scene, limit, win_h) in [("splitask", 360.0f32, 800.0f32), ("setimport", 950.0f32, 1200.0f32)] {
+        let (mut app3, ctx3) = new_app(&b);
+        app3.settings.lang = "ko".into();
+        app3.pending = None;
+        app3.first_run = None;
+        let mut fr3 = eframe::Frame::_new_kittest();
+        app3.show_scenario(&ctx3, scene);
+        for _ in 0..12 {
+            let _ = v101_run(&mut app3, &ctx3, &mut fr3, 1280.0, win_h, vec![]);
+        }
+        let h = v101_mid_dialog_height(&ctx3);
+        assert!(h > 40.0 && h < limit, "{scene} 높이={h:.1} (한계 {limit})");
+    }
+
+    // 긴 창(도움말)은 짧은 화면에서도 화면 높이 안으로 제한
+    app.show_scenario(&ctx, "help");
+    for _ in 0..12 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 800.0, 460.0, vec![]);
+    }
+    let help_h = v101_mid_dialog_height(&ctx);
+    assert!(help_h > 200.0 && help_h <= 460.0, "도움말 높이={help_h:.1}");
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 낮은 창(717×440점, 가상 PC 150% 실제 창 약 717×461점에서 본 것과 같은 단추 잘림)에서 목차 넣기 창의 「목차 넣기」·「취소」 단추가 잘리지 않고 다 보인다.
+#[test]
+fn v101_indexold_buttons_fully_visible_on_low_window() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-indexold-low");
+    let (mut app, ctx) = new_app(&b);
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.pending = None;
+    app.first_run = None;
+    let mut fr = eframe::Frame::_new_kittest();
+    ctx.set_pixels_per_point(1.5);
+    app.show_scenario(&ctx, "indexold");
+    let mut out = egui::FullOutput::default();
+    for _ in 0..16 {
+        let mut ri = raw_at(717.0, 440.0, vec![]);
+        ri.viewports.entry(ri.viewport_id).or_default().native_pixels_per_point = Some(1.5);
+        out = {
+            use eframe::App as _;
+            let mut o = ctx.run_ui(ri, |ui| app.ui(ui, &mut fr));
+            o.textures_delta.clear();
+            o
+        };
+    }
+    fn walk(s: &egui::Shape, clip: egui::Rect, out: &mut Vec<(String, egui::Rect, egui::Rect)>) {
+        match s {
+            egui::Shape::Vec(v) => v.iter().for_each(|x| walk(x, clip, out)),
+            egui::Shape::Text(t) => out.push((t.galley.text().to_string(), egui::Rect::from_min_size(t.pos, t.galley.size()), clip)),
+            egui::Shape::Rect(r) => out.push((String::new(), r.rect, clip)),
+            _ => {}
+        }
+    }
+    let mut shapes = Vec::new();
+    for cs in &out.shapes {
+        walk(&cs.shape, cs.clip_rect, &mut shapes);
+    }
+    for label in ["목차 넣기", "취소"] {
+        let hits: Vec<_> = shapes.iter().filter(|(t, _, _)| t.trim() == label).collect();
+        // 제목 표시줄에도 「목차 넣기」가 있으므로 가장 아래 것을 단추 글자로 본다
+        let (_, text_rect, clip) = hits.iter().max_by(|a, b| a.1.top().total_cmp(&b.1.top())).unwrap_or_else(|| panic!("「{label}」 단추가 보여야 해요"));
+        assert!(text_rect.bottom() <= clip.bottom() + 0.5, "「{label}」 글자가 잘림: {text_rect:?} clip {clip:?}");
+        assert!(text_rect.bottom() <= 461.0, "「{label}」 글자가 창 밖: {text_rect:?}");
+        // 글자를 감싼 단추 테두리
+        let frame = shapes.iter().filter(|(t, r, _)| t.is_empty() && r.contains_rect(*text_rect) && r.height() >= 20.0 && r.height() <= 60.0 && r.width() < 300.0).min_by(|a, b| a.1.area().total_cmp(&b.1.area()));
+        let (_, fr_rect, fclip) = frame.unwrap_or_else(|| panic!("「{label}」 단추 테두리가 보여야 해요"));
+        assert!(fr_rect.bottom() <= fclip.bottom() + 0.5, "「{label}」 단추 아래가 잘림: {fr_rect:?} clip {fclip:?}");
+        assert!(fr_rect.bottom() <= 461.0 - 4.0, "「{label}」 단추가 창 아래에 붙거나 넘침: {fr_rect:?}");
+    }
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 스토어판 정보 창 안내는 지금 「윈도우가 지킴」 상태인 형식만 적는다 (이미 햄순이zip이 여는 .jar 등은 빼요).
+#[test]
+fn v101_store_about_reserved_notice_lists_only_reserved_now() {
+    use hamsooni_zip::desktop::{ExtIcon, IconOwner};
+    let st = vec![
+        ExtIcon { ext: "zip", owner: IconOwner::Reserved },
+        ExtIcon { ext: "jar", owner: IconOwner::Ours },
+        ExtIcon { ext: "cab", owner: IconOwner::Other("Other".into()) },
+        ExtIcon { ext: "vhd", owner: IconOwner::Reserved },
+        ExtIcon { ext: "7z", owner: IconOwner::Ours },
+    ];
+    assert_eq!(hamsooni_zip::desktop::store_reserved_now(&st), vec!["zip", "vhd"]);
+    let all_ours: Vec<ExtIcon> = ["zip", "jar", "cab", "vhd"].iter().map(|e| ExtIcon { ext: e, owner: IconOwner::Ours }).collect();
+    assert!(hamsooni_zip::desktop::store_reserved_now(&all_ours).is_empty(), "지킴 상태인 형식이 없으면 안내 줄을 숨겨야 해요");
+}
+
+/// 작은 창(논리 560×387)에서 미리보기가 열린 채 파일 목록 크기 열이 오른쪽으로 잘리지 않는다.
+#[test]
+fn v101_small_window_preview_keeps_size_column_unclipped() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-small-prev");
+    let (mut app, ctx) = new_app(&b);
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.pending = None;
+    app.first_run = None;
+    let arc = b.join("plain.zip");
+    std::fs::copy(fixture("plain.zip"), &arc).unwrap();
+    app.open_path(&ctx, arc);
+    app.settings.preview_pane = true;
+    let mut fr = eframe::Frame::_new_kittest();
+    for _ in 0..3 {
+        let _ = v101_run(&mut app, &ctx, &mut fr, 1280.0, 800.0, vec![]);
+    }
+    let mut out = egui::FullOutput::default();
+    for _ in 0..4 {
+        out = v101_run(&mut app, &ctx, &mut fr, 560.0, 387.0, vec![]);
+    }
+    fn walk(s: &egui::Shape, clip: egui::Rect, out: &mut Vec<(String, egui::Rect, egui::Rect)>) {
+        match s {
+            egui::Shape::Vec(v) => v.iter().for_each(|x| walk(x, clip, out)),
+            egui::Shape::Text(t) => out.push((t.galley.text().to_string(), egui::Rect::from_min_size(t.pos, t.galley.size()), clip)),
+            _ => {}
+        }
+    }
+    let mut texts = Vec::new();
+    for cs in &out.shapes {
+        walk(&cs.shape, cs.clip_rect, &mut texts);
+    }
+    assert!(texts.iter().any(|(t, _, _)| t.trim() == "미리 보기"), "미리 보기 창이 실제로 열려 있어야 해요");
+    let size_hdr = texts.iter().find(|(t, _, _)| t.trim().starts_with("크기")).expect("크기 열 제목이 보여야 해요");
+    assert!(size_hdr.1.max.x <= size_hdr.2.max.x + 1.0, "크기 열 잘림: rect={:?} clip={:?}", size_hdr.1, size_hdr.2);
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 일반 모드 상태줄에 보이던 압축 파일 정보가 쉬운 모드로 바꾸면 사라진다.
+#[test]
+fn v101_easy_mode_clears_archive_from_statusbar() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-easy-status");
+    let (mut app, ctx) = new_app(&b);
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.pending = None;
+    app.first_run = None;
+    let arc = b.join("stale-sample.zip");
+    std::fs::copy(fixture("plain.zip"), &arc).unwrap();
+    app.open_path(&ctx, arc);
+    let mut fr = eframe::Frame::_new_kittest();
+    let collect_all = |out: &egui::FullOutput| {
+        fn collect(s: &egui::Shape, out: &mut Vec<String>) {
+            match s {
+                egui::Shape::Vec(v) => v.iter().for_each(|x| collect(x, out)),
+                egui::Shape::Text(t) => out.push(t.galley.text().to_string()),
+                _ => {}
+            }
+        }
+        let mut v = Vec::new();
+        for cs in &out.shapes {
+            collect(&cs.shape, &mut v);
+        }
+        v
+    };
+    let normal_texts = collect_all(&v101_run(&mut app, &ctx, &mut fr, 900.0, 600.0, vec![]));
+    assert!(normal_texts.iter().any(|t| t.contains("stale-sample.zip")), "일반 모드 상태줄에 파일 이름이 보여야 해요");
+    app.settings.mode = hamsooni_zip::settings::UiMode::Easy;
+    let easy_texts = collect_all(&v101_run(&mut app, &ctx, &mut fr, 900.0, 600.0, vec![]));
+    assert!(easy_texts.iter().any(|t| t.contains("준비됐어요")));
+    assert!(!easy_texts.iter().any(|t| t.contains("stale-sample.zip")));
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// named_input 을 쓴 찾기 칸(정리 창·이름 검색)은 화면 읽기에서 TextInput 역할을 유지한다.
+#[test]
+fn v101_named_inputs_keep_text_input_role() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-a11y-input");
+    let (mut app, ctx, mut fr) = zip119_open(&b, "ko", 1100.0, 760.0, 0, "tidydone");
+    ctx.enable_accesskit();
+    let find_name = t!("압축 파일 속 파일 이름으로 찾기").to_string();
+    let mut roles = Vec::new();
+    for _ in 0..4 {
+        let mut out = v101_run(&mut app, &ctx, &mut fr, 1100.0, 760.0, vec![]);
+        if let Some(u) = out.platform_output.accesskit_update.take() {
+            roles = u.nodes.iter().filter(|(_, n)| n.label() == Some(find_name.as_str())).map(|(_, n)| n.role()).collect();
+        }
+    }
+    assert!(!roles.is_empty(), "정리 창 찾기 칸이 접근성 트리에 있어야 해요");
+    assert!(roles.iter().all(|r| *r == egui::accesskit::Role::TextInput), "정리 창 찾기 칸 역할={roles:?}");
+
+    let (mut app2, ctx2) = new_app(&b);
+    app2.settings.lang = "ko".into();
+    app2.pending = None;
+    app2.first_run = None;
+    let mut fr2 = eframe::Frame::_new_kittest();
+    ctx2.enable_accesskit();
+    let arc = b.join("plain.zip");
+    std::fs::copy(fixture("plain.zip"), &arc).unwrap();
+    app2.open_path(&ctx2, arc);
+    // 접근성 이름은 시험 환경 언어에 따라 「이름 검색」 또는 "Search names"
+    let search_names = ["이름 검색", "Search names"];
+    let mut roles2 = Vec::new();
+    for _ in 0..30 {
+        let mut out = v101_run(&mut app2, &ctx2, &mut fr2, 1280.0, 800.0, vec![]);
+        if let Some(u) = out.platform_output.accesskit_update.take() {
+            let r: Vec<_> = u.nodes.iter().filter(|(_, n)| n.label().is_some_and(|l| search_names.iter().any(|s| l.contains(s)))).map(|(_, n)| n.role()).collect();
+            if !r.is_empty() {
+                roles2 = r;
+            }
+        }
+        std::thread::sleep(std::time::Duration::from_millis(10));
+    }
+    assert!(!roles2.is_empty(), "이름 검색 칸이 접근성 트리에 있어야 해요");
+    assert!(roles2.iter().all(|r| *r == egui::accesskit::Role::TextInput), "이름 검색 칸 역할={roles2:?}");
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 비활성 PrimaryIf·DangerIf 단추는 분홍·빨강 채움이 아니라 흐린 취소 단추 모양으로 그린다.
+#[test]
+fn v101_disabled_primary_and_danger_buttons_are_not_pink() {
+    let p = theme::Palette::of(false);
+    let render = |main: widgets::MainBtn<'static>| {
+        let ctx = egui::Context::default();
+        let mut out = None;
+        for _ in 0..2 {
+            if let Some(o) = out.as_mut() {
+                let o: &mut egui::FullOutput = o;
+                o.textures_delta.clear();
+            }
+            out = Some(ctx.run_ui(Default::default(), |ui| {
+                let _ = widgets::dialog_actions(ui, main, &[], Some("취소"));
+            }));
+        }
+        let mut out = out.unwrap();
+        out.textures_delta.clear();
+        let mut fills = Vec::new();
+        fn walk(s: &egui::Shape, fills: &mut Vec<egui::Color32>) {
+            match s {
+                egui::Shape::Vec(v) => v.iter().for_each(|x| walk(x, fills)),
+                egui::Shape::Rect(r) => fills.push(r.fill),
+                _ => {}
+            }
+        }
+        for cs in &out.shapes {
+            walk(&cs.shape, &mut fills);
+        }
+        fills
+    };
+    for (name, main) in [("PrimaryIf", widgets::MainBtn::PrimaryIf("목차 넣기", false)), ("DangerIf", widgets::MainBtn::DangerIf("지우기", false))] {
+        let fills = render(main);
+        assert!(!fills.is_empty(), "{name}: 단추 그림이 있어야 해요");
+        assert!(!fills.iter().any(|f| *f == p.accent || *f == p.danger), "{name} 비활성 단추가 분홍·빨강으로 그려짐: {fills:?}");
+    }
+    let on = render(widgets::MainBtn::PrimaryIf("목차 넣기", true));
+    assert!(on.iter().any(|f| *f == p.accent), "활성 PrimaryIf 는 분홍이어야 해요: {on:?}");
+}
+
+/// 외부로 경로를 넘기는 곳은 external_path 를 거치고, 외부 명령 출력은 decode_cmd_output 으로 읽는다.
+#[test]
+fn v101_external_paths_and_command_output_decoding_sources() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src");
+    let read = |rel: &str| std::fs::read_to_string(root.join(rel)).unwrap_or_else(|e| panic!("{rel}: {e}"));
+    let platform = read("platform.rs");
+    for f in ["reveal_in_file_manager", "open_folder", "open_file"] {
+        let start = platform.find(&format!("pub fn {f}(")).unwrap_or_else(|| panic!("{f} 없음"));
+        let body = &platform[start..];
+        let end = body[1..].find("\npub ").map(|i| i + 1).unwrap_or(body.len());
+        assert!(body[..end].contains("external_path("), "{f} 가 external_path 를 쓰지 않아요");
+    }
+    let reveal = &platform[platform.find("pub fn reveal_in_file_manager(").unwrap()..];
+    assert!(reveal.contains("OsString::from(\"/select,\\\"\")") && reveal.contains("arg.push(\"\\\"\")") && reveal.contains("raw_arg(arg)"), "explorer /select 경로를 따옴표로 감싸지 않아요");
+    for (rel, needle) in [
+        ("schedule.rs", "external_path("),
+        ("openwith.rs", "external_path("),
+        ("dragout.rs", "external_path("),
+        ("docpreview.rs", "external_path("),
+        ("app/nativedlg.rs", "external_path("),
+        ("schedule.rs", "decode_cmd_output("),
+        ("win11menu.rs", "decode_cmd_output("),
+    ] {
+        assert!(read(rel).contains(needle), "{rel} 에 {needle} 가 없어요");
+    }
+    let openwith = read("openwith.rs");
+    assert!(openwith.matches("external_path(").count() >= 2, "openwith 의 command·SHOpenWithDialog 둘 다 external_path 를 써야 해요");
+}
+
+/// 스토어 매니페스트에 탐색기 배경 우클릭(Directory\\Background) 등록이 없다.
+#[test]
+fn v101_store_manifests_have_no_directory_background() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    for rel in ["tools/store/make-store-msix.py", "assets/shellext/AppxManifest-dev.xml"] {
+        let text = std::fs::read_to_string(root.join(rel)).unwrap_or_else(|e| panic!("{rel}: {e}"));
+        assert!(!text.contains("Directory\\\\Background"), "{rel} 에 Directory\\Background 가 있어요");
+        assert!(text.contains("Directory"), "{rel} 를 제대로 읽지 못했어요");
+    }
+}
+
+fn v101_nodes(out: &egui::FullOutput) -> Vec<(String, egui::Rect)> {
+    let Some(u) = out.platform_output.accesskit_update.as_ref() else { return Vec::new() };
+    u.nodes
+        .iter()
+        .filter_map(|(_, n)| {
+            let label = n.label().or(n.value())?.to_string();
+            let b = n.bounds()?;
+            Some((label, egui::Rect::from_min_max(egui::pos2(b.x0 as f32, b.y0 as f32), egui::pos2(b.x1 as f32, b.y1 as f32))))
+        })
+        .collect()
+}
+
+fn v101_find(nodes: &[(String, egui::Rect)], keys: &[&str]) -> Option<egui::Rect> {
+    nodes.iter().find(|(l, _)| keys.iter().any(|k| l.contains(k))).map(|(_, r)| *r)
+}
+
+/// 첫 실행 언어 목록은 짧은 대화상자 안에 갇히지 않고 단추 아래로, 여러 줄이 보이게 열린다.
+#[test]
+fn v101_first_run_language_list_opens_downward_with_several_rows() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-firstrun-lang");
+    for (w, h, ppp) in [(1100.0, 760.0, 1.0), (1100.0, 760.0, 1.5), (1100.0, 760.0, 2.25), (853.0, 480.0, 1.0)] {
+        let (mut app, ctx) = new_app(&b);
+        let mut fr = eframe::Frame::_new_kittest();
+        app.settings.lang = "ko".into();
+        hamsooni_zip::i18n::set_lang("ko");
+        let mut frun = super::batch3::FirstRun::new();
+        frun.ask_mode = false;
+        app.first_run = Some(frun);
+        app.settings_open = false;
+        app.pending = None;
+        app.lang_combo_open = 8;
+        ctx.set_pixels_per_point(ppp);
+        ctx.enable_accesskit();
+        let input = || {
+            let mut ri = egui::RawInput {
+                screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h))),
+                ..Default::default()
+            };
+            ri.viewports.entry(ri.viewport_id).or_default().native_pixels_per_point = Some(ppp);
+            ri
+        };
+        let mut nodes = Vec::new();
+        for _ in 0..12 {
+            use eframe::App as _;
+            let mut out = ctx.run_ui(input(), |ui| app.ui(ui, &mut fr));
+            out.textures_delta.clear();
+            let n = v101_nodes(&out);
+            if !n.is_empty() {
+                nodes = n;
+            }
+        }
+        let screen = egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h));
+        let popups: Vec<egui::Rect> = ctx.memory(|m| {
+            let a = m.areas();
+            m.layer_ids()
+                .filter(|l| l.order == egui::Order::Foreground && a.is_visible(l))
+                .filter_map(|l| m.area_rect(l.id))
+                .filter(|r| r.width() >= 80.0 && r.height() >= 40.0)
+                .collect()
+        });
+        let popup = popups.iter().copied().max_by(|a, c| a.area().total_cmp(&c.area())).unwrap_or_else(|| panic!("{w}x{h} ppp {ppp}: 언어 목록이 열려 있어야 해요"));
+        let button = v101_find(&nodes, &["시스템 언어"]).unwrap_or_else(|| panic!("{w}x{h} ppp {ppp}: 언어 단추가 있어야 해요 {:?}", nodes.iter().map(|n| &n.0).collect::<Vec<_>>()));
+        let row = nodes.iter().find(|(l, r)| l == "한국어" && r.min.y > button.max.y - 1.0).map(|(_, r)| *r);
+        assert!(
+            row.is_some(),
+            "{w}x{h} ppp {ppp}: 첫 실행 언어 목록의 줄이 단추 아래에 있어야 해요 (popup {popup:?}, button {button:?}, nodes {:?})",
+            nodes.iter().filter(|(l, _)| l.contains("한국어") || l.contains("시스템")).collect::<Vec<_>>()
+        );
+        assert!(
+            popup.height() >= if h <= 500.0 { 120.0 } else { 150.0 },
+            "{w}x{h} ppp {ppp}: 첫 실행 언어 목록이 여러 줄 보여야 해요 (높이 {:.1})",
+            popup.height()
+        );
+        assert!(
+            popup.min.y >= screen.min.y - 0.5 && popup.max.y <= screen.max.y + 0.5 && popup.min.x >= screen.min.x - 0.5 && popup.max.x <= screen.max.x + 0.5,
+            "{w}x{h} ppp {ppp}: 언어 목록이 앱 창 밖으로 나가면 안 돼요 (popup {popup:?})"
+        );
+    }
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 보기 메뉴 「이름 글자」는 압축 파일을 열지 않아도 하위 목록이 열리고, 그 안의 「다른 나라 글자」도 열린다.
+#[test]
+fn v101_view_name_encoding_submenu_opens_without_archive() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-names-submenu");
+    let (mut app, ctx) = new_app(&b);
+    let mut fr = eframe::Frame::_new_kittest();
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.first_run = None;
+    app.pending = None;
+    app.settings_open = false;
+    ctx.enable_accesskit();
+    let names = ["이름 글자", "Name encoding"];
+    let more = ["다른 나라 글자", "Other scripts", "Other languages"];
+    let item = ["일본어", "Japanese"];
+    let more_item = ["그리스어", "Greek"];
+    let mut nodes = Vec::new();
+    for _ in 0..6 {
+        let out = v101_run(&mut app, &ctx, &mut fr, 1100.0, 760.0, vec![]);
+        let n = v101_nodes(&out);
+        if !n.is_empty() { nodes = n; }
+    }
+    egui::Popup::open_id(&ctx, super::menubar::menu_id(2));
+    for _ in 0..4 {
+        let out = v101_run(&mut app, &ctx, &mut fr, 1100.0, 760.0, vec![]);
+        let n = v101_nodes(&out);
+        if !n.is_empty() { nodes = n; }
+    }
+    let row = v101_find(&nodes, &names).unwrap_or_else(|| panic!("보기 메뉴에 이름 글자가 있어야 해요 {:?}", nodes.iter().map(|n| &n.0).collect::<Vec<_>>()));
+    let at = row.center();
+    for _ in 0..6 {
+        let out = v101_run(&mut app, &ctx, &mut fr, 1100.0, 760.0, vec![egui::Event::PointerMoved(at)]);
+        let n = v101_nodes(&out);
+        if !n.is_empty() { nodes = n; }
+    }
+    assert!(
+        v101_find(&nodes, &item).is_some(),
+        "압축 파일이 없어도 이름 글자에 마우스를 올리면 하위 목록이 열려야 해요 {:?}",
+        nodes.iter().map(|n| &n.0).collect::<Vec<_>>()
+    );
+    let more_row = v101_find(&nodes, &more).unwrap_or_else(|| panic!("다른 나라 글자가 있어야 해요 {:?}", nodes.iter().map(|n| &n.0).collect::<Vec<_>>()));
+    let at2 = more_row.center();
+    for _ in 0..6 {
+        let out = v101_run(&mut app, &ctx, &mut fr, 1100.0, 760.0, vec![egui::Event::PointerMoved(at2)]);
+        let n = v101_nodes(&out);
+        if !n.is_empty() { nodes = n; }
+    }
+    assert!(
+        v101_find(&nodes, &more_item).is_some(),
+        "다른 나라 글자에 마우스를 올리면 그 하위 목록이 열려야 해요 {:?}",
+        nodes.iter().map(|n| &n.0).collect::<Vec<_>>()
+    );
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 설정 왼쪽 메뉴를 바꿔도 화면에 나오는 첫 프레임부터 왼쪽 메뉴 자리가 그대로여야 한다.
+#[test]
+fn v101_settings_page_switch_does_not_jump_on_first_visible_frame() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-settings-switch");
+    let (mut app, ctx) = new_app(&b);
+    let mut fr = eframe::Frame::_new_kittest();
+    app.settings.lang = "ko".into();
+    hamsooni_zip::i18n::set_lang("ko");
+    app.first_run = None;
+    app.pending = None;
+    app.settings_open = true;
+    ctx.enable_accesskit();
+    let mut nodes = Vec::new();
+    for _ in 0..12 {
+        let out = v101_run(&mut app, &ctx, &mut fr, 1100.0, 760.0, vec![]);
+        let n = v101_nodes(&out);
+        if !n.is_empty() { nodes = n; }
+    }
+    let nav = |nodes: &[(String, egui::Rect)]| v101_find(nodes, &["암호", "Password"]);
+    let before = nav(&nodes).expect("설정 왼쪽 메뉴");
+    let target = v101_find(&nodes, &["언어", "Language"]).expect("언어 메뉴");
+    let click = target.center();
+    let press = |down: bool| egui::Event::PointerButton { pos: click, button: egui::PointerButton::Primary, pressed: down, modifiers: egui::Modifiers::NONE };
+    let mut shown: Vec<(bool, egui::Rect, f32, egui::Rect)> = Vec::new();
+    for ev in [vec![egui::Event::PointerMoved(click)], vec![press(true)], vec![press(false)], vec![], vec![], vec![], vec![]] {
+        let out = v101_run(&mut app, &ctx, &mut fr, 1100.0, 760.0, ev);
+        let discarded = !out.platform_output.request_discard_reasons.is_empty();
+        let n = v101_nodes(&out);
+        if let Some(r) = nav(&n) {
+            let lang = v101_find(&n, &["시스템 언어"]).unwrap_or(egui::Rect::NOTHING);
+            shown.push((discarded, r, v101_mid_dialog_height(&ctx) + out.platform_output.num_completed_passes as f32 / 1000.0, lang));
+        }
+    }
+    assert_eq!(app.settings_page, super::batch3::SettingsPage::Language, "언어 쪽을 눌렀으면 언어 쪽이어야 해요");
+
+    let visible: Vec<egui::Rect> = shown.iter().filter(|s| !s.0).map(|s| s.1).collect();
+    assert!(visible.len() >= 2, "전환 뒤 보이는 프레임이 있어야 해요 {:?}", shown);
+    for r in &visible {
+        assert!((r.min.y - before.min.y).abs() <= 1.0 && (r.min.x - before.min.x).abs() <= 1.0, "설정 쪽을 바꾼 뒤 왼쪽 메뉴가 움직이면 안 돼요 before {:?} visible {:?}", before, visible);
+    }
+    let heights: Vec<f32> = shown.iter().map(|s| s.2.floor()).collect();
+    let settled = *heights.last().unwrap();
+    for h in &heights {
+        assert!((h - heights[0]).abs() <= 1.0, "설정 쪽을 바꿔도 창 높이가 달라지면 안 돼요 heights {:?} settled {settled}", heights);
+    }
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 언어 목록의 보이는 줄은 스크롤 칸 안에 온전히 들거나 아예 빠져야 한다.
+#[test]
+fn v101_language_list_rows_are_not_partially_visible() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-lang-partial");
+    let labels = ["한국어", "English", "日本語", "简体中文", "繁體中文", "Deutsch", "Français", "Español", "Português", "Русский", "Italiano", "Tiếng Việt", "ไทย", "Bahasa Indonesia"];
+    for (w, h, ppp) in [
+        (1100.0, 760.0, 1.0),
+        (1100.0, 760.0, 1.25),
+        (1100.0, 760.0, 1.5),
+        (1100.0, 760.0, 1.75),
+        (1100.0, 760.0, 2.25),
+        (853.0, 480.0, 1.5),
+        (1280.0, 720.0, 1.75),
+        (900.0, 620.0, 2.25),
+    ] {
+        for settings in [false, true] {
+            let (mut app, ctx) = new_app(&b);
+            let mut fr = eframe::Frame::_new_kittest();
+            app.settings.lang = "ko".into();
+            hamsooni_zip::i18n::set_lang("ko");
+            app.pending = None;
+            app.lang_combo_open = 10;
+            if settings {
+                app.first_run = None;
+                app.settings_open = true;
+                app.settings_page = super::batch3::SettingsPage::Language;
+            } else {
+                let mut frun = super::batch3::FirstRun::new();
+                frun.ask_mode = false;
+                app.first_run = Some(frun);
+                app.settings_open = false;
+            }
+            ctx.set_pixels_per_point(ppp);
+            ctx.enable_accesskit();
+            let mut last: Option<egui::FullOutput> = None;
+            for _ in 0..16 {
+                let out = v101_run(&mut app, &ctx, &mut fr, w, h, vec![]);
+                if out.platform_output.request_discard_reasons.is_empty() {
+                    last = Some(out);
+                }
+            }
+            let last = last.expect("frame");
+            let popups: Vec<egui::Rect> = ctx.memory(|m| {
+                let a = m.areas();
+                m.layer_ids()
+                    .filter(|l| l.order == egui::Order::Foreground && a.is_visible(l))
+                    .filter_map(|l| m.area_rect(l.id))
+                    .filter(|r| r.width() >= 80.0 && r.height() >= 40.0)
+                    .collect()
+            });
+            let popup = popups.iter().copied().max_by(|a, c| a.area().total_cmp(&c.area())).unwrap_or_else(|| panic!("{w}x{h} ppp {ppp} settings {settings}: 언어 목록이 열려 있어야 해요"));
+            let labels = labels;
+            let mut painted = Vec::new();
+            for cs in &last.shapes {
+                if let egui::Shape::Text(t) = &cs.shape {
+                    let txt = t.galley.text().trim().to_string();
+                    if !labels.iter().any(|k| txt == *k || txt.starts_with(k)) {
+                        continue;
+                    }
+                    let full = egui::Rect::from_min_size(t.pos, t.galley.rect.size());
+                    if full.min.y < popup.min.y - 2.0 || full.min.y > popup.max.y + 40.0 {
+                        continue;
+                    }
+                    let vis = full.intersect(cs.clip_rect).intersect(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h)));
+                    painted.push((txt, full, vis));
+                }
+            }
+            assert!(painted.len() >= 2, "{w}x{h} ppp {ppp} settings {settings}: 언어 줄 글자가 그려져야 해요 {:?}", painted.iter().map(|x| &x.0).collect::<Vec<_>>());
+            let eps = 0.75 / ppp;
+            for (label, full, vis) in &painted {
+                let shown = vis.is_positive() && vis.height() > eps && vis.width() > eps;
+                if !shown {
+                    continue;
+                }
+                let partial = vis.height() + eps < full.height() || vis.min.y > full.min.y + eps || vis.max.y < full.max.y - eps;
+                assert!(!partial, "{w}x{h} ppp {ppp} settings {settings}: 언어 줄 「{label}」이 일부만 보이면 안 돼요 full {full:?} visible {vis:?} popup {popup:?}");
+            }
+            let visible_count = painted.iter().filter(|(_, _, vis)| vis.is_positive() && vis.height() > eps).count();
+            assert!(visible_count >= 2, "{w}x{h} ppp {ppp} settings {settings}: 언어 줄이 여러 개 보여야 해요 {visible_count}");
+        }
+    }
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 설정 쪽을 바꾼 뒤 보이는 프레임의 대화상자 자리·크기와 아래 설명이 그대로여야 한다.
+#[test]
+fn v101_settings_switch_keeps_dialog_and_footer_stable() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-settings-stable");
+    for (w, h, ppp) in [(1100.0, 760.0, 1.0), (1100.0, 760.0, 1.5), (900.0, 640.0, 2.25), (853.0, 560.0, 1.5)] {
+        let (mut app, ctx) = new_app(&b);
+        let mut fr = eframe::Frame::_new_kittest();
+        app.settings.lang = "ko".into();
+        hamsooni_zip::i18n::set_lang("ko");
+        app.first_run = None;
+        app.pending = None;
+        app.settings_open = true;
+        app.settings_page = super::batch3::SettingsPage::Password;
+        ctx.set_pixels_per_point(ppp);
+        ctx.enable_accesskit();
+        for _ in 0..14 {
+            v101_run(&mut app, &ctx, &mut fr, w, h, vec![]);
+        }
+        let dlg = |ctx: &egui::Context| {
+            ctx.memory(|m| {
+                m.areas().visible_layer_ids().into_iter().filter(|l| l.order == egui::Order::Middle).filter_map(|l| m.area_rect(l.id)).max_by(|a, b| a.area().total_cmp(&b.area())).unwrap_or(egui::Rect::NOTHING)
+            })
+        };
+        let before = dlg(&ctx);
+        let mut frames = Vec::new();
+        ctx.data_mut(|d| d.insert_temp(egui::Id::new("hz-settings-pending-page"), super::batch3::SettingsPage::Language));
+        for ev in [vec![], vec![], vec![], vec![], vec![], vec![], vec![], vec![]] {
+            let out = v101_run(&mut app, &ctx, &mut fr, w, h, ev);
+            if !out.platform_output.request_discard_reasons.is_empty() {
+                continue;
+            }
+            let n = v101_nodes(&out);
+            let rect = dlg(&ctx);
+            let body = v101_find(&n, &["시스템 언어"]).is_some();
+            let footer = n.iter().any(|(l, _)| l.contains("풀기 안내") || l.contains("무엇을 하나요") || l.contains("햄순이 생각"));
+            frames.push((rect, body, footer, app.settings_page));
+        }
+        let after: Vec<_> = frames.iter().filter(|f| f.3 == super::batch3::SettingsPage::Language).collect();
+        assert!(after.len() >= 2, "{w}x{h} ppp {ppp}: 언어 쪽이 보여야 해요 {frames:?}");
+        let first = after[0];
+        for f in &after {
+            assert!((f.0.min.x - first.0.min.x).abs() <= 1.0 && (f.0.min.y - first.0.min.y).abs() <= 1.0, "{w}x{h} ppp {ppp}: 전환 뒤 대화상자 자리가 움직이면 안 돼요 {after:?}");
+            assert!((f.0.width() - first.0.width()).abs() <= 1.0 && (f.0.height() - first.0.height()).abs() <= 1.0, "{w}x{h} ppp {ppp}: 전환 뒤 대화상자 크기가 바뀌면 안 돼요 {after:?}");
+            assert_eq!(f.1, first.1, "{w}x{h} ppp {ppp}: 전환 뒤 본문 쪽이 바뀌면 안 돼요 {after:?}");
+            assert!(f.2, "{w}x{h} ppp {ppp}: 전환 직후부터 아래 설명이 보여야 해요 {after:?}");
+        }
+        assert!((first.0.height() - before.height()).abs() <= 1.5, "{w}x{h} ppp {ppp}: 쪽을 바꿔도 설정 창 높이가 달라지면 안 돼요 before {before:?} after {:?}", first.0);
+        assert!((first.0.min.y - before.min.y).abs() <= 1.5, "{w}x{h} ppp {ppp}: 쪽을 바꿔도 설정 창 자리가 달라지면 안 돼요 before {before:?} after {:?}", first.0);
+    }
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+/// 낮은 창에서 이름 글자 하위 메뉴의 항목은 창 안에 있거나 스크롤로 닿을 수 있어야 한다.
+#[test]
+fn v101_name_encoding_submenu_stays_inside_short_window() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-names-short");
+    for (w, h, ppp) in [(1100.0, 520.0, 1.0), (1100.0, 747.0, 1.5), (900.0, 480.0, 1.75)] {
+        let (mut app, ctx) = new_app(&b);
+        let mut fr = eframe::Frame::_new_kittest();
+        app.settings.lang = "ko".into();
+        hamsooni_zip::i18n::set_lang("ko");
+        app.first_run = None;
+        app.pending = None;
+        app.settings_open = false;
+        ctx.set_pixels_per_point(ppp);
+        ctx.enable_accesskit();
+        let mut nodes = Vec::new();
+        for _ in 0..6 {
+            let out = v101_run(&mut app, &ctx, &mut fr, w, h, vec![]);
+            let n = v101_nodes(&out);
+            if !n.is_empty() { nodes = n; }
+        }
+        egui::Popup::open_id(&ctx, super::menubar::menu_id(2));
+        for _ in 0..4 {
+            let out = v101_run(&mut app, &ctx, &mut fr, w, h, vec![]);
+            let n = v101_nodes(&out);
+            if !n.is_empty() { nodes = n; }
+        }
+        let row = v101_find(&nodes, &["이름 글자"]).unwrap_or_else(|| panic!("{w}x{h} ppp {ppp}: 이름 글자가 있어야 해요 {:?}", nodes.iter().map(|n| &n.0).collect::<Vec<_>>()));
+        for _ in 0..6 {
+            let out = v101_run(&mut app, &ctx, &mut fr, w, h, vec![egui::Event::PointerMoved(row.center())]);
+            let n = v101_nodes(&out);
+            if !n.is_empty() { nodes = n; }
+        }
+        let screen_bottom = h;
+        let more = v101_find(&nodes, &["다른 나라 글자"]);
+        let outside = nodes.iter().filter(|(l, r)| (l.contains("UTF-8") || l.contains("다른 나라")) && r.max.y > screen_bottom + 1.0).cloned().collect::<Vec<_>>();
+        if more.is_none() || !outside.is_empty() {
+            let hover = v101_find(&nodes, &["한국어", "Korean"]).map(|r| r.center()).unwrap_or(row.center());
+            for _ in 0..8 {
+                let out = v101_run(&mut app, &ctx, &mut fr, w, h, vec![egui::Event::PointerMoved(hover), egui::Event::MouseWheel { unit: egui::MouseWheelUnit::Point, delta: egui::vec2(0.0, -80.0), modifiers: egui::Modifiers::NONE, phase: egui::TouchPhase::Move }]);
+                let n = v101_nodes(&out);
+                if !n.is_empty() { nodes = n; }
+            }
+        }
+        let more = v101_find(&nodes, &["다른 나라 글자"]).unwrap_or_else(|| panic!("{w}x{h} ppp {ppp}: 다른 나라 글자가 스크롤로도 닿지 않아요 {:?}", nodes.iter().map(|n| &n.0).collect::<Vec<_>>()));
+        assert!(more.max.y <= screen_bottom + 1.0 && more.min.y >= -1.0, "{w}x{h} ppp {ppp}: 다른 나라 글자가 창 안에 있어야 해요 {more:?}");
+    }
+    let _ = std::fs::remove_dir_all(&b);
+}
+
+#[test]
+fn v101_name_encoding_submenus_move_up_and_show_whole_items() {
+    let _g = env_lock();
+    clear_ui_env();
+    let b = base("v101-names-upward");
+    for (w, h, ppp) in [
+        (1100.0, 747.0, 1.0),
+        (1100.0, 747.0, 1.5),
+        (1100.0, 680.0, 1.75),
+        (960.0, 720.0, 2.25),
+    ] {
+        let (mut app, ctx) = new_app(&b);
+        let mut fr = eframe::Frame::_new_kittest();
+        app.settings.lang = "ko".into();
+        hamsooni_zip::i18n::set_lang("ko");
+        app.first_run = None;
+        app.pending = None;
+        app.settings_open = false;
+        ctx.set_pixels_per_point(ppp);
+        ctx.enable_accesskit();
+        for _ in 0..6 {
+            v101_run(&mut app, &ctx, &mut fr, w, h, vec![]);
+        }
+        egui::Popup::open_id(&ctx, super::menubar::menu_id(2));
+        let mut nodes = Vec::new();
+        for _ in 0..4 {
+            let out = v101_run(&mut app, &ctx, &mut fr, w, h, vec![]);
+            nodes = v101_nodes(&out);
+        }
+        let row = v101_find(&nodes, &["이름 글자"]).expect("이름 글자");
+        let mut last = None;
+        for _ in 0..8 {
+            last = Some(v101_run(&mut app, &ctx, &mut fr, w, h, vec![egui::Event::PointerMoved(row.center())]));
+        }
+        let screen = egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h)).expand(1.0);
+        let find_text = |out: &egui::FullOutput, label: &str| -> Option<(egui::Rect, egui::Rect)> {
+            out.shapes.iter().find_map(|cs| match &cs.shape {
+                egui::Shape::Text(t) if t.galley.text() == label => {
+                    Some((egui::Rect::from_min_size(t.pos, t.galley.rect.size()), cs.clip_rect))
+                }
+                _ => None,
+            })
+        };
+        let check = |out: &egui::FullOutput, labels: Vec<String>| {
+            for label in labels {
+                let (r, clip) = find_text(out, &label)
+                    .unwrap_or_else(|| panic!("{w}x{h} ppp {ppp}: {label} 항목이 그려져야 해요"));
+                assert!(
+                    screen.contains_rect(r) && clip.expand(1.0).contains_rect(r),
+                    "{w}x{h} ppp {ppp}: {label} 항목이 전부 보여야 해요 {r:?} clip {clip:?}"
+                );
+            }
+        };
+        let out = last.unwrap();
+        let mut labels: Vec<String> = hamsooni_zip::zipname::NameEncoding::ALL.iter().skip(1)
+            .map(|n| hamsooni_zip::i18n::tr(n.label()).to_string()).collect();
+        labels.push("다른 나라 글자".to_string());
+        check(&out, labels);
+        for salt in ["hz-names-scroll"] {
+            let (_, layer, _) = ctx.data(|d| d.get_temp::<(u64, egui::LayerId, f32)>(egui::Id::new(("hz-submenu-background", salt)))).unwrap();
+            let area = ctx.memory(|m| m.area_rect(layer.id)).unwrap();
+            let area = ctx.layer_transform_to_global(layer).map_or(area, |t| t * area);
+            assert!(screen.contains_rect(area), "{w}x{h} ppp {ppp}: 하위 메뉴 틀이 창 밖으로 나갔어요 {area:?}");
+        }
+
+        let (more, _) = find_text(&out, "다른 나라 글자").unwrap();
+        let mut nested = None;
+        // 부모 메뉴를 가로질러 아래쪽 다른 항목을 지나지 않도록 옆으로 이동한다.
+        for _ in 0..2 {
+            v101_run(&mut app, &ctx, &mut fr, w, h, vec![egui::Event::PointerMoved(row.center())]);
+        }
+        v101_run(&mut app, &ctx, &mut fr, w, h, vec![egui::Event::PointerMoved(egui::pos2(more.center().x, row.center().y))]);
+        for _ in 0..8 {
+            nested = Some(v101_run(&mut app, &ctx, &mut fr, w, h, vec![egui::Event::PointerMoved(more.center())]));
+        }
+        let nested = nested.unwrap();
+        let labels = hamsooni_zip::zipname::NameEncoding::MORE.iter()
+            .map(|n| hamsooni_zip::i18n::tr(n.label()).to_string()).collect();
+        check(&nested, labels);
+        let (_, layer, _) = ctx.data(|d| d.get_temp::<(u64, egui::LayerId, f32)>(egui::Id::new(("hz-submenu-background", "hz-names-more-scroll")))).unwrap();
+        let area = ctx.memory(|m| m.area_rect(layer.id)).unwrap();
+        let area = ctx.layer_transform_to_global(layer).map_or(area, |t| t * area);
+        assert!(screen.contains_rect(area), "{w}x{h} ppp {ppp}: 다른 나라 글자 하위 메뉴 틀이 창 밖으로 나갔어요 {area:?}");
+    }
+    let _ = std::fs::remove_dir_all(&b);
 }

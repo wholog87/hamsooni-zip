@@ -9,6 +9,8 @@ pub(super) struct OldItem {
     /// 살펴본 결과 (None = 아직 살펴보는 중)
     pub(super) probe: Option<Result<Probe, String>>,
     pub(super) on: bool,
+    /// 살펴보기 전·작은 파일 전환 전에도 유지되는 선택 의도
+    pub(super) want_on: bool,
 }
 
 pub(super) struct IndexOld {
@@ -129,7 +131,7 @@ impl App {
             self.set_notice(Notice { details: None, kind: NoticeKind::Info, title: t!("목차를 넣을 수 없는 형식이에요").into(), lines: vec![t!("목차 넣기는 ZIP·7Z·RAR 파일에만 쓸 수 있어요").into()], reveal: None });
             return;
         };
-        self.indexold = Some(IndexOld::new(vec![OldItem { path: l.path.clone(), kind, probe: None, on: true }]));
+        self.indexold = Some(IndexOld::new(vec![OldItem { path: l.path.clone(), kind, probe: None, on: true, want_on: true }]));
     }
 
     /// 찾기 화면에서 (목차 없이 읽은 압축 파일들). `pre_on`: 한 줄 메뉴에서 누른 그 한 줄만 골라 둠
@@ -137,12 +139,13 @@ impl App {
         let items: Vec<OldItem> = which
             .iter()
             .filter_map(|i| rows.get(*i))
-            .filter_map(|r| Some(OldItem { path: r.path.clone(), kind: OldKind::of(&r.path)?, probe: None, on: pre_on }))
+            .filter_map(|r| Some(OldItem { path: r.path.clone(), kind: OldKind::of(&r.path)?, probe: None, on: pre_on, want_on: pre_on }))
             .collect();
         // 하나뿐이면 고르는 칸이 없으므로 그 파일이 골라진 채로 (넣기는 사용자가 「목차 넣기」를 눌러야 시작)
         let mut items = items;
         if items.len() == 1 {
             items[0].on = true;
+            items[0].want_on = true;
         }
         if !items.is_empty() {
             self.indexold = Some(IndexOld::new(items));
@@ -160,8 +163,9 @@ impl App {
         let mut open = true;
         let mut go = false;
         let mut no = false;
+        let ok = std::cell::Cell::new(false);
         let many = st.items.len() > 1;
-        widgets::dialog(ctx, t!("목차 넣기"), 540.0).open(&mut open).show(ctx, |ui| widgets::dialog_body(ui, |ui| {
+        widgets::dialog(ctx, t!("목차 넣기"), 540.0).open(&mut open).show(ctx, |ui| widgets::dialog_scroll_footer(ui, |ui| {
             ui.add(egui::Label::new(t!("목차가 없는 옛 압축 파일에 목차를 넣어요. 목차가 든 새 ZIP을 만들어요.")).wrap());
             ui.add(egui::Label::new(RichText::new(t!("원본은 그대로 두고, 같은 폴더에 새 파일을 만들어요.")).color(p.subtext)).wrap());
             let small_too = st.small_too;
@@ -169,11 +173,13 @@ impl App {
                 ui.horizontal_wrapped(|ui| {
                     if ui.small_button(t!("모두 고르기")).clicked() {
                         for it in st.items.iter_mut() {
+                            it.want_on = true;
                             it.on = usable(it, small_too).is_ok();
                         }
                     }
                     if ui.small_button(t!("모두 빼기")).clicked() {
                         for it in st.items.iter_mut() {
+                            it.want_on = false;
                             it.on = false;
                         }
                     }
@@ -182,13 +188,13 @@ impl App {
             widgets::section_break(ui, false);
             for it in st.items.iter_mut() {
                 let u = usable(it, small_too).map(|p| p.clone());
-                if u.is_err() {
-                    it.on = false;
-                }
+                it.on = u.is_ok() && it.want_on;
                 ui.horizontal_wrapped(|ui| {
                     if many {
                         let tip = u.as_ref().err().cloned().unwrap_or_default();
-                        ui.add_enabled(u.is_ok(), egui::Checkbox::without_text(&mut it.on)).on_disabled_hover_text(tip);
+                        if ui.add_enabled(u.is_ok(), egui::Checkbox::without_text(&mut it.on)).on_disabled_hover_text(tip).changed() {
+                            it.want_on = it.on;
+                        }
                     }
                     let name = RichText::new(file_name(&it.path)).strong();
                     ui.add(egui::Label::new(if u.is_ok() { name } else { name.color(p.subtext) }).wrap());
@@ -293,9 +299,10 @@ impl App {
                 });
             }
             let any = st.items.iter().any(|i| i.on);
-            let ok = any && !busy && !no_space && !(locked && (pw_empty || access_missing));
-            let a = widgets::dialog_actions(ui, widgets::MainBtn::PrimaryIf(t!("목차 넣기"), ok), &[], Some(t!("취소")));
-            go = a.main && ok;
+            ok.set(any && !busy && !no_space && !(locked && (pw_empty || access_missing)));
+        }, |ui| {
+            let a = widgets::dialog_actions(ui, widgets::MainBtn::PrimaryIf(t!("목차 넣기"), ok.get()), &[], Some(t!("취소")));
+            go = a.main && ok.get();
             no = a.cancel;
         }));
         if go {

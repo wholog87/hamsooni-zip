@@ -2189,7 +2189,7 @@ Les icônes changent quand Hamsooni Zip est l’application par défaut de ce fo
 Icône Hamsooni Zip
 S’ouvre avec Hamsooni Zip mais affiche l’icône de l’application. Choisissez-le de nouveau dans Applications par défaut pour avoir l’icône du format
 L’exe qui contient les icônes n’est plus à sa place
-Windows réserve ce format, la version Store ne peut pas l’ouvrir : {a0}
+Windows réserve ce format, la version Store ne peut donc pas être définie comme application par défaut pour celui-ci : {a0}
 Une autre application ouvre encore : {a0}
 Aucune application ne l’ouvre
 Choisir Hamsooni Zip dans Applications par défaut
@@ -2198,7 +2198,7 @@ Voir l’état par format
 {a0}/{a1} formats affichent l’icône Hamsooni Zip
 Tous les formats choisis s’ouvrent avec Hamsooni Zip
 {n} formats s’ouvrent déjà avec Hamsooni Zip
-La version Store ne peut pas ouvrir certains formats choisis
+La version Store ne peut pas être définie comme application par défaut pour certains formats choisis
 Applications par défaut ouvertes. Rien n’a encore changé
 Impossible d’ouvrir les applications par défaut
 Windows ne laisse pas les applications changer directement les applications par défaut. À la fin, nous indiquerons les formats encore ouverts par une autre application et ouvrirons Paramètres › Applications par défaut

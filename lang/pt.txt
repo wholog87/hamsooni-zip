@@ -2189,7 +2189,7 @@ Os ícones mudam quando o Hamsooni Zip é o aplicativo padrão desse formato
 Ícone do Hamsooni Zip
 Abre com o Hamsooni Zip, mas mostra o ícone do aplicativo. Escolha de novo em Aplicativos padrão para ter o ícone do formato
 O exe que contém os ícones não está mais no lugar
-O Windows reserva este formato, então a versão da Store não pode abri-lo: {a0}
+O Windows reserva este formato, por isso a versão da Store não pode ser definida como aplicativo padrão para ele: {a0}
 Outro aplicativo ainda abre: {a0}
 Nenhum aplicativo abre isto
 Escolher o Hamsooni Zip em Aplicativos padrão
@@ -2198,7 +2198,7 @@ Ver o status por formato
 {a0}/{a1} formatos mostram o ícone do Hamsooni Zip
 Todos os formatos escolhidos abrem com o Hamsooni Zip
 {n} formatos já abrem com o Hamsooni Zip
-A versão da Store não pode abrir alguns formatos escolhidos
+A versão da Store não pode ser definida como aplicativo padrão para alguns formatos escolhidos
 Configurações de aplicativos padrão abertas. Nada mudou ainda
 Não foi possível abrir as configurações de aplicativos padrão
 O Windows não deixa os aplicativos mudarem os aplicativos padrão diretamente. Ao terminar, mostramos quais formatos outro aplicativo ainda abre e abrimos Configurações › Aplicativos padrão

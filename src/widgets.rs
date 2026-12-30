@@ -332,7 +332,7 @@ pub fn dialog_actions_with(
                 let r = if en {
                     if let Some(id) = opts.lock_id { locked_add(ui, id, btn) } else { ui.add(btn) }
                 } else {
-                    add_enabled(ui, false, btn)
+                    add_enabled(ui, false, cancel_button(s))
                 };
                 let r = if !en {
                     if let Some(h) = opts.main_disabled_hover.or(opts.main_hover) { r.on_disabled_hover_text(h) } else { r }
@@ -376,7 +376,6 @@ pub fn dialog_actions_with(
             if r.clicked() {
                 out.cancel = true;
             }
-            r.request_focus();
         }
     };
 
@@ -1318,9 +1317,13 @@ pub fn dialog_split_scroll_reserve(ui: &mut Ui, left_w: f32, right_salt: impl st
     let h = if room.is_finite() { room.min(cap).max(40.0) } else { cap };
     // 칸 안에서 쓸 수 있게 보이는 칸 높이를 알려 둔다 (설정 왼쪽 목록이 짧은 화면에서 줄 높이를 맞춤)
     ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new("hz-split-room"), h));
-    let id = ui.id().with("dialog-split-nf-h");
-    let prev: f32 = ui.ctx().data(|d| d.get_temp(id)).unwrap_or(h);
-    let view = prev.min(h);
+    // 오른쪽 칸 내용(설정 쪽)마다 높이를 따로 기억한다
+    let id = ui.id().with(("dialog-split-nf-h", &right_salt));
+    let stored: Option<f32> = ui.ctx().data(|d| d.get_temp(id));
+    let first_for_page = stored.is_none();
+    let prev: f32 = stored.unwrap_or(h);
+    // 쪽을 바꿔도 창 크기와 자리가 그대로이도록 쓸 수 있는 칸 높이를 쓴다
+    let view = h;
     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
     let total_w = ui.available_width();
     let left_w = left_w.min(total_w);
@@ -1350,7 +1353,7 @@ pub fn dialog_split_scroll_reserve(ui: &mut Ui, left_w: f32, right_salt: impl st
                     .id_salt(if right { right_id } else { egui::Id::new("hz-split-nf-left") })
                     .max_height(h)
                     .min_scrolled_height(view)
-                    .auto_shrink([false, true])
+                    .auto_shrink([false, false])
                     .show(ui, |ui| {
                         let w = ui.available_width();
                         ui.set_max_width(w);
@@ -1379,6 +1382,11 @@ pub fn dialog_split_scroll_reserve(ui: &mut Ui, left_w: f32, right_salt: impl st
     if (tall - prev).abs() > 0.5 {
         ui.ctx().data_mut(|d| d.insert_temp(id, tall));
         ui.ctx().request_repaint();
+    }
+    if first_for_page {
+        // 이 쪽의 높이를 아직 모르면 이번 화면은 보여 주지 않고, 잰 높이로 다시 그린다
+        ui.ctx().data_mut(|d| d.insert_temp(id, tall));
+        ui.ctx().request_discard("split page first height");
     }
     if overflowing {
         for (side, vp, off) in viewports {
@@ -2034,17 +2042,26 @@ pub fn dialog_body_reserve_ex<R>(ui: &mut Ui, reserve: f32, snap: bool, add: imp
     if fit {
         ui.ctx().data_mut(|d| d.insert_temp(ui.layer_id().id.with("hz-dialog-fit"), true));
     }
-    let grew = if fit {
-        let id_hcap = ui.id().with("dialog-body-hcap");
-        let prev_h: f32 = ui.ctx().data(|d| d.get_temp(id_hcap)).unwrap_or(0.0);
-        if (prev_h - h).abs() > 0.5 {
-            ui.ctx().data_mut(|d| d.insert_temp(id_hcap, h));
-        }
-        prev_h > 0.0 && h > prev_h + 16.0 && prev + 0.5 >= prev_h
-    } else {
+    let id_hcap = ui.id().with("dialog-body-hcap");
+    let prev_h: f32 = ui.ctx().data(|d| d.get_temp(id_hcap)).unwrap_or(0.0);
+    if (prev_h - h).abs() > 0.5 {
+        ui.ctx().data_mut(|d| d.insert_temp(id_hcap, h));
+    }
+    // 정리 창(snap=false)은 표가 본문의 남은 높이를 채우므로 1.0 계산을 그대로 쓴다.
+    let grew = if !snap && !fit {
         h > prev + 16.0
+    } else {
+        prev_h > 0.0 && h > prev_h + 16.0 && prev + 0.5 >= prev_h
     };
-    let base = if fill_tidy || prev <= 0.0 || prev > h + 0.5 || grew { h } else { prev };
+    let id_content = ui.id().with("dialog-body-content");
+    let content: f32 = ui.ctx().data(|d| d.get_temp(id_content)).unwrap_or(0.0);
+    let base = if fill_tidy || prev <= 0.0 || prev > h + 0.5 || grew {
+        h
+    } else if snap && content > 0.5 && (content - prev).abs() > 2.0 && (prev < prev_h - 0.5 || (fit && content < prev - 0.5)) {
+        content.min(h)
+    } else {
+        prev
+    };
     // 첫 화면은 버리고 내용 높이로 다시 그리기
     if fit && prev <= 0.0 && !fill_tidy {
         ui.ctx().request_discard("dialog first measure");
@@ -2052,8 +2069,6 @@ pub fn dialog_body_reserve_ex<R>(ui: &mut Ui, reserve: f32, snap: bool, add: imp
     // 아래 가장자리에 반만 걸린 단추·선택 상자가 있으면 그 위까지 높이를 줄인다.
     // 줄인 높이는 기준 높이(base)나 내용 높이가 바뀔 때만 다시 잰다: 휠로 내용이 움직일 때마다 다시 재면 창이 점점 작아지고,
     // 처음 몇 프레임(접기 칸이 펼쳐지는 중)에 잰 값을 계속 쓰면 창 크기를 바꿨다 되돌렸을 때 높이가 달라진다.
-    let id_content = ui.id().with("dialog-body-content");
-    let content: f32 = ui.ctx().data(|d| d.get_temp(id_content)).unwrap_or(0.0);
     // 높이는 기준 높이 그대로 둔다. 아래 가장자리에 반 걸린 줄은 그린 뒤 이번 화면 clip 만 잘라 가린다 (split_clip_halfcut, 나뉜 창과 같은 방식).
     // 예전엔 지난 화면 viewport 아래 끝에서 반 걸린 줄을 찾아 높이를 줄이고 반잘림 보정(extra)을 또 빼, 잠기기 전 몇 화면 동안
     // 계속 줄어 640×400@2 도움말 창이 174점(화면 절반)·본문 80점 바닥까지 내려갔고, 잠긴 높이는 줄 경계에 안 맞아 마지막 줄이 반만 남았음.
@@ -2072,7 +2087,11 @@ pub fn dialog_body_reserve_ex<R>(ui: &mut Ui, reserve: f32, snap: bool, add: imp
                 && (sw - screen_w).abs() <= 0.5
                 && (lp - ppp).abs() <= 0.01
                 && (lr - reserve).abs() <= 0.5
-                && !(fit && (lc - content).abs() > 2.0 && (lc < lv - 0.5 || content < lv - 0.5)) =>
+                && !(if snap {
+                    (lc - content).abs() > 2.0 && (lv < h - 0.5 || (fit && (lc < lv - 0.5 || content < lv - 0.5)))
+                } else {
+                    fit && (lc - content).abs() > 2.0 && (lc < lv - 0.5 || content < lv - 0.5)
+                }) =>
         {
             // 화면·배율·아래 줄이 같으면 휠·안쪽 스크롤로 내용 높이가 조금 바뀌어도 창 크기를 유지한다.
             (lv.min(cap).max(min_body), true)
@@ -3549,6 +3568,15 @@ fn halfcut_cut_top(ui: &Ui, viewport: Rect, max_h: f32, min_vis: f32) -> Option<
 pub fn named(resp: egui::Response, name: &str) -> egui::Response {
     let enabled = resp.enabled();
     resp.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::Button, enabled, name));
+    resp
+}
+
+/// 입력칸에 화면 읽기 이름을 단다 (TextInput 역할 유지).
+pub fn named_input(resp: egui::Response, name: &str) -> egui::Response {
+    let label = name.to_string();
+    resp.ctx.accesskit_node_builder(resp.id, |node| {
+        node.set_label(label);
+    });
     resp
 }
 

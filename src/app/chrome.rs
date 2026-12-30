@@ -40,7 +40,7 @@ impl App {
                             diag::record("cancel", &[]);
                             job.ctl.cancel();
                         }
-                    } else if let Some(l) = &self.listing {
+                    } else if let Some(l) = (!self.easy_on()).then_some(self.listing.as_ref()).flatten() {
                         let name = l.path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
                         let st = t!("{a0} · {a1} · 항목 {a2}개 · 파일 크기 {a3}", a0 = name, a1 = l.kind.label(), a2 = l.entries.len(), a3 = human_size(l.file_len));
                         ui.add(egui::Label::new(RichText::new(&st).color(p.subtext)).truncate().sense(egui::Sense::hover())).on_hover_text(&st);

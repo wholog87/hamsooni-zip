@@ -2189,7 +2189,7 @@ Los iconos cambian cuando Hamsooni Zip es la aplicación predeterminada de ese f
 Icono de Hamsooni Zip
 Se abre con Hamsooni Zip pero muestra el icono de la aplicación. Vuelve a elegirlo en Aplicaciones predeterminadas para ver el icono del formato
 El exe que contiene los iconos ya no está en su sitio
-Windows reserva este formato; la versión de la Store no puede abrirlo: {a0}
+Windows reserva este formato, por lo que la versión de la Store no puede establecerse como aplicación predeterminada para él: {a0}
 Otra aplicación aún abre: {a0}
 Ninguna aplicación lo abre
 Elegir Hamsooni Zip en Aplicaciones predeterminadas
@@ -2198,7 +2198,7 @@ Ver el estado por formato
 {a0}/{a1} formatos muestran el icono de Hamsooni Zip
 Todos los formatos elegidos se abren con Hamsooni Zip
 {n} formatos ya se abren con Hamsooni Zip
-La versión de la Store no puede abrir algunos formatos elegidos
+La versión de la Store no puede establecerse como aplicación predeterminada para algunos formatos elegidos
 Se abrió la configuración de aplicaciones predeterminadas. Aún no ha cambiado nada
 No se pudo abrir la configuración de aplicaciones predeterminadas
 Windows no deja que las aplicaciones cambien directamente las aplicaciones predeterminadas. Al terminar, te mostraremos qué formatos abre aún otra aplicación y abriremos Configuración › Aplicaciones predeterminadas

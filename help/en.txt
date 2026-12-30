@@ -265,5 +265,5 @@ RAR files can only be extracted, not created (a condition of the unRAR license).
 This product was developed with reference to Hancom's publicly available HWP document file (.hwp) specification.
 The full terms of use are under "Terms of use" in the About window.
 @updates Release notes
+1.0.1 — Bug fixes
 1.00 — First public release
-Changes will be listed here starting with the next version.

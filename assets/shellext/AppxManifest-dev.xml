@@ -36,9 +36,6 @@
             <desktop5:ItemType Type="Directory">
               <desktop5:Verb Id="HamsooniZip" Clsid="5B1E7A3C-2D4F-4C8B-9A61-7E3D2F1C0A55" />
             </desktop5:ItemType>
-            <desktop5:ItemType Type="Directory\Background">
-              <desktop5:Verb Id="HamsooniZip" Clsid="5B1E7A3C-2D4F-4C8B-9A61-7E3D2F1C0A55" />
-            </desktop5:ItemType>
           </desktop4:FileExplorerContextMenus>
         </desktop4:Extension>
         <com:Extension Category="windows.comServer">

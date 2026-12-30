@@ -13,7 +13,8 @@ pub fn is_doc(name: &str) -> bool {
 
 pub fn spawn_host(file: &Path) -> Result<Child, String> {
     let exe = std::env::current_exe().map_err(|e| e.to_string())?;
-    Command::new(exe).arg("--preview-host").arg(file).spawn().map_err(|e| e.to_string())
+    let real = crate::platform::external_path(file);
+    Command::new(exe).arg("--preview-host").arg(real).spawn().map_err(|e| e.to_string())
 }
 
 /// `--preview-host` 진입. 끝나면 종료 코드.

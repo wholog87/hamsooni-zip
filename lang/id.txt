@@ -2189,7 +2189,7 @@ Ikon berubah jika Hamsooni Zip adalah aplikasi default untuk format itu
 Ikon Hamsooni Zip
 Terbuka dengan Hamsooni Zip tetapi menampilkan ikon aplikasi. Pilih lagi di Aplikasi default agar ikon format muncul
 File exe yang memuat ikon tidak ada di tempatnya
-Windows mencadangkan format ini, jadi edisi Store tidak dapat membukanya: {a0}
+Windows mencadangkan format ini, sehingga edisi Store tidak dapat ditetapkan sebagai aplikasi default untuk format ini: {a0}
 Masih dibuka oleh aplikasi lain: {a0}
 Tidak ada aplikasi yang membukanya
 Pilih Hamsooni Zip di Aplikasi default
@@ -2198,7 +2198,7 @@ Lihat status per format
 {a0}/{a1} format menampilkan ikon Hamsooni Zip
 Semua format yang dipilih terbuka dengan Hamsooni Zip
 {n} format sudah terbuka dengan Hamsooni Zip
-Edisi Store tidak dapat membuka beberapa format yang dipilih
+Edisi Store tidak dapat ditetapkan sebagai aplikasi default untuk beberapa format yang dipilih
 Pengaturan Aplikasi default sudah dibuka. Belum ada yang berubah
 Tidak dapat membuka pengaturan Aplikasi default
 Windows tidak mengizinkan aplikasi mengubah aplikasi default secara langsung. Setelah selesai, kami tunjukkan format yang masih dibuka aplikasi lain dan membuka Pengaturan › Aplikasi default

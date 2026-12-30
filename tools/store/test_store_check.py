@@ -131,9 +131,9 @@ class StoreCheck(unittest.TestCase):
             by_const = bool(const) and f'("{v}", crate::tone::{const.group(1)})' in portable
             self.assertTrue(literal or by_const, f"포터블 메뉴에 {v}={k} 가 없어요")
         dev = (msix.ROOT / "assets/shellext/AppxManifest-dev.xml").read_text(encoding="utf-8")
-        self.assertEqual(dev.count(msix.CLSID), 4)
-        self.assertIn('ItemType Type="Directory\\Background"', dev)
-        self.assertIn('ItemType Type="Directory\\Background"', msix.manifest_text("x64", "1.0.1.0"))
+        self.assertEqual(dev.count(msix.CLSID), 3)
+        self.assertNotIn('ItemType Type="Directory\\Background"', dev)
+        self.assertNotIn('ItemType Type="Directory\\Background"', msix.manifest_text("x64", "1.0.1.0"))
 
     def test_manifest_has_alias_file_types_and_context_menu(self):
         m = msix.manifest_text("x64", "1.0.1.0")

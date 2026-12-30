@@ -152,7 +152,8 @@ fn powershell(cmd: &str) -> Result<(), String> {
     if out.status.success() {
         Ok(())
     } else {
-        let msg = String::from_utf8_lossy(&out.stderr).lines().find(|l| !l.trim().is_empty()).unwrap_or("").trim().to_string();
+        let decoded = crate::platform::decode_cmd_output(&out.stderr);
+        let msg = decoded.lines().find(|l| !l.trim().is_empty()).unwrap_or("").trim().to_string();
         Err(msg)
     }
 }

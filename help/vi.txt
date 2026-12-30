@@ -265,5 +265,5 @@ Tệp RAR chỉ giải nén được, không tạo được (điều kiện củ
 Sản phẩm này được phát triển dựa trên tài liệu công khai về tệp HWP (.hwp) của Hancom.
 Toàn văn điều khoản sử dụng xem trong "Điều khoản sử dụng" ở cửa sổ Giới thiệu.
 @updates Lịch sử cập nhật
+1.0.1 — Sửa lỗi
 1.00 — Phiên bản công khai đầu tiên
-Từ phiên bản sau, các thay đổi sẽ được ghi ở đây.

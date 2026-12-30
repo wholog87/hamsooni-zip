@@ -330,10 +330,11 @@ impl App {
         let mut close = false;
         let mut again: Option<Option<Secret>> = None;
         let mut doc_again = false;
+        let max_pw = (win_w - 260.0).clamp(180.0, (win_w * 0.55).max(180.0));
         egui::Panel::right("preview-pane")
             .resizable(true)
-            .default_size((win_w * 0.3).clamp(220.0, 380.0))
-            .size_range(180.0..=(win_w * 0.55).max(220.0))
+            .default_size((win_w * 0.3).clamp(180.0, max_pw.min(380.0)))
+            .size_range(180.0..=max_pw)
             .frame(egui::Frame::new().fill(p.card).stroke(Stroke::new(1.0, p.border)).inner_margin(Margin::symmetric(10, 10)))
             .show(ui, |ui| {
                 ui.horizontal(|ui| {

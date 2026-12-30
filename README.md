@@ -1,15 +1,19 @@
 # Hamsooni Zip 🐹
 
+[Website](https://wholog87.github.io/hamsooni-zip/) · [Microsoft Store](https://apps.microsoft.com/detail/9N8W5XM9VLV2)
+
+Hamsooni Zip is a Windows app that creates ZIP and 7Z archives and extracts ZIP, 7Z, RAR, TAR, and other archive formats.
+
+One portable `.exe`, no ads, no background processes, no network access. (Korean: [README.ko.md](README.ko.md))
+
 ## Download
 
 | Version | Download |
 |---|---|
-| v1.0.0 (latest) | [hamsooni-zip.exe](https://github.com/wholog87/hamsooni-zip/releases/download/v1.0.0/hamsooni-zip.exe) · [Release page](https://github.com/wholog87/hamsooni-zip/releases/tag/v1.0.0) · [All releases](https://github.com/wholog87/hamsooni-zip/releases) |
+| v1.0.1 (latest) | [hamsooni-zip.exe](https://github.com/wholog87/hamsooni-zip/releases/download/v1.0.1/hamsooni-zip.exe) · [Release page](https://github.com/wholog87/hamsooni-zip/releases/tag/v1.0.1) · [All releases](https://github.com/wholog87/hamsooni-zip/releases) |
 
 
-An archiver for Windows: one portable `.exe`, no ads, no background processes, no network access. (Korean: [README.ko.md](README.ko.md))
-
-Version **1.00** · Windows 10/11 x64 · Rust + egui · MIT (own code). See [License](#license)
+Version **1.0.1** · Windows 10/11 x64 · Rust + egui · MIT (own code). See [License](#license)
 
 ## Key features
 

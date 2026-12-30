@@ -736,7 +736,7 @@ impl App {
                 use indexold_ui::{IndexOld, OldItem};
                 let dir = PathBuf::from("D:\\내 자료\\다운로드");
                 let pr = |kind: OldKind, size: u64, unpacked: u64, locked: bool| Probe { kind, size, unpacked, files: 120, locked, indexed: false, cloud: false, est_low: unpacked * 4 / 10, est_high: unpacked * 7 / 10, secs: 340 };
-                let mk = |name: &str, p: Probe, on: bool| OldItem { path: dir.join(name), kind: p.kind, probe: Some(Ok(p)), on };
+                let mk = |name: &str, p: Probe, on: bool| OldItem { path: dir.join(name), kind: p.kind, probe: Some(Ok(p)), on, want_on: on };
                 match s {
                     "indexold" | "indexoldspace" => {
                         let mut st = IndexOld::with_probes(vec![mk("회사 자료.7z", pr(OldKind::SevenZ, 640 << 20, 900 << 20, false), true)]);

@@ -104,8 +104,6 @@ impl App {
                 *click = Some(key);
             }
         };
-        // 폭이 좁으면 '종류' → '수정한 날짜' 칸부터 숨겨서 이름 칸을 지킨다
-        let avail_w = ui.available_width();
         // 칸 너비는 언어·글자 크기에 맞춰 잰다 (es/fr/ru/pt 에서 「파일 폴더」·「수정한 날짜」가 …로 잘렸음)
         let body = egui::TextStyle::Body.resolve(ui.style());
         let tw = |s: String| ui.fonts_mut(|f| f.layout_no_wrap(s, body.clone(), egui::Color32::WHITE).size().x);
@@ -115,37 +113,42 @@ impl App {
         let need_size = [format!("{} ▼", t!("크기")), "1023.9 MB".to_string()].into_iter().map(&tw).fold(0.0f32, f32::max);
         let w_size = size_col_width(need_size);
         let (full_date, full_type) = ((need_date + 18.0).clamp(140.0, 200.0), (need_type + 18.0).clamp(110.0, 190.0));
-        // 이름 칸 최소 120 + 칸 사이·안쪽 여백 몫을 빼고도 남을 때만 보여 준다
-        let spare = 120.0 + w_size + 48.0;
-        let show_date = avail_w >= spare + full_date;
-        let show_type = avail_w >= spare + full_date + full_type;
-        let (w_date, w_type) = (if show_date { full_date } else { 0.0 }, if show_type { full_type } else { 0.0 });
         egui::Frame::new().fill(p.card).stroke(Stroke::new(1.0, p.border)).corner_radius(CornerRadius::same(14)).inner_margin(Margin::same(6)).show(ui, |ui| {
+            // 안쪽 폭으로 계산하고, 숨긴 열은 표에 넣지 않아 불필요한 열 간격으로 크기 칸이 밀려 잘리지 않게 한다
+            let inner_w = ui.available_width();
+            let gap = ui.spacing().item_spacing.x;
+            let scroll_w = 18.0;
+            let show_date = inner_w >= 120.0 + w_size + full_date + gap * 2.0 + scroll_w;
+            let show_type = inner_w >= 120.0 + w_size + full_date + full_type + gap * 3.0 + scroll_w;
+            let fixed_w = w_size + if show_date { full_date } else { 0.0 } + if show_type { full_type } else { 0.0 };
+            let gaps = gap * (1 + usize::from(show_date) + usize::from(show_type)) as f32;
+            let name_min = (inner_w - fixed_w - gaps - scroll_w).clamp(60.0, 120.0);
             let mut tb = TableBuilder::new(ui);
             if let Some(i) = self.scroll_to_row.take() {
                 tb = tb.scroll_to_row(i, None);
             }
-            tb
-                .id_salt(("tbl", self.table_gen))
+            tb = tb
+                .id_salt(("tbl", self.table_gen, show_date, show_type))
                 .striped(true)
                 .sense(Sense::click_and_drag())
                 .cell_layout(Layout::left_to_right(Align::Center))
-                .column(Column::remainder().at_least(120.0).clip(true))
-                .column(Column::exact(w_date))
-                .column(Column::exact(w_type))
+                .column(Column::remainder().at_least(name_min).clip(true));
+            if show_date {
+                tb = tb.column(Column::exact(full_date));
+            }
+            if show_type {
+                tb = tb.column(Column::exact(full_type));
+            }
+            tb
                 .column(Column::exact(w_size))
                 .header(28.0, |mut h| {
                     h.col(|ui| header(ui, t!("이름"), SortKey::Name, &mut sort_click));
-                    h.col(|ui| {
-                        if show_date {
-                            header(ui, t!("수정한 날짜"), SortKey::Date, &mut sort_click)
-                        }
-                    });
-                    h.col(|ui| {
-                        if show_type {
-                            header(ui, t!("종류"), SortKey::Type, &mut sort_click)
-                        }
-                    });
+                    if show_date {
+                        h.col(|ui| header(ui, t!("수정한 날짜"), SortKey::Date, &mut sort_click));
+                    }
+                    if show_type {
+                        h.col(|ui| header(ui, t!("종류"), SortKey::Type, &mut sort_click));
+                    }
                     h.col(|ui| {
                         ui.with_layout(Layout::right_to_left(Align::Center), |ui| header(ui, t!("크기"), SortKey::Size, &mut sort_click));
                     });
@@ -169,16 +172,16 @@ impl App {
                                 ui.add(egui::Label::new(RichText::new(st).small().color(color)).truncate().selectable(false));
                             }
                         });
-                        row.col(|ui| {
-                            if show_date {
+                        if show_date {
+                            row.col(|ui| {
                                 ui.add(egui::Label::new(RichText::new(r.modified.map(|m| m.to_string()).unwrap_or_default()).color(p.subtext)).truncate().selectable(false));
-                            }
-                        });
-                        row.col(|ui| {
-                            if show_type {
+                            });
+                        }
+                        if show_type {
+                            row.col(|ui| {
                                 ui.add(egui::Label::new(RichText::new(r.type_label()).color(p.subtext)).truncate().selectable(false));
-                            }
-                        });
+                            });
+                        }
                         row.col(|ui| {
                             ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
                                 if let Some(s) = r.size {

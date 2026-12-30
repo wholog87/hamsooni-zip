@@ -772,6 +772,12 @@ pub(crate) fn friendly_app_name(_ext: &str) -> Option<String> {
     }
 }
 
+/// 정보 창 안내에 적을 형식: 지금 상태가 「윈도우가 지킴」인 것만 (이미 햄순이zip이 여는 형식은 빼요)
+#[cfg_attr(not(feature = "store"), allow(dead_code))]
+pub fn store_reserved_now(status: &[ExtIcon]) -> Vec<&'static str> {
+    status.iter().filter(|i| i.owner == IconOwner::Reserved).map(|i| i.ext).collect()
+}
+
 /// 꾸러미 설명서에 써도 윈도우가 무시하는 예약 확장자 (learn.microsoft.com "Reserved file and URI scheme names", 2025-02-11).
 /// tools/store/test_store_check.py 의 RESERVED_IGNORED 와 같아야 한다
 #[cfg_attr(not(feature = "store"), allow(dead_code))]

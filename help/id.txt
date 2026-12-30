@@ -265,5 +265,5 @@ File RAR hanya bisa diekstrak, tidak bisa dibuat (syarat lisensi unRAR).
 Produk ini dikembangkan dengan merujuk pada dokumen publik file HWP (.hwp) milik Hancom.
 Ketentuan penggunaan lengkap ada di "Ketentuan penggunaan" pada jendela Tentang.
 @updates Riwayat pembaruan
+1.0.1 — Perbaikan bug
 1.00 — Versi publik pertama
-Mulai versi berikutnya, perubahan akan dicatat di sini.

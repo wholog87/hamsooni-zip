@@ -193,7 +193,19 @@ impl App {
                 self.settings_idea_body(ui, p);
             }
         } else {
-            self.settings_idea_body(ui, p);
+            // 설명 글 높이는 쪽·언어·마우스 올린 항목마다 다르다. 칸 높이를 글에 맞추면
+            // 설정 창이 커졌다 작아지고 자리도 움직인다. 글자 높이로 칸을 고정하고, 긴 설명은 칸 안에서 스크롤한다.
+            let line = ui.text_style_height(&egui::TextStyle::Body).max(12.0);
+            let fixed = (line * 7.5).min(ui.ctx().content_rect().height() * 0.32).max(line * 4.0);
+            egui::ScrollArea::vertical()
+                .id_salt("hz-settings-idea-fixed")
+                .scroll_bar_visibility(egui::containers::scroll_area::ScrollBarVisibility::AlwaysVisible)
+                .max_height(fixed)
+                .min_scrolled_height(fixed)
+                .auto_shrink([false, false])
+                .show(ui, |ui| {
+                    self.settings_idea_body(ui, p);
+                });
         }
     }
 

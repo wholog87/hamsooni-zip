@@ -27,7 +27,8 @@ impl FileDialog {
         Self { inner: self.inner.map(|d| d.set_file_name(name)) }
     }
     pub fn set_directory<P: AsRef<Path>>(self, dir: P) -> Self {
-        Self { inner: self.inner.map(|d| d.set_directory(dir)) }
+        let real = hamsooni_zip::platform::external_path(dir.as_ref());
+        Self { inner: self.inner.map(|d| d.set_directory(real)) }
     }
     pub fn pick_folder(self) -> Option<PathBuf> {
         self.inner.and_then(|d| d.pick_folder())
